@@ -6823,6 +6823,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "RIVA Solutions",
+      "key": "greenhouse:rivasolutionsinc",
+      "slug": "rivasolutionsinc"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Robinhood",
       "key": "greenhouse:robinhood",
       "slug": "robinhood"
@@ -11060,6 +11066,14 @@
       "key": "oracle:hdox.fa.us6.oraclecloud.com:cx_1",
       "site": "CX_1",
       "slug": "hdox"
+    },
+    {
+      "ats": "oracle",
+      "company": "Goldman Sachs",
+      "host": "hdpc.fa.us2.oraclecloud.com",
+      "key": "oracle:hdpc.fa.us2.oraclecloud.com:cx_3002",
+      "site": "CX_3002",
+      "slug": "hdpc"
     },
     {
       "ats": "oracle",
