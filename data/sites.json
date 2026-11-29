@@ -2767,7 +2767,7 @@
       ],
       "company": "Lambda",
       "key": "0ce535c0c383be94a56f7bd2",
-      "last_scanned": "2026-08-22",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://lambda.ai/"
     },
@@ -4230,7 +4230,7 @@
       "boards": [],
       "company": "KPFF Consulting Engineers",
       "key": "1323ec853bdfcae16ed7d877",
-      "last_scanned": "2026-11-16",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.kpff.com/"
     },
@@ -4423,7 +4423,7 @@
       "boards": [],
       "company": "Tensor Auto",
       "key": "13f10b49cb4beb3bd872bffd",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.tensor.ai/"
     },
@@ -5376,7 +5376,7 @@
       "boards": [],
       "company": "Wright-Pierce",
       "key": "184d839ff6c69a0655153a70",
-      "last_scanned": "2026-11-17",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://wright-pierce.com/"
     },
@@ -7753,7 +7753,7 @@
       "boards": [],
       "company": "The Waldinger Corporation",
       "key": "2273cbcb0146e3d25cbda594",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://waldinger.com/"
     },
@@ -8297,7 +8297,7 @@
       "boards": [],
       "company": "Travelpro Products, Inc.",
       "key": "24f5159149cfd1260ba50d1a",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.travelpro.com/"
     },
@@ -8789,7 +8789,7 @@
       "boards": [],
       "company": "Wingz",
       "key": "27db649e786d6e30b215dbc9",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://wingz.com/"
     },
@@ -11996,7 +11996,7 @@
       "boards": [],
       "company": "Cretex Medical Component and Device Technologies",
       "key": "34cbbf9a9da6e1493cd653de",
-      "last_scanned": "2026-11-08",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.cretexmedical.com/"
     },
@@ -14702,7 +14702,7 @@
       "boards": [],
       "company": "McKesson",
       "key": "40deaf6d5346e1fd725b57b5",
-      "last_scanned": "2026-11-17",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.mckesson.com/"
     },
@@ -22281,7 +22281,7 @@
       "boards": [],
       "company": "Xtalks",
       "key": "60ee2b28a4362f23005da5a9",
-      "last_scanned": "2026-11-01",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.xtalks.com/"
     },
@@ -24651,10 +24651,11 @@
       "url": "https://zuruedge.com/"
     },
     {
+      "boards": [],
       "company": "KAYAK",
-      "error": "Invalid IPv6 URL",
       "key": "6aaf571413e3013f3f9e423a",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-11-29",
+      "resolved_roles": 0,
       "url": "https://www.kayak.com/"
     },
     {
@@ -24793,9 +24794,8 @@
     {
       "boards": [],
       "company": "Trident Maritime Systems",
-      "error": "public request failed for https://tridentllc.com/: <urlopen error timed out>",
       "key": "6b6600e3eeaa3b6d8824e2d2",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://tridentllc.com/"
     },
@@ -26337,7 +26337,7 @@
       "boards": [],
       "company": "Red Ventures",
       "key": "72b1b6fefb343549b4a1d1de",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.redventures.com/"
     },
@@ -26471,7 +26471,7 @@
       "company": "Los Alamos National Laboratory",
       "error": "public request failed for https://www.lanl.gov/: HTTP Error 404: Not Found",
       "key": "732857a52fb2c0b5ef783e9c",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-11-29",
       "url": "https://www.lanl.gov/"
     },
     {
@@ -27132,7 +27132,7 @@
       ],
       "company": "Alcon",
       "key": "76369c6cec8692f073f6b657",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.alcon.com/"
     },
@@ -28590,7 +28590,7 @@
       "company": "PC Construction Company",
       "error": "public request failed for https://pcconstruction.com/: HTTP Error 403: Forbidden",
       "key": "7bccb8464cfda9d59e7171a0",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://pcconstruction.com/"
     },
@@ -29303,7 +29303,7 @@
       "boards": [],
       "company": "Veranex",
       "key": "7f14923b9f41c2440f753ca6",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://veranex.com/"
     },
@@ -31401,7 +31401,7 @@
       "boards": [],
       "company": "Infineon Technologies",
       "key": "886663a480c269e2dcbfe0ce",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.infineon.com/"
     },
@@ -31952,7 +31952,7 @@
       "boards": [],
       "company": "Cemex US",
       "key": "8a6f7b598c1fb5e124df0c70",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.cemex.com/"
     },
@@ -32239,7 +32239,7 @@
       "company": "Marathon Petroleum Corporation",
       "error": "public request failed for https://www.marathonpetroleum.com/: HTTP Error 403: Forbidden",
       "key": "8b96c5fecf4a8c25a350411f",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-11-29",
       "url": "https://www.marathonpetroleum.com/"
     },
     {
@@ -33234,7 +33234,7 @@
       "boards": [],
       "company": "Total Expert",
       "key": "9037702425cd79789969a38f",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://totalexpert.com/"
     },
@@ -33273,7 +33273,7 @@
       "boards": [],
       "company": "Appian",
       "key": "90654e8ade5c3633e0a40a21",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.appian.com/"
     },
@@ -38445,7 +38445,7 @@
       "company": "Tempus AI",
       "error": "public request failed for https://www.tempus.com/: HTTP Error 429: Too Many Requests",
       "key": "a6625643cb6c0bce844602cc",
-      "last_scanned": "2026-11-18",
+      "last_scanned": "2026-11-29",
       "url": "https://www.tempus.com/"
     },
     {
@@ -39786,7 +39786,7 @@
       ],
       "company": "Rivian and Volkswagen Group Technologies",
       "key": "ac4b87c23f549a2ed99d23fe",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://rivianvw.tech/"
     },
@@ -41457,7 +41457,7 @@
       "boards": [],
       "company": "Cretex Companies, Inc.",
       "key": "b400a9f21dccb207203fca01",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://cretexcompanies.com/"
     },
@@ -47166,7 +47166,7 @@
       "boards": [],
       "company": "Border States",
       "key": "cc4f8f890b8b28dfd870d438",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.borderstates.com/"
     },
@@ -48349,7 +48349,7 @@
       "company": "Yancey Bros. Co.",
       "error": "public request failed for https://www.yanceybros.com/: HTTP Error 403: Forbidden",
       "key": "d1117a2f960bec0e28a79715",
-      "last_scanned": "2026-10-17",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.yanceybros.com/"
     },
@@ -49315,7 +49315,7 @@
       "boards": [],
       "company": "QTS Medical Device Outsourcing",
       "key": "d47c42fdb79bec5034918d07",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://qtspackage.com/"
     },
@@ -50596,7 +50596,7 @@
       "boards": [],
       "company": "Mott MacDonald",
       "key": "da123dd2c7202f98e668a26b",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.mottmac.com/hungary"
     },
@@ -51275,7 +51275,7 @@
       "boards": [],
       "company": "Centinela Hospital Medical Center",
       "key": "dd735d0ead3b2ebb79159c10",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-29",
       "resolved_roles": 0,
       "url": "https://www.centinelamed.com/"
     },
@@ -52193,7 +52193,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-11-29",
       "url": "https://www.parker.com/"
     },
     {
@@ -53845,7 +53845,7 @@
       "company": "York Space Systems",
       "error": "Invalid IPv6 URL",
       "key": "e87802ee652eaaf7376fbeb6",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-11-29",
       "url": "https://www.yorkspacesystems.com/"
     },
     {
@@ -55408,7 +55408,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-11-22",
+      "last_scanned": "2026-11-29",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -57456,6 +57456,13 @@
       "last_scanned": "2026-10-19",
       "resolved_roles": 0,
       "url": "https://qualitate.io/"
+    },
+    {
+      "company": "Stackora",
+      "error": "public request failed for https://www.linkedin.com/uas/login?session_redirect=%2Fcompany%2F83497455: HTTP Error 403: Forbidden",
+      "key": "f7c505e4aea4e59fcde7393c",
+      "last_scanned": "2026-11-29",
+      "url": "https://www.linkedin.com/company/83497455"
     },
     {
       "boards": [],
