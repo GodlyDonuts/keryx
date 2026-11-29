@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,795 internships · 4,938 new-grad roles · 15,733 total openings**
+**10,716 internships · 4,919 new-grad roles · 15,635 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,189 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 299 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 592 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 200 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,515 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,187 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 297 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 582 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 197 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,453 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,238 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 940 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,760 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,219 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 932 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,768 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -42,7 +42,7 @@ Recent internship and co-op listings that open the employer's application page d
 | ASML | Internship - Mechatronics Engineer | Wilton, CT, USA | Not listed | not available | 2026-11-28 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00357865)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Astranis Space Technologies | Embedded Software Developer - Network/Payload Intern - Winter 2027 | San Francisco, CA | Winter 2027 | not available | 2026-11-28 | **[Apply →](https://job-boards.greenhouse.io/astranis/jobs/4704571006)**<br><sub>job-boards.greenhouse.io</sub> |
 | Clearwater Analytics | Quant Developer Intern | New York City, NY | Not listed | not available | 2026-11-28 | **[Apply →](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12184)**<br><sub>clearwateranalytics.wd1.myworkdayjobs.com</sub> |
-| Impact Advisors | Cloud ERP Implementation Intern | US Remote | Not listed | not available | 2026-11-28 | **[Apply →](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)**<br><sub>impactadvisors.wd501.myworkdayjobs.com</sub> |
+| Impact Advisors | Cloud ERP Implementation Intern | Remote - USA | Not listed | not available | 2026-11-28 | **[Apply →](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)**<br><sub>impactadvisors.wd501.myworkdayjobs.com</sub> |
 | iRhythm Technologies | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA | Not listed | not available | 2026-11-28 | **[Apply →](https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785)**<br><sub>irhythmtech.wd5.myworkdayjobs.com</sub> |
 | KCI Construction Company | 2027 Project Engineer Summer Intern | Creve Coeur, Missouri | Summer 2027 | not stated | 2026-11-28 | **[Apply →](https://kciconstruction.bamboohr.com/careers/177/)**<br><sub>kciconstruction.bamboohr.com</sub> |
 | Live Nation Entertainment | Venue Analytics Intern | Chicago, IL, USA | Not listed | not available | 2026-11-28 | **[Apply →](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Venue-Analytics-Intern_JR-93773-2)**<br><sub>livenation.wd503.myworkdayjobs.com</sub> |
