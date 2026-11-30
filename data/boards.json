@@ -23533,6 +23533,15 @@
     },
     {
       "ats": "workday",
+      "company": "SeaWorld Parks & Entertainment",
+      "host": "seaworldentertainment.wd1.myworkdayjobs.com",
+      "key": "workday:seaworldentertainment.wd1.myworkdayjobs.com:seaworldentertainment:sea",
+      "site": "SEA",
+      "slug": "seaworldentertainment",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "Samsung",
       "host": "sec.wd3.myworkdayjobs.com",
       "key": "workday:sec.wd3.myworkdayjobs.com:sec:samsung_careers",

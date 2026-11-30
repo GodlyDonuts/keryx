@@ -17034,7 +17034,7 @@
       "boards": [],
       "company": "Nobel Biocare",
       "key": "4ae904123cfa521aa3d19675",
-      "last_scanned": "2026-10-12",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://nobelbiocare.com/"
     },
@@ -17458,7 +17458,7 @@
       "boards": [],
       "company": "Windward Risk Managers",
       "key": "4c84882259ed48478e668f1c",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.windwardriskmanagers.com/"
     },
@@ -19159,7 +19159,7 @@
       "boards": [],
       "company": "Day & Zimmermann",
       "key": "537eef7719b1b8906b0c519a",
-      "last_scanned": "2026-09-26",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://dayzim.com/"
     },
@@ -19496,7 +19496,7 @@
       "company": "Rockwell Automation",
       "error": "public request failed for https://www.rockwellautomation.com/: HTTP Error 403: Forbidden",
       "key": "54c1a53ac4843ca42b10d825",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.rockwellautomation.com/"
     },
@@ -20652,7 +20652,7 @@
       "company": "Tesla",
       "error": "public request failed for https://www.tesla.com/: HTTP Error 403: Forbidden",
       "key": "596d5f8ba4114e6c6c07da9e",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.tesla.com/"
     },
     {
@@ -23771,6 +23771,13 @@
       "last_scanned": "2026-11-10",
       "resolved_roles": 0,
       "url": "https://www.tti.com/"
+    },
+    {
+      "company": "University of Michigan",
+      "error": "public request failed for https://umich.edu/: HTTP Error 403: Forbidden",
+      "key": "6706a4fdbaccacc1428b8ac9",
+      "last_scanned": "2026-11-30",
+      "url": "https://umich.edu/"
     },
     {
       "boards": [],
@@ -30090,8 +30097,8 @@
       "boards": [],
       "company": "Sandia National Laboratories",
       "key": "827f361b29cb1bb4af23503e",
-      "last_scanned": "2026-11-20",
-      "resolved_roles": 0,
+      "last_scanned": "2026-11-30",
+      "resolved_roles": 1,
       "url": "https://www.sandia.gov/"
     },
     {
@@ -34977,7 +34984,7 @@
       "company": "Best Buy",
       "error": "public request failed for https://www.bestbuy.com/: The read operation timed out",
       "key": "98024e21f1f95892a4893270",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-11-30",
       "url": "https://www.bestbuy.com/"
     },
     {
@@ -37652,7 +37659,7 @@
       "company": "Montefiore Health System",
       "error": "Invalid IPv6 URL",
       "key": "a2cedbcbd9122afe96709815",
-      "last_scanned": "2026-11-16",
+      "last_scanned": "2026-11-30",
       "url": "https://www.montefiorehealthsystem.org/"
     },
     {
@@ -44181,6 +44188,14 @@
     },
     {
       "boards": [],
+      "company": "MSCI Private Assets",
+      "key": "bfa1452f9f414993a9a2bf18",
+      "last_scanned": "2026-11-30",
+      "resolved_roles": 0,
+      "url": "https://www.msci.com/research-and-insights"
+    },
+    {
+      "boards": [],
       "company": "Two Sigma",
       "key": "bfa2dbe165fec3763140fc85",
       "last_scanned": "2026-11-28",
@@ -47626,7 +47641,7 @@
       "company": "WSP in the U.S.",
       "error": "public request failed for https://www.wsp.com/en-us: HTTP Error 403: Forbidden",
       "key": "ce26e2f6b0157eb94cc09fde",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.wsp.com/en-us"
     },
     {
@@ -48286,7 +48301,7 @@
       "company": "Deluxe",
       "error": "public request failed for https://www.deluxe.com/: The read operation timed out",
       "key": "d09b4e0783b388d27ab01c5f",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.deluxe.com/"
     },
     {
@@ -48532,7 +48547,7 @@
       "company": "LG Electronics",
       "error": "public response exceeded 3145728 bytes",
       "key": "d1969c88a763a49135dc78b7",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.lg.com/"
     },
@@ -48605,7 +48620,7 @@
       "boards": [],
       "company": "MSCI Inc.",
       "key": "d1cb92dcb6feb95e84302bf2",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://msci.com/"
     },
@@ -49398,7 +49413,7 @@
       "company": "StubHub",
       "error": "public request failed for https://www.stubhub.com/: HTTP Error 403: Forbidden",
       "key": "d49c81767c2616a63b2227ea",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.stubhub.com/"
     },
     {
@@ -49413,7 +49428,7 @@
       "company": "Allianz",
       "error": "public request failed for https://www.allianz.com/: HTTP Error 403: Forbidden",
       "key": "d4b86b28aa56ebbb4ed0f477",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.allianz.com/"
     },
     {
@@ -49561,7 +49576,7 @@
       "company": "San Antonio AIDS Foundation (SAAF, /s\u0101f/)",
       "error": "Invalid IPv6 URL",
       "key": "d569b2fdf397f9ad09c838cf",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.sanantonioaids.org/"
     },
     {
@@ -49855,7 +49870,7 @@
       "company": "Axon",
       "error": "public request failed for https://www.axon.com/: HTTP Error 403: Forbidden",
       "key": "d6a5abf47b84616dd2379fa7",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.axon.com/"
     },
@@ -50647,7 +50662,7 @@
       "company": "Ahold Delhaize USA",
       "error": "public request failed for https://www.adusa.com/: HTTP Error 403: Forbidden",
       "key": "da23f789b7f957919fb3d324",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.adusa.com/"
     },
@@ -50694,7 +50709,7 @@
       "company": "Analog Devices",
       "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.analog.com/"
     },
     {
@@ -50824,7 +50839,7 @@
       "company": "H&R Block",
       "error": "public request failed for https://www.hrblock.com/: HTTP Error 403: Forbidden",
       "key": "db03322fa7387157436c78f0",
-      "last_scanned": "2026-11-23",
+      "last_scanned": "2026-11-30",
       "url": "https://www.hrblock.com/"
     },
     {
@@ -52940,6 +52955,16 @@
     },
     {
       "boards": [
+        "workday:seaworldentertainment.wd1.myworkdayjobs.com:seaworldentertainment:sea"
+      ],
+      "company": "SeaWorld Parks & Entertainment",
+      "key": "e4d323ef85ff35166ccac442",
+      "last_scanned": "2026-11-30",
+      "resolved_roles": 0,
+      "url": "https://unitedparks.com/"
+    },
+    {
+      "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi"
@@ -53010,7 +53035,7 @@
       ],
       "company": "Together AI",
       "key": "e512e355fe7a020bceb61811",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.together.ai/"
     },
@@ -53620,7 +53645,7 @@
       "company": "ServiceNow",
       "error": "public request failed for https://www.servicenow.com/: HTTP Error 403: Forbidden",
       "key": "e76619ad9660a1c181a33522",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.servicenow.com/"
     },
     {
@@ -53879,7 +53904,7 @@
       "company": "York Space Systems",
       "error": "Invalid IPv6 URL",
       "key": "e87802ee652eaaf7376fbeb6",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.yorkspacesystems.com/"
     },
     {
@@ -54022,7 +54047,7 @@
       "company": "Knowesis Inc.",
       "error": "Invalid IPv6 URL",
       "key": "e93b7d34f5e5c97c54372bad",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.knowesis-inc.com/"
     },
     {
@@ -54070,7 +54095,7 @@
       "boards": [],
       "company": "OTTO Engineering, Inc.",
       "key": "e95e6588697f2a6c9299d368",
-      "last_scanned": "2026-10-30",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.ottoexcellence.com/"
     },
@@ -54472,7 +54497,7 @@
       "company": "Rho",
       "error": "public request failed for https://rho.co/: HTTP Error 429: Too Many Requests",
       "key": "eab9bcb2ef8a7764861eeb0f",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://rho.co/"
     },
@@ -56401,7 +56426,7 @@
       "company": "American Tower",
       "error": "public request failed for https://www.americantower.com/: HTTP Error 403: Forbidden",
       "key": "f2b89f9fded3eb4e910f0428",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.americantower.com/"
     },
     {
@@ -56736,7 +56761,7 @@
       "company": "KEEN",
       "error": "Invalid IPv6 URL",
       "key": "f4170da99ed1f27edaea61ab",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.keenfootwear.com/"
     },
     {
@@ -57201,7 +57226,7 @@
       "company": "Iridium",
       "error": "public request failed for https://www.iridium.com/: HTTP Error 403: Forbidden",
       "key": "f6b967d1c8bcc6efd2aadba5",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.iridium.com/"
     },
     {
@@ -57925,7 +57950,7 @@
       "company": "Petco",
       "error": "public request failed for https://www.petco.com/: HTTP Error 403: Forbidden",
       "key": "fa05677e8eeef963ed44859a",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://petco.com/"
     },
     {
@@ -58011,7 +58036,7 @@
       "company": "Citrin Cooperman",
       "error": "public request failed for https://www.citrincooperman.com/: HTTP Error 403: Forbidden",
       "key": "fa79349c360ed748cda115fa",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.citrincooperman.com/"
     },
@@ -58252,7 +58277,7 @@
       "company": "Snowflake",
       "error": "public request failed for https://www.snowflake.com/en/: HTTP Error 403: Forbidden",
       "key": "fb855d8ad8c874882df7dbf9",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "resolved_roles": 0,
       "url": "https://www.snowflake.com/"
     },
@@ -58268,14 +58293,14 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.hpe.com/"
     },
     {
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.medline.com/home.jsp"
     },
     {
@@ -58504,7 +58529,7 @@
       "company": "MPB",
       "error": "public request failed for https://www.mpb.com/: HTTP Error 403: Forbidden",
       "key": "fc82da71377e6aed4e32c719",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-11-30",
       "url": "https://www.mpb.com/"
     },
     {
