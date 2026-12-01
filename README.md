@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,606 internships · 4,656 new-grad roles · 15,262 total openings**
+**10,859 internships · 4,828 new-grad roles · 15,687 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,122 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 298 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 578 | **[View openings →](internships/spring-2027.md)** |
+| ☀️ Summer 2027 | 5,232 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 301 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 581 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 190 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,418 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,555 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,231 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 681 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,744 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,248 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 759 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,821 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Live Nation Entertainment | Strategy and Analytics Intern | Beverly Hills, CA | Spring 2027 | not available | 2026-11-30 | **[Apply →](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525)**<br><sub>livenation.wd503.myworkdayjobs.com</sub> |
-| AFB International | Engineering Intern | Aurora, MO | Not listed | not available | 2026-11-29 | **[Apply →](https://ebi.wd5.myworkdayjobs.com/afbcareers/job/Aurora-MO/Engineering-Intern_REQ107706-1)**<br><sub>ebi.wd5.myworkdayjobs.com</sub> |
-| Clera | Strategic Operations Intern | New York | Not listed | not stated | 2026-11-29 | **[Apply →](https://jobs.ashbyhq.com/Clera/68407d70-da9e-40fb-8cef-aef1555a19fb)**<br><sub>jobs.ashbyhq.com</sub> |
-| Flowserve Corporation | Rotating Equipment Engineer Co-Op / Operations Intern | West Chicago, Illinois US | Not listed | not available | 2026-11-29 | **[Apply →](https://flowserve.wd1.myworkdayjobs.com/applied/job/West-Chicago-Illinois-US/Rotating-Equipment-Engineer-Co-Op---Operations-Intern_R-21743)**<br><sub>flowserve.wd1.myworkdayjobs.com</sub> |
-| Otto Engineering | Embedded Software Intern - Communications - Summer 2027 | Carpentersville, IL | Summer 2027 | not available | 2026-11-29 | **[Apply →](https://otto-engineering-inc.breezy.hr/p/c0fdaec6842c-embedded-software-intern-communications-summer-2027)**<br><sub>otto-engineering-inc.breezy.hr</sub> |
-| Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Bellevue, WA | Spring 2027 | Current student status<br><sub>stated</sub> | 2026-11-29 | **[Apply →](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf)**<br><sub>jobs.ashbyhq.com</sub> |
-| Sandia National Laboratories | Intern, R&D Graduate Year-Round - Cyber Security Initiatives, Onsite | Albuquerque, NM, United States | Not listed | not available | 2026-11-29 | **[Apply →](https://cg.sandia.gov/psp/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteID=1&JobOpeningId=699749&PostingSeq=1)**<br><sub>cg.sandia.gov</sub> |
-| Simon Property Group | Intern - Project Delivery (Information Services / Computer Science Majors) | Indianapolis, IN | Not listed | not available | 2026-11-29 | **[Apply →](https://simon.wd1.myworkdayjobs.com/simon/job/Indianapolis-IN/Intern---Project-Delivery--Information-Services---Computer-Science-Majors-_R13947)**<br><sub>simon.wd1.myworkdayjobs.com</sub> |
-| Tencent | Cloud Media Services Intern | Palo Alto, CA | Not listed | not available | 2026-11-29 | **[Apply →](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Cloud-Media-Services-Intern_R108186)**<br><sub>tencent.wd1.myworkdayjobs.com</sub> |
-| York Space Systems | Flight Software Engineering Intern | Greenwood Village, CO | Not listed | not available | 2026-11-29 | **[Apply →](https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/3805)**<br><sub>jobs.dayforcehcm.com</sub> |
-| Adient | Trim Engineering Intern | Plymouth, MI | Not listed | not available | 2026-11-28 | **[Apply →](https://adient.wd3.myworkdayjobs.com/External/job/Plymouth-MI/Trim-Engineering-Intern_R-29447)**<br><sub>adient.wd3.myworkdayjobs.com</sub> |
-| Applied Materials | Data Analyst Intern | Santa Clara, CA | Summer 2027 | not available | 2026-11-28 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| ByteDance | Software Engineer Intern - CIS | San Jose, CA | Winter 2027 | not available | 2026-12-01 | **[Apply →](https://jobs.bytedance.com/en/position/7713877957139810613/detail)**<br><sub>jobs.bytedance.com</sub> |
+| Fortive | Service Engineer Intern | Everett, WA, United States | Summer 2027 | Dec 2027 or later<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064)**<br><sub>ejta.fa.us6.oraclecloud.com</sub> |
+| Intel | Compiler Engineer Graduate Intern | US, California, Folsom | Not listed | not available | 2026-12-01 | **[Apply →](https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
+| Microsoft | UX Engineer Intern | Redmond, WA | Summer 2027 | not available | 2026-12-01 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393557078228)**<br><sub>apply.careers.microsoft.com</sub> |
+| Northwell Health | Strategic Planning and Analytics Intern | Lake Success, Nassau, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092)**<br><sub>eppr.fa.us2.oraclecloud.com</sub> |
+| Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | Summer 2027 | Spring 2028 or later<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Crypto Compliance Intern (Summer 2027) | New York, NY | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Crypto Legal Intern (Summer 2027) | Washington, DC | Summer 2027 | not stated | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792)**<br><sub>boards.greenhouse.io</sub> |
+| Robinhood | Enterprise Risk Management Intern (Summer 2027) | Washington, DC | Summer 2027 | Winter 2027–Spring 2028<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861)**<br><sub>boards.greenhouse.io</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Perplexity AI | Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives | Washington, DC, SF | Not listed | not available | 2026-11-30 | **[Apply →](https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
-| Micron Technology | Product Applications Engineer New Grad | San Jose, CA, Boise, ID | Not listed | not available | 2026-11-29 | **[Apply →](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1)**<br><sub>micron.wd1.myworkdayjobs.com</sub> |
-| Notion | Software Engineer - New Grad - Dec 2026 | San Francisco, CA | 2026 | Dec 2026–Feb 2027<br><sub>required / stated</sub> | 2026-11-29 | **[Apply →](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816)**<br><sub>jobs.ashbyhq.com</sub> |
-| Wolverine Trading | Entry Level C++ Software Engineer - December 2026 Graduates | Chicago, IL | 2026 | not available | 2026-11-29 | **[Apply →](https://careers.wolve.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e)**<br><sub>careers.wolve.com</sub> |
-| Amazon | Software Development Engineer - Platform Engineering & Emerging Technology | Seattle, WA | 2027 | not available | 2026-11-28 | **[Apply →](https://www.amazon.jobs/jobs/10602358/apply)**<br><sub>www.amazon.jobs</sub> |
-| American Electric Power | Distribution Modeling & Analysis Engineer | New Albany, OH | Not listed | not available | 2026-11-28 | **[Apply →](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Distribution-Modeling---Analysis-Engineer-Senior_R18947)**<br><sub>aep.wd1.myworkdayjobs.com</sub> |
-| Applied Materials | Engineering Technician | Austin, TX | Not listed | not available | 2026-11-28 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633527)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
-| Booz Allen | Health Data Scientist | Atlanta, GA | Not listed | not available | 2026-11-28 | **[Apply →](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/Health-Data-Scientist_R0252701)**<br><sub>bah.wd1.myworkdayjobs.com</sub> |
-| Booz Allen | Junior Data Scientist | San Diego, CA | Not listed | not available | 2026-11-28 | **[Apply →](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120)**<br><sub>bah.wd1.myworkdayjobs.com</sub> |
-| Chewy | Software Engineer I - Full Stack - Promotions | Boston, MA | 2027 | not available | 2026-11-28 | **[Apply →](https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442)**<br><sub>chewy.wd5.myworkdayjobs.com</sub> |
-| Cushman & Wakefield | Research Associate - Multiple Teams | Indianapolis, IN, Houston, TX, Nashville, TN, Austin, TX, Chicago, IL, St. Louis, MO, Phoenix, AZ, Denver, CO, Atlanta, GA | Not listed | not available | 2026-11-28 | **[Apply →](https://cw.wd1.myworkdayjobs.com/external/job/Denver-Colorado-USA/Research-Associate---Data-Centers--Alternatives---Practice-Groups_R336908)**<br><sub>cw.wd1.myworkdayjobs.com</sub> |
-| GlobalFoundries | Design-for-Test Engineer (2027 New College Graduate) | USA - Texas - Richardson | 2027 | not available | 2026-11-28 | **[Apply →](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604155)**<br><sub>globalfoundries.wd1.myworkdayjobs.com</sub> |
+| Investure | Software Engineer - Generalist | Charlottesville, VA | Not listed | not available | 2026-12-01 | **[Apply →](https://investure.bamboohr.com/careers/85/)**<br><sub>investure.bamboohr.com</sub> |
+| ITC Federal | Data Scientist | Springfield, VA, Redmond, WA, Reston, VA | Not listed | not available | 2026-12-01 | **[Apply →](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false)**<br><sub>careers-itcfederal.icims.com</sub> |
+| ITC Federal | Data Scientist | Springfield, VA, Redmond, WA, Reston, VA | Not listed | not available | 2026-12-01 | **[Apply →](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false)**<br><sub>careers-itcfederal.icims.com</sub> |
+| ITC Federal | Data Scientist | Springfield, VA, Redmond, WA, Reston, VA | Not listed | not available | 2026-12-01 | **[Apply →](https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false)**<br><sub>careers-itcfederal.icims.com</sub> |
+| Meyer Distributing | Junior Full Stack Developer | Indianapolis, IN | Not listed | not available | 2026-12-01 | **[Apply →](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129)**<br><sub>recruiting.paylocity.com</sub> |
+| TikTok | Data Scientist Graduate - Product | San Jose, CA | Not listed | not available | 2026-12-01 | **[Apply →](https://lifeattiktok.com/search/7714180602812221701)**<br><sub>lifeattiktok.com</sub> |
+| VAST Data | Software Engineer New Grad | Raleigh, NC | 2027 | not available | 2026-12-01 | **[Apply →](https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261)**<br><sub>www.comeet.com</sub> |
+| Amazon | Software Developer Engineer | San Jose, CA, San José Province, San José, Costa Rica | Not listed | not available | 2026-11-30 | **[Apply →](https://amazon.jobs/en/jobs/10616800/software-dev-engineer)**<br><sub>amazon.jobs</sub> |
+| Anduril | Optical Engineer New Grad | Waltham, MA | Not listed | not available | 2026-11-30 | **[Apply →](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)**<br><sub>boards.greenhouse.io</sub> |
+| Apple | Systems Software Engineer | San Diego, CA | Not listed | not available | 2026-11-30 | **[Apply →](https://jobs.apple.com/en-us/details/200695350)**<br><sub>jobs.apple.com</sub> |
+| Applied Materials | Systems Engineer 3 | Santa Clara, CA | Not listed | not available | 2026-11-30 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III---E2-_R2634886)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| Booz Allen | Software Engineer | Rome, NY | Not listed | not available | 2026-11-30 | **[Apply →](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410)**<br><sub>bah.wd1.myworkdayjobs.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
