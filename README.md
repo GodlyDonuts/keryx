@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,976 internships · 4,857 new-grad roles · 15,833 total openings**
+**11,007 internships · 4,839 new-grad roles · 15,846 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,269 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 293 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 573 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 186 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,655 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,289 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 295 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 582 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 188 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,653 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,293 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 771 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,793 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,237 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 800 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,802 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Intuitive Surgical | Embedded Software Engineer Intern | Sunnyvale, CA | Summer 2027 | not available | 2026-12-02 | **[Apply →](https://jobs.smartrecruiters.com/Intuitive/744000164668489)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Summer 2027 | not available | 2026-12-02 | **[Apply →](https://jobs.smartrecruiters.com/Intuitive/744000164668929)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Tesla | Hardware Validation Engineer Intern | Palo Alto, CA | Summer 2027 | not available | 2026-12-02 | **[Apply →](https://www.tesla.com/careers/search/job/291638)**<br><sub>www.tesla.com</sub> |
-| Tesla | Hardware Validation Engineer Intern - Optimus | Palo Alto, CA | Summer 2027 | not available | 2026-12-02 | **[Apply →](https://www.tesla.com/careers/search/job/291556)**<br><sub>www.tesla.com</sub> |
-| Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA, Fremont, CA, California | Summer 2027 | not available | 2026-12-02 | **[Apply →](https://www.tesla.com/careers/search/job/291555)**<br><sub>www.tesla.com</sub> |
-| Adobe | Product Manager Intern - Adobe.com - AI Acquisition Growth | SF, San Jose, CA | Summer 2027 | not available | 2026-12-01 | **[Apply →](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408)**<br><sub>adobe.wd5.myworkdayjobs.com</sub> |
-| Airbnb | Legal Intern, General Counsel | United States | Summer 2027 | not stated | 2026-12-01 | **[Apply →](https://careers.airbnb.com/positions/8431597?gh_jid=8431597)**<br><sub>careers.airbnb.com</sub> |
-| Airbnb | Legal Intern, Privacy | United States | Summer 2027 | not stated | 2026-12-01 | **[Apply →](https://careers.airbnb.com/positions/8431495?gh_jid=8431495)**<br><sub>careers.airbnb.com</sub> |
-| Airbnb | Legal Intern, Tax | United States | Summer 2027 | not stated | 2026-12-01 | **[Apply →](https://careers.airbnb.com/positions/8360382?gh_jid=8360382)**<br><sub>careers.airbnb.com</sub> |
-| Amentum | DOD SkillBridge Intern - Software Engineering | US-TX-Houston | Not listed | not available | 2026-12-01 | **[Apply →](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
-| Amplify | Summer 2027: Finance Intern | Remote - United States | Summer 2027 | Fall–2027<br><sub>stated</sub> | 2026-12-01 | **[Apply →](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853)**<br><sub>jobs.ashbyhq.com</sub> |
-| Analog Devices | Advanced Algorithms Research Intern | US, MA, Boston | Not listed | not available | 2026-12-01 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
+| Analysis Group | Data Science Intern | Boston, MA | Winter 2027 | not available | 2026-12-03 | **[Apply →](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false)**<br><sub>datasciencecareers-analysisgroup.icims.com</sub> |
+| Analysis Group | Senior Data Science Intern | Boston, MA | Spring 2027 | not available | 2026-12-03 | **[Apply →](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)**<br><sub>datasciencecareers-analysisgroup.icims.com</sub> |
+| Entrust | Electrical Engineer Co-op | United States - Shakopee, MN (GHQ) | Not listed | not available | 2026-12-03 | **[Apply →](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Electrical-Engineer-Co-op_R004413)**<br><sub>entrust.wd1.myworkdayjobs.com</sub> |
+| Herrero Builders | Summer Intern Project Engineer | San Francisco, CA, United States | Not listed | not available | 2026-12-03 | **[Apply →](https://www.herrero.com/careers/project-engineer-summer-intern)**<br><sub>www.herrero.com</sub> |
+| Honeywell | HSE Engineering Intern (Bachelor's) | Muncie, IN, United States | Not listed | Dec 2027 or later<br><sub>required / stated</sub> | 2026-12-03 | **[Apply →](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160507)**<br><sub>ibqbjb.fa.ocs.oraclecloud.com</sub> |
+| Honeywell | HSE Engineering Intern Bachelor's | Northford, CT, United States | Not listed | Dec 2027 or later<br><sub>required / stated</sub> | 2026-12-03 | **[Apply →](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161022)**<br><sub>ibqbjb.fa.ocs.oraclecloud.com</sub> |
+| IMEG | Mechanical Engineering Co-op / Philadelphia, PA | Philadelphia, PA | Not listed | not available | 2026-12-03 | **[Apply →](https://wd1.myworkdaysite.com/Imeg_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-op---Philadelphia--PA_R-16908)**<br><sub>wd1.myworkdaysite.com</sub> |
+| Micron Technology | Intern - Design Engineer, HBM | Richardson, TX | Not listed | not available | 2026-12-03 | **[Apply →](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR112545)**<br><sub>micron.wd1.myworkdayjobs.com</sub> |
+| Nokia | Wi-Fi Research Co-op | United States | Not listed | not stated | 2026-12-03 | **[Apply →](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022)**<br><sub>fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
+| Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Summer 2027 | not available | 2026-12-03 | **[Apply →](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
+| SK hynix | ECC Design Engineering Intern | San Jose, CA | Spring 2027 | not available | 2026-12-03 | **[Apply →](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009)**<br><sub>job-boards.greenhouse.io</sub> |
+| Synopsys | Technical Engineering Intern | Sunnyvale, CA | Summer 2027 | not available | 2026-12-03 | **[Apply →](https://synopsys.avature.net/careers/JobDetail/19923)**<br><sub>synopsys.avature.net</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Apple | Engineering Lab Technician | Cupertino, CA | Not listed | not available | 2026-12-03 | **[Apply →](https://jobs.apple.com/en-us/details/200697586)**<br><sub>jobs.apple.com</sub> |
+| Comscore, Inc. | Software Engineer | Portland, OR, United States | 2026 | not available | 2026-12-03 | **[Apply →](https://www.comscore.com/About/Careers/Job-Opportunities?sfid=1765)**<br><sub>www.comscore.com</sub> |
+| Microsoft | Software Engineer - Red Team | Redmond, WA | Not listed | not available | 2026-12-03 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393557045558)**<br><sub>apply.careers.microsoft.com</sub> |
+| Monarch Quantum | Robotics Software Engineer | San Diego, CA | Not listed | not available | 2026-12-03 | **[Apply →](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply)**<br><sub>apply.workable.com</sub> |
+| Scout AI | Research Engineer - Simulation | Sunnyvale, CA | Not listed | not available | 2026-12-03 | **[Apply →](https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
+| SpaceX | AI Tutor – Applied Math | Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | Not listed | not available | 2026-12-03 | **[Apply →](https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002)**<br><sub>job-boards.greenhouse.io</sub> |
+| SpaceX | Software Engineer - Starlink Enterprise Products | Redmond, WA | Not listed | not available | 2026-12-03 | **[Apply →](https://boards.greenhouse.io/spacex/jobs/8968037002)**<br><sub>boards.greenhouse.io</sub> |
+| Swarm Aero | Software Engineer - Real-Time Systems - Early Career | San Francisco, CA | 2027 | not available | 2026-12-03 | **[Apply →](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e)**<br><sub>jobs.ashbyhq.com</sub> |
+| Adobe | Machine Learning Engineer New Grad | San Jose, CA | Not listed | not available | 2026-12-02 | **[Apply →](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575)**<br><sub>adobe.wd5.myworkdayjobs.com</sub> |
+| Adobe | Research Scientist/Engineer New Grad | San Jose, CA | Not listed | not available | 2026-12-02 | **[Apply →](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589)**<br><sub>adobe.wd5.myworkdayjobs.com</sub> |
+| Air | Data Engineer | Pittsburgh, PA | Not listed | not available | 2026-12-02 | **[Apply →](https://job-boards.greenhouse.io/air/jobs/4531343009)**<br><sub>job-boards.greenhouse.io</sub> |
 | Amazon | Member of Technical Staff - Frontier AI & Robotics | United States | Not listed | not available | 2026-12-02 | **[Apply →](https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far)**<br><sub>amazon.jobs</sub> |
-| ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA | Not listed | not available | 2026-12-02 | **[Apply →](https://jobs.bytedance.com/en/position/7714132455716948277/detail)**<br><sub>jobs.bytedance.com</sub> |
-| Cone Health | Data Analyst - Heartcare | Greensboro, NC | Not listed | not available | 2026-12-02 | **[Apply →](https://careers.conehealth.com/us/en/job/JR157595)**<br><sub>careers.conehealth.com</sub> |
-| Emerson Electric | Firmware Engineer | Shakopee, MN | Not listed | not available | 2026-12-02 | **[Apply →](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383)**<br><sub>hdjq.fa.us2.oraclecloud.com</sub> |
-| L3Harris Technologies | Associate Software Engineer | Palm Bay, FL | Not listed | not available | 2026-12-02 | **[Apply →](https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineer-FL-32905/1455029600/?ats=successfactors)**<br><sub>jobs.l3harris.com</sub> |
-| Microsoft | Software Engineer | Redmond, WA | Not listed | not available | 2026-12-02 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393556972217)**<br><sub>apply.careers.microsoft.com</sub> |
-| Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA | Not listed | not available | 2026-12-02 | **[Apply →](https://qualcomm.eightfold.ai/careers/job/446722449905)**<br><sub>qualcomm.eightfold.ai</sub> |
-| SpaceX | AI Tutor | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | Not listed | not available | 2026-12-02 | **[Apply →](https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002)**<br><sub>job-boards.greenhouse.io</sub> |
-| SpaceX | AI Tutor - Oromo | Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | Not listed | not available | 2026-12-02 | **[Apply →](https://boards.greenhouse.io/spacex/jobs/8946176002)**<br><sub>boards.greenhouse.io</sub> |
-| SpaceX | AI Tutor – Math | Remote in India, Remote in USA, Remote in UK, Remote in Australia, Remote in Canada | Not listed | not available | 2026-12-02 | **[Apply →](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002)**<br><sub>job-boards.greenhouse.io</sub> |
-| Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in USA | 2027 | not available | 2026-12-01 | **[Apply →](https://job-boards.greenhouse.io/affirm/jobs/8221921003)**<br><sub>job-boards.greenhouse.io</sub> |
-| Amazon | Software Development Engineer - Early Career - 2027 - US | Seattle, WA | 2027 | not available | 2026-12-01 | **[Apply →](https://www.amazon.jobs/jobs/10583340/apply)**<br><sub>www.amazon.jobs</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
