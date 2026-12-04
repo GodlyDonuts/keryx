@@ -560,6 +560,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Code Metal",
+      "key": "ashby:code-metal",
+      "slug": "code-metal"
+    },
+    {
+      "ats": "ashby",
       "company": "CodeRabbit",
       "key": "ashby:coderabbit",
       "slug": "coderabbit"
@@ -2144,6 +2150,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Podium Automation",
+      "key": "ashby:podium-automation",
+      "slug": "podium-automation"
+    },
+    {
+      "ats": "ashby",
       "company": "Polimorphic",
       "key": "ashby:polimorphic",
       "slug": "polimorphic"
@@ -2315,6 +2327,12 @@
       "company": "Replit",
       "key": "ashby:replit",
       "slug": "replit"
+    },
+    {
+      "ats": "ashby",
+      "company": "Rescale",
+      "key": "ashby:rescale",
+      "slug": "rescale"
     },
     {
       "ats": "ashby",
@@ -3173,6 +3191,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "Colorfuel",
+      "host": "colorfuel.bamboohr.com",
+      "key": "bamboohr:colorfuel",
+      "slug": "colorfuel"
+    },
+    {
+      "ats": "bamboohr",
       "company": "ConeTec Group",
       "host": "conetec.bamboohr.com",
       "key": "bamboohr:conetec",
@@ -3894,6 +3919,12 @@
       "company": "ALTEN Technology",
       "key": "greenhouse:altentechnologyusa",
       "slug": "altentechnologyusa"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Ambiq",
+      "key": "greenhouse:ambiqmicroinc",
+      "slug": "ambiqmicroinc"
     },
     {
       "ats": "greenhouse",
@@ -4869,6 +4900,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "DLH",
+      "key": "greenhouse:dlhcorporation",
+      "slug": "dlhcorporation"
+    },
+    {
+      "ats": "greenhouse",
       "company": "DLR Group",
       "key": "greenhouse:dlrgroup",
       "slug": "dlrgroup"
@@ -5094,6 +5131,12 @@
       "company": "Everlaw",
       "key": "greenhouse:everlaw",
       "slug": "everlaw"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Evio",
+      "key": "greenhouse:evio",
+      "slug": "evio"
     },
     {
       "ats": "greenhouse",
@@ -8295,6 +8338,12 @@
     },
     {
       "ats": "lever",
+      "company": "CHIRP Robotics",
+      "key": "lever:chirprobotics",
+      "slug": "chirprobotics"
+    },
+    {
+      "ats": "lever",
       "company": "CIM Group",
       "key": "lever:cimgroup",
       "slug": "cimgroup"
@@ -8970,6 +9019,12 @@
       "company": "Reply",
       "key": "lever:reply",
       "slug": "reply"
+    },
+    {
+      "ats": "lever",
+      "company": "Rescale",
+      "key": "lever:rescale",
+      "slug": "rescale"
     },
     {
       "ats": "lever",
@@ -16304,6 +16359,15 @@
     },
     {
       "ats": "workday",
+      "company": "Vanderbilt Mortgage and Finance, Inc",
+      "host": "claytonhomes.wd1.myworkdayjobs.com",
+      "key": "workday:claytonhomes.wd1.myworkdayjobs.com:claytonhomes:vanderbilt",
+      "site": "Vanderbilt",
+      "slug": "claytonhomes",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "CLEAResult",
       "host": "clearesult.wd1.myworkdayjobs.com",
       "key": "workday:clearesult.wd1.myworkdayjobs.com:clearesult:clearesult_external_careers",
@@ -17552,6 +17616,15 @@
       "site": "Emerson_College_Staff",
       "slug": "emerson",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Empower",
+      "host": "empower.wd12.myworkdayjobs.com",
+      "key": "workday:empower.wd12.myworkdayjobs.com:empower:empower",
+      "site": "empower",
+      "slug": "empower",
+      "wd": "wd12"
     },
     {
       "ats": "workday",
@@ -20750,6 +20823,15 @@
     },
     {
       "ats": "workday",
+      "company": "Marmon Holdings, Inc.",
+      "host": "marmon.wd501.myworkdayjobs.com",
+      "key": "workday:marmon.wd501.myworkdayjobs.com:marmon:marmon_internships",
+      "site": "Marmon_Internships",
+      "slug": "marmon",
+      "wd": "wd501"
+    },
+    {
+      "ats": "workday",
       "company": "Marmon Holdings",
       "host": "marmon.wd501.myworkdayjobs.com",
       "key": "workday:marmon.wd501.myworkdayjobs.com:marmon:marmon_msip_internships",
@@ -21971,6 +22053,15 @@
       "site": "careers",
       "slug": "ntst",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Bloom Nutrition",
+      "host": "nutrabolt.wd108.myworkdayjobs.com",
+      "key": "workday:nutrabolt.wd108.myworkdayjobs.com:nutrabolt:bloomnu_careers",
+      "site": "BloomNu_Careers",
+      "slug": "nutrabolt",
+      "wd": "wd108"
     },
     {
       "ats": "workday",
@@ -26045,7 +26136,7 @@
       "company": "US Foods",
       "host": "usfoods.wd1.myworkdayjobs.com",
       "key": "workday:usfoods.wd1.myworkdayjobs.com:usfoods:usfoodscareersexternal",
-      "site": "usfoodscareersexternal",
+      "site": "usfoodscareersExternal",
       "slug": "usfoods",
       "wd": "wd1"
     },
@@ -26372,6 +26463,15 @@
       "site": "victaulic_careers",
       "slug": "victaulic",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Virtus Investment Partners",
+      "host": "virtus.wd5.myworkdayjobs.com",
+      "key": "workday:virtus.wd5.myworkdayjobs.com:virtus:virtuscareers",
+      "site": "VirtusCareers",
+      "slug": "virtus",
+      "wd": "wd5"
     },
     {
       "ats": "workday",
