@@ -866,6 +866,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Eyebot",
+      "key": "ashby:eyebot",
+      "slug": "eyebot"
+    },
+    {
+      "ats": "ashby",
       "company": "Klaviyo",
       "key": "ashby:f40d14d9-07f4-403d-802b-37453deccf0a",
       "slug": "f40d14d9-07f4-403d-802b-37453deccf0a"
@@ -6993,7 +6999,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Rocket Lab",
+      "company": "Rocket Lab Corporation",
       "key": "greenhouse:rocketlab",
       "slug": "rocketlab"
     },
@@ -16678,6 +16684,15 @@
       "ats": "workday",
       "company": "CoStar Group",
       "host": "costar.wd1.myworkdayjobs.com",
+      "key": "workday:costar.wd1.myworkdayjobs.com:costar:confidential",
+      "site": "confidential",
+      "slug": "costar",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "CoStar Group",
+      "host": "costar.wd1.myworkdayjobs.com",
       "key": "workday:costar.wd1.myworkdayjobs.com:costar:costar_campus",
       "site": "Costar_Campus",
       "slug": "costar",
@@ -17465,6 +17480,15 @@
       "site": "Elekta_Careers",
       "slug": "elekta",
       "wd": "wd3"
+    },
+    {
+      "ats": "workday",
+      "company": "CareBridge",
+      "host": "elevancehealth.wd1.myworkdayjobs.com",
+      "key": "workday:elevancehealth.wd1.myworkdayjobs.com:elevancehealth:ant",
+      "site": "ANT",
+      "slug": "elevancehealth",
+      "wd": "wd1"
     },
     {
       "ats": "workday",
@@ -26914,6 +26938,15 @@
       "site": "careers",
       "slug": "whitecap",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Woods Hole Oceanographic Institution",
+      "host": "whoi.wd5.myworkdayjobs.com",
+      "key": "workday:whoi.wd5.myworkdayjobs.com:whoi:whoi-external",
+      "site": "WHOI-External",
+      "slug": "whoi",
+      "wd": "wd5"
     },
     {
       "ats": "workday",

@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**11,210 internships · 5,094 new-grad roles · 16,304 total openings**
+**11,066 internships · 4,854 new-grad roles · 15,920 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,437 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 293 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 583 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 184 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,713 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,339 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 284 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 567 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 182 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,694 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,281 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 967 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,846 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,247 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 958 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,649 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Crusoe | Communications Intern | San Francisco, CA - US | Not listed | Current student status<br><sub>stated</sub> | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d)**<br><sub>jobs.ashbyhq.com</sub> |
-| Crusoe | Digital Design Intern | San Francisco, CA - US | Summer 2027 | not stated | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8)**<br><sub>jobs.ashbyhq.com</sub> |
-| Crusoe | Marketing Events Intern | San Francisco, CA - US | Not listed | Current student status<br><sub>stated</sub> | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca)**<br><sub>jobs.ashbyhq.com</sub> |
-| Crusoe | Product Marketing Intern | Bellevue, WA - US | Not listed | Current student status<br><sub>stated</sub> | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/Crusoe/182e0687-8f00-4930-8650-fe17b0b4f075)**<br><sub>jobs.ashbyhq.com</sub> |
-| Keysight Technologies | Machine Learning Engineer Intern | Santa Rosa, CA | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us)**<br><sub>jobs.keysight.com</sub> |
-| Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | Spring 2027 | not available | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
-| Tesla | Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://www.tesla.com/careers/search/job/291830)**<br><sub>www.tesla.com</sub> |
-| Toyota Research Institute | Automated Driving Advanced Development Intern, Pre-training and Interpretability | Los Altos, CA | Not listed | Current student status<br><sub>stated</sub> | 2026-12-04 | **[Apply →](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374)**<br><sub>jobs.lever.co</sub> |
-| Toyota Research Institute | Robotics Intern, Research Transfer and Operations | Los Altos, CA | Not listed | not stated | 2026-12-04 | **[Apply →](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3)**<br><sub>jobs.lever.co</sub> |
-| Analog Devices | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA | Summer 2027 | not available | 2026-12-03 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
-| Analysis Group | Data Science Intern | Boston, MA | Winter 2027 | not available | 2026-12-03 | **[Apply →](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false)**<br><sub>datasciencecareers-analysisgroup.icims.com</sub> |
-| Analysis Group | Senior Data Science Intern | Boston, MA | Spring 2027 | not available | 2026-12-03 | **[Apply →](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)**<br><sub>datasciencecareers-analysisgroup.icims.com</sub> |
+| Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Spring 2027 | not available | 2026-12-04 | **[Apply →](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)**<br><sub>jobs.advanced-energy.com</sub> |
+| Amazon | Software Engineering Intern | San Francisco, California, USA | Not listed | not available | 2026-12-04 | **[Apply →](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern)**<br><sub>www.amazon.jobs</sub> |
+| ASML | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | Internship - Software Engineer | San Diego, CA | Not listed | not available | 2026-12-04 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | Internship-Firmware Engineer | San Jose, CA | Not listed | not available | 2026-12-04 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | Internship-Timing and Energy Software | San Diego, CA | Not listed | not available | 2026-12-04 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| CareBridge | Engineering Graduate Intern | Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2)**<br><sub>elevancehealth.wd1.myworkdayjobs.com</sub> |
+| CareBridge | Engineering Intern | Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2)**<br><sub>elevancehealth.wd1.myworkdayjobs.com</sub> |
+| Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us)**<br><sub>careers.chick-fil-a.com</sub> |
+| ConductorAI | Software Engineer Intern | New York City, NY | Not listed | Current student status<br><sub>stated</sub> | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/conductorai/d6a1b110-10ad-4b5e-83a0-88c5fd7bc891)**<br><sub>jobs.ashbyhq.com</sub> |
+| Conning | Information Technology (IT) Intern (Summer 2027) | Hartford, CT | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Information-Technology--IT--Intern--Summer-2027-_JR1134)**<br><sub>conning.wd503.myworkdayjobs.com</sub> |
+| Conning | Insurance Research Intern (Summer 2027) | Hartford, CT | Summer 2027 | not available | 2026-12-04 | **[Apply →](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141)**<br><sub>conning.wd503.myworkdayjobs.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -59,17 +59,17 @@ Recent full-time opportunities that open the employer's application page directl
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
 | AbbVie | Associate Data Engineer 1 | Mettawa, IL | Not listed | not available | 2026-12-04 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017239256)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Axcelis Technologies | Business Analyst | Beverly, MA | Not listed | not available | 2026-12-04 | **[Apply →](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204)**<br><sub>axcelis.wd1.myworkdayjobs.com</sub> |
+| Eyebot | Junior Vision Engineer | Boston, MA | Not listed | not available | 2026-12-04 | **[Apply →](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
 | Flagship Pioneering | AI Research Scientist | Cambridge, MA | Not listed | not available | 2026-12-04 | **[Apply →](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002)**<br><sub>boards.greenhouse.io</sub> |
-| Visa | Software Engineer - Oracle ERP - Junior level | Austin, TX | Not listed | not available | 2026-12-04 | **[Apply →](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W)**<br><sub>visa.wd5.myworkdayjobs.com</sub> |
-| Amazon | ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering | Seattle, WA | 2027 | not available | 2026-12-03 | **[Apply →](https://www.amazon.jobs/jobs/10592209/apply)**<br><sub>www.amazon.jobs</sub> |
-| Anton Paar | Hardware Test Engineer | Ashland, VA | Not listed | not available | 2026-12-03 | **[Apply →](https://jobs.smartrecruiters.com/AntonPaar1/744000165061080)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Apple | Engineering Lab Technician | Cupertino, CA | Not listed | not available | 2026-12-03 | **[Apply →](https://jobs.apple.com/en-us/details/200697586)**<br><sub>jobs.apple.com</sub> |
-| Applied Medical | Software Test Engineer I | Rancho Santa Margarita, CA | 2027 | not available | 2026-12-03 | **[Apply →](https://engineering-appliedmedical.icims.com/jobs/15385/job)**<br><sub>engineering-appliedmedical.icims.com</sub> |
-| BCBST | Associate Data Engineer 1 | Remote in USA | Not listed | not available | 2026-12-03 | **[Apply →](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187)**<br><sub>bcbst.wd1.myworkdayjobs.com</sub> |
-| Boeing | Real-Time Software Engineer - Associate or Experienced | Saint Charles, MO | 2027 | not available | 2026-12-03 | **[Apply →](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971-1)**<br><sub>boeing.wd1.myworkdayjobs.com</sub> |
-| Booz Allen | Engineering Technician | California, MD | Not listed | not available | 2026-12-03 | **[Apply →](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Engineering-Technician_R0254667)**<br><sub>bah.wd1.myworkdayjobs.com</sub> |
-| Comscore, Inc. | Software Engineer | Portland, OR, United States | 2026 | not available | 2026-12-03 | **[Apply →](https://www.comscore.com/About/Careers/Job-Opportunities?sfid=1765)**<br><sub>www.comscore.com</sub> |
-| FedEx Freight | Full Stack Developer 1 | Remote in USA | Not listed | not available | 2026-12-03 | **[Apply →](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650)**<br><sub>freight.wd108.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077439)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077471)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077446)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077442)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077437)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-04 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077461)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| SimVentions | Software Developer 1 | Dahlgren, VA | Not listed | not available | 2026-12-04 | **[Apply →](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us)**<br><sub>simventions.jibeapply.com</sub> |
+| SimVentions | Software Developer 1 | Dahlgren, VA | Not listed | not available | 2026-12-04 | **[Apply →](https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false)**<br><sub>careers-simventions.icims.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
