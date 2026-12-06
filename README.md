@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**11,148 internships · 4,978 new-grad roles · 16,126 total openings**
+**10,985 internships · 4,906 new-grad roles · 15,891 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,445 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 288 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 555 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 179 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,681 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,379 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 285 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 547 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 178 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,596 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,298 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 882 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,798 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,240 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 892 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,774 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -44,11 +44,11 @@ Recent internship and co-op listings that open the employer's application page d
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters | Not listed | not available | 2026-12-05 | **[Apply →](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1)**<br><sub>copart.wd12.myworkdayjobs.com</sub> |
 | Electric Power Engineers | Software Power Systems Engineering Intern | Austin, TX | Not listed | not available | 2026-12-05 | **[Apply →](https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job)**<br><sub>careers-epeconsulting.icims.com</sub> |
 | IDEMIA | Software Engineering Internship - Enrollment and Credentialing Services | Brentwood, TN | Not listed | not available | 2026-12-05 | **[Apply →](https://uscareers-idemia.icims.com/jobs/8642/software-engineering-internship---enrollment-and-credentialing-services/job)**<br><sub>uscareers-idemia.icims.com</sub> |
-| Intel | Software Research Engineering - PhD Intern | Hillsboro, OR | Not listed | not available | 2026-12-05 | **[Apply →](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
-| Microsoft | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | Not listed | not available | 2026-12-05 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393557073455)**<br><sub>apply.careers.microsoft.com</sub> |
+| Intel | Software Engineering - PhD Intern | US, Oregon, Hillsboro | Not listed | not available | 2026-12-05 | **[Apply →](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
+| Intel | Software Research Engineering - (PhD Intern) | US, Oregon, Hillsboro | Not listed | not available | 2026-12-05 | **[Apply →](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
+| KLA | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter 2027 | not available | 2026-12-05 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
+| KLA | Software Engineer Intern | Milpitas, CA | Winter 2027 | not available | 2026-12-05 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
 | NVIDIA | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Spring 2027 | not available | 2026-12-05 | **[Apply →](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499)**<br><sub>nvidia.wd5.myworkdayjobs.com</sub> |
-| Rivian | Software Engineering Intern - Applied AI - Spring 2027 Co-Op | Palo Alto, CA | Spring 2027 | not available | 2026-12-05 | **[Apply →](https://us-careers-rivian.icims.com/jobs/33984/job)**<br><sub>us-careers-rivian.icims.com</sub> |
-| SageSure | Software Engineer Intern | Chicago, IL +2 | Not listed | not available | 2026-12-05 | **[Apply →](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006)**<br><sub>www.sagesure.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
