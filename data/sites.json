@@ -146,7 +146,7 @@
       "boards": [],
       "company": "Autoliv",
       "key": "00a62aec15df9bcce80f2ffa",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://autoliv.com/"
     },
@@ -924,7 +924,7 @@
       "boards": [],
       "company": "CGI",
       "key": "04073a5dac644599f14553d1",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.cgi.com/"
     },
@@ -991,7 +991,7 @@
       "company": "Black & Veatch",
       "error": "public request failed for https://www.bv.com/en-US/Home: HTTP Error 404: Not Found",
       "key": "045274256e4fdb25278f972a",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-06",
       "url": "https://bv.com/Home"
     },
     {
@@ -1458,7 +1458,7 @@
       "company": "State of Ohio",
       "error": "public request failed for https://www.odh.ohio.gov/: HTTP Error 404: Not Found",
       "key": "0648a6635377e6bf820c2b70",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-06",
       "url": "https://www.odh.ohio.gov/"
     },
     {
@@ -2427,6 +2427,13 @@
       "last_scanned": "2026-09-09",
       "resolved_roles": 0,
       "url": "https://www.campbell.com/"
+    },
+    {
+      "company": "TwinSpires",
+      "error": "public request failed for https://www.twinspires.com/: The read operation timed out",
+      "key": "0ab2b1a9218ef035379f7c80",
+      "last_scanned": "2026-12-06",
+      "url": "https://www.twinspires.com/"
     },
     {
       "boards": [],
@@ -4879,6 +4886,14 @@
       "url": "https://www.noblis.org/"
     },
     {
+      "boards": [],
+      "company": "Boardwalk Pipelines",
+      "key": "156f76cb079187aeb3ab2ebe",
+      "last_scanned": "2026-12-06",
+      "resolved_roles": 0,
+      "url": "https://bwpipelines.com/"
+    },
+    {
       "company": "Minnesota Timberwolves",
       "error": "public request failed for https://timberwolves.nba.com/: <urlopen error [Errno 111] Connection refused>",
       "key": "15820997028024cb81d40df7",
@@ -4902,13 +4917,10 @@
       "url": "https://novelis.com/"
     },
     {
-      "boards": [
-        "greenhouse:users",
-        "greenhouse:veeamsoftware"
-      ],
+      "boards": [],
       "company": "Veeam Software",
       "key": "15abf5976719edfad686a2b8",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.veeam.com/"
     },
@@ -5539,7 +5551,7 @@
       "boards": [],
       "company": "Wright-Pierce",
       "key": "184d839ff6c69a0655153a70",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://wright-pierce.com/"
     },
@@ -13248,7 +13260,7 @@
       ],
       "company": "Charter Steel",
       "key": "385299934be93f94321c3e84",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.chartersteel.com/"
     },
@@ -14843,7 +14855,7 @@
       "boards": [],
       "company": "ShopBack",
       "key": "3fa06c48073469773c8204c8",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.shopback.sg/"
     },
@@ -18952,7 +18964,7 @@
       ],
       "company": "Braun Intertec Corporation",
       "key": "50019d78adb43355dec704fe",
-      "last_scanned": "2026-10-15",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://braunintertec.com/"
     },
@@ -21959,7 +21971,7 @@
       "boards": [],
       "company": "DSV - Global Transport and Logistics",
       "key": "5bf74d50e170fcec5e0f2efd",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.dsv.com/"
     },
@@ -21967,7 +21979,7 @@
       "boards": [],
       "company": "Arcadis",
       "key": "5bf84ccfb650dd5d1dc5ba22",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.arcadis.com/"
     },
@@ -22662,7 +22674,7 @@
       "boards": [],
       "company": "Zipline",
       "key": "5f1366af9e0cbf460ade34ec",
-      "last_scanned": "2026-11-22",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.zipline.com/"
     },
@@ -23224,7 +23236,7 @@
       "boards": [],
       "company": "Zachary Piper Solutions",
       "key": "61e2461a83abe39303b703e4",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://zacharypiper.com/"
     },
@@ -23645,7 +23657,7 @@
       "boards": [],
       "company": "DeweyLearn",
       "key": "63badeda6b926ff1c4d73533",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://deweylearn.com/"
     },
@@ -25144,7 +25156,7 @@
       "boards": [],
       "company": "Diversified Energy Company",
       "key": "69a7b90fd71c909d80339e3d",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.div.energy/"
     },
@@ -26223,7 +26235,7 @@
       "company": "DV Trading LLC",
       "error": "public request failed for https://www.dvtrading.co/: HTTP Error 526: <none>",
       "key": "6e1dbefdee0f362023608d2e",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-06",
       "url": "https://www.dvtrading.co/"
     },
     {
@@ -26276,7 +26288,7 @@
       "boards": [],
       "company": "Beyond Finance",
       "key": "6e50337aeae3c28a7e4bd71b",
-      "last_scanned": "2026-10-29",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.beyondfinance.com/"
     },
@@ -28004,7 +28016,7 @@
       "company": "SHI International Corp.",
       "error": "public request failed for https://www.shi.com/: HTTP Error 403: Forbidden",
       "key": "763dda756f6c1f249e753551",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.shi.com/"
     },
     {
@@ -28439,7 +28451,7 @@
       ],
       "company": "Architecture49 Inc.",
       "key": "77bc53a3d120066b3495ec5b",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://architecture49.com/en/"
     },
@@ -31926,7 +31938,7 @@
       "company": "Voloridge Investment Management, LLC",
       "error": "public request failed for https://www.voloridge.com/index.aspx: HTTP Error 404: Not Found",
       "key": "86952ee27c8c121b726d7b69",
-      "last_scanned": "2026-11-16",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.voloridge.com/index.aspx"
     },
@@ -32025,7 +32037,7 @@
       "company": "SPX Technologies",
       "error": "public request failed for https://spx.com/: HTTP Error 403: Forbidden",
       "key": "87293238f5e7c38f3b042627",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.spx.com/"
     },
@@ -32918,7 +32930,7 @@
       "company": "Keysight Technologies",
       "error": "public request failed for https://www.keysight.com/us/en/home.html: HTTP Error 403: Forbidden",
       "key": "8a4c83a51cc7aa0939ee1126",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.keysight.com/"
     },
     {
@@ -33624,7 +33636,7 @@
       "company": "Cushman & Wakefield",
       "error": "public request failed for https://www.cushmanwakefield.com/: HTTP Error 403: Forbidden",
       "key": "8d37c9ef521fadd30b574bd7",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.cushmanwakefield.com/"
     },
     {
@@ -34408,7 +34420,7 @@
       "boards": [],
       "company": "Watchfire",
       "key": "90d11a47f51c754532d40996",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.watchfiresigns.com/"
     },
@@ -34724,7 +34736,7 @@
       "company": "American Enterprise Institute",
       "error": "public request failed for https://www.aei.org/: HTTP Error 403: Forbidden",
       "key": "91eabb70b9457a0a2f51cbe1",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-06",
       "url": "https://www.aei.org/"
     },
     {
@@ -35373,7 +35385,7 @@
       "boards": [],
       "company": "Sartori Company",
       "key": "94b6e0d6d4272951749c368c",
-      "last_scanned": "2026-09-11",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://sartoricheese.com/"
     },
@@ -36578,7 +36590,7 @@
       "boards": [],
       "company": "Patel, Greene & Associates, LLC (PGA)",
       "key": "9a754caf9389e1e301f56643",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.patelgreene.com/"
     },
@@ -36635,7 +36647,7 @@
       "company": "Camping World",
       "error": "public request failed for https://investor.campingworld.com/: HTTP Error 403: Forbidden",
       "key": "9ac54d2583ead48b336ef277",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://investor.campingworld.com/"
     },
@@ -38690,7 +38702,7 @@
       "boards": [],
       "company": "Urban Institute",
       "key": "a26a16a1c4dbb22925df1b97",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://urban.org/"
     },
@@ -38889,7 +38901,7 @@
       "company": "Badger Meter",
       "error": "public request failed for https://www.badgermeter.com/: HTTP Error 403: Forbidden",
       "key": "a3523e4641668a90ae081856",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://badgermeter.com/"
     },
@@ -40023,7 +40035,7 @@
       "company": "T-Mobile",
       "error": "Invalid IPv6 URL",
       "key": "a8106192bed87328c0610b3f",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.t-mobile.com/"
     },
     {
@@ -40413,7 +40425,7 @@
       "boards": [],
       "company": "SSOE Group",
       "key": "a9c29765a94006debe79f7df",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.ssoe.com/"
     },
@@ -45180,7 +45192,7 @@
       "boards": [],
       "company": "Shape Corp.",
       "key": "be5b1b8268a4cbb5634f1286",
-      "last_scanned": "2026-11-10",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.shapecorp.com/"
     },
@@ -46116,7 +46128,7 @@
       "company": "Publicis Montr\u00e9al",
       "error": "Invalid IPv6 URL",
       "key": "c23ce6e1b6f1fc2d7c4ac3e9",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.publicismontreal.ca/"
     },
     {
@@ -47337,7 +47349,7 @@
       "company": "Molex",
       "error": "public request failed for https://www.molex.com/: The read operation timed out",
       "key": "c7886cc4c4d4c31dab9d7608",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.molex.com/"
     },
     {
@@ -47821,6 +47833,14 @@
       "last_scanned": "2026-09-03",
       "resolved_roles": 0,
       "url": "https://stuller.com/"
+    },
+    {
+      "boards": [],
+      "company": "City of Saint Paul",
+      "key": "c9459b15c02bd3c4c0f92a4e",
+      "last_scanned": "2026-12-06",
+      "resolved_roles": 0,
+      "url": "https://www.stpaul.gov/"
     },
     {
       "company": "Leyden Solutions, Inc.",
@@ -48530,7 +48550,7 @@
       "company": "HCA Healthcare",
       "error": "public request failed for https://www.hcahealthcare.com/: HTTP Error 429: Too Many Requests",
       "key": "cbe81f6a0ec6762305b88dc6",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://hcahealthcare.com/"
     },
@@ -48786,7 +48806,7 @@
       "boards": [],
       "company": "Vast",
       "key": "cd2365c1b9cb50e3ec24173d",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.vastspace.com/"
     },
@@ -49648,7 +49668,7 @@
       ],
       "company": "Martin Marietta",
       "key": "d0757664226db4378c3ccc03",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://martinmarietta.com/"
     },
@@ -49687,7 +49707,7 @@
       "company": "Deluxe",
       "error": "public request failed for https://www.deluxe.com/: The read operation timed out",
       "key": "d09b4e0783b388d27ab01c5f",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-06",
       "url": "https://www.deluxe.com/"
     },
     {
@@ -52299,7 +52319,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -52648,7 +52668,7 @@
       "boards": [],
       "company": "tesa",
       "key": "dc84f7e78d74a2a8f5f1d326",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.tesa.com/"
     },
@@ -53291,7 +53311,7 @@
       "boards": [],
       "company": "Nooks",
       "key": "df3479380d101edafa33ea06",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.nooks.ai/"
     },
@@ -55160,7 +55180,7 @@
       "company": "Detroit Public Schools Community District",
       "error": "public request failed for https://www.detroitk12.org/: HTTP Error 403: Forbidden",
       "key": "e74532f039748681bd41eae7",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.detroitk12.org/"
     },
@@ -55177,7 +55197,7 @@
       "company": "Yardi",
       "error": "public request failed for https://www.yardi.com/: HTTP Error 403: Forbidden",
       "key": "e75de160003411315217bfbe",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.yardi.com/"
     },
@@ -55386,7 +55406,7 @@
       "company": "Wonder",
       "error": "public request failed for https://www.wonder.com/: HTTP Error 403: Forbidden",
       "key": "e80cf9f2e20dec5e87d66f27",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.wonder.com/"
     },
     {
@@ -55926,7 +55946,7 @@
       "boards": [],
       "company": "Cleveland-Cliffs",
       "key": "ea49486e48e4a0f270b8da00",
-      "last_scanned": "2026-11-22",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.clevelandcliffs.com/"
     },
@@ -56245,7 +56265,7 @@
       "company": "Infosys",
       "error": "public request failed for https://www.infosys.com/: HTTP Error 403: Forbidden",
       "key": "eb401d2139ce32943d9ce970",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.infosys.com/"
     },
     {
@@ -57104,7 +57124,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-06",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -58674,6 +58694,13 @@
       "url": "https://spacekinetic.com/"
     },
     {
+      "company": "State of Arizona",
+      "error": "public request failed for https://doa.az.gov/: HTTP Error 403: Forbidden",
+      "key": "f591cfdd52e89bf0c5e32bb3",
+      "last_scanned": "2026-12-06",
+      "url": "https://doa.az.gov/"
+    },
+    {
       "boards": [],
       "company": "Datum Engineers",
       "key": "f5aaa75fb71be5718ad79986",
@@ -59551,7 +59578,7 @@
       "company": "ICAP",
       "error": "public request failed for https://www.icap.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icap.com'. (_ssl.c:1081)>",
       "key": "f9b8f723a520b25eb2094568",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-06",
       "url": "https://www.icap.com/"
     },
     {
@@ -60032,7 +60059,7 @@
       ],
       "company": "Nexstar Media Group, Inc.",
       "key": "fbbc9213b3274db6eb37c7de",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-06",
       "resolved_roles": 0,
       "url": "https://www.nexstar.tv/"
     },
