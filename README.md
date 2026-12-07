@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,851 internships · 4,896 new-grad roles · 15,747 total openings**
+**10,980 internships · 4,976 new-grad roles · 15,956 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,218 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 285 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 535 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 180 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,633 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,281 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 283 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 528 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 177 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,711 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,253 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 863 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,780 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,237 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 926 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,813 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Amazon | Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA | Redmond, WA | Summer 2027 | not available | 2026-12-06 | **[Apply →](https://www.amazon.jobs/jobs/10587999/apply)**<br><sub>www.amazon.jobs</sub> |
-| Cboe Global Markets | Quant & Data Analytics Intern | Chicago, IL | Not listed | not available | 2026-12-06 | **[Apply →](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Chicago-IL/Quant---Data-Analytics-Intern_R-4708)**<br><sub>cboe.wd1.myworkdayjobs.com</sub> |
-| Cboe Global Markets | Technical Business Analyst Intern | Chicago, IL | Not listed | not available | 2026-12-06 | **[Apply →](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Chicago-IL/Technical-Business-Analyst-Intern_R-4710)**<br><sub>cboe.wd1.myworkdayjobs.com</sub> |
-| Clera | Strategic Operations Intern | New York | Not listed | not stated | 2026-12-06 | **[Apply →](https://jobs.ashbyhq.com/Clera/98b46336-8ec9-44b6-95fb-32f6d12d44f8)**<br><sub>jobs.ashbyhq.com</sub> |
-| Dairyland Power Cooperative | Intern, Telecommunications Engineer (On-Site - La Crosse, WI) | La Crosse, Wisconsin | Not listed | not available | 2026-12-06 | **[Apply →](https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/La-Crosse-Wisconsin/Intern--Telecommunications-Engineer--On-Site---La-Crosse--WI-_JR101140)**<br><sub>dairynet.wd1.myworkdayjobs.com</sub> |
-| Direct Supply | Software Engineer Intern | Milwaukee, WI | Not listed | not available | 2026-12-06 | **[Apply →](https://directsupply.wd501.myworkdayjobs.com/en-US/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559)**<br><sub>directsupply.wd501.myworkdayjobs.com</sub> |
-| Kittelson & Associates, Inc. | Transportation Engineering and Planning Intern (Summer 2027) | Boston, MA, United States | Summer 2027 | not available | 2026-12-06 | **[Apply →](https://www.kittelson.com/careers/transportation-engineering-and-planning-intern-summer-2027/)**<br><sub>www.kittelson.com</sub> |
-| Microsoft | Software Engineering Intern - CTJ - TS | Reston, VA | Not listed | not available | 2026-12-06 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393556983223)**<br><sub>apply.careers.microsoft.com</sub> |
-| RTX | Engine Diagnostics Analytics and Data Engineer Intern | Connecticut, East Hartford, CT | Summer 2027 | not available | 2026-12-06 | **[Apply →](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654)**<br><sub>globalhr.wd5.myworkdayjobs.com</sub> |
-| RTX | Statistics & Data Analytics Intern - Summer 2027 | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC | Summer 2027 | not available | 2026-12-06 | **[Apply →](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089)**<br><sub>globalhr.wd5.myworkdayjobs.com</sub> |
-| Solventum | Data Science Intern | Eagan, MN | Summer 2027 | not available | 2026-12-06 | **[Apply →](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929)**<br><sub>healthcare.wd1.myworkdayjobs.com</sub> |
-| Zeno Group | Intern, Analytics | Chicago, Illinois, USA | Not listed | not available | 2026-12-06 | **[Apply →](https://djeholdings.wd5.myworkdayjobs.com/ZenoCareers/job/Chicago-Illinois-USA/Intern--Analytics_JR103843)**<br><sub>djeholdings.wd5.myworkdayjobs.com</sub> |
+| AbbVie | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017276176)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AbbVie | 2027 Drug Product Design and Development Intern (PhD) | North Chicago, IL, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017282886)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AbbVie | 2027 R&D Process Engineering Intern (PhD) | North Chicago, IL, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017287546)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AECOM | Civil Engineering Intern | Minneapolis, MN SUITE 1100 800, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000165789624)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AECOM | Structural Engineering Intern | Chicago, IL, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000165832033)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Amazon | Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA | Seattle, WA | Summer 2027 | not available | 2026-12-07 | **[Apply →](https://www.amazon.jobs/jobs/10567914/apply)**<br><sub>www.amazon.jobs</sub> |
+| Austin Sensing Company | Business Development Representative Intern | Austin, TX | Not listed | not stated | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/60a21bc5-9830-439b-a8c5-839d688b1f97)**<br><sub>jobs.ashbyhq.com</sub> |
+| Austin Sensing Company | Digital Signal Processing (DSP) Engineering Intern | Austin, TX | Not listed | not stated | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/6b2029ad-8cbd-45ab-a614-0c53b8192a3d)**<br><sub>jobs.ashbyhq.com</sub> |
+| Austin Sensing Company | Electrical Engineering Intern | Austin, TX | Not listed | not stated | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f)**<br><sub>jobs.ashbyhq.com</sub> |
+| Austin Sensing Company | Finance & Business Operations, MBA Intern | Austin, TX | Not listed | Current student status<br><sub>stated</sub> | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/07d8cf6d-e626-4eb9-87a2-2d55e64a96ab)**<br><sub>jobs.ashbyhq.com</sub> |
+| Austin Sensing Company | Finance Intern | Austin, TX | Not listed | not stated | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/a027cff6-a1ac-4938-9453-8e0c23e44d61)**<br><sub>jobs.ashbyhq.com</sub> |
+| Austin Sensing Company | Marketing Intern | Austin, TX | Not listed | not stated | 2026-12-07 | **[Apply →](https://jobs.ashbyhq.com/austinsensing/d0cc582d-3050-4a8c-abd9-4eaeab35a611)**<br><sub>jobs.ashbyhq.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| GlobalFoundries | Systems Engineer (2027 New College Graduate) | USA - Texas - Richardson | 2027 | not available | 2026-12-06 | **[Apply →](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084)**<br><sub>globalfoundries.wd1.myworkdayjobs.com</sub> |
-| Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA | Not listed | not available | 2026-12-06 | **[Apply →](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2)**<br><sub>hpe.wd5.myworkdayjobs.com</sub> |
-| Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA | 2026 | not available | 2026-12-06 | **[Apply →](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528)**<br><sub>hpe.wd5.myworkdayjobs.com</sub> |
-| Trane Technologies | Associate Embedded SW Engineer | La Crosse, WI | 2027 | not available | 2026-12-06 | **[Apply →](https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/La-Crosse-Wisconsin/Associate-Embedded-SW-Engineer_JR-14625-1)**<br><sub>tranetechnologies.wd12.myworkdayjobs.com</sub> |
-| U.S. Bank | Mainframe Software Engineer Apprentice | Hopkins, MN, St Paul, MN | 2026 | not available | 2026-12-06 | **[Apply →](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168)**<br><sub>usbank.wd1.myworkdayjobs.com</sub> |
-| Abaka AI | Researcher - AI for Science | Mountain View, CA | Not listed | not available | 2026-12-05 | **[Apply →](https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
-| Advanced Energy | Test Engineer 1 | Milpitas, CA | Not listed | not available | 2026-12-05 | **[Apply →](https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors)**<br><sub>jobs.advanced-energy.com</sub> |
-| Amazon | Software Development Engineer - Bespoke Solutions; ADC Hardware & Software Team | Arlington, VA | 2027 | not available | 2026-12-05 | **[Apply →](https://www.amazon.jobs/jobs/10601925/apply)**<br><sub>www.amazon.jobs</sub> |
-| Amentum | C/C++ GUI Developer | Houston, TX | Not listed | not available | 2026-12-05 | **[Apply →](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
-| Invesco | Associate Quant Developer-Fixed Income - Downer Grove - IL | Downers Grove, IL | 2027 | not available | 2026-12-05 | **[Apply →](https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Downers-Grove-Illinois/Associate-Quant-Developer-Fixed-Income--Downer-Grove--IL-_R-15991)**<br><sub>invesco.wd1.myworkdayjobs.com</sub> |
-| Meta | Software Engineer - Systems | Bellevue, WA | 2027 | not available | 2026-12-05 | **[Apply →](https://www.metacareers.com/jobs/1515325607094247)**<br><sub>www.metacareers.com</sub> |
-| ROKT | Junior Software Engineer - Rokt Residency | New York City, NY | 2027 | not available | 2026-12-05 | **[Apply →](https://apply.workable.com/rokt/j/616F2D0286/)**<br><sub>apply.workable.com</sub> |
+| Adobe | Research Scientist New Grad | San Jose, CA | Not listed | not available | 2026-12-07 | **[Apply →](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587)**<br><sub>adobe.wd5.myworkdayjobs.com</sub> |
+| AECOM | Entry-Level Traffic Engineer | New York, NY, us | Not listed | not available | 2026-12-07 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000165839619)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Bank of Montreal | Business and Process Analyst New Grad | Chicago, IL | Not listed | not available | 2026-12-07 | **[Apply →](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810)**<br><sub>bmo.wd3.myworkdayjobs.com</sub> |
+| Bank of Montreal | Business and Process Analyst New Grad | Chicago, IL | Not listed | not available | 2026-12-07 | **[Apply →](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809)**<br><sub>bmo.wd3.myworkdayjobs.com</sub> |
+| Bank of Montreal | Data Analyst New Grad | Chicago, IL | Not listed | not available | 2026-12-07 | **[Apply →](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083)**<br><sub>bmo.wd3.myworkdayjobs.com</sub> |
+| CACI | Early Career NASA Spacecraft Data Services Web Software Developer | Houston, TX, US | Not listed | not available | 2026-12-07 | **[Apply →](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816)**<br><sub>caci.wd1.myworkdayjobs.com</sub> |
+| Centene | Context Data Analyst 1 | Pennsylvania, Iowa, California, Texas, Florida, South Carolina, Georgia, Arizona, Tennessee, Colorado, NYC, Massachusetts, North Carolina, Missouri, Ohio, Indiana, Michigan, Illinois | Not listed | not available | 2026-12-07 | **[Apply →](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1)**<br><sub>centene.wd5.myworkdayjobs.com</sub> |
+| Dôen | Product Development Assistant | Van Nuys, CA, United States | 2026 | not available | 2026-12-07 | **[Apply →](https://ats.rippling.com/shopdoen/jobs/d568ebb8-1630-4a25-8479-1a1649d66824)**<br><sub>ats.rippling.com</sub> |
+| Elevate Semiconductor | Product Engineer | San Diego, CA | Not listed | not available | 2026-12-07 | **[Apply →](https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply)**<br><sub>apply.workable.com</sub> |
+| Everfox | Software Engineer 1 | Richardson, TX | Not listed | not available | 2026-12-07 | **[Apply →](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763)**<br><sub>evergreenix.wd1.myworkdayjobs.com</sub> |
+| General Motors | Software Engineer - AV Data Collection | Sunnyvale, CA | Not listed | not available | 2026-12-07 | **[Apply →](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1)**<br><sub>generalmotors.wd5.myworkdayjobs.com</sub> |
+| Hewlett Packard Enterprise | Early Career ASIC Design Verification Engineer | Bloomington, MN, Chippewa Falls, WI, Fort Collins, CO | Not listed | not available | 2026-12-07 | **[Apply →](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Early-Carrer-ASIC-Design-Verfication-Engineer_1218741-3)**<br><sub>hpe.wd5.myworkdayjobs.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
