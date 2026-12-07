@@ -2918,6 +2918,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Vals AI",
+      "key": "ashby:vals-ai",
+      "slug": "vals-ai"
+    },
+    {
+      "ats": "ashby",
       "company": "Valstad",
       "key": "ashby:valstad",
       "slug": "valstad"
@@ -19779,7 +19785,7 @@
       "company": "Insperity",
       "host": "insperity.wd12.myworkdayjobs.com",
       "key": "workday:insperity.wd12.myworkdayjobs.com:insperity:nsp",
-      "site": "NSP",
+      "site": "nsp",
       "slug": "insperity",
       "wd": "wd12"
     },
