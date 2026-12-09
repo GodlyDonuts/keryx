@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**11,033 internships · 5,228 new-grad roles · 16,261 total openings**
+**11,050 internships · 5,319 new-grad roles · 16,369 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,270 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 279 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 515 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 182 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,787 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,295 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 276 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 511 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 183 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,785 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,237 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 1,202 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,789 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,266 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 1,223 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,830 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| AbbVie | 2027 Health Economics and Outcomes Research (HEOR) Intern (PhD) | Mettawa, IL, us | Not listed | not available | 2026-12-09 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017329316)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Base Power | Quantitative Developer Intern | Austin, TX | Not listed | not stated | 2026-12-09 | **[Apply →](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e)**<br><sub>jobs.ashbyhq.com</sub> |
+| Base Power | Software Engineering Intern | Austin, TX | Not listed | not stated | 2026-12-09 | **[Apply →](https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc)**<br><sub>jobs.ashbyhq.com</sub> |
+| Samsung Research America | Machine Learning Research Engineer Intern - AI Agent Security | Mountain View, CA | Summer 2027 | not available | 2026-12-09 | **[Apply →](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002)**<br><sub>job-boards.greenhouse.io</sub> |
+| AbbVie | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL, us | Summer 2027 | not available | 2026-12-08 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017319524)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AbbVie | 2027 Medical Device & Combination Product Quality Intern | North Chicago, IL, us | Not listed | not available | 2026-12-08 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017314926)**<br><sub>jobs.smartrecruiters.com</sub> |
+| AbbVie | 2027 RDQA AI Tools Intern | North Chicago, IL, us | Summer 2027 | not available | 2026-12-08 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017319561)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Absci | AI Research Intern, Antibody Design | New York City | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-08 | **[Apply →](https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7)**<br><sub>jobs.ashbyhq.com</sub> |
 | Akamai Technologies | Co-op - Marketing AI Innovation & Transformation | United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-08 | **[Apply →](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4537)**<br><sub>fa-extu-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| BGE, Inc | WEST PALM BEACH, Land/Site Development, Internship | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 | Not listed | not stated | 2026-12-08 | **[Apply →](https://job-boards.greenhouse.io/bgeinc/jobs/5505713008)**<br><sub>job-boards.greenhouse.io</sub> |
-| Bloom Energy | Mechanical Engineering Intern | San Jose, California | Not listed | not available | 2026-12-08 | **[Apply →](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813)**<br><sub>bloomenergy.wd1.myworkdayjobs.com</sub> |
-| Copart | QA Engineering Intern | Dallas, TX - Headquarters | Not listed | not available | 2026-12-08 | **[Apply →](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671)**<br><sub>copart.wd12.myworkdayjobs.com</sub> |
-| Forterra | 2027 Intern - Software | Clarksburg, MD +4 | Summer 2027 | not available | 2026-12-08 | **[Apply →](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395)**<br><sub>ats.rippling.com</sub> |
-| Hearst | News Intern | Needham, MA, United States | Not listed | not stated | 2026-12-08 | **[Apply →](https://job-boards.greenhouse.io/hearst/jobs/4512590009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Hearst | Temporary Editorial Intern, Delish | New York, NY, United States | Not listed | not stated | 2026-12-08 | **[Apply →](https://job-boards.greenhouse.io/hearst/jobs/4532670009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Honeywell | Global Cyber Security Software Intern (Masters) | Atlanta, GA, United States | Not listed | Dec 2027 or later<br><sub>required / stated</sub> | 2026-12-08 | **[Apply →](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427)**<br><sub>ibqbjb.fa.ocs.oraclecloud.com</sub> |
-| HRL Laboratories, LLC | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA, United States | Not listed | not available | 2026-12-08 | **[Apply →](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4)**<br><sub>jobs.lever.co</sub> |
-| Impact Advisors | Cloud ERP Implementation Intern | US Remote | Not listed | not available | 2026-12-08 | **[Apply →](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)**<br><sub>impactadvisors.wd501.myworkdayjobs.com</sub> |
-| Intel | Data Science and Analytics Graduate Intern New 2027 | US, Oregon, Hillsboro | Winter 2027 | not available | 2026-12-08 | **[Apply →](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
-| Intuitive Surgical | Manufacturing Engineering Intern | Blacksburg, VA, us | Not listed | not available | 2026-12-08 | **[Apply →](https://jobs.smartrecruiters.com/Intuitive/744000166016920)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Amazon | Software Engineering Intern | San Francisco, California, USA | Not listed | not available | 2026-12-08 | **[Apply →](https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern)**<br><sub>www.amazon.jobs</sub> |
+| Amazon | Software Engineering Intern | San Francisco, California, USA | Not listed | not available | 2026-12-08 | **[Apply →](https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern)**<br><sub>www.amazon.jobs</sub> |
+| Amazon | Software Engineering Intern | San Francisco, California, USA | Not listed | not available | 2026-12-08 | **[Apply →](https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern)**<br><sub>www.amazon.jobs</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| NewsBreak | Data Infra Engineer New Grad | Mountain View, CA | Not listed | not available | 2026-12-09 | **[Apply →](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006)**<br><sub>job-boards.greenhouse.io</sub> |
+| NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA | Not listed | not available | 2026-12-09 | **[Apply →](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006)**<br><sub>job-boards.greenhouse.io</sub> |
+| Amazon | ASIC Engineer | Cupertino, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://amazon.jobs/en/jobs/10613806/asic-engineer)**<br><sub>amazon.jobs</sub> |
+| Amazon | Hardware Development Engineer LEO – Early Career | Seattle, WA, SF, Austin, TX, Redmond, WA, Santa Clara, CA, Arlington County, Arlington, VA, NYC, Minneapolis, MN, Bellevue, WA, Sunnyvale, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027)**<br><sub>amazon.jobs</sub> |
+| Applied Materials | Systems Engineer 2 | Santa Clara, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| ASML | System Integration and Test Engineer | San Diego, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer---2nd-Shift_J-00360248)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | System Integration and Test Engineer | San Diego, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00360247)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Bloom Ads | Data Analytics Coordinator | Woodland Hills, LA | Not listed | not available | 2026-12-08 | **[Apply →](https://bloomadsglobalmedia.bamboohr.com/careers/142/)**<br><sub>bloomadsglobalmedia.bamboohr.com</sub> |
-| Dell Technologies | Software Engineer 1 | Hopkinton, MA | Not listed | not available | 2026-12-08 | **[Apply →](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772)**<br><sub>iawmqy.fa.ocs.oraclecloud.com</sub> |
-| Finastra | Associate AI Engineer | Atlanta, GA | Not listed | not available | 2026-12-08 | **[Apply →](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595)**<br><sub>finastra.wd3.myworkdayjobs.com</sub> |
-| Ford Motor Company | CAE Engineer - Early Career Program, Advanced EV | Long Beach, CA, United States | 2027 | Current student status<br><sub>stated</sub> | 2026-12-08 | **[Apply →](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73523)**<br><sub>efds.fa.em5.oraclecloud.com</sub> |
-| General Dynamics Mission Systems | Operations Analyst | Pittsburgh, PA | Not listed | not available | 2026-12-08 | **[Apply →](https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false)**<br><sub>careers-gdms.icims.com</sub> |
-| Grant PUD | Software Developer Engineer 1 | Ephrata, WA | Not listed | not available | 2026-12-08 | **[Apply →](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338)**<br><sub>recruiting2.ultipro.com</sub> |
-| Harvard University | Data Analyst | Cambridge, MA | Not listed | not available | 2026-12-08 | **[Apply →](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-08 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077468)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
-| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-08 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077463)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
-| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-08 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077472)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
-| Intel | Design Verification Engineer | Santa Clara, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930)**<br><sub>intel.wd1.myworkdayjobs.com</sub> |
-| ION Group | Software Developer - 2027 Leadership Development Program | Houston, TX | 2027 | not available | 2026-12-08 | **[Apply →](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply)**<br><sub>jobs.lever.co</sub> |
+| Boeing | Associate or Experienced Software Engineer-Developer | Huntsville, AL | 2027 | not available | 2026-12-08 | **[Apply →](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Huntsville-AL/Associate-or-Experienced-Software-Engineer-Developer_JR2026525205-2)**<br><sub>boeing.wd1.myworkdayjobs.com</sub> |
+| Booz Allen | Systems Engineer | Honolulu, HI, Annapolis Junction, MD, Colorado Springs, CO, McLean, VA, Rome, NY, Panama City, FL, Charleston, SC, Atlanta, GA, Huntsville, AL, San Diego, CA, El Segundo, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176)**<br><sub>bah.wd1.myworkdayjobs.com</sub> |
+| ByteDance | Research Scientist New Grad - Multiple Teams | San Jose, CA | Not listed | not available | 2026-12-08 | **[Apply →](https://jobs.bytedance.com/en/position/7716613823698241797/detail)**<br><sub>jobs.bytedance.com</sub> |
+| Canal Barge | Financial Management Analyst | New Orleans, LA | Not listed | not available | 2026-12-08 | **[Apply →](https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835)**<br><sub>canalbarge.wd5.myworkdayjobs.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
