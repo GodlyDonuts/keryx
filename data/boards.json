@@ -3725,6 +3725,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "Twelve",
+      "host": "twelvenyc.bamboohr.com",
+      "key": "bamboohr:twelvenyc",
+      "slug": "twelvenyc"
+    },
+    {
+      "ats": "bamboohr",
       "company": "United Smart Tech",
       "host": "unitedsmarttech.bamboohr.com",
       "key": "bamboohr:unitedsmarttech",
@@ -6011,6 +6018,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "ISO New England Inc.",
+      "key": "greenhouse:isonewenglandinc",
+      "slug": "isonewenglandinc"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Iterative Health",
       "key": "greenhouse:iterativehealth",
       "slug": "iterativehealth"
@@ -6785,7 +6798,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Parallel Systems",
+      "company": "Parallel",
       "key": "greenhouse:parallel",
       "slug": "parallel"
     },
@@ -13651,6 +13664,12 @@
     },
     {
       "ats": "workable",
+      "company": "Stitch Consulting Services",
+      "key": "workable:stitch-consulting-services-inc",
+      "slug": "stitch-consulting-services-inc"
+    },
+    {
+      "ats": "workable",
       "company": "SupplyCore",
       "key": "workable:supplycore-1",
       "slug": "supplycore-1"
@@ -17164,6 +17183,15 @@
     },
     {
       "ats": "workday",
+      "company": "Cross Insurance",
+      "host": "crossagency.wd1.myworkdayjobs.com",
+      "key": "workday:crossagency.wd1.myworkdayjobs.com:crossagency:crossfinancialcareers",
+      "site": "crossfinancialcareers",
+      "slug": "crossagency",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "CrowdStrike",
       "host": "crowdstrike.wd5.myworkdayjobs.com",
       "key": "workday:crowdstrike.wd5.myworkdayjobs.com:crowdstrike:crowdstrikecareers",
@@ -18136,7 +18164,7 @@
     },
     {
       "ats": "workday",
-      "company": "Faith Technologies Incorporated",
+      "company": "Faith Technologies",
       "host": "faithtechnologies.wd1.myworkdayjobs.com",
       "key": "workday:faithtechnologies.wd1.myworkdayjobs.com:faithtechnologies:fti",
       "site": "fti",
@@ -20104,6 +20132,15 @@
       "site": "irtc_careers",
       "slug": "intuitive",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Lanteris Space",
+      "host": "intuitivemachines.wd115.myworkdayjobs.com",
+      "key": "workday:intuitivemachines.wd115.myworkdayjobs.com:intuitivemachines:lanterisspace",
+      "site": "lanterisspace",
+      "slug": "intuitivemachines",
+      "wd": "wd115"
     },
     {
       "ats": "workday",
@@ -22453,6 +22490,15 @@
       "site": "careers",
       "slug": "nxp",
       "wd": "myworkdayjobs"
+    },
+    {
+      "ats": "workday",
+      "company": "NXP Semiconductors",
+      "host": "nxp.wd116.myworkdayjobs.com",
+      "key": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
+      "site": "careers",
+      "slug": "nxp",
+      "wd": "wd116"
     },
     {
       "ats": "workday",
@@ -26005,7 +26051,7 @@
       "company": "Transamerica",
       "host": "transamerica.wd5.myworkdayjobs.com",
       "key": "workday:transamerica.wd5.myworkdayjobs.com:transamerica:us",
-      "site": "US",
+      "site": "us",
       "slug": "transamerica",
       "wd": "wd5"
     },
@@ -26404,6 +26450,15 @@
       "site": "UMCCareers",
       "slug": "ummc",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Uniphore",
+      "host": "uniphore.wd503.myworkdayjobs.com",
+      "key": "workday:uniphore.wd503.myworkdayjobs.com:uniphore:uniphore",
+      "site": "uniphore",
+      "slug": "uniphore",
+      "wd": "wd503"
     },
     {
       "ats": "workday",
