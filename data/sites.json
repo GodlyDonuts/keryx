@@ -702,7 +702,7 @@
       ],
       "company": "Northwood",
       "key": "03053c2fc82ddd47560526ee",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.northwoodspace.io/"
     },
@@ -1535,7 +1535,7 @@
       "boards": [],
       "company": "The Amatriot Group",
       "key": "0670104eda403407a0da0752",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://amatriot.com/"
     },
@@ -2749,7 +2749,7 @@
       "boards": [],
       "company": "Broad Institute of MIT and Harvard",
       "key": "0bd77e7b7c6fb43f1b9056d2",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.broadinstitute.org/"
     },
@@ -3237,7 +3237,7 @@
       "boards": [],
       "company": "Celerion",
       "key": "0df17cf88b7e5b8d83a697fe",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://celerion.com/"
     },
@@ -4031,7 +4031,7 @@
       "company": "Mainstay Medical",
       "error": "public request failed for https://www.mainstay-medical.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
       "key": "116ea361b41dda61637e1547",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "url": "https://www.mainstay-medical.com/"
     },
     {
@@ -4815,7 +4815,7 @@
       "company": "McKinsey & Company",
       "error": "public request failed for https://www.mckinsey.com/: The read operation timed out",
       "key": "14a922610f3ad110177e05d3",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "url": "https://www.mckinsey.com/"
     },
     {
@@ -5346,7 +5346,7 @@
       ],
       "company": "Marmon Holdings, Inc.",
       "key": "16c9622e10efa56f72fd450b",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.marmon.com/"
     },
@@ -5852,7 +5852,7 @@
       "boards": [],
       "company": "Skanska",
       "key": "1992e27c4b7126430c97f8f5",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://skanska.com/"
     },
@@ -5992,7 +5992,7 @@
       ],
       "company": "PURE Insurance",
       "key": "1a22234ac880492c38324744",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.pureinsurance.com/index"
     },
@@ -6447,7 +6447,7 @@
       ],
       "company": "Etched",
       "key": "1c0580cbcf3299fcaaaae54f",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.etched.com/"
     },
@@ -6621,7 +6621,7 @@
       "boards": [],
       "company": "Lockton",
       "key": "1cacf61029062148547c0cb2",
-      "last_scanned": "2026-11-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://global.lockton.com/"
     },
@@ -6969,7 +6969,7 @@
       "boards": [],
       "company": "Deutsche Bank",
       "key": "1de825c82d778f791ba2f2e0",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.db.com/"
     },
@@ -7261,7 +7261,7 @@
       ],
       "company": "Western Governors University",
       "key": "1eed4ffc3bc6c14761a72472",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.wgu.edu/"
     },
@@ -7309,7 +7309,7 @@
       "boards": [],
       "company": "LeoLabs",
       "key": "1f28333300df1aae557f19ce",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.leolabs.space/"
     },
@@ -7388,7 +7388,7 @@
       "boards": [],
       "company": "Carta Healthcare",
       "key": "1f713b63ae05beb5dbcd3c15",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.carta.healthcare/"
     },
@@ -7686,7 +7686,7 @@
       ],
       "company": "Plastipak",
       "key": "2093da7f0ed25d01604c41ac",
-      "last_scanned": "2026-09-15",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.plastipak.com/"
     },
@@ -7738,8 +7738,8 @@
       ],
       "company": "Third Wave Systems",
       "key": "20b56dffd321aa71d53879f9",
-      "last_scanned": "2026-12-04",
-      "resolved_roles": 0,
+      "last_scanned": "2026-12-13",
+      "resolved_roles": 2,
       "url": "https://www.thirdwavesys.com/"
     },
     {
@@ -8001,8 +8001,8 @@
       ],
       "company": "GoFundMe",
       "key": "21b9cb962052ed180b9bd524",
-      "last_scanned": "2026-12-04",
-      "resolved_roles": 1,
+      "last_scanned": "2026-12-13",
+      "resolved_roles": 2,
       "url": "https://www.gofundme.com/"
     },
     {
@@ -10388,7 +10388,7 @@
       "company": "Air Products",
       "error": "public request failed for https://www.airproducts.com/: HTTP Error 403: Forbidden",
       "key": "2c75477d3554390644d82d02",
-      "last_scanned": "2026-11-01",
+      "last_scanned": "2026-12-13",
       "url": "https://www.airproducts.com/"
     },
     {
@@ -10809,7 +10809,7 @@
       "company": "Chewy",
       "error": "public request failed for https://www.chewy.com/: HTTP Error 429: Too Many Requests",
       "key": "2def7651800388563e300806",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.chewy.com/"
     },
@@ -10930,7 +10930,7 @@
       "boards": [],
       "company": "WebstaurantStore",
       "key": "2e55ca6daa9a972bc7b4395f",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.webstaurantstore.com/"
     },
@@ -11816,7 +11816,7 @@
       "company": "Columbia University",
       "error": "public request failed for https://www.columbia.edu/: HTTP Error 403: Forbidden",
       "key": "3116cfaf5c978ae66c4b657b",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-12-13",
       "url": "https://www.columbia.edu/"
     },
     {
@@ -11853,7 +11853,7 @@
       ],
       "company": "Shield",
       "key": "3131bc088b82a40134f306a6",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://shield.ai/"
     },
@@ -12435,7 +12435,7 @@
       ],
       "company": "Blue Cross Blue Shield of Michigan",
       "key": "33b169ed71bc061c39499561",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.bcbsm.com/"
     },
@@ -12770,9 +12770,9 @@
     },
     {
       "boards": [],
-      "company": "Siemens",
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
       "key": "350bf020b3671ac159d15bdb",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.siemens.com/"
     },
@@ -12966,7 +12966,7 @@
       "boards": [],
       "company": "Burlington Stores, Inc.",
       "key": "35c76d3ea58a128d3e52b4a7",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.burlington.com/"
     },
@@ -13213,7 +13213,7 @@
       ],
       "company": "Handshake",
       "key": "371a806c440c15fd3d7fa98d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://joinhandshake.com/"
     },
@@ -15397,7 +15397,7 @@
       "company": "AMD",
       "error": "public request failed for https://www.amd.com/: The read operation timed out",
       "key": "402b3c74b76212235bffcd36",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "url": "https://www.amd.com/"
     },
     {
@@ -16451,6 +16451,13 @@
       "url": "https://www.mercedes-benz.co.uk/"
     },
     {
+      "company": "Tiffany & Co.",
+      "error": "public request failed for https://www.tiffany.com/: HTTP Error 403: Forbidden",
+      "key": "4472a04989469b440e695580",
+      "last_scanned": "2026-12-13",
+      "url": "https://www.tiffany.com/"
+    },
+    {
       "company": "Desert Oasis Healthcare",
       "error": "public request failed for https://www.mydohc.com/: HTTP Error 403: Forbidden",
       "key": "447daaab22d37c63be04a052",
@@ -16544,7 +16551,7 @@
       "boards": [],
       "company": "Cognizant",
       "key": "44c90218b366ea08d1e4ae36",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.cognizant.com/"
     },
@@ -16676,7 +16683,7 @@
       "boards": [],
       "company": "Obsidian Entertainment",
       "key": "45473feb113bcff7a91e877d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.obsidian.net/"
     },
@@ -16817,7 +16824,7 @@
       "company": "MJH Life Sciences\u00ae",
       "error": "public request failed for https://www.mjhlifesciences.com/: HTTP Error 403: Forbidden",
       "key": "45f88c9db570bd0055c913f3",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "url": "https://www.mjhlifesciences.com/"
     },
     {
@@ -17597,7 +17604,7 @@
       "boards": [],
       "company": "Relativity Space",
       "key": "48f0f854ec43ac9899bc2635",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://relativityspace.com/"
     },
@@ -18547,7 +18554,7 @@
       "boards": [],
       "company": "McCormick & Company",
       "key": "4cb725a8da3e55bcf1e387b9",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.mccormickcorporation.com/"
     },
@@ -18892,7 +18899,7 @@
       "boards": [],
       "company": "CLAAS",
       "key": "4e318ce9cba33f570080e018",
-      "last_scanned": "2026-11-12",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.claas.de/"
     },
@@ -19429,7 +19436,7 @@
       "boards": [],
       "company": "Carrier",
       "key": "4fe4ab497bcf222da64498dd",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.corporate.carrier.com/"
     },
@@ -20489,7 +20496,7 @@
       "boards": [],
       "company": "Omnidya",
       "key": "540e9bb94628add0976ad7cd",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.omnidya.com/"
     },
@@ -20521,7 +20528,7 @@
       "boards": [],
       "company": "Navy Federal Credit Union",
       "key": "543a308225a9b9c2c7f28133",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.navyfederal.org/"
     },
@@ -20548,7 +20555,7 @@
       ],
       "company": "Evio",
       "key": "547c7ad10478a04bc47764bb",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.evio.com/"
     },
@@ -20574,7 +20581,7 @@
       ],
       "company": "10a Labs",
       "key": "548858d53e1a9ba911a69b02",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://10alabs.com/"
     },
@@ -20826,7 +20833,7 @@
       "boards": [],
       "company": "Dayton Freight Lines, Inc.",
       "key": "55452373d93c985b39b82df6",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.daytonfreight.com/"
     },
@@ -21320,7 +21327,7 @@
       "company": "Charles River Laboratories",
       "error": "public request failed for https://www.criver.com/: HTTP Error 403: Forbidden",
       "key": "57255b65e8211290fea2a682",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "url": "https://www.criver.com/"
     },
     {
@@ -21473,7 +21480,7 @@
       "boards": [],
       "company": "TASI Measurement",
       "key": "57b88ca5ccc87c03992c6e73",
-      "last_scanned": "2026-10-29",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://tasimeasurement.com/"
     },
@@ -21565,7 +21572,7 @@
       "boards": [],
       "company": "AAR",
       "key": "5800e9e8862d1d56c4e5b962",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://aarcorp.com/"
     },
@@ -21660,7 +21667,7 @@
       "boards": [],
       "company": "ASML",
       "key": "5847e1ba00b5fa0e55f4a52a",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.asml.com/"
     },
@@ -21682,7 +21689,7 @@
       "boards": [],
       "company": "Dewberry",
       "key": "585f6aeac8de845b1e68b83f",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.dewberry.com/"
     },
@@ -21690,7 +21697,7 @@
       "boards": [],
       "company": "Symbotic",
       "key": "58778a94bb013935a63a06a2",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 1,
       "url": "https://www.symbotic.com/"
     },
@@ -21830,7 +21837,7 @@
       "boards": [],
       "company": "GTI Energy",
       "key": "59334efe9f36dbd437064f1d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.gti.energy/"
     },
@@ -21865,7 +21872,7 @@
       ],
       "company": "Arconic",
       "key": "596246f55c0afde22da4d89d",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.arconic.com/"
     },
@@ -22110,6 +22117,14 @@
     },
     {
       "boards": [],
+      "company": "Enterprise Mobility",
+      "key": "5a62c5c8759e206ed32ce553",
+      "last_scanned": "2026-12-13",
+      "resolved_roles": 0,
+      "url": "https://www.enterpriseholdings.com/"
+    },
+    {
+      "boards": [],
       "company": "Pond Lehocky Giordano Inc.",
       "key": "5a708984106fe8d67ff06f33",
       "last_scanned": "2026-09-24",
@@ -22120,7 +22135,7 @@
       "company": "Tektronix",
       "error": "public request failed for https://www.tek.com/: HTTP Error 403: Forbidden",
       "key": "5a733e12b5c9146af8251da5",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "url": "https://www.tek.com/"
     },
     {
@@ -22423,12 +22438,11 @@
     },
     {
       "boards": [
-        "greenhouse:legendcareers",
-        "greenhouse:legendcareerseu"
+        "greenhouse:legendcareers"
       ],
       "company": "Legend Biotech",
       "key": "5b7fe45913d0b387e4c9ce98",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.legendbiotech.com/"
     },
@@ -22751,7 +22765,7 @@
       "boards": [],
       "company": "L.E.K. Consulting",
       "key": "5c7ac3e77cc37cbba7df18c5",
-      "last_scanned": "2026-11-22",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.lek.com/"
     },
@@ -22844,7 +22858,7 @@
       "boards": [],
       "company": "AAF International (American Air Filter)",
       "key": "5d02ae548f52b37a81e89d7a",
-      "last_scanned": "2026-09-01",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.aafintl.com/"
     },
@@ -23120,7 +23134,7 @@
       "boards": [],
       "company": "Imagine",
       "key": "5e4db49929a3e1137ab18d9e",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.theimaginegroup.com/"
     },
@@ -23436,7 +23450,7 @@
       ],
       "company": "Minitab",
       "key": "5fdbeac160011f2c2ba28de0",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.minitab.com/en-us/"
     },
@@ -23831,7 +23845,7 @@
       ],
       "company": "MatX",
       "key": "61a26f1db2071803ff408257",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://matx.com/"
     },
@@ -25040,7 +25054,7 @@
       "boards": [],
       "company": "Cytiva",
       "key": "66b6b679a6612c5b0f1ef716",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.cytivalifesciences.com/en/se"
     },
@@ -25672,6 +25686,13 @@
       "url": "https://www.rentvision.com/"
     },
     {
+      "company": "NirApad9",
+      "error": "public request failed for https://www.nirapad9.com/: The read operation timed out",
+      "key": "68e45aaf0025e290953cce75",
+      "last_scanned": "2026-12-13",
+      "url": "https://www.nirapad9.com/"
+    },
+    {
       "boards": [],
       "company": "Demiurge Studios",
       "key": "68eaedb517ab9b990ae794b6",
@@ -26111,7 +26132,7 @@
       "boards": [],
       "company": "Ingram Content Group",
       "key": "6aa45cabd64b7bcb5f965fcb",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://ingramcontent.com/"
     },
@@ -26574,7 +26595,7 @@
       ],
       "company": "Vanderbilt Mortgage and Finance, Inc",
       "key": "6cac09c29e2b6e7cc7a4a53d",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.vmf.com/"
     },
@@ -28212,7 +28233,7 @@
       ],
       "company": "Revantage, A Blackstone Portfolio Company",
       "key": "73dc9066f65d104802d0f30d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.revantage.com/"
     },
@@ -28883,7 +28904,7 @@
       "boards": [],
       "company": "MANTECH",
       "key": "7666c9860ed38704f4b88c35",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.mantech.com/"
     },
@@ -29077,7 +29098,7 @@
       "boards": [],
       "company": "City and County of San Francisco",
       "key": "774c53a84290db65f628350a",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://sf.gov/"
     },
@@ -30262,7 +30283,7 @@
       "boards": [],
       "company": "Goldman Sachs",
       "key": "7ba3bd9e8fc91f97252e3b58",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.goldmansachs.com/"
     },
@@ -31279,7 +31300,7 @@
       ],
       "company": "Ketch",
       "key": "7ffe9cec8f6b6b2252945424",
-      "last_scanned": "2026-10-29",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.ketch.com/"
     },
@@ -32339,13 +32360,10 @@
       "url": "https://www.fareway.com/"
     },
     {
-      "boards": [
-        "ashby:tacit"
-      ],
+      "boards": [],
       "company": "Tacit",
-      "error": "public request failed for https://www.tacit.ai/: HTTP Error 401: Unauthorized",
       "key": "84fdfca265764bca34dc72e5",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://tacit.ai/"
     },
@@ -35408,7 +35426,7 @@
       "company": "Cadence",
       "error": "public request failed for https://www.cadence.com/: HTTP Error 403: Forbidden",
       "key": "9147379edce13e52e2f1e878",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "url": "https://www.cadence.com/"
     },
     {
@@ -38648,7 +38666,7 @@
       "company": "American Express Global Business Travel",
       "error": "public request failed for https://www.amexglobalbusinesstravel.com/: HTTP Error 403: Forbidden",
       "key": "9f141a4ce0b6a673a263c173",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "url": "https://www.amexglobalbusinesstravel.com/"
     },
     {
@@ -40163,7 +40181,7 @@
       ],
       "company": "Zurn Elkay Water Solutions",
       "key": "a4440b72a26bb10ca35dd178",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://zurnelkay.com/"
     },
@@ -40666,7 +40684,7 @@
       ],
       "company": "UMB Bank",
       "key": "a6520f2c4fa4f5e4dbc9a3c6",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.umb.com/"
     },
@@ -41005,7 +41023,7 @@
       ],
       "company": "Faraday Future",
       "key": "a7c4b00325ecaafff52ea5e6",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.ff.com/"
     },
@@ -41659,7 +41677,7 @@
       "boards": [],
       "company": "Docusign",
       "key": "aa4c2dac5f5675f68d037eb9",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.docusign.com/"
     },
@@ -41953,6 +41971,14 @@
       "last_scanned": "2026-09-22",
       "resolved_roles": 0,
       "url": "https://www.jtekt.co.jp/e/"
+    },
+    {
+      "boards": [],
+      "company": "Kaleidoscope Innovation",
+      "key": "ababe1faa4a4d11be091d0f0",
+      "last_scanned": "2026-12-13",
+      "resolved_roles": 0,
+      "url": "https://kascope.com/"
     },
     {
       "boards": [],
@@ -43643,7 +43669,7 @@
       "boards": [],
       "company": "Newell Brands",
       "key": "b2f30d2268f2edecb27bb1b5",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.newellbrands.com/"
     },
@@ -45544,7 +45570,7 @@
       "boards": [],
       "company": "Game Companies",
       "key": "bb077515995e74476c200a7a",
-      "last_scanned": "2026-11-18",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://gamecompanies.com/"
     },
@@ -46081,7 +46107,7 @@
       ],
       "company": "FormFactor Inc.",
       "key": "bcec806a7194120c1761b7f3",
-      "last_scanned": "2026-11-10",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.formfactor.com/"
     },
@@ -46633,7 +46659,7 @@
       "boards": [],
       "company": "Metrea",
       "key": "bf7e669f3eefd5541916a2cd",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.metrea.aero/"
     },
@@ -47739,7 +47765,7 @@
       "boards": [],
       "company": "DRW",
       "key": "c3f3680d60cfa09022bc2a76",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://drw.com/"
     },
@@ -48663,7 +48689,7 @@
       "boards": [],
       "company": "Whatnot",
       "key": "c7d3432de1585631ac7d1e6d",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.whatnot.com/"
     },
@@ -48837,7 +48863,7 @@
       "boards": [],
       "company": "Fred Hutch",
       "key": "c8445702c8ba202249dec7f0",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.fredhutch.org/"
     },
@@ -49297,7 +49323,7 @@
       "boards": [],
       "company": "TECH(x)",
       "key": "ca1a2ea3503ee3461022e906",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.tech-x.global/"
     },
@@ -51198,6 +51224,16 @@
     },
     {
       "boards": [
+        "ashby:terranova"
+      ],
+      "company": "Terranova",
+      "key": "d14f64409790c8bb8482f46a",
+      "last_scanned": "2026-12-13",
+      "resolved_roles": 0,
+      "url": "https://www.terranova.inc/"
+    },
+    {
+      "boards": [
         "oracle:iapiqy.fa.ocs.oraclecloud.com:cx_1"
       ],
       "company": "Massachusetts Port Authority",
@@ -51834,7 +51870,7 @@
       "boards": [],
       "company": "Pulice",
       "key": "d3637b7cde12f84dab1ac53d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.pulice.com/"
     },
@@ -52120,7 +52156,7 @@
       "company": "Fulgent Genetics",
       "error": "public request failed for https://www.fulgentdiagnostics.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.fulgentdiagnostics.com'. (_ssl.c:1081)>",
       "key": "d48142aa528554229db8d202",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-13",
       "url": "https://www.fulgentdiagnostics.com/"
     },
     {
@@ -54139,7 +54175,7 @@
       ],
       "company": "Swinerton",
       "key": "dd5980ad2e3e638c0810684b",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.swinerton.com/"
     },
@@ -54432,7 +54468,7 @@
       "boards": [],
       "company": "Van Marcke Trade Supply USA",
       "key": "de88b725fcc1267cbfa25f46",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://vanmarckeplumbingsupply.com/"
     },
@@ -54823,7 +54859,7 @@
       ],
       "company": "Trexquant Investment LP",
       "key": "dfcedf46afbcee6a63acd26f",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://trexquant.com/"
     },
@@ -55721,7 +55757,7 @@
       "boards": [],
       "company": "Olympus Corporation",
       "key": "e40ed5eb183846575832c7eb",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://heylink.me/yokubet.id/"
     },
@@ -56853,7 +56889,7 @@
       "company": "York Space Systems",
       "error": "Invalid IPv6 URL",
       "key": "e87802ee652eaaf7376fbeb6",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-13",
       "url": "https://www.yorkspacesystems.com/"
     },
     {
@@ -57166,7 +57202,7 @@
       "boards": [],
       "company": "Empower",
       "key": "e9d1f10fdf9309fa4539ddb3",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 1,
       "url": "https://driveempower.com/"
     },
@@ -58951,7 +58987,7 @@
       "boards": [],
       "company": "Brunswick Corporation",
       "key": "f07caa6a30f10c2ee52155c4",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.brunswick.com/"
     },
@@ -59275,7 +59311,7 @@
       "boards": [],
       "company": "Gallagher",
       "key": "f1bfd7abe348ef207eb27da8",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.ajg.com/"
     },
@@ -59329,7 +59365,7 @@
       ],
       "company": "Schreiber Foods",
       "key": "f1d244ea0bed9aee7c6b806d",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.schreiberfoods.com/en-us"
     },
@@ -59439,7 +59475,7 @@
       "boards": [],
       "company": "Kratos Defense and Security Solutions",
       "key": "f25648b04b2943a88af8b3f0",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.kratosdefense.com/"
     },
@@ -60825,7 +60861,7 @@
       "boards": [],
       "company": "Danaher",
       "key": "f8702c9d5aa6591ddc26b5a9",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://www.danaher.com/"
     },
