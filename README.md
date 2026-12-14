@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,910 internships · 5,267 new-grad roles · 16,177 total openings**
+**11,003 internships · 5,320 new-grad roles · 16,323 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,262 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 272 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 449 | **[View openings →](internships/spring-2027.md)** |
+| ☀️ Summer 2027 | 5,311 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 269 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 445 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 176 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,751 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,802 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,164 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 1,363 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,740 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,155 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 1,397 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,768 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Analog Devices | Test Engineering Intern | US, CA, San Jose, Rio Robles | Not listed | not available | 2026-12-13 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
-| Badger Meter | Software Engineering Intern | Escondido, CA | Not listed | not available | 2026-12-13 | **[Apply →](https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645)**<br><sub>badgermeter.wd5.myworkdayjobs.com</sub> |
-| Connelly Partners | Data & Analytics Intern | Boston, Massachusetts | Not listed | not stated | 2026-12-13 | **[Apply →](https://connellypartners.bamboohr.com/careers/223/)**<br><sub>connellypartners.bamboohr.com</sub> |
-| Copart | Database Engineering Intern | Dallas, TX - Headquarters | Not listed | not available | 2026-12-13 | **[Apply →](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Database-Engineering-Intern_JR109636)**<br><sub>copart.wd12.myworkdayjobs.com</sub> |
-| Docusign | Software Engineer Intern | Chicago, IL | Not listed | not available | 2026-12-13 | **[Apply →](https://uscareers-docusign.icims.com/jobs/30470/job)**<br><sub>uscareers-docusign.icims.com</sub> |
-| Gentherm | Engineering Intern | Racine, WI, United States | Not listed | not available | 2026-12-13 | **[Apply →](https://careers.gentherm.com/job/Racine-Engineering-Intern-WI-53403/606889017/)**<br><sub>careers.gentherm.com</sub> |
-| National Laboratory of the Rockies | Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organic Chemistry | Golden, CO | Not listed | not available | 2026-12-13 | **[Apply →](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14520)**<br><sub>nrel.wd5.myworkdayjobs.com</sub> |
-| Pinnacle | Engineering Intern | Pasadena, TX | Not listed | not available | 2026-12-13 | **[Apply →](https://pinnacle.wd1.myworkdayjobs.com/Pinnacle/job/Pasadena-TX/Engineering-Intern_R1971)**<br><sub>pinnacle.wd1.myworkdayjobs.com</sub> |
-| Rivian | Controls - Automation & Embedded Software - Summer 2027 Internships | Palo Alto, CA | Summer 2027 | not available | 2026-12-13 | **[Apply →](https://us-careers-rivian.icims.com/jobs/34310/job)**<br><sub>us-careers-rivian.icims.com</sub> |
-| Rivian | Software Engineering - Summer 2027 Internships | Palo Alto, CA | Summer 2027 | not available | 2026-12-13 | **[Apply →](https://us-careers-rivian.icims.com/jobs/34303/job)**<br><sub>us-careers-rivian.icims.com</sub> |
-| Schreiber Foods | Reliability Engineering Intern | Richland Center, WI | Not listed | not available | 2026-12-13 | **[Apply →](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Richland-Center-WI/Reliability-Engineering-Intern_R0037522)**<br><sub>schreiberfoods.wd115.myworkdayjobs.com</sub> |
-| Schreiber Foods | Reliability Engineering Intern | West Bend, WI | Not listed | not available | 2026-12-13 | **[Apply →](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/West-Bend-WI/Reliability-Engineering-Intern_R0037525)**<br><sub>schreiberfoods.wd115.myworkdayjobs.com</sub> |
+| Ascend Learning | Software Engineer Intern | Leawood, KS | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors)**<br><sub>ascendlearning.jobs.hr.cloud.sap</sub> |
+| ASML | Internship-EUV Software Engineer | San Diego, CA, USA | Not listed | not available | 2026-12-14 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| BioMarin | AI Data Scientist Intern | Remote in USA | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false)**<br><sub>jobs.jobvite.com</sub> |
+| Centene | 2027 Product Analyst Intern, Quality Data Hub (Undergraduate) | Remote-MO | Not listed | not available | 2026-12-14 | **[Apply →](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Product-Analyst-Intern--Quality-Data-Hub--Undergraduate-_1667719-1)**<br><sub>centene.wd5.myworkdayjobs.com</sub> |
+| CIBC | 2027 Summer Intern Data Science and Reporting | Chicago, IL | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124)**<br><sub>cibc.wd3.myworkdayjobs.com</sub> |
+| Cubit Capital | Dream Internship | Billerica, MA | Not listed | not stated | 2026-12-14 | **[Apply →](https://jobs.ashbyhq.com/reframesystems/884c94f5-d61a-4721-bffb-9cb1fe809f91)**<br><sub>jobs.ashbyhq.com</sub> |
+| Figure | Systems Integration Engineer Intern | San Jose, CA | Not listed | Current student status<br><sub>required</sub> | 2026-12-14 | **[Apply →](https://job-boards.greenhouse.io/figureai/jobs/4736285006)**<br><sub>job-boards.greenhouse.io</sub> |
+| First Horizon Bank | Information Technology Intern | Memphis, TN, United States | Not listed | May 2027–Dec 2028<br><sub>stated</sub> | 2026-12-14 | **[Apply →](https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1968)**<br><sub>ibpwjb.fa.ocs.oraclecloud.com</sub> |
+| FormFactor | Intern, Process & Materials Engineering | Livermore, CA | Not listed | not available | 2026-12-14 | **[Apply →](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Process---Materials-Engineering_JR101455)**<br><sub>formfactor.wd1.myworkdayjobs.com</sub> |
+| Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892)**<br><sub>freddiemac.wd5.myworkdayjobs.com</sub> |
+| Global Partners | Data Science Intern | Newton, MA | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284)**<br><sub>global.wd1.myworkdayjobs.com</sub> |
+| Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 | not available | 2026-12-14 | **[Apply →](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23)**<br><sub>workforcenow.adp.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Amentum | Hardware Engineer Junior | Vandenberg Space Force Base, CA | Not listed | not available | 2026-12-14 | **[Apply →](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-CA-Vandenberg-AFB/Hardware-Engineer-Junior_R0177502)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
+| ASML | Software Quality Assurance Engineer | San Jose, CA | 2027 | not available | 2026-12-14 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00359233)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| AssetMark | Associate Engineer | Charlotte, NC | 2026 | not available | 2026-12-14 | **[Apply →](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976)**<br><sub>assetmark.wd5.myworkdayjobs.com</sub> |
+| Cowboy Space | Tooling Design Engineer (Early Career I) | Kent, Washington | 2026 | not stated | 2026-12-14 | **[Apply →](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)**<br><sub>jobs.ashbyhq.com</sub> |
+| Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | Not listed | not available | 2026-12-14 | **[Apply →](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077444)**<br><sub>huntington.wd12.myworkdayjobs.com</sub> |
+| Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD | Not listed | not available | 2026-12-14 | **[Apply →](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us)**<br><sub>careers.jhuapl.edu</sub> |
+| NetJets | Software Engineer | Columbus, OH | Not listed | not available | 2026-12-14 | **[Apply →](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-%28NJUS%29-OH-43219/1452541200/?ats=successfactors)**<br><sub>netjets.jobs.hr.cloud.sap</sub> |
+| NetJets | Software Engineer - Associate - Njus | Columbus, OH | Not listed | not available | 2026-12-14 | **[Apply →](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-%28NJUS%29-OH-43219/1438403200/?ats=successfactors)**<br><sub>netjets.jobs.hr.cloud.sap</sub> |
+| Procter & Gamble | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | 2026 | not available | 2026-12-14 | **[Apply →](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)**<br><sub>pg.wd5.myworkdayjobs.com</sub> |
+| Rocket Companies | Software Engineer 1 | Detroit, MI | Not listed | not available | 2026-12-14 | **[Apply →](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858)**<br><sub>quickenloans.wd5.myworkdayjobs.com</sub> |
+| Weekday AI | Software Engineer - AI Expert | Remote in USA | Not listed | not available | 2026-12-14 | **[Apply →](https://apply.workable.com/weekday-1/j/06CE642BF0/apply)**<br><sub>apply.workable.com</sub> |
 | American Electric Power | TFS Asset Analyst Associate | Tulsa, OK | Not listed | not available | 2026-12-13 | **[Apply →](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814)**<br><sub>aep.wd1.myworkdayjobs.com</sub> |
-| Hewlett Packard Enterprise | Electrical Hardware Engineer 1 | Sunnyvale, CA | Not listed | not available | 2026-12-13 | **[Apply →](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966)**<br><sub>hpe.wd5.myworkdayjobs.com</sub> |
-| Persona AI | Engineer 1 - Perception | Houston, TX | Not listed | not available | 2026-12-13 | **[Apply →](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
-| Roblox | Software Engineer - ROS Knowledge Discovery | San Mateo, CA | 2027 | not available | 2026-12-13 | **[Apply →](https://careers.roblox.com/jobs/8262223?gh_jid=8262223)**<br><sub>careers.roblox.com</sub> |
-| TreeHouse Foods | Application Developer - Business Applications & Process Automation | Oak Brook, IL | 2027 | not available | 2026-12-13 | **[Apply →](https://treehouse.wd1.myworkdayjobs.com/en-US/treehousecareers/job/USA-IL-Oak-Brook/Application-Developer--Business-Applications---Process-Automation_R30964)**<br><sub>treehouse.wd1.myworkdayjobs.com</sub> |
-| Affirm | Software Engineer - Early Career - SF | San Francisco, CA | 2027 | not stated | 2026-12-12 | **[Apply →](https://job-boards.greenhouse.io/affirm/jobs/8010617003)**<br><sub>job-boards.greenhouse.io</sub> |
-| Apple | Silicon Prototyping Engineer | Cupertino, CA | Not listed | not available | 2026-12-12 | **[Apply →](https://jobs.apple.com/en-us/details/200698951)**<br><sub>jobs.apple.com</sub> |
-| Apple | Wireless SOC Design Verification Engineer | Irvine, CA, Sunnyvale, CA, San Diego, CA | Not listed | not available | 2026-12-12 | **[Apply →](https://jobs.apple.com/en-us/details/200699199)**<br><sub>jobs.apple.com</sub> |
-| Handshake | Software Engineer I - Promotions | San Francisco, CA | 2027 | not available | 2026-12-12 | **[Apply →](https://jobs.ashbyhq.com/handshake/c2cea12b-4dba-4782-ac2d-279c6865a4b7)**<br><sub>jobs.ashbyhq.com</sub> |
-| Roblox | Software Engineer - Discovery UX | San Mateo, CA | 2027 | not available | 2026-12-12 | **[Apply →](https://careers.roblox.com/jobs/8304210?gh_jid=8304210)**<br><sub>careers.roblox.com</sub> |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3042.2 | Pittsburgh, PA | Not listed | not stated | 2026-12-12 | **[Apply →](https://jobs.lever.co/wadetrim/1de049b5-95a8-422a-a3eb-7de3e58771e8)**<br><sub>jobs.lever.co</sub> |
-| Alarm.com | Software Engineer 1 – Android | Tysons, VA | 2027 | not available | 2026-12-11 | **[Apply →](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002)**<br><sub>job-boards.greenhouse.io</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
