@@ -3284,6 +3284,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "Connelly Partners",
+      "host": "connellypartners.bamboohr.com",
+      "key": "bamboohr:connellypartners",
+      "slug": "connellypartners"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Context Labs",
       "host": "contextlabs.bamboohr.com",
       "key": "bamboohr:contextlabs",
