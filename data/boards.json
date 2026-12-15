@@ -1430,6 +1430,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Kafene",
+      "key": "ashby:kafene",
+      "slug": "kafene"
+    },
+    {
+      "ats": "ashby",
       "company": "Karman Industries",
       "key": "ashby:karman%20industries",
       "slug": "Karman%20Industries"
@@ -3396,6 +3402,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "Geek+",
+      "host": "geekplus.bamboohr.com",
+      "key": "bamboohr:geekplus",
+      "slug": "geekplus"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Gupta Media",
       "host": "gupta.bamboohr.com",
       "key": "bamboohr:gupta",
@@ -3463,6 +3476,13 @@
       "host": "jhlconstructors.bamboohr.com",
       "key": "bamboohr:jhlconstructors",
       "slug": "jhlconstructors"
+    },
+    {
+      "ats": "bamboohr",
+      "company": "Kashi Clinical Laboratories",
+      "host": "kashilab.bamboohr.com",
+      "key": "bamboohr:kashilab",
+      "slug": "kashilab"
     },
     {
       "ats": "bamboohr",
@@ -5330,6 +5350,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Farm Credit Bank of Texas",
+      "key": "greenhouse:farmcreditbankoftexas",
+      "slug": "farmcreditbankoftexas"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Farmers Mutual Hail",
       "key": "greenhouse:farmersmutualhailinsurancecompany",
       "slug": "farmersmutualhailinsurancecompany"
@@ -6242,7 +6268,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Lazarus AI",
+      "company": "Lazarus",
       "key": "greenhouse:lazarusenterprises",
       "slug": "lazarusenterprises"
     },
@@ -6674,7 +6700,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "National Information Solutions Cooperative (NISC)",
+      "company": "National Information Solutions Cooperative",
       "key": "greenhouse:nisc",
       "slug": "nisc"
     },
@@ -9524,6 +9550,12 @@
     },
     {
       "ats": "lever",
+      "company": "TXSE",
+      "key": "lever:txse",
+      "slug": "txse"
+    },
+    {
+      "ats": "lever",
       "company": "UntilLabs",
       "key": "lever:until",
       "slug": "until"
@@ -10605,6 +10637,14 @@
       "key": "oracle:elrj.fa.us2.oraclecloud.com:cx_9001",
       "site": "CX_9001",
       "slug": "elrj"
+    },
+    {
+      "ats": "oracle",
+      "company": "City of Greeley",
+      "host": "elvp.fa.us2.oraclecloud.com",
+      "key": "oracle:elvp.fa.us2.oraclecloud.com:cx_1001",
+      "site": "CX_1001",
+      "slug": "elvp"
     },
     {
       "ats": "oracle",
@@ -14062,7 +14102,7 @@
       "company": "Accenture",
       "host": "accenture.wd103.myworkdayjobs.com",
       "key": "workday:accenture.wd103.myworkdayjobs.com:accenture:accenturecareers",
-      "site": "AccentureCareers",
+      "site": "accenturecareers",
       "slug": "accenture",
       "wd": "wd103"
     },
@@ -14287,7 +14327,7 @@
       "company": "Airbus",
       "host": "ag.wd3.myworkdayjobs.com",
       "key": "workday:ag.wd3.myworkdayjobs.com:ag:airbus",
-      "site": "Airbus",
+      "site": "airbus",
       "slug": "ag",
       "wd": "wd3"
     },
@@ -16705,10 +16745,10 @@
     },
     {
       "ats": "workday",
-      "company": "Clark Construction Group",
+      "company": "Clark Construction",
       "host": "clark.wd503.myworkdayjobs.com",
       "key": "workday:clark.wd503.myworkdayjobs.com:clark:clarkexternal",
-      "site": "ClarkExternal",
+      "site": "clarkexternal",
       "slug": "clark",
       "wd": "wd503"
     },
@@ -17070,6 +17110,33 @@
       "key": "workday:coreandmain.wd1.myworkdayjobs.com:coreandmain:coreandmain",
       "site": "coreandmain",
       "slug": "coreandmain",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Corebridge Financial",
+      "host": "corebridgefinancial.wd1.myworkdayjobs.com",
+      "key": "workday:corebridgefinancial.wd1.myworkdayjobs.com:corebridgefinancial:corebridgefinancial",
+      "site": "CorebridgeFinancial",
+      "slug": "corebridgefinancial",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Corebridge Financial",
+      "host": "corebridgefinancial.wd1.myworkdayjobs.com",
+      "key": "workday:corebridgefinancial.wd1.myworkdayjobs.com:corebridgefinancial:corebridgefinancial%22%7d%7d",
+      "site": "CorebridgeFinancial%22%7D%7D",
+      "slug": "corebridgefinancial",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Corebridge Financial",
+      "host": "corebridgefinancial.wd1.myworkdayjobs.com",
+      "key": "workday:corebridgefinancial.wd1.myworkdayjobs.com:corebridgefinancial:early_careers",
+      "site": "early_careers",
+      "slug": "corebridgefinancial",
       "wd": "wd1"
     },
     {
@@ -18523,7 +18590,7 @@
     },
     {
       "ats": "workday",
-      "company": "Fidelity National Information Services",
+      "company": "FIS",
       "host": "fis.wd5.myworkdayjobs.com",
       "key": "workday:fis.wd5.myworkdayjobs.com:fis:searchjobs",
       "site": "searchjobs",
@@ -19696,7 +19763,7 @@
       "company": "Hewlett Packard Enterprise",
       "host": "hpe.wd5.myworkdayjobs.com",
       "key": "workday:hpe.wd5.myworkdayjobs.com:hpe:wfmathpe",
-      "site": "wfmathpe",
+      "site": "WFMathpe",
       "slug": "hpe",
       "wd": "wd5"
     },
@@ -20794,7 +20861,7 @@
       "company": "Lamb Weston",
       "host": "lambweston.wd1.myworkdayjobs.com",
       "key": "workday:lambweston.wd1.myworkdayjobs.com:lambweston:lamb_external",
-      "site": "Lamb_External",
+      "site": "lamb_external",
       "slug": "lambweston",
       "wd": "wd1"
     },
@@ -20923,6 +20990,15 @@
       "site": "jobs-and-careers",
       "slug": "lighting",
       "wd": "wd3"
+    },
+    {
+      "ats": "workday",
+      "company": "Lilly USA",
+      "host": "lilly.wd115.myworkdayjobs.com",
+      "key": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+      "site": "cmp",
+      "slug": "lilly",
+      "wd": "wd115"
     },
     {
       "ats": "workday",
@@ -21250,7 +21326,7 @@
     },
     {
       "ats": "workday",
-      "company": "Marmon Holdings, Inc.",
+      "company": "Marmon Holdings",
       "host": "marmon.wd501.myworkdayjobs.com",
       "key": "workday:marmon.wd501.myworkdayjobs.com:marmon:marmon_internships",
       "site": "Marmon_Internships",
@@ -23095,6 +23171,15 @@
     },
     {
       "ats": "workday",
+      "company": "PEAK6",
+      "host": "peak6group.wd1.myworkdayjobs.com",
+      "key": "workday:peak6group.wd1.myworkdayjobs.com:peak6group:peak6",
+      "site": "PEAK6",
+      "slug": "peak6group",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "Penn Mutual",
       "host": "pennmutual.wd1.myworkdayjobs.com",
       "key": "workday:pennmutual.wd1.myworkdayjobs.com:pennmutual:_penn-careers",
@@ -23794,6 +23879,15 @@
       "site": "slatecareers",
       "slug": "recar",
       "wd": "wd108"
+    },
+    {
+      "ats": "workday",
+      "company": "Redaptive",
+      "host": "redaptive.wd12.myworkdayjobs.com",
+      "key": "workday:redaptive.wd12.myworkdayjobs.com:redaptive:redaptive-careers",
+      "site": "Redaptive-Careers",
+      "slug": "redaptive",
+      "wd": "wd12"
     },
     {
       "ats": "workday",
@@ -26401,7 +26495,7 @@
       "company": "Tyson Foods",
       "host": "tysonfoods.wd5.myworkdayjobs.com",
       "key": "workday:tysonfoods.wd5.myworkdayjobs.com:tysonfoods:tsn",
-      "site": "tsn",
+      "site": "TSN",
       "slug": "tysonfoods",
       "wd": "wd5"
     },
