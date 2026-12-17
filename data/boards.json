@@ -1880,9 +1880,9 @@
     },
     {
       "ats": "ashby",
-      "company": "Northwood Space",
+      "company": "northwoodspace",
       "key": "ashby:northwoodspace",
-      "slug": "NorthwoodSpace"
+      "slug": "northwoodspace"
     },
     {
       "ats": "ashby",
@@ -7452,6 +7452,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "SESCO Enterprises",
+      "key": "greenhouse:sesco",
+      "slug": "sesco"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Seven Research",
       "key": "greenhouse:sevenresearch",
       "slug": "sevenresearch"
@@ -7743,6 +7749,12 @@
       "company": "Veracyte, Inc.",
       "key": "greenhouse:subscriptions",
       "slug": "subscriptions"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Beta Technologies",
+      "key": "greenhouse:summer2027",
+      "slug": "summer2027"
     },
     {
       "ats": "greenhouse",
@@ -19884,7 +19896,7 @@
     },
     {
       "ats": "workday",
-      "company": "Hewlett Packard",
+      "company": "HP Inc",
       "host": "hp.wd5.myworkdayjobs.com",
       "key": "workday:hp.wd5.myworkdayjobs.com:hp:exteu-ac-careersite",
       "site": "EXTEU-AC-CareerSite",
