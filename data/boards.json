@@ -5478,7 +5478,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Formlabs",
+      "company": "Formlabsinternships",
       "key": "greenhouse:formlabsinternships",
       "slug": "formlabsinternships"
     },
@@ -20853,6 +20853,15 @@
     },
     {
       "ats": "workday",
+      "company": "Kontoor Brands",
+      "host": "kbi.wd5.myworkdayjobs.com",
+      "key": "workday:kbi.wd5.myworkdayjobs.com:kbi:kontoor",
+      "site": "Kontoor",
+      "slug": "kbi",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "KBP Brands",
       "host": "kbpbrands.wd1.myworkdayjobs.com",
       "key": "workday:kbpbrands.wd1.myworkdayjobs.com:kbpbrands:careers",
@@ -21289,6 +21298,15 @@
       "host": "lnw.wd5.myworkdayjobs.com",
       "key": "workday:lnw.wd5.myworkdayjobs.com:lnw:lightwonderexternalcareers",
       "site": "lightwonderexternalcareers",
+      "slug": "lnw",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "SciPlay",
+      "host": "lnw.wd5.myworkdayjobs.com",
+      "key": "workday:lnw.wd5.myworkdayjobs.com:lnw:sciplayexternalcareerssite",
+      "site": "SciPlayExternalCareersSite",
       "slug": "lnw",
       "wd": "wd5"
     },
@@ -23019,6 +23037,15 @@
       "site": "onto_careers",
       "slug": "onto",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Opensity Solutions",
+      "host": "opensity.wd503.myworkdayjobs.com",
+      "key": "workday:opensity.wd503.myworkdayjobs.com:opensity:opensity",
+      "site": "Opensity",
+      "slug": "opensity",
+      "wd": "wd503"
     },
     {
       "ats": "workday",
