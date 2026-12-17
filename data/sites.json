@@ -1156,7 +1156,7 @@
       "boards": [],
       "company": "PACCAR",
       "key": "04c34b795b267f43cbee8179",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.paccar.com/"
     },
@@ -1465,7 +1465,7 @@
       "boards": [],
       "company": "Koch",
       "key": "05f85cbf323a534ba7ae5543",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.kochinc.com/"
     },
@@ -1772,7 +1772,7 @@
       "company": "Johnson & Johnson MedTech",
       "error": "public request failed for https://www.jnjmedtech.com/en-US: HTTP Error 403: Forbidden",
       "key": "07267150fcd5a80aa624febb",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-17",
       "url": "https://www.jnjmedtech.com/en-US"
     },
     {
@@ -2199,6 +2199,14 @@
       "url": "https://www.michelin.com/"
     },
     {
+      "boards": [],
+      "company": "Ergodyne",
+      "key": "08fdb1f217f039dff2b53682",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.ergodyne.com/"
+    },
+    {
       "boards": [
         "workable:pacific-defense",
         "workable:perceptronics-solutions"
@@ -2536,7 +2544,7 @@
       ],
       "company": "Johnson & Johnson",
       "key": "0a8cb61440405e6975b48904",
-      "last_scanned": "2026-11-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 1,
       "url": "https://www.jnj.com/"
     },
@@ -2908,7 +2916,7 @@
       "boards": [],
       "company": "Dev10",
       "key": "0c46999f4ea5967b8e11addd",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.dev-10.com/"
     },
@@ -2963,7 +2971,7 @@
       "boards": [],
       "company": "Ephemeris Net",
       "key": "0c7154ff3f981e0c0f4dd1f3",
-      "last_scanned": "2026-09-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 2,
       "url": "https://ephemeris.net/"
     },
@@ -3457,7 +3465,7 @@
       "boards": [],
       "company": "Ulteig",
       "key": "0e7b072d404ff70c4a2f672a",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://ulteig.com/"
     },
@@ -4092,6 +4100,14 @@
     },
     {
       "boards": [],
+      "company": "Decision Technologies, Inc.",
+      "key": "1138e1e3328007f9b3f6286f",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.decision-tech.com/"
+    },
+    {
+      "boards": [],
       "company": "Hilltop Holdings",
       "key": "113cfbc4cff86659d7d15d30",
       "last_scanned": "2026-09-15",
@@ -4128,6 +4144,16 @@
       "last_scanned": "2026-12-14",
       "resolved_roles": 0,
       "url": "https://www.onyxpoint.com/"
+    },
+    {
+      "boards": [
+        "workday:hyvee.wd1.myworkdayjobs.com:hyvee:midwestheritagecareers"
+      ],
+      "company": "Midwest Heritage, A Hy-Vee Company",
+      "key": "11612d4af65665b8535c778b",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://mhbank.com/"
     },
     {
       "company": "Mainstay Medical",
@@ -4601,7 +4627,7 @@
       "boards": [],
       "company": "Synopsys Inc",
       "key": "1338b9bc608d179208580ee9",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.synopsys.com/"
     },
@@ -4792,7 +4818,7 @@
       "boards": [],
       "company": "Univera Healthcare",
       "key": "13ff04a0da04cadd3a0c2634",
-      "last_scanned": "2026-09-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.univerahealthcare.com/"
     },
@@ -4912,6 +4938,16 @@
       "last_scanned": "2026-09-22",
       "resolved_roles": 0,
       "url": "https://www.simonroofing.com/"
+    },
+    {
+      "boards": [
+        "workday:salesforce.wd12.myworkdayjobs.com:salesforce:slack"
+      ],
+      "company": "Slack",
+      "key": "148f0c49385f68d5b64290e5",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.slack.com/"
     },
     {
       "company": "McKinsey & Company",
@@ -5249,7 +5285,7 @@
       ],
       "company": "Bloomberg Industry Group",
       "key": "1633243f533029f1e9379ca4",
-      "last_scanned": "2026-11-16",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.bloombergindustry.com/"
     },
@@ -6959,6 +6995,14 @@
       "url": "https://harfordmutual.com/"
     },
     {
+      "boards": [],
+      "company": "Brightly",
+      "key": "1d5c0817f4356d6b773a725d",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.agebrightly.co.nz/"
+    },
+    {
       "company": "BioAgilytix",
       "error": "public request failed for https://www.ipm-biotech.de/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ipm-biotech.de'. (_ssl.c:1000)>",
       "key": "1d5d9af4372ccc6f634c8cc1",
@@ -7232,6 +7276,16 @@
       "last_scanned": "2026-09-11",
       "resolved_roles": 0,
       "url": "https://startx.com/med"
+    },
+    {
+      "boards": [
+        "workday:wiley.wd1.myworkdayjobs.com:wiley:wiley_careers"
+      ],
+      "company": "Wiley",
+      "key": "1e6f5749d9b55575cb1bc8e6",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://wiley.com/"
     },
     {
       "boards": [],
@@ -8073,6 +8127,14 @@
     },
     {
       "boards": [],
+      "company": "Kitsap Credit Union",
+      "key": "2182e4b39398cc20a0228925",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.kitsapcu.org/"
+    },
+    {
+      "boards": [],
       "company": "Align Builders",
       "key": "21872a97be8346401ad9f3ad",
       "last_scanned": "2026-11-04",
@@ -8295,7 +8357,7 @@
       "boards": [],
       "company": "Murata",
       "key": "2251889e7d853098538a762b",
-      "last_scanned": "2026-09-28",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.murata.com/"
     },
@@ -8342,7 +8404,7 @@
       "boards": [],
       "company": "Steel Dynamics, Inc",
       "key": "2270a1cc2059bcef41c7cf21",
-      "last_scanned": "2026-10-20",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://steeldynamics.com/"
     },
@@ -8764,6 +8826,14 @@
     },
     {
       "boards": [],
+      "company": "Aeris",
+      "key": "24339e1d76b78224a1509e0e",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.aeris.com/"
+    },
+    {
+      "boards": [],
       "company": "Haag, a Salas O'Brien Company",
       "key": "2437fe01654c63c1c4f21dc6",
       "last_scanned": "2026-12-16",
@@ -9167,9 +9237,8 @@
     {
       "boards": [],
       "company": "Zebra Technologies",
-      "error": "public request failed for https://www.zebra.com/us/en.html: HTTP Error 406: Not Acceptable",
       "key": "2678d5587d9615a7bb72e4c4",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.zebra.com/"
     },
@@ -9724,7 +9793,7 @@
       "boards": [],
       "company": "Stoke Space",
       "key": "28ca3fc942e6247844906974",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.stokespace.com/"
     },
@@ -10723,6 +10792,14 @@
     },
     {
       "boards": [],
+      "company": "Alter Domus",
+      "key": "2d1e31f252b793c9449eb9a3",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.alterdomus.com/"
+    },
+    {
+      "boards": [],
       "company": "Helmet House",
       "key": "2d1f343bbcdaffb64e0435d5",
       "last_scanned": "2026-08-27",
@@ -11381,6 +11458,14 @@
       "last_scanned": "2026-12-11",
       "resolved_roles": 0,
       "url": "https://www.serval.com/"
+    },
+    {
+      "boards": [],
+      "company": "MARC",
+      "key": "2f57b11d2235940149704ad5",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://marcprop.com/"
     },
     {
       "boards": [],
@@ -12451,7 +12536,7 @@
       "boards": [],
       "company": "Amphenol",
       "key": "32f9eb1721b299e5a121ca20",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.amphenol-tcs.com/"
     },
@@ -12952,7 +13037,7 @@
       "boards": [],
       "company": "PNC",
       "key": "34f8b49eff665360e4ebbc5f",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.pnc.com/"
     },
@@ -15146,7 +15231,7 @@
       "boards": [],
       "company": "Bolton & Menk, Inc.",
       "key": "3e69b67545b9f6c0d6ef8c39",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://bolton-menk.com/"
     },
@@ -16542,7 +16627,7 @@
       "company": "Mount Sinai Morningside",
       "error": "public requests require HTTPS and a hostname",
       "key": "440b2d011ce5d180ab972f44",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-17",
       "url": "https://www.mountsinai.org/morningside"
     },
     {
@@ -16591,7 +16676,7 @@
       "boards": [],
       "company": "Bowman Consulting",
       "key": "4433059ec968ee6c69f24480",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://bowman.com/"
     },
@@ -17967,6 +18052,14 @@
       "url": "https://adl.org/"
     },
     {
+      "boards": [],
+      "company": "Shapiro+Raj",
+      "key": "4951ac501c823e0f822acaad",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://shapiroraj.com/"
+    },
+    {
       "boards": [
         "greenhouse:illumiallc"
       ],
@@ -18920,6 +19013,14 @@
       "last_scanned": "2026-08-20",
       "resolved_roles": 0,
       "url": "https://www.fitchratings.com/"
+    },
+    {
+      "boards": [],
+      "company": "Stout Industrial Technology, Inc.",
+      "key": "4d430691e7272fb18c5780b9",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.stoutagtech.com/"
     },
     {
       "boards": [],
@@ -20470,7 +20571,7 @@
       "boards": [],
       "company": "DaVita Kidney Care",
       "key": "532fe1be11ee51729e5dbc3c",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.davita.com/"
     },
@@ -21937,7 +22038,7 @@
       "boards": [],
       "company": "Tepa Companies",
       "key": "5834378fb3554e60ae56429b",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.tepa.com/"
     },
@@ -22252,7 +22353,7 @@
       "boards": [],
       "company": "Modern Technology Solutions, Inc. (MTSI)",
       "key": "59b3ff9a954d52b36164c27f",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.mtsi-va.com/"
     },
@@ -22324,7 +22425,7 @@
       "boards": [],
       "company": "TerraPower",
       "key": "5a1328f32352252de63f9e49",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.terrapower.com/"
     },
@@ -22435,7 +22536,7 @@
       "boards": [],
       "company": "Salesforce",
       "key": "5a800a68f67c85e1158caac0",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.salesforce.com/"
     },
@@ -24025,6 +24126,16 @@
       "url": "https://www.schoolspring.com/"
     },
     {
+      "boards": [
+        "workday:onterris.wd1.myworkdayjobs.com:onterris:ont"
+      ],
+      "company": "Onterris",
+      "key": "612f36f2fd6d48242f3eb216",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.onterris.com/"
+    },
+    {
       "boards": [],
       "company": "ZEDEDA",
       "key": "613216f035985c7274619c66",
@@ -25285,6 +25396,16 @@
       "url": "https://www.liebherr.us/"
     },
     {
+      "boards": [
+        "greenhouse:vulcanelements"
+      ],
+      "company": "Vulcan Elements",
+      "key": "66604efa0ae429e853acc3e2",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.vulcanelements.com/"
+    },
+    {
       "company": "Arrow Electronics",
       "error": "public request failed for https://www.arrow.com/: The read operation timed out",
       "key": "66616a3a87fa40a8830cce93",
@@ -25544,7 +25665,7 @@
       "company": "University of Michigan",
       "error": "public request failed for https://umich.edu/: HTTP Error 403: Forbidden",
       "key": "6706a4fdbaccacc1428b8ac9",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-17",
       "url": "https://umich.edu/"
     },
     {
@@ -26792,7 +26913,7 @@
       "boards": [],
       "company": "The Church of Jesus Christ of Latter-day Saints",
       "key": "6beb3aca92f9517406de5a09",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.lds.org/"
     },
@@ -27043,7 +27164,7 @@
       "company": "PitchBook",
       "error": "public request failed for https://pitchbook.com/: HTTP Error 403: Forbidden",
       "key": "6cec5fe2ea7d028995f1630b",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-17",
       "url": "https://www.pitchbook.com/"
     },
     {
@@ -27242,7 +27363,7 @@
       "boards": [],
       "company": "Redwire",
       "key": "6dca78e0acbc1d6ca035b2f7",
-      "last_scanned": "2026-10-30",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://redwirespace.com/"
     },
@@ -27686,7 +27807,7 @@
       "boards": [],
       "company": "Cencora",
       "key": "6fc7ab8a1c773f3317efcaf9",
-      "last_scanned": "2026-10-28",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.cencora.com/"
     },
@@ -28003,7 +28124,7 @@
       ],
       "company": "The Clorox Company",
       "key": "71558f92fad142f95c1a54db",
-      "last_scanned": "2026-09-17",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.thecloroxcompany.com/"
     },
@@ -29392,6 +29513,14 @@
       "url": "https://www.petermac.org/"
     },
     {
+      "boards": [],
+      "company": "Student Conservation Association",
+      "key": "76e0aa4224fdbd125e18891e",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.thesca.org/"
+    },
+    {
       "boards": [
         "workday:hanoverresearch.wd5.myworkdayjobs.com:hanoverresearch:hanoverresearch"
       ],
@@ -30571,7 +30700,7 @@
       "boards": [],
       "company": "Metropolitan Family Services",
       "key": "7b30c67cb8f6eb47b62cfac9",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.metrofamily.org/"
     },
@@ -31234,6 +31363,14 @@
     },
     {
       "boards": [],
+      "company": "Amca",
+      "key": "7e3fa95716636c38db6084a2",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 1,
+      "url": "https://www.amca.com/"
+    },
+    {
+      "boards": [],
       "company": "Acrisure",
       "key": "7e403d2d3c1b6902243ecba7",
       "last_scanned": "2026-09-24",
@@ -31853,7 +31990,7 @@
       ],
       "company": "Prologis",
       "key": "8078859a2c268a2c8491576a",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.prologis.com/"
     },
@@ -32087,6 +32224,14 @@
       "last_scanned": "2026-11-03",
       "resolved_roles": 0,
       "url": "https://odysseysr.com/"
+    },
+    {
+      "boards": [],
+      "company": "Richards Industrials",
+      "key": "81b0a60ac1de0f6f4a2435c7",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.richardsind.com/"
     },
     {
       "boards": [],
@@ -34158,7 +34303,7 @@
       ],
       "company": "Astranis Space Technologies",
       "key": "8a16d0585ddcb7505313b5f9",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.astranis.com/"
     },
@@ -34166,7 +34311,7 @@
       "boards": [],
       "company": "Garmin",
       "key": "8a1a307e73241200b7a36117",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.garmin.com/en-US/"
     },
@@ -34746,6 +34891,14 @@
       "key": "8c2b8e44803dab4c510152fd",
       "last_scanned": "2026-08-25",
       "url": "https://trupanion.com/"
+    },
+    {
+      "boards": [],
+      "company": "Utah Transit Authority",
+      "key": "8c2d6257fe558f1aa3b595f6",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.rideuta.com/"
     },
     {
       "company": "Enercon",
@@ -35776,7 +35929,7 @@
       "company": "Nestl\u00e9",
       "error": "public request failed for https://www.nestle.com/: HTTP Error 403: Forbidden",
       "key": "90ba5624fbf751baf580cfba",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "url": "https://www.nestle.com/"
     },
     {
@@ -37749,7 +37902,7 @@
       "boards": [],
       "company": "Cambridge Investment Research, Inc.",
       "key": "99022e1469dbcf90fc384e52",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.joincambridge.com/"
     },
@@ -38402,6 +38555,13 @@
       "url": "https://www.std-iron.com/"
     },
     {
+      "company": "Dartmouth College",
+      "error": "public requests require HTTPS and a hostname",
+      "key": "9be52ac38805a71ef548ad66",
+      "last_scanned": "2026-12-17",
+      "url": "https://dartmouth.edu/"
+    },
+    {
       "company": "University of Illinois Chicago",
       "error": "public request failed for https://uic.edu/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
       "key": "9be9a7cfcc1defac66eff644",
@@ -38447,6 +38607,14 @@
       "last_scanned": "2026-12-16",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/90866709"
+    },
+    {
+      "boards": [],
+      "company": "Strive Health",
+      "key": "9c08c529d252d7b63039fa07",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://strivehealth.com/"
     },
     {
       "boards": [],
@@ -39098,6 +39266,14 @@
       "last_scanned": "2026-10-20",
       "resolved_roles": 0,
       "url": "https://www.partnercoloradocu.org/"
+    },
+    {
+      "boards": [],
+      "company": "Adimab",
+      "key": "9ea9dfdef26febf7d076a5cc",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.adimab.com/"
     },
     {
       "boards": [],
@@ -40523,7 +40699,7 @@
       "boards": [],
       "company": "Dell Technologies",
       "key": "a377a60d94a4bcf07ae45ba2",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.dell.com/"
     },
@@ -40715,7 +40891,7 @@
       "boards": [],
       "company": "Eide Bailly",
       "key": "a4004a36da8330d1e9570514",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.eidebailly.com/"
     },
@@ -40940,7 +41116,7 @@
       ],
       "company": "Quest Diagnostics",
       "key": "a4f7ffb8c9ba27f9f3a39b54",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.questdiagnostics.com/"
     },
@@ -41143,7 +41319,7 @@
       "boards": [],
       "company": "LZ Technology, Inc.",
       "key": "a5b8ed3eb3baa0da69be07bc",
-      "last_scanned": "2026-11-18",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.lzt.biz/"
     },
@@ -41661,7 +41837,7 @@
       "boards": [],
       "company": "Horace Mann",
       "key": "a7f4586e9449056e98d19674",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.horacemann.com/"
     },
@@ -41994,7 +42170,7 @@
       "boards": [],
       "company": "Mercury Systems",
       "key": "a95c2772fff499d5e2740f8c",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.mrcy.com/"
     },
@@ -42320,6 +42496,13 @@
       "key": "aa7ae83cbab69bd09f766ef8",
       "last_scanned": "2026-09-22",
       "url": "https://www.nationalservice.gov/"
+    },
+    {
+      "company": "Solstis Health",
+      "error": "Invalid IPv6 URL",
+      "key": "aa8535bc7fb9ab4d3cd32d17",
+      "last_scanned": "2026-12-17",
+      "url": "https://www.solstisfirstaid.com/"
     },
     {
       "boards": [],
@@ -43355,6 +43538,16 @@
     },
     {
       "boards": [
+        "oracle:ibrvjb.fa.ocs.oraclecloud.com:cx_1"
+      ],
+      "company": "El Paso Electric Company",
+      "key": "aede73e90963be40c8d4dc71",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://epelectric.com/"
+    },
+    {
+      "boards": [
         "workday:swinerton.wd1.myworkdayjobs.com:swinerton:timberlab"
       ],
       "company": "Timberlab",
@@ -43817,7 +44010,7 @@
       "boards": [],
       "company": "Seagate Technology",
       "key": "b10467111703afedb98f2c1e",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.seagate.com/"
     },
@@ -45202,7 +45395,7 @@
       ],
       "company": "North Carolina Department of Agriculture and Consumer Services",
       "key": "b6e5c8389652b9a30c0d8678",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://ncagr.gov/"
     },
@@ -45347,7 +45540,7 @@
       "boards": [],
       "company": "Old National Bank",
       "key": "b76c88499931862044cfd241",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.oldnational.com/"
     },
@@ -45534,7 +45727,7 @@
       "boards": [],
       "company": "FirstEnergy",
       "key": "b82c20ddb5f37c9dfec79272",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.firstenergycorp.com/"
     },
@@ -45591,7 +45784,7 @@
       ],
       "company": "Netic",
       "key": "b877e1f86d807496f3f02059",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.netic.ai/"
     },
@@ -46787,7 +46980,7 @@
       "boards": [],
       "company": "Koniag Government Services",
       "key": "bd23acd0827db96bf7d86058",
-      "last_scanned": "2026-11-17",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.koniag-gs.com/"
     },
@@ -46797,7 +46990,7 @@
       ],
       "company": "GM Financial",
       "key": "bd25d23f44ce728a516dc8ea",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.gmfinancial.com/"
     },
@@ -47721,8 +47914,8 @@
       "boards": [],
       "company": "Harbor Freight Tools",
       "key": "c10b7be73246d2968523a844",
-      "last_scanned": "2026-10-10",
-      "resolved_roles": 1,
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
       "url": "https://www.harborfreightjobs.com/"
     },
     {
@@ -48793,7 +48986,7 @@
       "boards": [],
       "company": "Shield",
       "key": "c54db1de6ff7dcb578955640",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.shieldtp.com/"
     },
@@ -49586,7 +49779,7 @@
       ],
       "company": "Broadridge",
       "key": "c873506db16a9f74cfa9b3b5",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.broadridge.com/"
     },
@@ -49963,6 +50156,14 @@
     },
     {
       "boards": [],
+      "company": "Collier Engineering Company, Inc.",
+      "key": "c9e447d459ad16653ecd464a",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://collierengineering.com/"
+    },
+    {
+      "boards": [],
       "company": "Alaska Airlines",
       "key": "c9fede74d9a528ed45afe07f",
       "last_scanned": "2026-11-02",
@@ -50219,7 +50420,7 @@
       "company": "Michigan Medicine",
       "error": "public request failed for https://www.uofmhealth.org/: HTTP Error 403: Forbidden",
       "key": "cae8ba12e6fff9d87adb501b",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-17",
       "url": "https://www.uofmhealth.org/"
     },
     {
@@ -50307,7 +50508,7 @@
       "boards": [],
       "company": "Aireon LLC",
       "key": "cb1b8d50c1a329626d0007d0",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.aireon.com/"
     },
@@ -50357,7 +50558,7 @@
       "boards": [],
       "company": "Samsung Research America (SRA)",
       "key": "cb59599a4cb33f698e6fcd65",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.sra.samsung.com/"
     },
@@ -51145,6 +51346,14 @@
     },
     {
       "boards": [],
+      "company": "Siemens Energy",
+      "key": "ce78545a9a7f74a27cd9ca68",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.siemens-energy.com/"
+    },
+    {
+      "boards": [],
       "company": "Carnival Cruise Line",
       "key": "ce7b45475bd8a997f33fd331",
       "last_scanned": "2026-11-25",
@@ -51182,7 +51391,7 @@
       "boards": [],
       "company": "Red Arch Solutions",
       "key": "ce95db235cead568374e6684",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.redarchsolutions.com/"
     },
@@ -51395,7 +51604,7 @@
       "boards": [],
       "company": "Varda Space Industries",
       "key": "cf9447ee11e623947fcb4aff",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://varda.com/"
     },
@@ -51625,7 +51834,7 @@
       ],
       "company": "East Texas A&M University",
       "key": "d05b98cb4eae96efa0ffed5e",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.etamu.edu/"
     },
@@ -52165,6 +52374,14 @@
       "url": "https://novacore.com/"
     },
     {
+      "boards": [],
+      "company": "Bytoa",
+      "key": "d200a9dbc352cc7b8fb0af8a",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.bytoa.com/"
+    },
+    {
       "boards": [
         "workday:osv-rubicon.wd5.myworkdayjobs.com:osv-rubicon:magnitecareers"
       ],
@@ -52370,7 +52587,7 @@
       "boards": [],
       "company": "Arthrex",
       "key": "d2a2c2a50a1433d3b28e4818",
-      "last_scanned": "2026-11-01",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.arthrex.com/"
     },
@@ -53177,7 +53394,7 @@
       "boards": [],
       "company": "Box",
       "key": "d5c8414bb156226192e1f67a",
-      "last_scanned": "2026-09-24",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.box.com/"
     },
@@ -53576,7 +53793,7 @@
       ],
       "company": "Valmont Industries, Inc.",
       "key": "d75a9b9603dd17f3de1f8f22",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.valmont.com/"
     },
@@ -53644,7 +53861,7 @@
       "boards": [],
       "company": "Self Financial, Inc.",
       "key": "d79a47513fa6075efce38509",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.self.inc/"
     },
@@ -54094,7 +54311,7 @@
       "boards": [],
       "company": "Excellus BCBS",
       "key": "d95cf0ce39897553c88f85c7",
-      "last_scanned": "2026-09-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.excellusbcbs.com/"
     },
@@ -54654,7 +54871,7 @@
       ],
       "company": "Jump Trading",
       "key": "dbd894e7acefd2b6ffd3acf9",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.jumptrading.com/"
     },
@@ -55258,7 +55475,7 @@
       ],
       "company": "Nightwing",
       "key": "dea144db8a147a54b06e4460",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.nightwing.com/"
     },
@@ -56120,7 +56337,7 @@
       "boards": [],
       "company": "Ascend Analytics",
       "key": "e1f34512eb1c16bccaca5e52",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.ascendanalytics.com/"
     },
@@ -57431,7 +57648,7 @@
       ],
       "company": "Novonesis",
       "key": "e77d948db9098b13b76bc64c",
-      "last_scanned": "2026-10-20",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.novonesis.com/"
     },
@@ -59635,7 +59852,7 @@
       "boards": [],
       "company": "Schneider Electric",
       "key": "efc63904d017ad3d103211de",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.se.com/"
     },
@@ -61227,7 +61444,7 @@
       "company": "Iridium",
       "error": "public request failed for https://www.iridium.com/: HTTP Error 403: Forbidden",
       "key": "f6b967d1c8bcc6efd2aadba5",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "url": "https://www.iridium.com/"
     },
     {
@@ -62195,7 +62412,7 @@
       "boards": [],
       "company": "Koch Engineered Solutions",
       "key": "fadab2248ec1eee86e97154f",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.kochengineeredsolutions.com/"
     },
