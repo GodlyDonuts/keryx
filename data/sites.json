@@ -1204,7 +1204,7 @@
       "company": "QTS Data Centers",
       "error": "public requests require HTTPS and a hostname",
       "key": "04fb7e4bae6512e5a0fd2a39",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "url": "https://www.qtsdatacenters.com/"
     },
     {
@@ -1356,7 +1356,7 @@
       "boards": [],
       "company": "Roche",
       "key": "057843d763d118baca22b546",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.roche.com/"
     },
@@ -1409,7 +1409,7 @@
       "company": "BAE Systems",
       "error": "public request failed for https://www.baesystems.com/: HTTP Error 403: Forbidden",
       "key": "05c19cb6138277917363a4de",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.baesystems.com/"
     },
@@ -1626,7 +1626,7 @@
       ],
       "company": "Fannie Mae",
       "key": "0687d88ad2f5ea935148fd65",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.fanniemae.com/"
     },
@@ -2293,7 +2293,7 @@
       "company": "Akamai Technologies",
       "error": "public request failed for https://www.akamai.com/: HTTP Error 403: Forbidden",
       "key": "0982f80bff901e6c53bbeda9",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "url": "https://www.akamai.com/"
     },
     {
@@ -2901,7 +2901,7 @@
       "company": "SimpliSafe",
       "error": "Invalid IPv6 URL",
       "key": "0c27573de57eb4b59f518aa9",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "url": "https://simplisafe.com/"
     },
     {
@@ -2981,7 +2981,7 @@
       ],
       "company": "Carnival Corporation",
       "key": "0c7ad486c09d3be1fed74edc",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://carnivalcorp.com/"
     },
@@ -3762,7 +3762,7 @@
       "company": "AtkinsR\u00e9alis",
       "error": "public request failed for https://www.atkinsrealis.com/: HTTP Error 403: Forbidden",
       "key": "0fd47b58cc44aa68dc5a8df2",
-      "last_scanned": "2026-11-16",
+      "last_scanned": "2026-12-17",
       "url": "https://www.atkinsrealis.com/"
     },
     {
@@ -3860,7 +3860,7 @@
       ],
       "company": "Flow Traders",
       "key": "105a7a2751425fd98d73325c",
-      "last_scanned": "2026-10-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.flowtraders.com/"
     },
@@ -3961,7 +3961,7 @@
       "company": "S&P Global",
       "error": "public request failed for https://www.spglobal.com/: HTTP Error 403: Forbidden",
       "key": "10ab135f9d2743b41e66841d",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.spglobal.com/"
     },
     {
@@ -5974,7 +5974,7 @@
       "boards": [],
       "company": "Franklin Electric",
       "key": "19736f12b48b448ae86cc57b",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.franklin-electric.com/corporate/default.aspx"
     },
@@ -6116,6 +6116,14 @@
       "last_scanned": "2026-12-04",
       "resolved_roles": 0,
       "url": "https://www.endeavorair.com/"
+    },
+    {
+      "boards": [],
+      "company": "Old Republic Surety Company",
+      "key": "19fe3240ed2ec9e66c0487c8",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://orsurety.com/"
     },
     {
       "boards": [],
@@ -6407,7 +6415,7 @@
       "boards": [],
       "company": "Shimmick Corporation",
       "key": "1b33d72f2b350614a0ae139b",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.shimmick.com/"
     },
@@ -7693,7 +7701,7 @@
       "company": "Nordson Corporation",
       "error": "public request failed for https://www.nordson.com/: HTTP Error 403: Forbidden",
       "key": "1fcc616d0864039889b75460",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.nordson.com/"
     },
     {
@@ -7898,7 +7906,7 @@
       "boards": [],
       "company": "Park My Ride, LLC",
       "key": "209c7a4e2d30835047e9b843",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://parkmyride.io/"
     },
@@ -8505,12 +8513,10 @@
       "url": "https://karh.energy/"
     },
     {
-      "boards": [
-        "greenhouse:relaypro"
-      ],
+      "boards": [],
       "company": "Relay",
       "key": "230c5e5cf1bb6f2c91579645",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://relaypro.com/"
     },
@@ -9567,7 +9573,7 @@
       ],
       "company": "CannonDesign",
       "key": "28038fc41dd6953634b1d538",
-      "last_scanned": "2026-09-28",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.cannondesign.com/"
     },
@@ -10198,7 +10204,7 @@
       ],
       "company": "K2 Space Corporation",
       "key": "2aab4df86bfdc47690fb5028",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.k2space.com/"
     },
@@ -11602,7 +11608,7 @@
       "company": "Study.com",
       "error": "public request failed for https://study.com/: HTTP Error 403: HTTP Forbidden",
       "key": "2fc7837d4fee139473ce78a7",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://study.com/"
     },
     {
@@ -12040,7 +12046,7 @@
       "company": "Hays Electrical Services",
       "error": "Invalid IPv6 URL",
       "key": "30ffb6acf2a645d44c3b6372",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.hayselectrical.com/"
     },
     {
@@ -12590,6 +12596,13 @@
       "url": "https://nfg.com/"
     },
     {
+      "company": "Boats Group",
+      "error": "public request failed for https://www.boatsgroup.com/: HTTP Error 403: Forbidden",
+      "key": "333be6dce849cb91f93213c9",
+      "last_scanned": "2026-12-17",
+      "url": "https://www.boatsgroup.com/"
+    },
+    {
       "boards": [
         "workday:adventhealth.wd12.myworkdayjobs.com:adventhealth:ah_external_career_site"
       ],
@@ -12767,7 +12780,7 @@
       "boards": [],
       "company": "ai.moms\u2122",
       "key": "33e01c315ad72fe1dc139de6",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://aimoms.ai/"
     },
@@ -12907,7 +12920,7 @@
       "company": "Leonardo DRS",
       "error": "public request failed for https://www.leonardodrs.com/: HTTP Error 403: Forbidden",
       "key": "346929349ac8137adba333b2",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.leonardodrs.com/"
     },
     {
@@ -13978,7 +13991,7 @@
       "company": "Medtronic",
       "error": "public request failed for https://www.medtronic.com/: HTTP Error 403: Forbidden",
       "key": "38b90af560aacdbc26260669",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-17",
       "url": "https://www.medtronic.com/"
     },
     {
@@ -14241,12 +14254,10 @@
       "url": "https://www.incidentiq.com/"
     },
     {
-      "boards": [
-        "workday:bbh.wd5.myworkdayjobs.com:bbh:bbh"
-      ],
+      "boards": [],
       "company": "Brown Brothers Harriman",
       "key": "39e11a38a2afd31e4871bdfa",
-      "last_scanned": "2026-09-30",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.bbh.com/"
     },
@@ -14393,6 +14404,14 @@
       "key": "3a9deffd9b290f985f53393b",
       "last_scanned": "2026-09-25",
       "url": "https://hexagontechnologies.io/"
+    },
+    {
+      "boards": [],
+      "company": "CFI Consultants, LLC.",
+      "key": "3aa206e33b040801c03aff9f",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.cficonsultants.com/"
     },
     {
       "boards": [],
@@ -14619,7 +14638,7 @@
       "company": "Oracle",
       "error": "public request failed for https://www.oracle.com/: HTTP Error 403: Forbidden",
       "key": "3bdd3eb53277825b1e794d32",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.oracle.com/"
     },
     {
@@ -14798,7 +14817,7 @@
       "company": "Sigma Defense Systems LLC",
       "error": "public request failed for https://sigmadefense.com/: HTTP Error 403: Forbidden",
       "key": "3c7efded776a6bed34f6a659",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://sigmadefense.com/"
     },
     {
@@ -14907,7 +14926,7 @@
       "company": "Litera",
       "error": "public request failed for https://www.litera.com/: HTTP Error 403: Forbidden",
       "key": "3ce2e46824bc25e5b9299d16",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.litera.com/"
     },
@@ -15479,7 +15498,7 @@
       "boards": [],
       "company": "Austin Brockenbrough & Associates, LLC",
       "key": "3f633d482be90703815c187b",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://brockenbrough.com/"
     },
@@ -15511,7 +15530,7 @@
       "company": "Avis Budget Group",
       "error": "public request failed for https://avisbudgetgroup.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
       "key": "3f82898c841c3f901406e7e9",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://avisbudgetgroup.com/"
     },
     {
@@ -18264,7 +18283,7 @@
       "company": "Serco",
       "error": "public request failed for https://www.serco.com/: HTTP Error 403: Forbidden",
       "key": "4a471fe2a3be82abf04cf615",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "url": "https://www.serco.com/"
     },
     {
@@ -18921,6 +18940,16 @@
       "last_scanned": "2026-10-07",
       "resolved_roles": 0,
       "url": "https://www.rhondos.com/"
+    },
+    {
+      "boards": [
+        "greenhouse:reformation"
+      ],
+      "company": "Reformation",
+      "key": "4cec416cacc9288435afebcf",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.thereformation.com/"
     },
     {
       "boards": [],
@@ -21554,7 +21583,7 @@
       "boards": [],
       "company": "Nile Commerce",
       "key": "5679cd0ae0f0d0ba5f1c1192",
-      "last_scanned": "2026-10-19",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.choosenile.com/"
     },
@@ -22663,9 +22692,9 @@
     },
     {
       "boards": [],
-      "company": "Cotiviti",
+      "company": "Structure Health",
       "key": "5afaa93cbd538ddbd06cea13",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.cotiviti.com/"
     },
@@ -22819,7 +22848,7 @@
       "company": "PayPal",
       "error": "public request failed for https://www.paypal.com/home: HTTP Error 403: Forbidden",
       "key": "5b7226be326c6aef246f678d",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.paypal.com/home"
     },
@@ -22967,7 +22996,7 @@
       "boards": [],
       "company": "Trimble Inc.",
       "key": "5beb8a99df60a717501d6e58",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.trimble.com/"
     },
@@ -23296,6 +23325,14 @@
       "last_scanned": "2026-12-04",
       "resolved_roles": 0,
       "url": "https://www.hughes.com/"
+    },
+    {
+      "boards": [],
+      "company": "Strive Health Solutions, Inc.",
+      "key": "5d3ab0d0b60c52df0574122d",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.strivehealth.com/"
     },
     {
       "boards": [],
@@ -23724,7 +23761,7 @@
       "company": "LPL Financial",
       "error": "public request failed for https://www.lpl.com/: HTTP Error 403: Forbidden",
       "key": "5f35392ead95a3c5fc83dcac",
-      "last_scanned": "2026-09-15",
+      "last_scanned": "2026-12-17",
       "url": "https://www.lpl.com/"
     },
     {
@@ -23885,7 +23922,7 @@
       "boards": [],
       "company": "Mid-Continent Instruments and Avionics",
       "key": "60155ff4835c050ca09c423f",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://mcico.com/"
     },
@@ -23941,7 +23978,7 @@
       "boards": [],
       "company": "Mass General Brigham",
       "key": "606b087fbeb8fd1936360f6f",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.massgeneralbrigham.org/"
     },
@@ -24758,6 +24795,14 @@
     },
     {
       "boards": [],
+      "company": "mundane",
+      "key": "63c00c85ef479245ada55a3f",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://mundane.co/"
+    },
+    {
+      "boards": [],
       "company": "PGIM",
       "key": "63cc2019611944f734bdd465",
       "last_scanned": "2026-10-27",
@@ -25137,7 +25182,7 @@
       "company": "The Port Authority of New York & New Jersey",
       "error": "public request failed for https://www.jointheportauthority.com/: HTTP Error 403: Forbidden",
       "key": "656cc41eecf6feb05118c0e6",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.jointheportauthority.com/"
     },
     {
@@ -25225,7 +25270,7 @@
       ],
       "company": "InterDigital, Inc.",
       "key": "65b874f5c217387dbdcf0a9c",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.interdigital.com/"
     },
@@ -25416,7 +25461,7 @@
       "company": "SAP",
       "error": "public request failed for https://www.sap.com/: HTTP Error 403: Forbidden",
       "key": "66654736107967ac46480871",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "url": "https://www.sap.com/"
     },
     {
@@ -26064,7 +26109,7 @@
       "boards": [],
       "company": "Cincinnati Children's",
       "key": "68b47b9f42f53280cef20a50",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://cincinnatichildrens.org/"
     },
@@ -28058,7 +28103,7 @@
       "boards": [],
       "company": "Torentify",
       "key": "70f99295ebe51229dda93dc5",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://torentify.com/"
     },
@@ -28308,7 +28353,7 @@
       "company": "lululemon",
       "error": "public request failed for https://shop.lululemon.com/: The read operation timed out",
       "key": "724a849cab816744a470e140",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://shop.lululemon.com/"
     },
     {
@@ -28883,7 +28928,7 @@
       "boards": [],
       "company": "RLI Insurance Company",
       "key": "7473f973b76005bcf3e3bdba",
-      "last_scanned": "2026-11-12",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.rlicorp.com/"
     },
@@ -29214,6 +29259,14 @@
       "last_scanned": "2026-12-11",
       "resolved_roles": 0,
       "url": "https://toshiba.semicon-storage.com/"
+    },
+    {
+      "boards": [],
+      "company": "University of Phoenix",
+      "key": "75c5375d87d5399914394b77",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.phoenix.edu/"
     },
     {
       "boards": [],
@@ -29897,7 +29950,7 @@
       "boards": [],
       "company": "Illumio",
       "key": "7841a1b0e2d56f99d228879b",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.illumio.com/"
     },
@@ -30472,6 +30525,14 @@
       "last_scanned": "2026-09-12",
       "resolved_roles": 1,
       "url": "https://www.elveo.com/"
+    },
+    {
+      "boards": [],
+      "company": "Barracuda",
+      "key": "7a89d785d4fcd143ab0bfd99",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.barracuda.com/netcontinuum"
     },
     {
       "boards": [
@@ -31465,7 +31526,7 @@
       "boards": [],
       "company": "Guardian Industries",
       "key": "7ebfca350acae005382b1e45",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.guardian.com/"
     },
@@ -32428,7 +32489,7 @@
       "boards": [],
       "company": "University of Utah",
       "key": "8286c41d238187b52356d345",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://utah.edu/"
     },
@@ -32597,8 +32658,9 @@
     {
       "boards": [],
       "company": "Conagra Brands",
+      "error": "public request failed for https://www.conagrabrands.com/: HTTP Error 403: Forbidden",
       "key": "83636bb3e8284a86d2322a42",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.conagrabrands.com/"
     },
@@ -33886,18 +33948,17 @@
     {
       "boards": [],
       "company": "Linde",
+      "error": "public request failed for https://www.linde.com/: HTTP Error 403: Forbidden",
       "key": "8880f5d72c7488d6e013cd0c",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.linde.com/"
     },
     {
-      "boards": [
-        "workday:baxter.wd1.myworkdayjobs.com:baxter:baxter"
-      ],
+      "boards": [],
       "company": "Baxter International Inc.",
       "key": "8888ef68a49f0383ee5c1e59",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.baxter.com/"
     },
@@ -34385,7 +34446,7 @@
       "company": "Keysight Technologies",
       "error": "public request failed for https://www.keysight.com/us/en/home.html: HTTP Error 403: Forbidden",
       "key": "8a4c83a51cc7aa0939ee1126",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.keysight.com/"
     },
     {
@@ -35038,7 +35099,7 @@
       "company": "BNP Paribas",
       "error": "public request failed for https://group.bnpparibas/: HTTP Error 403: Forbidden",
       "key": "8cc7798e5a133a7103a99761",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-17",
       "url": "https://group.bnpparibas/"
     },
     {
@@ -35132,7 +35193,7 @@
       "company": "Cushman & Wakefield",
       "error": "public request failed for https://www.cushmanwakefield.com/: HTTP Error 403: Forbidden",
       "key": "8d37c9ef521fadd30b574bd7",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.cushmanwakefield.com/"
     },
     {
@@ -35353,7 +35414,7 @@
       "boards": [],
       "company": "Calico Life Sciences",
       "key": "8e0769ac7128443fcadc8901",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.calicolabs.com/"
     },
@@ -36311,6 +36372,14 @@
       "url": "https://www.papajohns.com/"
     },
     {
+      "boards": [],
+      "company": "iManage",
+      "key": "91de623d6988132d21148916",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://imanage.com/"
+    },
+    {
       "company": "American Enterprise Institute",
       "error": "public request failed for https://www.aei.org/: HTTP Error 403: Forbidden",
       "key": "91eabb70b9457a0a2f51cbe1",
@@ -37069,7 +37138,7 @@
       "boards": [],
       "company": "Kairos Power",
       "key": "9508bea1a08989bfe3ed1526",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://kairospower.com/"
     },
@@ -37703,7 +37772,7 @@
       "company": "SMS group",
       "error": "public request failed for https://www.sms-group.com/: HTTP Error 403: Forbidden",
       "key": "981fa235dffd0fbc4653886a",
-      "last_scanned": "2026-11-03",
+      "last_scanned": "2026-12-17",
       "url": "https://www.sms-group.com/"
     },
     {
@@ -38056,8 +38125,9 @@
     {
       "boards": [],
       "company": "New York State Department of Taxation and Finance",
+      "error": "public request failed for https://www.tax.ny.gov/: <urlopen error timed out>",
       "key": "99d225a8e6b93d402b9a9d5d",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 1,
       "url": "https://www.tax.ny.gov/"
     },
@@ -38286,9 +38356,8 @@
     {
       "boards": [],
       "company": "Camping World",
-      "error": "public request failed for https://investor.campingworld.com/: HTTP Error 403: Forbidden",
       "key": "9ac54d2583ead48b336ef277",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://investor.campingworld.com/"
     },
@@ -38296,7 +38365,7 @@
       "company": "Colas USA",
       "error": "public request failed for https://colasusa.com/: HTTP Error 403: Forbidden",
       "key": "9ac6279175532b9636909910",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://colasusa.com/"
     },
     {
@@ -39067,7 +39136,7 @@
       "boards": [],
       "company": "Panasonic Energy Corporation of North America",
       "key": "9de3cee049fecb00f4af51de",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://na.panasonic.com/panasonic-energy"
     },
@@ -39650,7 +39719,7 @@
       "boards": [],
       "company": "CA Department of Corrections & Rehabilitation",
       "key": "9fea418d019cb41f29f8a08f",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.cdcr.ca.gov/"
     },
@@ -39697,9 +39766,8 @@
     {
       "boards": [],
       "company": "RTX",
-      "error": "public request failed for https://rtx.com/: HTTP Error 403: Forbidden",
       "key": "9ffce8358b05b9e90aa3d2e1",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://rtx.com/"
     },
@@ -40654,7 +40722,7 @@
       "boards": [],
       "company": "Hatch",
       "key": "a351c040928902eb71b64a51",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.hatch.com/"
     },
@@ -40766,7 +40834,7 @@
       "company": "Peraton",
       "error": "public request failed for https://www.peraton.com/: HTTP Error 403: Forbidden",
       "key": "a39cb85ea53d3e892d69d546",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.peraton.com/"
     },
@@ -41350,7 +41418,7 @@
       "boards": [],
       "company": "Safe Fleet",
       "key": "a5dd6284d295d37aa806045c",
-      "last_scanned": "2026-08-17",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.safefleet.net/"
     },
@@ -41369,7 +41437,7 @@
       ],
       "company": "Solstice Advanced Materials",
       "key": "a5e331c62a9c4a9a24a0a517",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.solstice.com/"
     },
@@ -41556,7 +41624,7 @@
       "boards": [],
       "company": "Instacart",
       "key": "a6c1dbc7bf1dac47c291fd0d",
-      "last_scanned": "2026-10-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.instacart.com/"
     },
@@ -41875,7 +41943,7 @@
       "boards": [],
       "company": "Smartsheet",
       "key": "a82afb9ba2e5229c7d567ab2",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.smartsheet.com/"
     },
@@ -42903,7 +42971,7 @@
       ],
       "company": "Rivian and Volkswagen Group Technologies",
       "key": "ac4b87c23f549a2ed99d23fe",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://rivianvw.tech/"
     },
@@ -44127,7 +44195,7 @@
       ],
       "company": "Granite Construction",
       "key": "b177c2860fcb78f283f2a816",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.graniteconstruction.com/"
     },
@@ -44254,6 +44322,14 @@
       "last_scanned": "2026-08-18",
       "resolved_roles": 0,
       "url": "https://middlesexco.com/"
+    },
+    {
+      "boards": [],
+      "company": "Kearfott Corporation",
+      "key": "b1f094ba76534cca976f02e5",
+      "last_scanned": "2026-12-17",
+      "resolved_roles": 0,
+      "url": "https://www.kearfott.com/"
     },
     {
       "boards": [
@@ -44933,7 +45009,7 @@
       "boards": [],
       "company": "IMC Trading",
       "key": "b52aa49767105ee73f626d00",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.imc.com/us/imc-investments/"
     },
@@ -45169,7 +45245,7 @@
       "company": "Applied Materials",
       "error": "public request failed for https://www.appliedmaterials.com/: HTTP Error 403: Forbidden",
       "key": "b5cd5dc20fc3d7d6f0f17f86",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.appliedmaterials.com/"
     },
     {
@@ -48531,7 +48607,7 @@
       "boards": [],
       "company": "Michael Foods",
       "key": "c39eac18c413d3aca90b68f8",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://michaelfoods.com/"
     },
@@ -50735,8 +50811,9 @@
     {
       "boards": [],
       "company": "HCA Healthcare",
+      "error": "public request failed for https://www.hcahealthcare.com/: HTTP Error 429: Too Many Requests",
       "key": "cbe81f6a0ec6762305b88dc6",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://hcahealthcare.com/"
     },
@@ -51239,7 +51316,7 @@
       "company": "WSP in the U.S.",
       "error": "public request failed for https://www.wsp.com/en-us: HTTP Error 403: Forbidden",
       "key": "ce26e2f6b0157eb94cc09fde",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.wsp.com/en-us"
     },
     {
@@ -51868,7 +51945,7 @@
       "boards": [],
       "company": "Nestl\u00e9 Purina North America",
       "key": "d06f333c3089149dfe23eb1a",
-      "last_scanned": "2026-08-31",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.nestlejobs.com/nestle-purina"
     },
@@ -54530,7 +54607,7 @@
       "company": "Analog Devices",
       "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "url": "https://www.analog.com/"
     },
     {
@@ -58477,7 +58554,7 @@
       "boards": [],
       "company": "Panasonic Appliances Refrigeration Systems de M\u00e9xico S. A. de C. V.",
       "key": "ea88c7d971a9d261d3db8ac7",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.hussmann.com/en"
     },
@@ -59101,7 +59178,7 @@
       "boards": [],
       "company": "Millennium",
       "key": "ed2dd1f8b9c8ed9889b33926",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.mlp.com/"
     },
@@ -59293,7 +59370,7 @@
       "boards": [],
       "company": "Eagle Harbor, LLC",
       "key": "edadcfb2df856d427b87ce5b",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.eagleharborllc.com/"
     },
@@ -59512,7 +59589,7 @@
       "boards": [],
       "company": "Omnicom",
       "key": "ee8df4254e0c1a5cee928a08",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.omc.com/"
     },
@@ -60994,7 +61071,7 @@
       "boards": [],
       "company": "Xcel Energy",
       "key": "f4430581ceb6e403bba3f64d",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.xcelenergy.com/"
     },
@@ -61887,6 +61964,13 @@
       "url": "https://www.probability.co.uk/"
     },
     {
+      "company": "LaunchTech",
+      "error": "Invalid IPv6 URL",
+      "key": "f84437d1e4dbe0d987a002e0",
+      "last_scanned": "2026-12-17",
+      "url": "https://www.welaunchtech.com/"
+    },
+    {
       "boards": [],
       "company": "Club Kuma",
       "key": "f85a1886cac58c98b21776a4",
@@ -62203,7 +62287,7 @@
       "boards": [],
       "company": "Lowe's Companies, Inc.",
       "key": "f9e9e06b0fc376020dd7ee41",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.lowes.com/"
     },
@@ -62625,7 +62709,7 @@
       "boards": [],
       "company": "Nikkiso Clean Energy & Industrial Gases",
       "key": "fbb9587b9384a61ebbcc1915",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://nikkisoceig.com/"
     },
@@ -62857,7 +62941,7 @@
       "boards": [],
       "company": "Teradyne",
       "key": "fc66f705f6bc79e4b1d92df1",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.teradyne.com/"
     },
@@ -63862,7 +63946,7 @@
       "boards": [],
       "company": "Cisco",
       "key": "ffe73313afcd583bad135788",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.cisco.com/"
     },
