@@ -5880,6 +5880,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Horace Mann",
+      "key": "greenhouse:horacemannservicecorporation",
+      "slug": "horacemannservicecorporation"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Horizon Surgical Systems",
       "key": "greenhouse:horizonsurgicalsystems",
       "slug": "horizonsurgicalsystems"
@@ -9225,6 +9231,12 @@
       "company": "Mulligan Funding",
       "key": "lever:mulliganfunding",
       "slug": "mulliganfunding"
+    },
+    {
+      "ats": "lever",
+      "company": "Multiply Labs",
+      "key": "lever:multiplylabs",
+      "slug": "multiplylabs"
     },
     {
       "ats": "lever",
@@ -14163,6 +14175,15 @@
     },
     {
       "ats": "workday",
+      "company": "ABC Fitness",
+      "host": "abcfinancial.wd5.myworkdayjobs.com",
+      "key": "workday:abcfinancial.wd5.myworkdayjobs.com:abcfinancial:abcfinancialservices",
+      "site": "abcfinancialservices",
+      "slug": "abcfinancial",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "ABC Supply",
       "host": "abcsupply.wd1.myworkdayjobs.com",
       "key": "workday:abcsupply.wd1.myworkdayjobs.com:abcsupply:abcsupplycareers",
@@ -19052,6 +19073,15 @@
       "ats": "workday",
       "company": "Great American Insurance Group",
       "host": "gaig.wd1.myworkdayjobs.com",
+      "key": "workday:gaig.wd1.myworkdayjobs.com:gaig:not_posted_gaig",
+      "site": "not_posted_gaig",
+      "slug": "gaig",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Great American Insurance Group",
+      "host": "gaig.wd1.myworkdayjobs.com",
       "key": "workday:gaig.wd1.myworkdayjobs.com:gaig:summit_external",
       "site": "summit_external",
       "slug": "gaig",
@@ -21960,7 +21990,7 @@
       "company": "Moderna",
       "host": "modernatx.wd1.myworkdayjobs.com",
       "key": "workday:modernatx.wd1.myworkdayjobs.com:modernatx:m_tx",
-      "site": "m_tx",
+      "site": "M_tx",
       "slug": "modernatx",
       "wd": "wd1"
     },
