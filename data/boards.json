@@ -1364,6 +1364,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Inferact",
+      "key": "ashby:inferact",
+      "slug": "inferact"
+    },
+    {
+      "ats": "ashby",
       "company": "Injective",
       "key": "ashby:injective",
       "slug": "injective"
@@ -3360,6 +3366,13 @@
       "host": "digitalai.bamboohr.com",
       "key": "bamboohr:digitalai",
       "slug": "digitalai"
+    },
+    {
+      "ats": "bamboohr",
+      "company": "Draslovka",
+      "host": "draslovka.bamboohr.com",
+      "key": "bamboohr:draslovka",
+      "slug": "draslovka"
     },
     {
       "ats": "bamboohr",
@@ -15751,6 +15764,15 @@
     },
     {
       "ats": "workday",
+      "company": "Blue Cross and Blue Shield of Minnesota",
+      "host": "bcbsmn.wd5.myworkdayjobs.com",
+      "key": "workday:bcbsmn.wd5.myworkdayjobs.com:bcbsmn:bluecrossmn",
+      "site": "bluecrossmn",
+      "slug": "bcbsmn",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "Blue Cross & Blue Shield of Rhode Island",
       "host": "bcbsri.wd1.myworkdayjobs.com",
       "key": "workday:bcbsri.wd1.myworkdayjobs.com:bcbsri:bcbsricareers",
@@ -19162,6 +19184,15 @@
     },
     {
       "ats": "workday",
+      "company": "Galderma",
+      "host": "galderma.wd3.myworkdayjobs.com",
+      "key": "workday:galderma.wd3.myworkdayjobs.com:galderma:external",
+      "site": "External",
+      "slug": "galderma",
+      "wd": "wd3"
+    },
+    {
+      "ats": "workday",
       "company": "Gartner",
       "host": "gartner.wd5.myworkdayjobs.com",
       "key": "workday:gartner.wd5.myworkdayjobs.com:gartner:ext",
@@ -21178,6 +21209,15 @@
     },
     {
       "ats": "workday",
+      "company": "Learfield Amplify",
+      "host": "learfield.wd5.myworkdayjobs.com",
+      "key": "workday:learfield.wd5.myworkdayjobs.com:learfield:learfield",
+      "site": "Learfield",
+      "slug": "learfield",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "PPLSI",
       "host": "legalshieldcorp.wd1.myworkdayjobs.com",
       "key": "workday:legalshieldcorp.wd1.myworkdayjobs.com:legalshieldcorp:lsc",
@@ -21766,7 +21806,7 @@
       "company": "Mastercard",
       "host": "mastercard.wd1.myworkdayjobs.com",
       "key": "workday:mastercard.wd1.myworkdayjobs.com:mastercard:corporatecareers",
-      "site": "corporatecareers",
+      "site": "CorporateCareers",
       "slug": "mastercard",
       "wd": "wd1"
     },
@@ -22021,6 +22061,15 @@
       "site": "universityrecruiting",
       "slug": "mii",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "MillerKnoll",
+      "host": "millerknoll.wd1.myworkdayjobs.com",
+      "key": "workday:millerknoll.wd1.myworkdayjobs.com:millerknoll:millerknoll",
+      "site": "MillerKnoll",
+      "slug": "millerknoll",
+      "wd": "wd1"
     },
     {
       "ats": "workday",
