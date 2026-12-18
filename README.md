@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,632 internships · 4,739 new-grad roles · 15,371 total openings**
+**10,682 internships · 4,766 new-grad roles · 15,448 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,173 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,179 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 252 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 394 | **[View openings →](internships/spring-2027.md)** |
+| 🌱 Spring 2027 | 396 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 174 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,639 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,681 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,146 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 760 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,833 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,145 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 786 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,835 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Ameren | Engineering Fall Co-Op | St. Louis, MO | Not listed | not available | 2026-12-18 | **[Apply →](https://ameren.wd1.myworkdayjobs.com/external/job/St-Louis-MO/Engineering-Fall-Co-Op_034017-2)**<br><sub>ameren.wd1.myworkdayjobs.com</sub> |
 | Atlantic Health System | Ambulatory Analyst Intern | Morristown, NJ, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-18 | **[Apply →](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35335)**<br><sub>erqh.fa.us2.oraclecloud.com</sub> |
-| Corsair | Data Scientist Intern | Milpitas, CA, United States | Summer 2027 | not available | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
-| 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)**<br><sub>3m.wd1.myworkdayjobs.com</sub> |
-| Amperesand | Reliability Engineering Intern | Reno, NV | Spring 2027 | not stated | 2026-12-17 | **[Apply →](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Analog Devices | RF Design Engineer Intern | Wilmington, MA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
-| Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700397)**<br><sub>jobs.apple.com</sub> |
-| Apple | AI/ML Resident - Machine Intelligence Neural Design | Cupertino, CA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700015)**<br><sub>jobs.apple.com</sub> |
-| Apple | AI/ML Resident - Multimodal Intelligence | Cupertino, CA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700448)**<br><sub>jobs.apple.com</sub> |
-| Apple | AIML Resident - Cellular Software AIML | Sunnyvale, CA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700440)**<br><sub>jobs.apple.com</sub> |
-| Apple | AIML Resident - Proactive AI | Cupertino, CA | Summer 2027 | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700423)**<br><sub>jobs.apple.com</sub> |
-| Arcesium | Corporate Marketing Intern | New York | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-17 | **[Apply →](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007)**<br><sub>job-boards.greenhouse.io</sub> |
-| Bass Pro Shops | Product Development Intern-Industrial Design | Springfield, MO (Bass Pro Shops Base Camp) | Not listed | not available | 2026-12-17 | **[Apply →](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Product-Development-Intern-Industrial-Design_R274100)**<br><sub>basspro.wd1.myworkdayjobs.com</sub> |
+| Barracuda Networks | Marketing Data Intern | Campbell, CA | Summer 2027 | not available | 2026-12-18 | **[Apply →](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false)**<br><sub>jobs.jobvite.com</sub> |
+| Clearwater Analytics | Software Development Intern | Boise, ID | Not listed | not available | 2026-12-18 | **[Apply →](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12192)**<br><sub>clearwateranalytics.wd1.myworkdayjobs.com</sub> |
+| Clearwater Analytics | Software Development Intern | Chicago, IL | Not listed | not available | 2026-12-18 | **[Apply →](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186)**<br><sub>clearwateranalytics.wd1.myworkdayjobs.com</sub> |
+| Corsair | Accounting Automation & AI Intern | Milpitas, CA, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9028)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | AI & Automation Intern | Milpitas, CA, United States | Summer 2027 | not stated | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | AI & Automation Intern | Milpitas, CA, United States | Summer 2027 | not stated | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | AI Innovation Intern | Milpitas, CA, United States | Summer 2027 | not stated | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | AI Solution Sales and Strategy Analyst Intern | Milpitas, CA, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9057)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | Customer Care IT Intern | Milpitas, CA, United States | Not listed | not stated | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
+| Corsair | Data Scientist Intern | Milpitas, CA, United States | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-18 | **[Apply →](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062)**<br><sub>edix.fa.us2.oraclecloud.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,6 +58,10 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Computational Physics | Research Scientist | Washington, DC | Not listed | not available | 2026-12-18 | **[Apply →](https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017)**<br><sub>ats.rippling.com</sub> |
+| Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL | Not listed | not available | 2026-12-18 | **[Apply →](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply)**<br><sub>apply.workable.com</sub> |
+| Leidos | Software Engineer | Orlando, FL | 2027 | not available | 2026-12-18 | **[Apply →](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169)**<br><sub>leidos.wd5.myworkdayjobs.com</sub> |
+| NVIDIA | Developer Technology Engineer New Grad - AI | Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO | Not listed | not available | 2026-12-18 | **[Apply →](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1)**<br><sub>nvidia.wd5.myworkdayjobs.com</sub> |
 | ABC Fitness | Data Conversion Analyst | Remote in USA | Not listed | not available | 2026-12-17 | **[Apply →](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696)**<br><sub>abcfinancial.wd5.myworkdayjobs.com</sub> |
 | AECOM | Entry-level Environmental Engineer | Novi, MI, us | Not listed | not available | 2026-12-17 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000167722458)**<br><sub>jobs.smartrecruiters.com</sub> |
 | AECOM | Entry-Level Environmental Engineer – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, us | Not listed | not available | 2026-12-17 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000167693778)**<br><sub>jobs.smartrecruiters.com</sub> |
@@ -66,10 +70,6 @@ Recent full-time opportunities that open the employer's application page directl
 | Altium Packaging | Information Analyst 1 | Atlanta, GA | Not listed | not available | 2026-12-17 | **[Apply →](https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/information-Analyst-I_R22163)**<br><sub>ccc.wd5.myworkdayjobs.com</sub> |
 | Amazon | Formal Verification Engineer | Cupertino, CA | 2026 | not available | 2026-12-17 | **[Apply →](https://amazon.jobs/en/jobs/10502839/formal-verification-engineer)**<br><sub>amazon.jobs</sub> |
 | Amazon | Software Development Engineer - SoC HAL | Cupertino, CA | 2026 | not available | 2026-12-17 | **[Apply →](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal)**<br><sub>amazon.jobs</sub> |
-| Ambiq | Digital Verification Engineer | Austin, TX | Not listed | not available | 2026-12-17 | **[Apply →](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Amentum | Software Engineer 1 | Hanover, MD | Not listed | not available | 2026-12-17 | **[Apply →](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
-| Apple | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | Not listed | not available | 2026-12-17 | **[Apply →](https://jobs.apple.com/en-us/details/200700430)**<br><sub>jobs.apple.com</sub> |
-| Applied Materials | Service Product Line Manager New College Grad- Master's (Santa Clara, CA) | Santa Clara,CA | Not listed | not available | 2026-12-17 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Service-Product-Line-Manager_R2632995-1)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
