@@ -5215,6 +5215,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Element Biosciences",
+      "key": "greenhouse:elementbiosciences",
+      "slug": "elementbiosciences"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Emergent Labs",
       "key": "greenhouse:emergentlabsinc",
       "slug": "emergentlabsinc"
@@ -6058,6 +6064,12 @@
       "company": "Innodata",
       "key": "greenhouse:innodatainc",
       "slug": "innodatainc"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "4C Insights (part of Innovid by Mediaocean)",
+      "key": "greenhouse:innovid",
+      "slug": "innovid"
     },
     {
       "ats": "greenhouse",
@@ -16849,7 +16861,7 @@
       "company": "C.H. Robinson",
       "host": "chrobinson.wd5.myworkdayjobs.com",
       "key": "workday:chrobinson.wd5.myworkdayjobs.com:chrobinson:chrobinson",
-      "site": "CHRobinson",
+      "site": "chrobinson",
       "slug": "chrobinson",
       "wd": "wd5"
     },
@@ -25018,6 +25030,15 @@
     },
     {
       "ats": "workday",
+      "company": "Shell",
+      "host": "shell.wd3.myworkdayjobs.com",
+      "key": "workday:shell.wd3.myworkdayjobs.com:shell:shellcareers",
+      "site": "ShellCareers",
+      "slug": "shell",
+      "wd": "wd3"
+    },
+    {
+      "ats": "workday",
       "company": "SHI",
       "host": "shi.wd12.myworkdayjobs.com",
       "key": "workday:shi.wd12.myworkdayjobs.com:shi:shicareers",
@@ -26413,6 +26434,15 @@
     },
     {
       "ats": "workday",
+      "company": "Thomson Reuters",
+      "host": "thomsonreuters.wd5.myworkdayjobs.com",
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com:thomsonreuters:private_external_career_site",
+      "site": "private_external_career_site",
+      "slug": "thomsonreuters",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "Thrivent",
       "host": "thrivent.wd5.myworkdayjobs.com",
       "key": "workday:thrivent.wd5.myworkdayjobs.com:thrivent:external",
@@ -26563,6 +26593,15 @@
       "site": "External",
       "slug": "tplink",
       "wd": "wd503"
+    },
+    {
+      "ats": "workday",
+      "company": "Trafigura",
+      "host": "trafigura.wd3.myworkdayjobs.com",
+      "key": "workday:trafigura.wd3.myworkdayjobs.com:trafigura:trafiguracareersite",
+      "site": "TrafiguraCareerSite",
+      "slug": "trafigura",
+      "wd": "wd3"
     },
     {
       "ats": "workday",
