@@ -5132,7 +5132,7 @@
       "boards": [],
       "company": "Ramp",
       "key": "153985ac3643e203b9fcaa1d",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://ramp.com/"
     },
@@ -5948,7 +5948,7 @@
       "boards": [],
       "company": "State of Ohio",
       "key": "189e0e053768fbc95737035d",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.bmv.ohio.gov/"
     },
@@ -8626,7 +8626,7 @@
       ],
       "company": "The Christman Company",
       "key": "22c30c8da2a455f2f04b7201",
-      "last_scanned": "2026-09-01",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.christmanconstructors.com/"
     },
@@ -15241,7 +15241,7 @@
       "boards": [],
       "company": "Raft",
       "key": "3d2a22325ce99eca4ac09241",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://teamraft.com/"
     },
@@ -15864,7 +15864,7 @@
       ],
       "company": "Deeplocal",
       "key": "3fba867695bbb0157c21bdc4",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://deeplocal.com/"
     },
@@ -24111,7 +24111,7 @@
       "company": "NYC Department of Health and Mental Hygiene",
       "error": "public request failed for https://www.nyc.gov/site/doh/index.page: HTTP Error 403: Forbidden",
       "key": "5f5455cb55ab782f858c1360",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-19",
       "url": "https://www.nyc.gov/site/doh/index.page"
     },
     {
@@ -26809,7 +26809,7 @@
       ],
       "company": "NextDecade",
       "key": "6a069c20cabf24b6fde8425c",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.next-decade.com/"
     },
@@ -31563,7 +31563,7 @@
       "company": "Thornton Tomasetti",
       "error": "public request failed for https://www.thorntontomasetti.com/: HTTP Error 403: Forbidden",
       "key": "7cca0a83d06dbff30ab9278a",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-19",
       "url": "https://www.thorntontomasetti.com/"
     },
     {
@@ -44419,7 +44419,7 @@
       "company": "Schaeffler",
       "error": "public request failed for https://www.schaeffler.us/: HTTP Error 403: Forbidden",
       "key": "afdd13d82e7381b4164fc147",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-19",
       "url": "https://www.schaeffler.us/"
     },
     {
@@ -45332,6 +45332,13 @@
       "url": "https://dtlabenefits.com/"
     },
     {
+      "company": "Nokia Bell Labs",
+      "error": "public request failed for https://www.bell-labs.com/prize: HTTP Error 410: Gone",
+      "key": "b3eee09fb6183cf6b558c4ee",
+      "last_scanned": "2026-12-19",
+      "url": "https://www.bell-labs.com/prize"
+    },
+    {
       "boards": [],
       "company": "Dot Foods",
       "key": "b3f13a4711ce45df4f76672f",
@@ -46110,6 +46117,14 @@
       "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://ncagr.gov/"
+    },
+    {
+      "boards": [],
+      "company": "Siemens Energy",
+      "key": "b6e861a501a8a1fcbd6b68d0",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.omterra.com/"
     },
     {
       "boards": [],
@@ -47053,9 +47068,8 @@
     {
       "boards": [],
       "company": "Meta",
-      "error": "public request failed for https://www.meta.com/: The read operation timed out",
       "key": "ba98b741dc977433833e60f1",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.meta.com/"
     },
@@ -48013,7 +48027,7 @@
       "boards": [],
       "company": "Trex Company",
       "key": "be5bd2e105c194ed5e18496d",
-      "last_scanned": "2026-11-03",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.trex.com/"
     },
@@ -51645,7 +51659,7 @@
       "boards": [],
       "company": "LJA",
       "key": "cc0bee59813b25dacebf61e0",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.lja.com/"
     },
@@ -53005,10 +53019,13 @@
       "url": "https://www.flightsafety.com/"
     },
     {
+      "boards": [
+        "workday:promachbuilt.wd108.myworkdayjobs.com:promachbuilt:promach"
+      ],
       "company": "ProMach",
-      "error": "public request failed for https://www.promachbuilt.com/: HTTP Error 403: Forbidden",
       "key": "d13bba7798df6d11faf14ea4",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
       "url": "https://www.promachbuilt.com/"
     },
     {
@@ -59094,7 +59111,7 @@
       "boards": [],
       "company": "GE Aerospace",
       "key": "e9533b41cc4eb8410957bf94",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.geaerospace.com/"
     },
@@ -63208,7 +63225,7 @@
       ],
       "company": "Johns Manville",
       "key": "f9b57967608c0d94da6cda31",
-      "last_scanned": "2026-11-03",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.jm.com/"
     },
@@ -64830,7 +64847,7 @@
       "boards": [],
       "company": "Hidden Level",
       "key": "ffa1a22a64e18dee1a51866d",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.hiddenlevel.com/"
     },
