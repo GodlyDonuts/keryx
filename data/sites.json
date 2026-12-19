@@ -148,7 +148,7 @@
       "company": "Mary Washington Healthcare",
       "error": "public request failed for https://www.marywashingtonhealthcare.com/: HTTP Error 403: Forbidden",
       "key": "0091aa794bfe45c74f6faefa",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.marywashingtonhealthcare.com/"
     },
     {
@@ -1025,8 +1025,9 @@
         "workday:levistraussandco.wd5.myworkdayjobs.com:levistraussandco:external"
       ],
       "company": "Levi Strauss & Co.",
+      "error": "public request failed for https://levistrauss.com/: HTTP Error 403: Forbidden",
       "key": "04373bfa1a361c07507c01ce",
-      "last_scanned": "2026-10-07",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://levistrauss.com/"
     },
@@ -1211,7 +1212,7 @@
       "company": "QTS Data Centers",
       "error": "public requests require HTTPS and a hostname",
       "key": "04fb7e4bae6512e5a0fd2a39",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.qtsdatacenters.com/"
     },
     {
@@ -1416,7 +1417,7 @@
       "company": "BAE Systems",
       "error": "public request failed for https://www.baesystems.com/: HTTP Error 403: Forbidden",
       "key": "05c19cb6138277917363a4de",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.baesystems.com/"
     },
@@ -1547,7 +1548,7 @@
       "company": "State of Ohio",
       "error": "public request failed for https://www.odh.ohio.gov/: HTTP Error 404: Not Found",
       "key": "0648a6635377e6bf820c2b70",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.odh.ohio.gov/"
     },
     {
@@ -1951,9 +1952,9 @@
     {
       "boards": [],
       "company": "USAA",
-      "error": "public request failed for https://www.usaa.com/: HTTP Error 403: Forbidden",
+      "error": "public request failed for https://www.usaa.com/: The read operation timed out",
       "key": "07f01ccf33c44913fb521ae0",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.usaa.com/"
     },
@@ -2217,7 +2218,7 @@
       "company": "Strive Health Services LLC",
       "error": "public requests require HTTPS and a hostname",
       "key": "0904c672be806984420376ab",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.strivehs.com/"
     },
     {
@@ -2307,7 +2308,7 @@
       "company": "Akamai Technologies",
       "error": "public request failed for https://www.akamai.com/: HTTP Error 403: Forbidden",
       "key": "0982f80bff901e6c53bbeda9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.akamai.com/"
     },
     {
@@ -2592,7 +2593,7 @@
       "company": "Impiricus",
       "error": "public request failed for https://impiricus.com/: HTTP Error 403: Forbidden",
       "key": "0aa862fa41cb2f92508a4ba0",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://impiricus.com/"
     },
     {
@@ -2674,7 +2675,7 @@
       "company": "MaineHealth",
       "error": "public request failed for https://www.mainehealth.org/: HTTP Error 403: Forbidden",
       "key": "0b0a931d9b71f4c8c05a7565",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://mainehealth.org/"
     },
@@ -2915,7 +2916,7 @@
       "company": "SimpliSafe",
       "error": "Invalid IPv6 URL",
       "key": "0c27573de57eb4b59f518aa9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://simplisafe.com/"
     },
     {
@@ -3272,7 +3273,7 @@
       "company": "Brooks Running",
       "error": "public request failed for https://www.brooksrunning.com/: HTTP Error 403: Forbidden",
       "key": "0db73e50db4fdf40b7927940",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.brooksrunning.com/"
     },
     {
@@ -3991,7 +3992,7 @@
       "company": "S&P Global",
       "error": "public request failed for https://www.spglobal.com/: HTTP Error 403: Forbidden",
       "key": "10ab135f9d2743b41e66841d",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.spglobal.com/"
     },
     {
@@ -4189,7 +4190,7 @@
       "company": "Mainstay Medical",
       "error": "public request failed for https://www.mainstay-medical.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
       "key": "116ea361b41dda61637e1547",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.mainstay-medical.com/"
     },
     {
@@ -4460,7 +4461,7 @@
       "company": "Raytheon",
       "error": "public request failed for https://www.rtx.com/who-we-are/we-are-rtx/transformative-technologies/bbn: HTTP Error 403: Forbidden",
       "key": "126fed32d4e83ebd64fe6a32",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.bbn.com/"
     },
@@ -4490,7 +4491,7 @@
       "company": "Acosta",
       "error": "public request failed for https://www.acosta.com/Home.aspx: HTTP Error 404: Not Found",
       "key": "129351d34458837e7052c9d6",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.acosta.com/Home.aspx"
     },
     {
@@ -5017,7 +5018,7 @@
       "company": "Associated Bank",
       "error": "public request failed for https://www.associatedbank.com/: The read operation timed out",
       "key": "14be61124596e922691f03c1",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://associatedbank.com/"
     },
@@ -5186,7 +5187,7 @@
       "boards": [],
       "company": "Noblis",
       "key": "156c8282725e8fe31c69eaa4",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.noblis.org/"
     },
@@ -5552,7 +5553,7 @@
       ],
       "company": "Daimler Truck North America",
       "key": "16eb392fcd8d4116e7724d15",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://northamerica.daimlertruck.com/"
     },
@@ -6550,7 +6551,7 @@
       ],
       "company": "PDT Partners",
       "key": "1b95b4d0f76e0f7a4bd7d4ca",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 1,
       "url": "https://www.pdtpartners.com/"
     },
@@ -6837,7 +6838,7 @@
       "boards": [],
       "company": "The Hanover Insurance Group",
       "key": "1c8f7e2577cfe5329548b72f",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.hanover.com/"
     },
@@ -7406,10 +7407,12 @@
       "url": "https://ayresassociates.com/"
     },
     {
-      "boards": [],
+      "boards": [
+        "workday:homedepot.wd5.myworkdayjobs.com:homedepot:careerdepot"
+      ],
       "company": "The Home Depot",
       "key": "1ea66232f2fa7609f325506b",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.homedepot.com/"
     },
@@ -8862,7 +8865,7 @@
       "company": "Ambev Tech",
       "error": "public request failed for https://ambevtech.com.br/quem-somos/: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)>",
       "key": "23e3d375365839280a8e5897",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://ambevtech.com.br/quem-somos/"
     },
     {
@@ -9481,7 +9484,7 @@
       "company": "CSL",
       "error": "public request failed for https://www.csl.com/: HTTP Error 429: Too Many Requests",
       "key": "271c6d585bbbaaff063e4592",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.csl.com/"
     },
     {
@@ -10479,7 +10482,7 @@
       ],
       "company": "Atoms",
       "key": "2b6cc7d9c0aa79f4e40a51be",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://atoms.co/"
     },
@@ -10906,7 +10909,7 @@
       "company": "Nokia",
       "error": "public request failed for https://www.nokia.com/: HTTP Error 403: Forbidden",
       "key": "2ced4544077d31a1eecf34ba",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-19",
       "url": "https://www.nokia.com/"
     },
     {
@@ -11157,7 +11160,7 @@
       ],
       "company": "TechSur Solutions",
       "key": "2db141c967c750508fd07be3",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://techsur.solutions/"
     },
@@ -11388,7 +11391,7 @@
       "boards": [],
       "company": "Spectrum Brands, Inc",
       "key": "2e8a9a0f3cc314758c1793da",
-      "last_scanned": "2026-09-17",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.spectrumbrands.com/"
     },
@@ -11485,7 +11488,7 @@
       "boards": [],
       "company": "Vantive",
       "key": "2ee678f40e940769fb8095e6",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.vantive.com/"
     },
@@ -11739,7 +11742,7 @@
       "company": "Study.com",
       "error": "public request failed for https://study.com/: HTTP Error 403: HTTP Forbidden",
       "key": "2fc7837d4fee139473ce78a7",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://study.com/"
     },
     {
@@ -11882,7 +11885,7 @@
       "boards": [],
       "company": "Ensign-Bickford Aerospace & Defense Company (EBAD)",
       "key": "301de57255f4be45775fb229",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.ebad.com/"
     },
@@ -12339,7 +12342,7 @@
       "company": "3M",
       "error": "public request failed for https://www.3m.com/: HTTP Error 403: Forbidden",
       "key": "316b1a97ba190d6a2ff86ade",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.3m.com/"
     },
     {
@@ -12748,7 +12751,7 @@
       "company": "Boats Group",
       "error": "public request failed for https://www.boatsgroup.com/: HTTP Error 403: Forbidden",
       "key": "333be6dce849cb91f93213c9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.boatsgroup.com/"
     },
     {
@@ -12798,7 +12801,7 @@
       "boards": [],
       "company": "Energy Transfer",
       "key": "3359c67c6077c5f388005ce3",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.energytransfer.com/"
     },
@@ -14098,7 +14101,7 @@
       ],
       "company": "Genentech",
       "key": "384e93a0d9fe28e611403327",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://gene.com/"
     },
@@ -14173,7 +14176,7 @@
       "company": "Medtronic",
       "error": "public request failed for https://www.medtronic.com/: HTTP Error 403: Forbidden",
       "key": "38b90af560aacdbc26260669",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.medtronic.com/"
     },
     {
@@ -14330,7 +14333,7 @@
       "company": "ZOLL Medical Corporation",
       "error": "public request failed for https://www.lifevest.zoll.com/: HTTP Error 503: Service Unavailable",
       "key": "3981002d65d5397b11bfdb49",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.lifevest.zoll.com/"
     },
     {
@@ -14820,7 +14823,7 @@
       "company": "Oracle",
       "error": "public request failed for https://www.oracle.com/: HTTP Error 403: Forbidden",
       "key": "3bdd3eb53277825b1e794d32",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.oracle.com/"
     },
     {
@@ -14999,7 +15002,7 @@
       "company": "Sigma Defense Systems LLC",
       "error": "public request failed for https://sigmadefense.com/: HTTP Error 403: Forbidden",
       "key": "3c7efded776a6bed34f6a659",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://sigmadefense.com/"
     },
     {
@@ -15108,7 +15111,7 @@
       "company": "Litera",
       "error": "public request failed for https://www.litera.com/: HTTP Error 403: Forbidden",
       "key": "3ce2e46824bc25e5b9299d16",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.litera.com/"
     },
@@ -16841,9 +16844,9 @@
     },
     {
       "company": "Mount Sinai Morningside",
-      "error": "public request failed for https://www.mountsinai.org/morningside: HTTP Error 403: Forbidden",
+      "error": "public requests require HTTPS and a hostname",
       "key": "440b2d011ce5d180ab972f44",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.mountsinai.org/morningside"
     },
     {
@@ -17063,7 +17066,7 @@
       "company": "The Aerospace Corporation",
       "error": "public request failed for https://www.aerospace.org/: HTTP Error 403: Forbidden",
       "key": "44befca86996326dc400b08f",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.aerospace.org/"
     },
     {
@@ -17351,7 +17354,7 @@
       "company": "MJH Life Sciences\u00ae",
       "error": "public request failed for https://www.mjhlifesciences.com/: HTTP Error 403: Forbidden",
       "key": "45f88c9db570bd0055c913f3",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.mjhlifesciences.com/"
     },
     {
@@ -18313,7 +18316,7 @@
       "company": "MITRE",
       "error": "public request failed for https://www.mitre.org/: HTTP Error 403: Forbidden",
       "key": "49727d1a44dd2aaff05a26a7",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.mitre.org/"
     },
     {
@@ -18834,7 +18837,7 @@
       "boards": [],
       "company": "Applied Technical Services, LLC",
       "key": "4b6ed5eaacf4064e08d184a6",
-      "last_scanned": "2026-11-06",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.atslab.com/"
     },
@@ -19591,7 +19594,7 @@
       "company": "Hourglass Cosmetics",
       "error": "public response exceeded 3145728 bytes",
       "key": "4e81a30315a336705c03c807",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.hourglasscosmetics.com/"
     },
     {
@@ -19931,7 +19934,7 @@
       "boards": [],
       "company": "Brown University Health",
       "key": "4f89302a38465ea56e80869d",
-      "last_scanned": "2026-11-20",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.brownhealth.org/"
     },
@@ -20442,7 +20445,7 @@
       "company": "Rural King",
       "error": "public request failed for https://www.ruralking.com/: HTTP Error 403: Forbidden",
       "key": "516c13715d55edf44fd9a81b",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.ruralking.com/"
     },
     {
@@ -20525,7 +20528,7 @@
       ],
       "company": "Quad",
       "key": "51ae2006e13488bf7c1be80b",
-      "last_scanned": "2026-11-04",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.quad.com/"
     },
@@ -20653,9 +20656,9 @@
     },
     {
       "company": "The University of Oklahoma Foundation, Inc.",
-      "error": "too many public redirects: https://www.oufoundation.org/portal",
+      "error": "public request failed for https://services.oufoundation.org/portal: HTTP Error 404: Not Found",
       "key": "52583dc3496abea0b8e4b37f",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.oufoundation.org/portal"
     },
     {
@@ -20744,7 +20747,7 @@
       "boards": [],
       "company": "Affiliated Engineers, Inc.",
       "key": "52baf1119f80141325cac29d",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.aeieng.com/"
     },
@@ -20752,7 +20755,7 @@
       "company": "Mouser",
       "error": "public request failed for https://www.mouser.com/: The read operation timed out",
       "key": "52bc404527f1f7babece8a8e",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://mouser.com/"
     },
     {
@@ -20869,7 +20872,7 @@
       "company": "PRISM",
       "error": "public request failed for https://www.prismrisk.gov/: HTTP Error 403: Forbidden",
       "key": "5360a23973b9762798eb4207",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.prismrisk.gov/"
     },
     {
@@ -21655,7 +21658,7 @@
       "boards": [],
       "company": "Duolingo",
       "key": "55ce9729aca3e491aa2b144e",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.duolingo.com/"
     },
@@ -21702,9 +21705,9 @@
     },
     {
       "company": "Benchmark Education Company",
-      "error": "public request failed for https://benchmarkeducation.com/: HTTP Error 503: Service Temporarily Unavailable",
+      "error": "public requests require HTTPS and a hostname",
       "key": "55ef94fe84839017f7453ce3",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://benchmarkeducation.com/"
     },
     {
@@ -21854,7 +21857,7 @@
       "company": "Infojini Inc",
       "error": "public redirect lacked a destination: https://www.infojiniconsulting.com/",
       "key": "56ae6c584f4bd936e315b202",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.infojiniconsulting.com/"
     },
     {
@@ -22543,7 +22546,7 @@
       "company": "Tesla",
       "error": "public request failed for https://www.tesla.com/: HTTP Error 403: Forbidden",
       "key": "596d5f8ba4114e6c6c07da9e",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.tesla.com/"
     },
     {
@@ -22551,7 +22554,7 @@
       "company": "Priceline",
       "error": "public request failed for https://www.priceline.com/: HTTP Error 403: Forbidden",
       "key": "5975f8505c93ee3e01e8d8fd",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.priceline.com/"
     },
@@ -23079,7 +23082,7 @@
       "company": "PayPal",
       "error": "public request failed for https://www.paypal.com/home: HTTP Error 403: Forbidden",
       "key": "5b7226be326c6aef246f678d",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.paypal.com/home"
     },
@@ -25296,7 +25299,7 @@
       "boards": [],
       "company": "Second Order Effects",
       "key": "64d68b0d2c0690dc2043787e",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://soeffects.com/"
     },
@@ -26144,7 +26147,7 @@
       ],
       "company": "Santander",
       "key": "67c0814c4a6c442f96f1bbe4",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.santander.com/"
     },
@@ -27444,6 +27447,16 @@
       "url": "https://www.wiserimageryservices.com/"
     },
     {
+      "boards": [
+        "workable:koothjobs"
+      ],
+      "company": "Kooth Digital Health",
+      "key": "6cd96108c9d97827d1308893",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.koothplc.com/"
+    },
+    {
       "boards": [],
       "company": "Echo Global Logistics",
       "key": "6cd9bd03a8a6ea2162f0e6df",
@@ -28398,7 +28411,7 @@
       ],
       "company": "Apex",
       "key": "71131c31726bb15faa91cecf",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.apexspace.com/"
     },
@@ -28786,7 +28799,7 @@
       ],
       "company": "Q2",
       "key": "72b1aea32b341f75c81ed499",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.q2.com/"
     },
@@ -29038,7 +29051,7 @@
       "boards": [],
       "company": "Victoria\u2019s Secret & Co.",
       "key": "73c7b4fb6494f0cb1ce250a5",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.victoriassecret.com/"
     },
@@ -30159,7 +30172,7 @@
       "boards": [],
       "company": "California Department of Health Care Services",
       "key": "77ec20fc2ed411c5f5b8789c",
-      "last_scanned": "2026-10-10",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.dhcs.ca.gov/"
     },
@@ -30285,7 +30298,7 @@
       "boards": [],
       "company": "North Atlantic Industries",
       "key": "787fff418316e5be85088554",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://naii.com/"
     },
@@ -30305,8 +30318,8 @@
       ],
       "company": "Tactile Medical",
       "key": "78945df740c02e5e50a7ff1d",
-      "last_scanned": "2026-12-04",
-      "resolved_roles": 2,
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 4,
       "url": "https://tactilemedical.com/"
     },
     {
@@ -30924,7 +30937,7 @@
       "company": "DoorDash",
       "error": "public request failed for https://www.doordash.com/: HTTP Error 403: Forbidden",
       "key": "7abe6bdcaa1530edecd6b65c",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-19",
       "url": "https://www.doordash.com/"
     },
     {
@@ -31161,8 +31174,9 @@
     {
       "boards": [],
       "company": "Bank of America",
+      "error": "public request failed for https://www.bankofamerica.com/: HTTP Error 403: Forbidden",
       "key": "7b775fa206d076318c830a2c",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.bankofamerica.com/"
     },
@@ -31437,7 +31451,7 @@
       "boards": [],
       "company": "Chamberlain Group",
       "key": "7caaadfc2819feb19c4058fe",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.chamberlaingroup.com/"
     },
@@ -32676,7 +32690,7 @@
       "boards": [],
       "company": "Akuna Capital",
       "key": "81f5f49c108575f139edce63",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://akunacapital.com/"
     },
@@ -33760,7 +33774,7 @@
       "boards": [],
       "company": "Sanofi",
       "key": "869b95dbada096303be22611",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.sanofi.com/"
     },
@@ -33851,7 +33865,7 @@
       "company": "SPX Technologies",
       "error": "public request failed for https://spx.com/: HTTP Error 403: Forbidden",
       "key": "87293238f5e7c38f3b042627",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.spx.com/"
     },
@@ -34865,6 +34879,13 @@
       "last_scanned": "2026-10-30",
       "resolved_roles": 0,
       "url": "https://vhchealthfoundation.org/"
+    },
+    {
+      "company": "Evolv Technology",
+      "error": "public request failed for https://evolv.com/: HTTP Error 403: Forbidden",
+      "key": "8a903b7a251c357bed8e99a6",
+      "last_scanned": "2026-12-19",
+      "url": "https://www.evolvtechnology.com/"
     },
     {
       "boards": [],
@@ -36758,7 +36779,7 @@
       "boards": [],
       "company": "Columbia University Irving Medical Center",
       "key": "920a94e5de5c6760fbcada40",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.cuimc.columbia.edu/"
     },
@@ -39998,7 +40019,7 @@
       "boards": [],
       "company": "Freeport-McMoRan",
       "key": "9f86ce7ce1104c9bdd3f2b9b",
-      "last_scanned": "2026-11-03",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://fcx.com/"
     },
@@ -40060,7 +40081,7 @@
       "boards": [],
       "company": "3 Reasons Consulting, LLC",
       "key": "9fb006581a5325da68f09b4c",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://3reasonsllc.com/"
     },
@@ -40604,6 +40625,14 @@
     },
     {
       "boards": [],
+      "company": "Radiation Test Solutions, Inc.",
+      "key": "a16c55db6cfcdbf99e9ba58a",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://radiationtestsolutions.com/"
+    },
+    {
+      "boards": [],
       "company": "Metal Craft and Riverside Machine & Engineering",
       "key": "a18a4c12a27c244b53158eaf",
       "last_scanned": "2026-12-14",
@@ -40758,7 +40787,7 @@
       "boards": [],
       "company": "Clearwater Analytics",
       "key": "a1d8183c1899f64d7a344ab4",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://clearwateranalytics.com/"
     },
@@ -41471,7 +41500,7 @@
       ],
       "company": "World View",
       "key": "a48d6035d4c5e12de5328d41",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.worldview.space/"
     },
@@ -46286,6 +46315,16 @@
       "url": "https://www.migranthelpuk.org/"
     },
     {
+      "boards": [
+        "workday:globusmedical.wd5.myworkdayjobs.com:globusmedical:gmed_careers"
+      ],
+      "company": "Globus Medical",
+      "key": "b81f5e814e13434fdf96fb09",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.globusmedical.com/"
+    },
+    {
       "boards": [],
       "company": "Mackie Consultants, LLC",
       "key": "b81f7b83fdf7ebe7f961595e",
@@ -46556,6 +46595,14 @@
       "last_scanned": "2026-10-17",
       "resolved_roles": 0,
       "url": "https://quantapowersolutions.com/"
+    },
+    {
+      "boards": [],
+      "company": "Kikkoman Foods, Inc.",
+      "key": "b91a91a9f32033a5ae3d82df",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.kikkoman.com/"
     },
     {
       "boards": [],
@@ -47779,7 +47826,7 @@
       "boards": [],
       "company": "Snohomish County PUD",
       "key": "be1fd842d5faff4c9b7bbdce",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.snopud.com/"
     },
@@ -48012,9 +48059,9 @@
       "boards": [
         "workday:cigna.wd5.myworkdayjobs.com:cigna:cignacareers"
       ],
-      "company": "Cigna Healthcare",
+      "company": "The Cigna Group",
       "key": "bf11c07d9e78e488ad0f1d6c",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.cigna.com/"
     },
@@ -49829,7 +49876,7 @@
       "boards": [],
       "company": "Forward",
       "key": "c60df34642c293952b40bfed",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.forwardnetworks.com/"
     },
@@ -51865,6 +51912,16 @@
       "url": "https://www3.mtb.com/"
     },
     {
+      "boards": [
+        "ashby:opusclip"
+      ],
+      "company": "OpusClip",
+      "key": "cdcc7e7e39c250940e790f82",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.opus.pro/"
+    },
+    {
       "boards": [],
       "company": "PowerSouth Energy Cooperative",
       "key": "cdd2538fcfeed28d9a077833",
@@ -52718,7 +52775,7 @@
       "boards": [],
       "company": "Optum",
       "key": "d0ef8490fc0f92c259772f8f",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://nm.optum.com/"
     },
@@ -53969,6 +54026,14 @@
       "url": "https://www.twitch.tv/"
     },
     {
+      "boards": [],
+      "company": "Oakland University",
+      "key": "d4fc12244c0e5d77d8140584",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.oakland.edu/"
+    },
+    {
       "boards": [
         "workday:collegeboard.wd1.myworkdayjobs.com:collegeboard:careers"
       ],
@@ -54508,7 +54573,7 @@
       "boards": [],
       "company": "Chicago Transit Authority",
       "key": "d73bfb6d20a4c1d00e58ab28",
-      "last_scanned": "2026-10-30",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.transitchicago.com/"
     },
@@ -56725,6 +56790,14 @@
       "url": "https://www.lcra.org/"
     },
     {
+      "boards": [],
+      "company": "Unanet",
+      "key": "e09071ae511ac80b83e1157a",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://unanet.com/"
+    },
+    {
       "boards": [
         "oracle:eevd.fa.us6.oraclecloud.com:cx_5"
       ],
@@ -58070,6 +58143,14 @@
       "last_scanned": "2026-12-14",
       "resolved_roles": 0,
       "url": "https://www.atimaterials.com/"
+    },
+    {
+      "boards": [],
+      "company": "Kooth",
+      "key": "e61cfb1c0d0eef97d34fbcb0",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.houseofkooth.com/"
     },
     {
       "boards": [],
@@ -59672,7 +59753,7 @@
       "boards": [],
       "company": "American Family Insurance",
       "key": "ec223bc1455c1392455f7a6a",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.amfam.com/"
     },
@@ -61515,7 +61596,7 @@
       "boards": [],
       "company": "Tetra Tech",
       "key": "f3099b6c736df22455e0e6e2",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.tetratech.com/"
     },
@@ -61913,6 +61994,14 @@
       "last_scanned": "2026-09-28",
       "resolved_roles": 0,
       "url": "https://sensorex.com/"
+    },
+    {
+      "boards": [],
+      "company": "Constellation Insurance, Inc.",
+      "key": "f4ff493ed4aa72906f57fc86",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.constellationinsurance.com/"
     },
     {
       "boards": [
@@ -62901,7 +62990,7 @@
       ],
       "company": "Zayo Group",
       "key": "f930ca94065f3b24dc88217a",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.zayo.com/"
     },
