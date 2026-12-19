@@ -10414,6 +10414,86 @@
     },
     {
       "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:tidepointe",
+      "site": "TidePointe",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viataventura",
+      "site": "ViatAventura",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatbentleyvillage",
+      "site": "ViatBentleyVillage",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatgrayhawk",
+      "site": "ViatGrayhawk",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viathighlandsranch",
+      "site": "ViatHighlandsRanch",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatlajolla",
+      "site": "ViatLaJolla",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatlakesidevillage",
+      "site": "ViatLakesideVillage",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatpaloalto",
+      "site": "ViatPaloAlto",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viatsilverstone",
+      "site": "ViatSilverstone",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
+      "company": "LCS",
+      "host": "eexs.fa.us2.oraclecloud.com",
+      "key": "oracle:eexs.fa.us2.oraclecloud.com:viliving",
+      "site": "ViLiving",
+      "slug": "eexs"
+    },
+    {
+      "ats": "oracle",
       "company": "Ford Motor Company",
       "host": "efds.fa.em5.oraclecloud.com",
       "key": "oracle:efds.fa.em5.oraclecloud.com:cx_1",
@@ -16070,7 +16150,7 @@
     },
     {
       "ats": "workday",
-      "company": "The Boeing Company",
+      "company": "Boeing",
       "host": "boeing.wd1.myworkdayjobs.com",
       "key": "workday:boeing.wd1.myworkdayjobs.com:boeing:external_subsidiary",
       "site": "external_subsidiary",

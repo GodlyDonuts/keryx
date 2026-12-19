@@ -2435,7 +2435,7 @@
       "boards": [],
       "company": "Westwood Professional Services",
       "key": "0a17db525b13de45806369fd",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.westwoodps.com/"
     },
@@ -4249,7 +4249,7 @@
       "boards": [],
       "company": "Entegris",
       "key": "117d2342a49b7473ff4e21f5",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.entegris.com/"
     },
@@ -6035,11 +6035,21 @@
       "boards": [
         "oracle:eexs.fa.us2.oraclecloud.com:allcommunityjobs",
         "oracle:eexs.fa.us2.oraclecloud.com:alljobs",
-        "oracle:eexs.fa.us2.oraclecloud.com:lcs"
+        "oracle:eexs.fa.us2.oraclecloud.com:lcs",
+        "oracle:eexs.fa.us2.oraclecloud.com:tidepointe",
+        "oracle:eexs.fa.us2.oraclecloud.com:viataventura",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatbentleyvillage",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatgrayhawk",
+        "oracle:eexs.fa.us2.oraclecloud.com:viathighlandsranch",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatlajolla",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatlakesidevillage",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatpaloalto",
+        "oracle:eexs.fa.us2.oraclecloud.com:viatsilverstone",
+        "oracle:eexs.fa.us2.oraclecloud.com:viliving"
       ],
       "company": "LCS",
       "key": "196d2fcc2e358e85717e5854",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.lcsnet.com/"
     },
@@ -7810,7 +7820,7 @@
       "company": "Nordson Corporation",
       "error": "public request failed for https://www.nordson.com/: HTTP Error 403: Forbidden",
       "key": "1fcc616d0864039889b75460",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-19",
       "url": "https://www.nordson.com/"
     },
     {
@@ -13014,6 +13024,14 @@
       "last_scanned": "2026-09-24",
       "resolved_roles": 0,
       "url": "https://www.ivytech.edu/"
+    },
+    {
+      "boards": [],
+      "company": "Niterra North America, Inc.",
+      "key": "342519f6969c5237723597af",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://niterranorthamerica.com/"
     },
     {
       "boards": [],
@@ -31878,8 +31896,9 @@
     {
       "boards": [],
       "company": "Daikin Comfort",
+      "error": "public request failed for https://daikincomfort.com:443/: The read operation timed out",
       "key": "7e90ca0e382bb6b1c0f0808c",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.daikincomfort.com/"
     },
@@ -35534,7 +35553,7 @@
       "boards": [],
       "company": "ROCKWOOL Group",
       "key": "8cc4556744c69882d58d593b",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.rockwoolgroup.com/"
     },
@@ -38548,7 +38567,7 @@
       ],
       "company": "Lumentum",
       "key": "99649dd57ef9cf0d3f3660c2",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.lumentum.com/en"
     },
@@ -46361,7 +46380,7 @@
       "company": "Lam Research",
       "error": "public request failed for https://www.lamresearch.com/: HTTP Error 403: Forbidden",
       "key": "b7dfaf71220fd37125f1a150",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.lamresearch.com/"
     },
@@ -49139,6 +49158,13 @@
       "url": "https://www.primehealthcare.com/"
     },
     {
+      "company": "Wells",
+      "error": "public request failed for https://wells.build/: HTTP Error 403: Forbidden",
+      "key": "c2e367fc155b1358031a654f",
+      "last_scanned": "2026-12-19",
+      "url": "https://wells.build/"
+    },
+    {
       "boards": [],
       "company": "Planview",
       "key": "c2e74f3a8ee0f662630ee7ef",
@@ -49641,7 +49667,7 @@
       "company": "Applied Engineering, Inc.",
       "error": "public request failed for https://go-applied.com/: HTTP Error 403: Forbidden",
       "key": "c4c414ac7670f8ea5169a077",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2026-12-19",
       "url": "https://go-applied.com/"
     },
     {
@@ -51294,7 +51320,7 @@
       "boards": [],
       "company": "MedPro Group",
       "key": "cafd18d13c3e5fa2b61430a3",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.medpro.com/"
     },
@@ -54034,7 +54060,7 @@
       "company": "StubHub",
       "error": "public request failed for https://www.stubhub.com/: HTTP Error 403: Forbidden",
       "key": "d49c81767c2616a63b2227ea",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-19",
       "url": "https://www.stubhub.com/"
     },
     {
@@ -56938,7 +56964,7 @@
       "boards": [],
       "company": "ASM",
       "key": "e0b00c05782fb9b5420d3be5",
-      "last_scanned": "2026-09-19",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.asm.com/"
     },
@@ -61147,7 +61173,7 @@
       "boards": [],
       "company": "Holland, L.P.",
       "key": "f0f11e7ddc6161f4ea303026",
-      "last_scanned": "2026-10-15",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://hollandco.com/"
     },
@@ -63632,7 +63658,7 @@
       "company": "Snowflake",
       "error": "public request failed for https://www.snowflake.com/en/: HTTP Error 403: Forbidden",
       "key": "fb855d8ad8c874882df7dbf9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.snowflake.com/"
     },
@@ -63656,14 +63682,14 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.hpe.com/"
     },
     {
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.medline.com/home.jsp"
     },
     {
@@ -63686,7 +63712,7 @@
       "company": "AbbVie",
       "error": "public request failed for https://www.abbvie.com/: HTTP Error 403: Forbidden",
       "key": "fbba7a3efaed795ea7ce58d7",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.abbvie.com/"
     },
     {
