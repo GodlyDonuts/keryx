@@ -604,7 +604,7 @@
       ],
       "company": "Ace Electric, Inc",
       "key": "027bf9fcba42f403660d2566",
-      "last_scanned": "2026-10-14",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://aceelectric.net/"
     },
@@ -1057,7 +1057,7 @@
       "company": "Black & Veatch",
       "error": "public request failed for https://www.bv.com/en-US/Home: HTTP Error 404: Not Found",
       "key": "045274256e4fdb25278f972a",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://bv.com/Home"
     },
     {
@@ -2401,10 +2401,12 @@
       "url": "https://www.rei.com/"
     },
     {
-      "boards": [],
+      "boards": [
+        "workday:energytransfer.wd503.myworkdayjobs.com:energytransfer:sunoco"
+      ],
       "company": "Sunoco LP",
       "key": "0a070adde50d67fa4f4d5344",
-      "last_scanned": "2026-09-15",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.sunocolp.com/"
     },
@@ -4668,7 +4670,7 @@
       ],
       "company": "The Exploration Company",
       "key": "13250a8b4b331d3da8f2dec2",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://exploration.space/"
     },
@@ -10342,6 +10344,14 @@
     },
     {
       "boards": [],
+      "company": "Wildlife Conservation Society",
+      "key": "2a718e3a82011b7aa3f45a81",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.wcs.org/"
+    },
+    {
+      "boards": [],
       "company": "CoVolt Power",
       "key": "2a72a913e579508b938cc285",
       "last_scanned": "2026-11-12",
@@ -15994,7 +16004,7 @@
       "company": "Pape-Dawson",
       "error": "public requests require HTTPS and a hostname",
       "key": "405f2d38c13aef3c033123d9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://pape-dawson.com/"
     },
     {
@@ -19921,7 +19931,7 @@
       "boards": [],
       "company": "HoYoverse",
       "key": "4f40745f15afe5a6fd5272a7",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://hoyoverse.com/"
     },
@@ -30441,7 +30451,7 @@
       ],
       "company": "Galaxy",
       "key": "78bb16c611ca339d6f69ff73",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.galaxy.com/"
     },
@@ -38812,7 +38822,7 @@
       "boards": [],
       "company": "Patel, Greene & Associates, LLC (PGA)",
       "key": "9a754caf9389e1e301f56643",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.patelgreene.com/"
     },
@@ -40768,7 +40778,7 @@
       ],
       "company": "Itron, Inc.",
       "key": "a19aa17ceb6df59480239b3d",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.itron.com/"
     },
@@ -41882,7 +41892,7 @@
       "boards": [],
       "company": "Inversion",
       "key": "a593e45992c10c9bd835dfbe",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.inversionspace.com/"
     },
@@ -46632,7 +46642,7 @@
       "boards": [],
       "company": "BetaNXT",
       "key": "b8c98c14eb115c100379a1e5",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://betanxt.com/"
     },
@@ -47783,6 +47793,14 @@
     },
     {
       "boards": [],
+      "company": "Tenneco",
+      "key": "bd3c5e1865af02f903b4b294",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.tenneco.com/"
+    },
+    {
+      "boards": [],
       "company": "Builders FirstSource",
       "key": "bd50f51e68d79af103139924",
       "last_scanned": "2026-10-14",
@@ -47911,7 +47929,7 @@
       "boards": [],
       "company": "Astera Labs",
       "key": "bdad71b09275e2a3b39ac071",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.asteralabs.com/"
     },
@@ -51576,7 +51594,7 @@
       "company": "DwyerOmega",
       "error": "public request failed for https://www.dwyeromega.com/en-us: HTTP Error 403: Forbidden",
       "key": "cbd2998eb232bca835a7cafe",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "url": "https://www.dwyeromega.com/en-us"
     },
     {
@@ -51947,6 +51965,16 @@
       "last_scanned": "2026-09-26",
       "resolved_roles": 0,
       "url": "https://www.gensler.com/"
+    },
+    {
+      "boards": [
+        "workday:packsize.wd108.myworkdayjobs.com:packsize:packsize_careers"
+      ],
+      "company": "Packsize",
+      "key": "cd459adff5bb6bba10bc041c",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://packsize.de/"
     },
     {
       "boards": [],
@@ -53309,7 +53337,7 @@
       ],
       "company": "Magnite",
       "key": "d2022918c8491920e941bdb6",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.magnite.com/"
     },
@@ -53421,6 +53449,14 @@
       "last_scanned": "2026-12-14",
       "resolved_roles": 0,
       "url": "https://www.thekag.com/"
+    },
+    {
+      "boards": [],
+      "company": "Reyco Granning Suspensions",
+      "key": "d26eead56567a48b84e027b7",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.reycogranning.com/"
     },
     {
       "boards": [],
