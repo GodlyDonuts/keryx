@@ -14802,7 +14802,7 @@
       "boards": [],
       "company": "Daiichi Sankyo",
       "key": "3b4e7d164ae0ddcf7425e7cc",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://daiichisankyo.us/"
     },
@@ -16690,6 +16690,14 @@
       "key": "4323b42eab32c283f1eec4e3",
       "last_scanned": "2026-12-18",
       "url": "https://etnyreinternational.com/"
+    },
+    {
+      "boards": [],
+      "company": "BioHorizons",
+      "key": "433590b016141bba7f41ec03",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.biohorizons.com/"
     },
     {
       "boards": [],
@@ -23609,10 +23617,11 @@
       "url": "https://www.aafintl.com/"
     },
     {
+      "boards": [],
       "company": "Turtle Line",
-      "error": "public request failed for https://www.linkedin.com/uas/login?session_redirect=%2Fcompany%2F107018721: HTTP Error 403: Forbidden",
       "key": "5d0711a306be766faa0b31bd",
-      "last_scanned": "2026-11-21",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/107018721"
     },
     {
@@ -25893,6 +25902,14 @@
       "last_scanned": "2026-10-13",
       "resolved_roles": 0,
       "url": "https://www.wppmedia.com/"
+    },
+    {
+      "boards": [],
+      "company": "Calpion Inc.",
+      "key": "66a9c698ce82399c3df8af64",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.calpion.com/"
     },
     {
       "boards": [],
@@ -30537,9 +30554,9 @@
     {
       "boards": [],
       "company": "Progress Rail, A Caterpillar Company",
-      "error": "public request failed for https://www.progressrail.com/: HTTP Error 403: Forbidden",
+      "error": "public request failed for https://www.progressrail.com/: The read operation timed out",
       "key": "78fe5c8d76bf36c0d55e9107",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://www.progressrail.com/"
     },
@@ -39569,6 +39586,14 @@
       "last_scanned": "2026-11-21",
       "resolved_roles": 0,
       "url": "https://lluh.org/"
+    },
+    {
+      "boards": [],
+      "company": "SetPoint Medical",
+      "key": "9d6ce9dd040c2700da2390da",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.setpointmedical.com/"
     },
     {
       "boards": [],
@@ -62944,6 +62969,14 @@
       "url": "https://lunaroutpost.com/"
     },
     {
+      "boards": [],
+      "company": "Novo",
+      "key": "f7f985c0af705a2ec9a61161",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://www.novo.co/"
+    },
+    {
       "boards": [
         "workday:pfm.wd5.myworkdayjobs.com:pfm:pfm-ent",
         "workday:pfm.wd5.myworkdayjobs.com:pfm:pfm-ex"
@@ -64007,6 +64040,14 @@
       "key": "fc82da71377e6aed4e32c719",
       "last_scanned": "2026-11-30",
       "url": "https://www.mpb.com/"
+    },
+    {
+      "boards": [],
+      "company": "EntropyDB",
+      "key": "fc85afe1cab7b46095e99bff",
+      "last_scanned": "2026-12-19",
+      "resolved_roles": 0,
+      "url": "https://entropydb.in/"
     },
     {
       "boards": [],
