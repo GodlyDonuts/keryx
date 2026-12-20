@@ -628,7 +628,7 @@
       "boards": [],
       "company": "Gradiant",
       "key": "029932b321ccd154f906969d",
-      "last_scanned": "2026-11-04",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://gradiant.com/"
     },
@@ -3101,7 +3101,7 @@
       ],
       "company": "Lambda",
       "key": "0ce535c0c383be94a56f7bd2",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://lambda.ai/"
     },
@@ -4813,7 +4813,7 @@
       "boards": [],
       "company": "INX International Ink Co.",
       "key": "138f03b8ee5eebcf37a3fd85",
-      "last_scanned": "2026-10-01",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.inxinternational.com/"
     },
@@ -8179,7 +8179,7 @@
       "company": "State of Ohio",
       "error": "public request failed for https://governor.ohio.gov/: HTTP Error 404: Not Found",
       "key": "211515f1e1c7087464a1a232",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-20",
       "url": "https://governor.ohio.gov/"
     },
     {
@@ -8607,7 +8607,7 @@
       "boards": [],
       "company": "Allergan Aesthetics, an AbbVie Company",
       "key": "22b386686dfa0bf4bdfded31",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.allerganaesthetics.com/"
     },
@@ -12644,7 +12644,7 @@
       "boards": [],
       "company": "Continental",
       "key": "3267427b3804bb6e1b56d9c3",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.continental.com/"
     },
@@ -14361,7 +14361,7 @@
       ],
       "company": "Allied Solutions LLC",
       "key": "3961646274eab05c32f2ae88",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.alliedsolutions.net/"
     },
@@ -14761,7 +14761,7 @@
       "boards": [],
       "company": "Legence",
       "key": "3b30f0597d772e535b57bc9b",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.wearelegence.com/"
     },
@@ -16946,7 +16946,7 @@
       ],
       "company": "Travelers",
       "key": "442911a09c070d6fae2830f7",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.travelers.com/"
     },
@@ -24569,7 +24569,7 @@
       "boards": [],
       "company": "RRD",
       "key": "614df463ae6fcf8c70d5c669",
-      "last_scanned": "2026-11-17",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.rrd.com/"
     },
@@ -27042,8 +27042,9 @@
     {
       "boards": [],
       "company": "KAYAK",
+      "error": "Invalid IPv6 URL",
       "key": "6aaf571413e3013f3f9e423a",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.kayak.com/"
     },
@@ -32461,7 +32462,7 @@
       ],
       "company": "SiTime",
       "key": "804f4723498a0f7212d546f0",
-      "last_scanned": "2026-10-17",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.sitime.com/"
     },
@@ -44546,7 +44547,7 @@
       "boards": [],
       "company": "Dorman Products",
       "key": "b02b17a18ee1bc4a81c240b1",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.dormanproducts.com/"
     },
@@ -45150,6 +45151,16 @@
       "last_scanned": "2026-09-09",
       "resolved_roles": 0,
       "url": "https://investor.equifax.com/"
+    },
+    {
+      "boards": [
+        "smartrecruiters:eurofins"
+      ],
+      "company": "Eurofins",
+      "key": "b2dee391b9d324c21ebcf411",
+      "last_scanned": "2026-12-20",
+      "resolved_roles": 0,
+      "url": "https://eurofins.com/"
     },
     {
       "boards": [],
@@ -48618,7 +48629,7 @@
       "boards": [],
       "company": "Coffman Engineers",
       "key": "c09a55b244ca37578fb28af2",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.coffman.com/"
     },
@@ -55872,7 +55883,7 @@
       "boards": [],
       "company": "CMTA, Inc.",
       "key": "dba6664ea21c490d290365e7",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.cmta.com/"
     },
@@ -60977,7 +60988,7 @@
       "company": "Gartner",
       "error": "public request failed for https://www.gartner.com/: HTTP Error 403: Forbidden",
       "key": "efd334a875d97b8825f47c8c",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-20",
       "url": "https://www.gartner.com/"
     },
     {
