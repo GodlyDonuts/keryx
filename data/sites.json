@@ -8708,7 +8708,7 @@
       "boards": [],
       "company": "American Medical Association",
       "key": "233a1bebad7f589dc0a971b9",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://ama-assn.org/"
     },
@@ -15180,7 +15180,7 @@
       ],
       "company": "KCI Construction Company",
       "key": "3ce675f621e5341ad4b30725",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://kciconstruction.com/"
     },
@@ -18740,6 +18740,14 @@
     },
     {
       "boards": [],
+      "company": "Kimray, Inc",
+      "key": "4af3056dc9a036a0722594c4",
+      "last_scanned": "2026-12-20",
+      "resolved_roles": 0,
+      "url": "https://www.kimray.com/"
+    },
+    {
+      "boards": [],
       "company": "Catalyst",
       "key": "4af9a2fff4c462a415dbdad3",
       "last_scanned": "2026-10-08",
@@ -19160,7 +19168,7 @@
       "boards": [],
       "company": "Windward Risk Managers",
       "key": "4c84882259ed48478e668f1c",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.windwardriskmanagers.com/"
     },
@@ -40251,9 +40259,8 @@
     {
       "boards": [],
       "company": "Future Mode",
-      "error": "public request failed for https://www.linkedin.com/uas/login?session_redirect=%2Fcompany%2F80148032: HTTP Error 403: Forbidden",
       "key": "9fc52a336d182bc761357183",
-      "last_scanned": "2026-11-22",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/80148032"
     },
@@ -42966,7 +42973,7 @@
       "boards": [],
       "company": "DrewFeig",
       "key": "a9c906a10d7cc0f4937c73ed",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/108576909"
     },
@@ -52259,9 +52266,9 @@
     },
     {
       "boards": [],
-      "company": "Square",
+      "company": "Block",
       "key": "ce3851b83d776dbbdcb886ca",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://block.xyz/"
     },
@@ -60811,9 +60818,9 @@
     },
     {
       "company": "Hendrickson",
-      "error": "public request failed for https://www.hendrickson-intl.com/home.aspx: HTTP Error 404: Not Found",
+      "error": "public request failed for https://www.hendrickson-intl.com/Home.aspx: HTTP Error 404: The specified blob does not exist.",
       "key": "ef0526d77df4ca23067f7c1d",
-      "last_scanned": "2026-10-20",
+      "last_scanned": "2026-12-20",
       "url": "https://www.hendrickson-intl.com/Home.aspx"
     },
     {
@@ -60958,7 +60965,7 @@
       "company": "Sensata Technologies",
       "error": "public request failed for https://www.sensata.com/: HTTP Error 403: Forbidden",
       "key": "efa1b50d26dd6178af6dc139",
-      "last_scanned": "2026-09-16",
+      "last_scanned": "2026-12-20",
       "url": "https://www.sensata.com/"
     },
     {
@@ -61999,7 +62006,7 @@
       "boards": [],
       "company": "GGP",
       "key": "f3a43a776c15224237b52105",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.ggp.com/"
     },

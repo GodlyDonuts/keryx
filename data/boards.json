@@ -11390,6 +11390,14 @@
     },
     {
       "ats": "oracle",
+      "company": "FirstEnergy",
+      "host": "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com",
+      "key": "oracle:fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com:firstenergycareers",
+      "site": "FirstEnergyCareers",
+      "slug": "fa-etjd-saasfaprod1"
+    },
+    {
+      "ats": "oracle",
       "company": "Amery Hospital & Clinic",
       "host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
       "key": "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:amery-hospital-and-clinic",
