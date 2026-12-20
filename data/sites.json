@@ -1057,7 +1057,7 @@
       "company": "Black & Veatch",
       "error": "public request failed for https://www.bv.com/en-US/Home: HTTP Error 404: Not Found",
       "key": "045274256e4fdb25278f972a",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-20",
       "url": "https://bv.com/Home"
     },
     {
@@ -8470,7 +8470,7 @@
       "boards": [],
       "company": "SMBC Group",
       "key": "222bebe9a3b28500637a6645",
-      "last_scanned": "2026-11-28",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.smbcgroup.com/americas"
     },
@@ -9671,7 +9671,7 @@
       ],
       "company": "Public Consulting Group",
       "key": "27b21c948a6b90fe713cd865",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.publicconsultinggroup.com/"
     },
@@ -11245,7 +11245,7 @@
       "company": "Chewy",
       "error": "public request failed for https://www.chewy.com/: HTTP Error 429: Too Many Requests",
       "key": "2def7651800388563e300806",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.chewy.com/"
     },
@@ -14486,7 +14486,7 @@
       "boards": [],
       "company": "Mortenson",
       "key": "39d49e17fe3f714dcd481eea",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.mortenson.com/"
     },
@@ -16003,7 +16003,7 @@
       "company": "Pape-Dawson",
       "error": "public requests require HTTPS and a hostname",
       "key": "405f2d38c13aef3c033123d9",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-20",
       "url": "https://pape-dawson.com/"
     },
     {
@@ -16172,6 +16172,14 @@
       "last_scanned": "2026-11-24",
       "resolved_roles": 0,
       "url": "https://www.bexar.org/it"
+    },
+    {
+      "boards": [],
+      "company": "Sterling Bridge",
+      "key": "411f274266de273f5609ba30",
+      "last_scanned": "2026-12-20",
+      "resolved_roles": 0,
+      "url": "https://www.linkedin.com/company/108601841"
     },
     {
       "boards": [
@@ -18548,7 +18556,7 @@
       "boards": [],
       "company": "Grande Cheese Company",
       "key": "4a164d1726caa3581b88e313",
-      "last_scanned": "2026-10-15",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.grande.com/"
     },
@@ -25807,7 +25815,7 @@
       "company": "SAP",
       "error": "public request failed for https://www.sap.com/: HTTP Error 403: Forbidden",
       "key": "66654736107967ac46480871",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-20",
       "url": "https://www.sap.com/"
     },
     {
@@ -27746,7 +27754,7 @@
       "boards": [],
       "company": "MACOM",
       "key": "6d960c307565ade5c6753ebd",
-      "last_scanned": "2026-11-18",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.macom.com/"
     },
@@ -29047,7 +29055,7 @@
       "company": "Los Alamos National Laboratory",
       "error": "public request failed for https://www.lanl.gov/: HTTP Error 404: Not Found",
       "key": "732857a52fb2c0b5ef783e9c",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-20",
       "url": "https://www.lanl.gov/"
     },
     {
@@ -31256,7 +31264,7 @@
       ],
       "company": "Barr Engineering Co.",
       "key": "7b65e6e780f2269307629b56",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.barr.com/"
     },
@@ -32102,7 +32110,7 @@
       "boards": [],
       "company": "Veranex",
       "key": "7f14923b9f41c2440f753ca6",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://veranex.com/"
     },
@@ -35467,7 +35475,7 @@
       ],
       "company": "Hach",
       "key": "8c4fd79c8c25a869c28bbb71",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.hach.com/"
     },
@@ -36597,7 +36605,7 @@
       "boards": [],
       "company": "The Wonderful Company",
       "key": "913e5cee9f659225aeb9699d",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.wonderful.com/"
     },
@@ -36734,7 +36742,7 @@
       "boards": [],
       "company": "Life Time Inc.",
       "key": "9197680b530036e6505b4d09",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-20",
       "resolved_roles": 0,
       "url": "https://www.lifetime.life/"
     },
@@ -58969,7 +58977,7 @@
       "company": "York Space Systems",
       "error": "Invalid IPv6 URL",
       "key": "e87802ee652eaaf7376fbeb6",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-20",
       "url": "https://www.yorkspacesystems.com/"
     },
     {
@@ -60698,7 +60706,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-20",
       "url": "https://www.burnsmcd.com/"
     },
     {
