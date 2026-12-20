@@ -9,17 +9,17 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,644 internships · 4,661 new-grad roles · 15,305 total openings**
+**10,628 internships · 4,660 new-grad roles · 15,288 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,183 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,169 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 250 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 381 | **[View openings →](internships/spring-2027.md)** |
+| 🌱 Spring 2027 | 380 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 170 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,660 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,659 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
@@ -27,7 +27,7 @@
 |---|---:|---|
 | 2027 | 1,129 | **[View openings →](new-grad/2027.md)** |
 | 2026 | 742 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,790 | **[View openings →](new-grad/unscheduled.md)** |
+| Year not listed | 2,789 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -43,12 +43,12 @@ Recent internship and co-op listings that open the employer's application page d
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters | Not listed | not available | 2026-12-19 | **[Apply →](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593)**<br><sub>copart.wd12.myworkdayjobs.com</sub> |
 | Entegris | Research Associate Co-Op - ICPS | Aurora, IL | Not listed | not available | 2026-12-19 | **[Apply →](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482)**<br><sub>entegris.wd1.myworkdayjobs.com</sub> |
 | Exowatt | Physical Systems & AI Spring Intern (Austin) | Austin, TX | Spring 2027 | Expected Spring 2027 graduation<br><sub>stated</sub> | 2026-12-19 | **[Apply →](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e)**<br><sub>jobs.lever.co</sub> |
-| Impact Advisors | Cloud ERP Implementation Intern | US Remote | Not listed | not available | 2026-12-19 | **[Apply →](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)**<br><sub>impactadvisors.wd501.myworkdayjobs.com</sub> |
+| Impact Advisors | Cloud ERP Implementation Intern | Remote - USA | Not listed | not available | 2026-12-19 | **[Apply →](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)**<br><sub>impactadvisors.wd501.myworkdayjobs.com</sub> |
 | Ingredion | Functional Fiber Research Intern | Bridgewater, NJ | Not listed | not available | 2026-12-19 | **[Apply →](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Functional-Fiber-Research-Intern_Req-40204-1)**<br><sub>ingredion.wd1.myworkdayjobs.com</sub> |
-| Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | Not listed | not available | 2026-12-19 | **[Apply →](https://apply.careers.microsoft.com/careers/job/1970393557041731)**<br><sub>apply.careers.microsoft.com</sub> |
 | Ramp | Software Engineering Intern - Android | New York City, NY | Not listed | Dec 2027 or later<br><sub>stated</sub> | 2026-12-19 | **[Apply →](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8)**<br><sub>jobs.ashbyhq.com</sub> |
 | Ramp | Software Engineering Intern - Frontend | New York City, NY | Not listed | Dec 2027 or later<br><sub>stated</sub> | 2026-12-19 | **[Apply →](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74)**<br><sub>jobs.ashbyhq.com</sub> |
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 | not available | 2026-12-19 | **[Apply →](https://www.revmed.com/careers-list/?gh_jid=8238215003)**<br><sub>www.revmed.com</sub> |
+| ROCKWOOL Group | Associate Product Mgmt. Intern - 1 year duration, full-time, in Chicago, IL | Chicago, Illinois | Not listed | not available | 2026-12-19 | **[Apply →](https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Chicago-Illinois/Associate-Product-Management-Intern_R0036805-2)**<br><sub>rockwoolgroup.wd3.myworkdayjobs.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
