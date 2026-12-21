@@ -4828,7 +4828,7 @@
       "boards": [],
       "company": "Precision Castparts",
       "key": "13b3c59cfbf51e34cb645869",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://precast.com/"
     },
@@ -6289,7 +6289,7 @@
       "boards": [],
       "company": "Taulia",
       "key": "1a61da6916af5ac82512b856",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.taulia.com/"
     },
@@ -10167,7 +10167,7 @@
       "boards": [],
       "company": "Skydio",
       "key": "2982c8699cfb62cf0fbb6d0a",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.skydio.com/"
     },
@@ -10220,7 +10220,7 @@
       ],
       "company": "Garner Health",
       "key": "29d47bccf1d1ad62c698f9b6",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.garnerhealth.com/"
     },
@@ -16607,6 +16607,14 @@
     },
     {
       "boards": [],
+      "company": "SyntheticFi",
+      "key": "429ed00fd2a8075c3eabbc9e",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.syntheticfi.com/"
+    },
+    {
+      "boards": [],
       "company": "Alpine Bank",
       "key": "42a21f3ffbe037289b817d28",
       "last_scanned": "2026-09-01",
@@ -18984,7 +18992,7 @@
       ],
       "company": "Greystar",
       "key": "4b8ebdccd9463e279ef99c8e",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://greystar.com/"
     },
@@ -21739,7 +21747,7 @@
       "boards": [],
       "company": "CONVERGIX Automation Solutions",
       "key": "55b98192b70b3239be60d778",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://convergixautomation.com/"
     },
@@ -26528,7 +26536,7 @@
       "company": "Qualitrol",
       "error": "public request failed for https://www.qualitrolcorp.com/: HTTP Error 429: Too Many Requests",
       "key": "68c5c24899fee4c0f864fe96",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-21",
       "url": "https://www.qualitrolcorp.com/"
     },
     {
@@ -30221,7 +30229,7 @@
       "boards": [],
       "company": "Brown & Brown",
       "key": "7799251e29f625158d83c3b8",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://brown-brown.nl/"
     },
@@ -30360,6 +30368,14 @@
       "last_scanned": "2026-11-10",
       "resolved_roles": 0,
       "url": "https://www.lithiadriveway.com/"
+    },
+    {
+      "boards": [],
+      "company": "Nexora Solutions",
+      "key": "781bf47f3d77168a53ee4650",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.linkedin.com/company/74301328"
     },
     {
       "boards": [],
@@ -31020,7 +31036,7 @@
       ],
       "company": "Con Edison",
       "key": "7a95562e8401a796a8b22b1a",
-      "last_scanned": "2026-11-08",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.coned.com/en"
     },
@@ -31085,7 +31101,7 @@
       "company": "DoorDash",
       "error": "public request failed for https://www.doordash.com/: HTTP Error 403: Forbidden",
       "key": "7abe6bdcaa1530edecd6b65c",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-21",
       "url": "https://www.doordash.com/"
     },
     {
@@ -31374,7 +31390,7 @@
       "company": "PC Construction Company",
       "error": "public request failed for https://pcconstruction.com/: HTTP Error 403: Forbidden",
       "key": "7bccb8464cfda9d59e7171a0",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://pcconstruction.com/"
     },
@@ -31631,7 +31647,7 @@
       "company": "Thornton Tomasetti",
       "error": "public request failed for https://www.thorntontomasetti.com/: HTTP Error 403: Forbidden",
       "key": "7cca0a83d06dbff30ab9278a",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-21",
       "url": "https://www.thorntontomasetti.com/"
     },
     {
@@ -33087,7 +33103,7 @@
       ],
       "company": "American Century Investments",
       "key": "8307dab529f300b13ec30ac0",
-      "last_scanned": "2026-11-07",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.americancentury.com/"
     },
@@ -33217,7 +33233,7 @@
       ],
       "company": "Legrand",
       "key": "83dd49599721a11a96de740f",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.legrand.com/"
     },
@@ -35287,7 +35303,7 @@
       "company": "Marathon Petroleum Corporation",
       "error": "public request failed for https://www.marathonpetroleum.com/: HTTP Error 403: Forbidden",
       "key": "8b96c5fecf4a8c25a350411f",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-21",
       "url": "https://www.marathonpetroleum.com/"
     },
     {
@@ -35438,7 +35454,7 @@
       "boards": [],
       "company": "Embrava",
       "key": "8c2018d1825e3e6a9219706a",
-      "last_scanned": "2026-11-19",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.embrava.com/"
     },
@@ -37476,7 +37492,7 @@
       "company": "Hudson River Trading",
       "error": "public request failed for https://www.hudsonrivertrading.com/: HTTP Error 403: Forbidden",
       "key": "942836162b294a1cb8e576fe",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.hudsonrivertrading.com/"
     },
@@ -39722,6 +39738,14 @@
       "last_scanned": "2026-08-28",
       "resolved_roles": 0,
       "url": "https://www.ideum.com/"
+    },
+    {
+      "boards": [],
+      "company": "Motional",
+      "key": "9dd9888b5deca0ac949ef1f9",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://motional.com/"
     },
     {
       "company": "Miller Electric Mfg. LLC",
@@ -42178,7 +42202,7 @@
       "company": "Tempus AI",
       "error": "public request failed for https://www.tempus.com/: HTTP Error 429: Too Many Requests",
       "key": "a6625643cb6c0bce844602cc",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-21",
       "url": "https://www.tempus.com/"
     },
     {
@@ -43564,6 +43588,14 @@
       "url": "https://pha.phila.gov/"
     },
     {
+      "boards": [],
+      "company": "Beckett Thermal Solutions",
+      "key": "abfaa5d522e68347cd912216",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.beckettthermal.com/"
+    },
+    {
       "boards": [
         "workday:ebnhc.wd1.myworkdayjobs.com:ebnhc:ebnhc"
       ],
@@ -44082,8 +44114,8 @@
       "boards": [],
       "company": "Whitman, Requardt and Associates, LLP",
       "key": "ae470f117e1aadaaa0f62cba",
-      "last_scanned": "2026-08-21",
-      "resolved_roles": 1,
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
       "url": "https://wrallp.com/"
     },
     {
@@ -48544,7 +48576,7 @@
       ],
       "company": "Notability",
       "key": "c00636ceedb2b893bd8ba203",
-      "last_scanned": "2026-10-30",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.gingerlabs.com/"
     },
@@ -50388,7 +50420,7 @@
       "boards": [],
       "company": "Knightscope",
       "key": "c753d5824ffead329a8589a8",
-      "last_scanned": "2026-10-28",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.knightscope.com/"
     },
@@ -53056,7 +53088,7 @@
       "company": "Yancey Bros. Co.",
       "error": "public request failed for https://www.yanceybros.com/: HTTP Error 403: Forbidden",
       "key": "d1117a2f960bec0e28a79715",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.yanceybros.com/"
     },
@@ -55055,7 +55087,7 @@
       "company": "Blue Cross of Idaho",
       "error": "public request failed for https://www.bcidaho.com/: HTTP Error 403: Forbidden",
       "key": "d8098f8f74524aa93fe71e21",
-      "last_scanned": "2026-09-21",
+      "last_scanned": "2026-12-21",
       "url": "https://www.bcidaho.com/"
     },
     {
@@ -56980,7 +57012,7 @@
       "boards": [],
       "company": "ARA",
       "key": "e003b00767d4e991360957d3",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.ara.com/"
     },
@@ -57226,7 +57258,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-21",
       "url": "https://www.parker.com/"
     },
     {
@@ -57759,6 +57791,14 @@
       "url": "https://avanza.us/"
     },
     {
+      "boards": [],
+      "company": "Sterling Pharma Solutions",
+      "key": "e3b6fc8c8f91ce595a0e2b66",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.sterlingpharmasolutions.com/"
+    },
+    {
       "boards": [
         "ashby:ambrook"
       ],
@@ -58073,7 +58113,7 @@
       ],
       "company": "Together AI",
       "key": "e512e355fe7a020bceb61811",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-21",
       "resolved_roles": 0,
       "url": "https://www.together.ai/"
     },
@@ -60750,7 +60790,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-21",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -61699,6 +61739,14 @@
     },
     {
       "boards": [],
+      "company": "Take-Two Interactive",
+      "key": "f2580833fda3dd2127cc1b52",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.take2games.com/"
+    },
+    {
+      "boards": [],
       "company": "Windermere Insurance Group",
       "key": "f25815ae3dd6cead5adfc103",
       "last_scanned": "2026-12-04",
@@ -61786,7 +61834,7 @@
       "company": "American Tower",
       "error": "public request failed for https://www.americantower.com/: HTTP Error 403: Forbidden",
       "key": "f2b89f9fded3eb4e910f0428",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-21",
       "url": "https://www.americantower.com/"
     },
     {
@@ -63316,6 +63364,14 @@
       "last_scanned": "2026-10-28",
       "resolved_roles": 0,
       "url": "https://noridiansolutions.com/"
+    },
+    {
+      "boards": [],
+      "company": "Vallourec - North America",
+      "key": "f976a3ac51ea20f6b91ae586",
+      "last_scanned": "2026-12-21",
+      "resolved_roles": 0,
+      "url": "https://www.vallourec.com/"
     },
     {
       "boards": [],

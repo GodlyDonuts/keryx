@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,523 internships · 4,908 new-grad roles · 15,431 total openings**
+**10,564 internships · 4,935 new-grad roles · 15,499 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,134 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,136 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 248 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 379 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,596 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 378 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 167 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,635 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,152 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 986 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,770 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,169 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 994 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,772 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL, us | Summer 2027 | not available | 2026-12-20 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Astranis Space Technologies | Embedded Software Developer - Network/Payload Intern - Winter 2027 | San Francisco, CA | Winter 2027 | not available | 2026-12-20 | **[Apply →](https://job-boards.greenhouse.io/astranis/jobs/4704571006)**<br><sub>job-boards.greenhouse.io</sub> |
-| Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA | Not listed | not available | 2026-12-20 | **[Apply →](https://jobs.smartrecruiters.com/Intuitive/744000167342199-manufacturing-software-engineering-intern?oga=true)**<br><sub>jobs.smartrecruiters.com</sub> |
-| KCI Construction Company | 2027 Project Engineer Summer Intern | Creve Coeur, Missouri | Summer 2027 | not stated | 2026-12-20 | **[Apply →](https://kciconstruction.bamboohr.com/careers/177/)**<br><sub>kciconstruction.bamboohr.com</sub> |
-| RTX | Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) | US-MA-CAMBRIDGE-BBN05 ~ 10 & 50 Moulton St ~ MOULTON B5 | Summer 2027 | not available | 2026-12-20 | **[Apply →](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619)**<br><sub>globalhr.wd5.myworkdayjobs.com</sub> |
-| SageSure | Software Engineer Intern | Chicago, IL +2 | Not listed | not available | 2026-12-20 | **[Apply →](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006)**<br><sub>www.sagesure.com</sub> |
-| Tencent | Cloud Media Services Intern | Palo Alto, CA | Not listed | not available | 2026-12-20 | **[Apply →](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Cloud-Media-Services-Intern_R108186)**<br><sub>tencent.wd1.myworkdayjobs.com</sub> |
-| Waymo | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, CA, United States | Summer 2027 | not available | 2026-12-20 | **[Apply →](https://careers.withwaymo.com/jobs/2027-summer-intern-bs-ms-software-engineer-multiverse-san-francisco-california-united-states)**<br><sub>careers.withwaymo.com</sub> |
-| York Space Systems | Flight Software Engineering Intern | Greenwood Village, CO | Not listed | not available | 2026-12-20 | **[Apply →](https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/3805)**<br><sub>jobs.dayforcehcm.com</sub> |
-| Astranis Space Technologies | Flight Software Intern - Winter 2027 | San Francisco, CA | Winter 2027 | not available | 2026-12-19 | **[Apply →](https://job-boards.greenhouse.io/astranis/jobs/4704595006)**<br><sub>job-boards.greenhouse.io</sub> |
-| AstraZeneca | Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level | US - Wilmington - DE | Not listed | not available | 2026-12-19 | **[Apply →](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966)**<br><sub>astrazeneca.wd3.myworkdayjobs.com</sub> |
-| Clera | Product Engineer Intern, Mobile | United States | Not listed | not stated | 2026-12-19 | **[Apply →](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f)**<br><sub>jobs.ashbyhq.com</sub> |
+| American Century Investments | Sustainable Research Intern | New York, New York | Not listed | not available | 2026-12-21 | **[Apply →](https://americancentury.wd5.myworkdayjobs.com/americancenturyinvestments/job/New-York-New-York/Sustainable-Research-Intern_R0005745)**<br><sub>americancentury.wd5.myworkdayjobs.com</sub> |
+| BGE, Inc | HOUSTON - Public Works, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | Not listed | not stated | 2026-12-21 | **[Apply →](https://job-boards.greenhouse.io/bgeinc/jobs/5517224008)**<br><sub>job-boards.greenhouse.io</sub> |
+| General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Summer 2027 | not available | 2026-12-21 | **[Apply →](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1)**<br><sub>gdit.wd5.myworkdayjobs.com</sub> |
+| Hearst | Local News Intern | Westbrook, ME, United States | Summer 2027 | not stated | 2026-12-21 | **[Apply →](https://job-boards.greenhouse.io/hearst/jobs/4559880009)**<br><sub>job-boards.greenhouse.io</sub> |
+| Legrand | Industrial Engineer Intern | Concord, NC, United States | Not listed | Current student status<br><sub>required</sub> | 2026-12-21 | **[Apply →](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319)**<br><sub>iadugs.fa.ocs.oraclecloud.com</sub> |
+| Legrand | Mechanical Engineer Intern | Concord, NC, United States | Not listed | Current student status<br><sub>required</sub> | 2026-12-21 | **[Apply →](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322)**<br><sub>iadugs.fa.ocs.oraclecloud.com</sub> |
+| Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 | not available | 2026-12-21 | **[Apply →](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003)**<br><sub>motional.com</sub> |
+| Motional | Research Engineering Intern - Behaviors | Boston, MA, Pittsburgh, PA | Summer 2027 | not available | 2026-12-21 | **[Apply →](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003)**<br><sub>motional.com</sub> |
+| Oscar Health | Product Design Intern | New York, New York, United States | Not listed | Dec 2027–May 2028<br><sub>stated</sub> | 2026-12-21 | **[Apply →](https://oscarhealth.com/careers/jobs?gh_jid=8484120)**<br><sub>oscarhealth.com</sub> |
+| Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 | not available | 2026-12-21 | **[Apply →](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors)**<br><sub>jobs.paccar.com</sub> |
+| SharkNinja | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-21 | **[Apply →](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006)**<br><sub>job-boards.greenhouse.io</sub> |
+| AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | not available | 2026-12-20 | **[Apply →](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)**<br><sub>jobs.smartrecruiters.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Chewy | Software Engineer I - Full Stack - Promotions | Boston, MA | 2027 | not available | 2026-12-20 | **[Apply →](https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442)**<br><sub>chewy.wd5.myworkdayjobs.com</sub> |
-| FirstEnergy | Data Analyst 1/2 - Supply Chain Analytics | Akron, OH | Not listed | not available | 2026-12-20 | **[Apply →](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286)**<br><sub>fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN | Not listed | not available | 2026-12-20 | **[Apply →](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594)**<br><sub>eeho.fa.us2.oraclecloud.com</sub> |
-| Qualcomm | #Software Engineer | Santa Clara, CA | 2027 | not available | 2026-12-20 | **[Apply →](https://careers.qualcomm.com/careers/job/446722449905)**<br><sub>careers.qualcomm.com</sub> |
-| Tutor Intelligence | Electrical Engineer – Early Career - Robotics | Watertown, MA | Not listed | not stated | 2026-12-20 | **[Apply →](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
-| Tutor Intelligence | Mechanical Engineer, Robotics (Early Career) | Watertown, MA | Not listed | not stated | 2026-12-20 | **[Apply →](https://jobs.ashbyhq.com/tutor-intelligence/e735c679-a9da-4b3b-acf1-59e92e30a6d8)**<br><sub>jobs.ashbyhq.com</sub> |
-| Apple | Systems Software Engineer | San Diego, CA | Not listed | not available | 2026-12-19 | **[Apply →](https://jobs.apple.com/en-us/details/200700499)**<br><sub>jobs.apple.com</sub> |
-| Boeing | Associate Software Engineer | Maryland Heights, MO | 2027 | not available | 2026-12-19 | **[Apply →](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323)**<br><sub>boeing.wd1.myworkdayjobs.com</sub> |
-| Boeing | Associate/Entry Level Design, Analysis and Test Engineer | St Charles, MO, Berkeley, MO, Mascoutah, IL, Hazelwood, MO | Not listed | not available | 2026-12-19 | **[Apply →](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330)**<br><sub>boeing.wd1.myworkdayjobs.com</sub> |
-| Gartner | Associate Data Analyst | Stamford, CT, Irving, TX | 2026 | not available | 2026-12-19 | **[Apply →](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838)**<br><sub>gartner.wd5.myworkdayjobs.com</sub> |
-| General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA | Not listed | not available | 2026-12-19 | **[Apply →](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1)**<br><sub>gdit.wd5.myworkdayjobs.com</sub> |
-| Jerry | Product Manager-in-Training | Palo Alto, CA | Not listed | not available | 2026-12-19 | **[Apply →](https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
+| Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC | Not listed | not available | 2026-12-21 | **[Apply →](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)**<br><sub>elliottdavis.wd5.myworkdayjobs.com</sub> |
+| Eversource Energy | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | Not listed | not available | 2026-12-21 | **[Apply →](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010)**<br><sub>eversource.wd1.myworkdayjobs.com</sub> |
+| Garner Health | Associate Software Engineer | New York City, NY | 2027 | not available | 2026-12-21 | **[Apply →](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004)**<br><sub>job-boards.greenhouse.io</sub> |
+| GlobalFoundries | New Product Development Test Engineer (2027 New College Graduate) | USA - Texas - Richardson | 2027 | not available | 2026-12-21 | **[Apply →](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140)**<br><sub>globalfoundries.wd1.myworkdayjobs.com</sub> |
+| GlobalFoundries | New Product Development Test Engineer (2027 New College Graduate) | USA - Texas - Richardson | 2027 | not available | 2026-12-21 | **[Apply →](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141)**<br><sub>globalfoundries.wd1.myworkdayjobs.com</sub> |
+| Greenwood Village South | Data Engineering Associate | Des Moines, IA | Not listed | not available | 2026-12-21 | **[Apply →](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985)**<br><sub>eexs.fa.us2.oraclecloud.com</sub> |
+| ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | Not listed | not available | 2026-12-21 | **[Apply →](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply)**<br><sub>jobs.lever.co</sub> |
+| ION Group | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | 2027 | not available | 2026-12-21 | **[Apply →](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)**<br><sub>jobs.lever.co</sub> |
+| ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY | 2027 | not available | 2026-12-21 | **[Apply →](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply)**<br><sub>jobs.lever.co</sub> |
+| Lilly USA | Associate Director – Digital/Data Lead | Houston, TX | Not listed | not available | 2026-12-21 | **[Apply →](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051)**<br><sub>lilly.wd115.myworkdayjobs.com</sub> |
+| RTX | Software Engineer New Grad (Onsite) | US-MD-ANNAPOLIS-906 ~ 2551 Riva Rd ~ BLDG 906 | Not listed | not available | 2026-12-21 | **[Apply →](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343)**<br><sub>globalhr.wd5.myworkdayjobs.com</sub> |
+| Smartsheet | Software Engineer I - Remote Eligible | Remote - USA | 2027 | not available | 2026-12-21 | **[Apply →](https://job-boards.greenhouse.io/smartsheet/jobs/8347710)**<br><sub>job-boards.greenhouse.io</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
