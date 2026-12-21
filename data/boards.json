@@ -1814,6 +1814,12 @@
     },
     {
       "ats": "ashby",
+      "company": "moss",
+      "key": "ashby:mossrobotics",
+      "slug": "mossrobotics"
+    },
+    {
+      "ats": "ashby",
       "company": "N1",
       "key": "ashby:n1",
       "slug": "n1"
@@ -2951,6 +2957,12 @@
       "company": "Tunnl",
       "key": "ashby:tunnl",
       "slug": "tunnl"
+    },
+    {
+      "ats": "ashby",
+      "company": "Tutor Intelligence",
+      "key": "ashby:tutor-intelligence",
+      "slug": "tutor-intelligence"
     },
     {
       "ats": "ashby",
