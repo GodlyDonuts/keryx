@@ -20600,6 +20600,15 @@
       "ats": "workday",
       "company": "Brown & Brown",
       "host": "insbrk.wd5.myworkdayjobs.com",
+      "key": "workday:insbrk.wd5.myworkdayjobs.com:insbrk:one80careers",
+      "site": "One80Careers",
+      "slug": "insbrk",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Brown & Brown",
+      "host": "insbrk.wd5.myworkdayjobs.com",
       "key": "workday:insbrk.wd5.myworkdayjobs.com:insbrk:rscareers",
       "site": "RSCareers",
       "slug": "insbrk",
