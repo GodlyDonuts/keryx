@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,598 internships · 4,921 new-grad roles · 15,519 total openings**
+**10,594 internships · 4,948 new-grad roles · 15,542 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,196 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,202 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 241 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 370 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 165 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,626 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 372 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,613 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,169 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 972 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,780 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,161 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 1,002 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,785 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,6 +37,7 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Bosch | AI/ML: Foundation Models - Intern | Sunnyvale, CA, United States | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)**<br><sub>jobs.smartrecruiters.com</sub> |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081)**<br><sub>riddell.rec.pro.ukg.net</sub> |
 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-%28Summer-2027%29-ID-83252/1463551533/?ats=successfactors)**<br><sub>jobs.bmwgroup.com</sub> |
 | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-%28Summer-2027%29-Sout/1463127333/?ats=successfactors)**<br><sub>jobs.bmwgroup.com</sub> |
@@ -48,7 +49,6 @@ Recent internship and co-op listings that open the employer's application page d
 | Seagate Technology | Embedded Software Engineer Intern | Shakopee, MN, Longmont, CO | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Summer-2027-Intern%29-CO-80501/1440885900/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
 | Seagate Technology | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN, Longmont, CO | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-%28Summer-2027%29-MN/1458316600/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
 | Seagate Technology | Ferroelectric Data Storage Modeling Intern | Minnesota | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-%28PhD%29-MN/1460317900/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
-| Seagate Technology | Generative AI & Machine Learning Engineer Intern | United States | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-%28Summer-2027%29-MN/1449487200/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
