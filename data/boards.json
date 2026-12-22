@@ -1424,6 +1424,12 @@
     },
     {
       "ats": "ashby",
+      "company": "January",
+      "key": "ashby:january",
+      "slug": "january"
+    },
+    {
+      "ats": "ashby",
       "company": "Jerry",
       "key": "ashby:jerry.ai",
       "slug": "jerry.ai"
@@ -8168,6 +8174,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "UMRF Ventures Website",
+      "key": "greenhouse:umrfventures",
+      "slug": "umrfventures"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Noble Machines",
       "key": "greenhouse:undercontrolroboticsinc",
       "slug": "undercontrolroboticsinc"
@@ -11104,6 +11116,14 @@
     },
     {
       "ats": "oracle",
+      "company": "Providence",
+      "host": "evac.fa.us2.oraclecloud.com",
+      "key": "oracle:evac.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "evac"
+    },
+    {
+      "ats": "oracle",
       "company": "Nevada National Security Site",
       "host": "ewij.fa.us8.oraclecloud.com",
       "key": "oracle:ewij.fa.us8.oraclecloud.com:cx_2",
@@ -13257,6 +13277,12 @@
       "company": "Albireo Energy",
       "key": "workable:albireo-energy",
       "slug": "albireo-energy"
+    },
+    {
+      "ats": "workable",
+      "company": "Alloy Partners",
+      "key": "workable:alloy-partners",
+      "slug": "alloy-partners"
     },
     {
       "ats": "workable",
@@ -20130,7 +20156,7 @@
     },
     {
       "ats": "workday",
-      "company": "Hitachi Energy",
+      "company": "Hitachi",
       "host": "hitachi.wd1.myworkdayjobs.com",
       "key": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
       "site": "hitachi",
