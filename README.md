@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,573 internships · 4,687 new-grad roles · 15,260 total openings**
+**10,646 internships · 4,738 new-grad roles · 15,384 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,210 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,258 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 238 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 365 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 162 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,598 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 367 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 165 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,618 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,151 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 748 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,788 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,212 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 731 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,795 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Braze | Intern - Software Engineering | New York City, NY | Not listed | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/braze/jobs/8301086)**<br><sub>job-boards.greenhouse.io</sub> |
+| AECOM | Fire Protection Engineering Intern | Arlington, VA, us | Not listed | not available | 2026-12-23 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000168771364)**<br><sub>jobs.smartrecruiters.com</sub> |
 | CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Summer 2027 | not available | 2026-12-23 | **[Apply →](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005)**<br><sub>caci.wd1.myworkdayjobs.com</sub> |
-| Engelhart | NA Power & Gas Research Internship | Houston, Texas | Not listed | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/engelhart/jobs/8511545)**<br><sub>job-boards.greenhouse.io</sub> |
-| Engelhart | Quantitative Research Internship | Houston, Texas | Summer 2027 | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/engelhart/jobs/8267059)**<br><sub>job-boards.greenhouse.io</sub> |
+| Clearwater Paper Corporation | Engineering Intern (12-Week Assignment) | Augusta, GA, United States | Not listed | not available | 2026-12-23 | **[Apply →](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019f8c87e67500d4&id=8a78839e9fd3ba7b01a010a99fa2788d&source=&lang=en)**<br><sub>recruitingbypaycor.com</sub> |
+| Commonwealth Fusion Systems | Intern - Fusion Technology Commercialization - Summer 2027 | Milpitas, CA | Summer 2027 | Current student status<br><sub>stated</sub> | 2026-12-23 | **[Apply →](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a)**<br><sub>jobs.lever.co</sub> |
+| CTP | Analytics Intern | Boston, MA, United States | Not listed | not available | 2026-12-23 | **[Apply →](https://ctpboston.com/careers/analytics-intern-3/)**<br><sub>ctpboston.com</sub> |
+| CTP | Analytics Intern | United States | Spring 2027 | not available | 2026-12-23 | **[Apply →](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern)**<br><sub>ctpboston.applytojob.com</sub> |
+| Engelhart | Power & Gas Research Intern | Houston, TX | Winter 2027 | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/engelhart/jobs/8511545)**<br><sub>job-boards.greenhouse.io</sub> |
+| Engelhart | Quantitative Research Intern | Houston, TX | Summer 2027 | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/engelhart/jobs/8267059)**<br><sub>job-boards.greenhouse.io</sub> |
+| Evolve Technology | Electrical Engineer Intern | Waltham, MA | Summer 2027 | not available | 2026-12-23 | **[Apply →](https://apply.workable.com/evolv-technology/j/0419C27B80/apply)**<br><sub>apply.workable.com</sub> |
+| Guardian RF | Engineering Intern (Summer 2027) | Washington, DC, United States | Summer 2027 | not available | 2026-12-23 | **[Apply →](https://www.ycombinator.com/companies/guardian-rf/jobs/WwjYfw7-engineering-intern-summer-2027)**<br><sub>www.ycombinator.com</sub> |
 | Huntsman Corporation | Mechanical Engineering Intern | USA - Texas - Houston - The Woodlands - Corporate Office | Not listed | not available | 2026-12-23 | **[Apply →](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---Texas---Houston---The-Woodlands---Corporate-Office/Mechanical-Engineering-Intern_J-020026)**<br><sub>huntsman.wd1.myworkdayjobs.com</sub> |
 | INNIO | Product Management Intern | Waukesha, WI | Summer 2027 | not available | 2026-12-23 | **[Apply →](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false)**<br><sub>jobs.jobvite.com</sub> |
-| Meta | Software Engineer Intern - Machine Learning - PhD | Sunnyvale, CA +4 | Not listed | not available | 2026-12-23 | **[Apply →](https://www.metacareers.com/jobs/2180490782513668)**<br><sub>www.metacareers.com</sub> |
-| National Heritage Academies | Data Analytics Intern | Grand Rapids, MI, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-23 | **[Apply →](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/schoolsupport/job/66357)**<br><sub>fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| National Heritage Academies | Data Analytics Intern | Grand Rapids, MI, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-23 | **[Apply →](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/subteacher/job/66357)**<br><sub>fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| National Heritage Academies | Data Analytics Intern | Grand Rapids, MI, United States | Not listed | Current student status<br><sub>stated</sub> | 2026-12-23 | **[Apply →](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/classroomteacher/job/66357)**<br><sub>fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| QuEra Computing | Applied AI Engineer-Intern | Boston, MA, USA | Not listed | not stated | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008)**<br><sub>job-boards.greenhouse.io</sub> |
-| SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | Summer 2027 | not available | 2026-12-23 | **[Apply →](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1)**<br><sub>spscommerce.wd108.myworkdayjobs.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -59,17 +59,17 @@ Recent full-time opportunities that open the employer's application page directl
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
 | Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States | Not listed | not available | 2026-12-23 | **[Apply →](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/?ats=successfactors)**<br><sub>careers.aflac.com</sub> |
-| Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL | Not listed | not available | 2026-12-23 | **[Apply →](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1)**<br><sub>argonne.wd1.myworkdayjobs.com</sub> |
+| Amazon | Software Development Engineer - AWS Data Services - Early Career - 2027 - US | Seattle, WA | 2027 | not available | 2026-12-23 | **[Apply →](https://www.amazon.jobs/jobs/10636036/apply)**<br><sub>www.amazon.jobs</sub> |
+| Analog Devices | Systems Integration Engineer | Wilmington, MA | Not listed | not available | 2026-12-23 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineer_R266634)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
+| Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL | 2027 | not available | 2026-12-23 | **[Apply →](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1)**<br><sub>argonne.wd1.myworkdayjobs.com</sub> |
+| Cencora | Engineer 1 - Full-Stack Engineering | Pennsylvania | Not listed | not available | 2026-12-23 | **[Apply →](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1)**<br><sub>myhrabc.wd5.myworkdayjobs.com</sub> |
+| Cognitiv | Machine Learning Engineer New Grad - Features | San Mateo, CA | Not listed | not available | 2026-12-23 | **[Apply →](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009)**<br><sub>job-boards.greenhouse.io</sub> |
 | Consumer Direct Care Network | IT Data Engineer 1 | Remote in USA | Not listed | not available | 2026-12-23 | **[Apply →](https://cdcn.avature.net/careers/JobDetail/10148)**<br><sub>cdcn.avature.net</sub> |
 | Cyber B.A.T | Entry CNO Analyst/Programmer | Maryland | Not listed | not available | 2026-12-23 | **[Apply →](https://jobs.jobvite.com/cyberbatinc/job/oC6lAfwn?nl=1&nl=1&fr=false)**<br><sub>jobs.jobvite.com</sub> |
+| Datalab USA | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | Not listed | not stated | 2026-12-23 | **[Apply →](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28)**<br><sub>jobs.lever.co</sub> |
+| Great American Insurance Company | Associate Data Scientist - Graduate Development Program | Richfield, OH | Not listed | not available | 2026-12-23 | **[Apply →](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1)**<br><sub>gaig.wd1.myworkdayjobs.com</sub> |
+| GreatAmerica Financial Services | Software Engineer 1 | Cedar Rapids, IA | Not listed | not available | 2026-12-23 | **[Apply →](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1)**<br><sub>greatamerica.wd12.myworkdayjobs.com</sub> |
 | Honda | Mechatronics Test Engineer | Haw River, NC | Not listed | not available | 2026-12-23 | **[Apply →](https://careers.honda.com/us/en/job/13419)**<br><sub>careers.honda.com</sub> |
-| KLA | Associate Test Engineer 2 | Milpitas, CA | Not listed | not available | 2026-12-23 | **[Apply →](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Engr--Assoc-Test-2_2644481)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
-| Leidos | Software Engineer | Orlando, FL | 2027 | not available | 2026-12-23 | **[Apply →](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169)**<br><sub>leidos.wd5.myworkdayjobs.com</sub> |
-| Starbucks | Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering | Seattle, WA | Not listed | not available | 2026-12-23 | **[Apply →](https://starbucks.eightfold.ai/careers/job/481082499488)**<br><sub>starbucks.eightfold.ai</sub> |
-| Walmart | Software Engineer 2 | Bentonville, AR | Not listed | not available | 2026-12-23 | **[Apply →](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2)**<br><sub>walmart.wd504.myworkdayjobs.com</sub> |
-| AECOM | Entry-Level Civil Engineer | Houston, TX, us | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000168534427)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Amazon | Electrical Engineer - Optical Inter-Satellite Link | Redmond, WA | Not listed | not available | 2026-12-22 | **[Apply →](https://amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link)**<br><sub>amazon.jobs</sub> |
-| Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC | Not listed | not available | 2026-12-22 | **[Apply →](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us)**<br><sub>amazon.jobs</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
