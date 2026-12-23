@@ -1934,6 +1934,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Nowadays",
+      "key": "ashby:nowadays",
+      "slug": "nowadays"
+    },
+    {
+      "ats": "ashby",
       "company": "NTT DATA AIVista",
       "key": "ashby:ntt-data-aivista",
       "slug": "ntt-data-aivista"
