@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,609 internships · 4,947 new-grad roles · 15,556 total openings**
+**10,666 internships · 5,029 new-grad roles · 15,695 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,201 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,223 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 241 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 371 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,630 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 375 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 165 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,662 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,170 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 997 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,780 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,201 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 1,025 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,803 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Bosch | AI/ML: Foundation Models - Intern | Sunnyvale, CA, us | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Bosch | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA, us | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/BoschGroup/744000168532854)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Greenheck Group | Product Application Engineer Co-op Opportunities | Schofield, WI | Not listed | not available | 2026-12-22 | **[Apply →](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141)**<br><sub>greenheckgroup.myworkdayjobs.com</sub> |
-| Greenheck Group | Product Development Engineer Co-Op | Marion, NC | Not listed | not available | 2026-12-22 | **[Apply →](https://greenheckgroup.myworkdayjobs.com/External/job/Marion-NC/Product-Development-Engineer-Co-Op_JR104708)**<br><sub>greenheckgroup.myworkdayjobs.com</sub> |
-| Howmet Aerospace | Co-Op - Design Engineering (Spring 2027) | Cleveland, OH, United States | Spring 2027 | Current student status<br><sub>required</sub> | 2026-12-22 | **[Apply →](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895)**<br><sub>fa-exty-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
-| Intuitive Surgical | Computer Vision Software Engineering Intern | Sunnyvale, CA, United States | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/Intuitive/744000168572679)**<br><sub>jobs.smartrecruiters.com</sub> |
-| KLA | Software Quality Engineering Intern | Milpitas, CA | Not listed | not available | 2026-12-22 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
-| LaBella Associates | Electrical Engineering Intern | Rochester, United States | Not listed | not available | 2026-12-22 | **[Apply →](https://apply.workable.com/labella-associates/j/4D9D21D7BF/)**<br><sub>apply.workable.com</sub> |
-| Micron Technology | Intern - Product Development AI | Boise, ID - Main Site | Not listed | not available | 2026-12-22 | **[Apply →](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871)**<br><sub>micron.wd1.myworkdayjobs.com</sub> |
-| Netic | Software Engineer - Intern | San Francisco, CA | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1)**<br><sub>jobs.ashbyhq.com</sub> |
-| PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL, Dallas, TX, Pittsburgh, PA, Phoenix, AZ, Denver, CO | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1)**<br><sub>pnc.wd5.myworkdayjobs.com</sub> |
-| Riddell | AI and Automation Intern | Irving, TX | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081)**<br><sub>riddell.rec.pro.ukg.net</sub> |
+| AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620)**<br><sub>avav.wd1.myworkdayjobs.com</sub> |
+| AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626)**<br><sub>avav.wd1.myworkdayjobs.com</sub> |
+| Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
+| Analog Devices | Advanced Algorithms Research Intern | US, MA, Boston | Not listed | not available | 2026-12-22 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
+| Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946)**<br><sub>bloomenergy.wd1.myworkdayjobs.com</sub> |
+| Bosch | AI/ML: Foundation Models - Intern | Sunnyvale, CA, United States | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Bosch | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA, United States | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/BoschGroup/744000168532854)**<br><sub>jobs.smartrecruiters.com</sub> |
+| Coherent | Summer Intern - Supply Chain Data Management & APS Readiness | Santa Clara, CA, United States | Summer 2027 | Dec 2027–Jun 2028<br><sub>stated</sub> | 2026-12-22 | **[Apply →](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016333)**<br><sub>hcwp.fa.us2.oraclecloud.com</sub> |
+| Collaborative Robotics | Robotics Engineer Intern | Santa Clara, CA | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true)**<br><sub>jobs.ashbyhq.com</sub> |
+| Crane Co | Operations Analyst Intern | Lynnwood, WA | Summer 2027 | not available | 2026-12-22 | **[Apply →](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198)**<br><sub>cranecompany.wd5.myworkdayjobs.com</sub> |
+| CYLNDR Studios | CYLNDR Studios Internship - Jr. Content Creator | Durham, NC, New York, NY | Summer 2027 | not stated | 2026-12-22 | **[Apply →](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510183)**<br><sub>job-boards.greenhouse.io</sub> |
+| CYLNDR Studios | CYLNDR Studios Internship - Jr. Designer | Durham, NC, New York, NY | Summer 2027 | not stated | 2026-12-22 | **[Apply →](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099)**<br><sub>job-boards.greenhouse.io</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -59,17 +59,17 @@ Recent full-time opportunities that open the employer's application page directl
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
 | AECOM | Entry-Level Civil Engineer | Houston, TX, us | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.smartrecruiters.com/AECOM2/744000168534427)**<br><sub>jobs.smartrecruiters.com</sub> |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | St. Petersburg, Florida, United States; Tampa, Florida, United States | Not listed | not stated | 2026-12-22 | **[Apply →](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4558356009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | New Haven, Connecticut, United States | Not listed | not stated | 2026-12-22 | **[Apply →](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4557975009)**<br><sub>job-boards.greenhouse.io</sub> |
-| Leidos | Software Engineer | Orlando, FL | 2027 | not available | 2026-12-22 | **[Apply →](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169)**<br><sub>leidos.wd5.myworkdayjobs.com</sub> |
-| Mindy Support | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | Not listed | not available | 2026-12-22 | **[Apply →](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply)**<br><sub>jobs.lever.co</sub> |
-| Oxy | Full-Stack Software Engineer - University Relations | Houston, TX +3 | 2027 | not available | 2026-12-22 | **[Apply →](https://oxy.wd5.myworkdayjobs.com/en-US/universityrelations/job/Houston-Texas/Full-Stack-Software-Engineer--University-Relations-_JR111543)**<br><sub>oxy.wd5.myworkdayjobs.com</sub> |
-| SAIC | Engineering Technician | Middletown, RI | Not listed | not available | 2026-12-22 | **[Apply →](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620237)**<br><sub>eihu.fa.us8.oraclecloud.com</sub> |
-| Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO | Not listed | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Master's-Level,-Early-Career%29-CO-80501/1437729300/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
-| Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO | Not listed | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Early-Career%29-CO-80501/1437750000/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
-| Seagate Technology | Senior Engineer - Materials Science & Machine Learning | Fremont, CA | Not listed | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-%28Early-Career%29-CA-94536/1451764500/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
-| Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO | Not listed | not available | 2026-12-22 | **[Apply →](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/?ats=successfactors)**<br><sub>seagatecareers.com</sub> |
-| Wolverine Trading | Entry Level C++ Software Engineer - Spring 2027 Graduates | Chicago, IL | 2027 | not available | 2026-12-22 | **[Apply →](https://careers.wolve.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6)**<br><sub>careers.wolve.com</sub> |
+| Amazon | Electrical Engineer - Optical Inter-Satellite Link | Redmond, WA | Not listed | not available | 2026-12-22 | **[Apply →](https://amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link)**<br><sub>amazon.jobs</sub> |
+| Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA, Austin, TX, Arlington County, Arlington, VA, NYC | Not listed | not available | 2026-12-22 | **[Apply →](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us)**<br><sub>amazon.jobs</sub> |
+| Amentum | Junior C or C++ Developer | Dahlgren, VA | 2026 | not available | 2026-12-22 | **[Apply →](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112)**<br><sub>pae.wd1.myworkdayjobs.com</sub> |
+| Analog Devices | Product Applications | San Jose, CA, United States | 2026 | not available | 2026-12-22 | **[Apply →](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643)**<br><sub>analogdevices.wd1.myworkdayjobs.com</sub> |
+| Axon | Unity Developer - Internal Tools | Seattle, WA | 2027 | not available | 2026-12-22 | **[Apply →](https://job-boards.greenhouse.io/axon/jobs/8040053003)**<br><sub>job-boards.greenhouse.io</sub> |
+| CDPHP | Software Engineer | Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY | Not listed | not available | 2026-12-22 | **[Apply →](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2)**<br><sub>lthc.wd1.myworkdayjobs.com</sub> |
+| Centene | Data Analyst 1 Healthcare Analytics | Florida, Remote in USA, North Carolina, Missouri | Not listed | not available | 2026-12-22 | **[Apply →](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1)**<br><sub>centene.wd5.myworkdayjobs.com</sub> |
+| Centific | AI Research & Development Trainee | Redmond, WA | Not listed | not available | 2026-12-22 | **[Apply →](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1)**<br><sub>centific.wd1.myworkdayjobs.com</sub> |
+| Honeywell Aerospace | Software Engineer 1 | Clearwater, FL | Not listed | not available | 2026-12-22 | **[Apply →](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707)**<br><sub>icfcjb.fa.ocs.oraclecloud.com</sub> |
+| Illinois Secretary of State | Information Systems Technician 1 | Springfield, IL | Not listed | not available | 2026-12-22 | **[Apply →](https://ilsos.applytojob.com/apply/HssYxrGboH/Information-Systems-Technician-I)**<br><sub>ilsos.applytojob.com</sub> |
+| Iowa State University | Software Developer 1 | Ames, IA | Not listed | not available | 2026-12-22 | **[Apply →](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451)**<br><sub>isu.wd1.myworkdayjobs.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
