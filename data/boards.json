@@ -2426,6 +2426,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Relling",
+      "key": "ashby:relling",
+      "slug": "Relling"
+    },
+    {
+      "ats": "ashby",
       "company": "Render",
       "key": "ashby:render",
       "slug": "render"
@@ -13829,6 +13835,12 @@
     },
     {
       "ats": "workable",
+      "company": "IST Precision",
+      "key": "workable:ist-precision",
+      "slug": "ist-precision"
+    },
+    {
+      "ats": "workable",
       "company": "Raydar",
       "key": "workable:j",
       "slug": "j"
@@ -13922,6 +13934,12 @@
       "company": "Monarch Quantum",
       "key": "workable:monarch-quantum",
       "slug": "monarch-quantum"
+    },
+    {
+      "ats": "workable",
+      "company": "Moss",
+      "key": "workable:moss-holding-company",
+      "slug": "moss-holding-company"
     },
     {
       "ats": "workable",
@@ -19463,10 +19481,10 @@
     },
     {
       "ats": "workday",
-      "company": "Frost Bank",
+      "company": "Frost",
       "host": "frostbank.wd5.myworkdayjobs.com",
       "key": "workday:frostbank.wd5.myworkdayjobs.com:frostbank:external",
-      "site": "external",
+      "site": "External",
       "slug": "frostbank",
       "wd": "wd5"
     },
@@ -19697,10 +19715,10 @@
     },
     {
       "ats": "workday",
-      "company": "GPC",
+      "company": "Genuine Parts Company",
       "host": "genpt.wd1.myworkdayjobs.com",
       "key": "workday:genpt.wd1.myworkdayjobs.com:genpt:careers",
-      "site": "careers",
+      "site": "Careers",
       "slug": "genpt",
       "wd": "wd1"
     },
@@ -22184,7 +22202,7 @@
       "company": "Mastercard",
       "host": "mastercard.wd1.myworkdayjobs.com",
       "key": "workday:mastercard.wd1.myworkdayjobs.com:mastercard:corporatecareers",
-      "site": "CorporateCareers",
+      "site": "corporatecareers",
       "slug": "mastercard",
       "wd": "wd1"
     },
@@ -25415,7 +25433,7 @@
       "company": "Samsung",
       "host": "sec.wd3.myworkdayjobs.com",
       "key": "workday:sec.wd3.myworkdayjobs.com:sec:samsung_careers",
-      "site": "Samsung_Careers",
+      "site": "samsung_careers",
       "slug": "sec",
       "wd": "wd3"
     },
