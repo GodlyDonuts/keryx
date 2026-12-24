@@ -3892,6 +3892,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "United Mailing Services",
+      "host": "unitedmailingservices.bamboohr.com",
+      "key": "bamboohr:unitedmailingservices",
+      "slug": "unitedmailingservices"
+    },
+    {
+      "ats": "bamboohr",
       "company": "United Smart Tech",
       "host": "unitedsmarttech.bamboohr.com",
       "key": "bamboohr:unitedsmarttech",
@@ -7877,7 +7884,7 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Stokespacetechnologies",
+      "company": "Stoke Space",
       "key": "greenhouse:stokespacetechnologies",
       "slug": "stokespacetechnologies"
     },
@@ -8204,6 +8211,12 @@
       "company": "True Anomaly",
       "key": "greenhouse:trueanomalyinc",
       "slug": "trueanomalyinc"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Rocket Money",
+      "key": "greenhouse:truebill",
+      "slug": "truebill"
     },
     {
       "ats": "greenhouse",
