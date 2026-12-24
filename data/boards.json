@@ -7422,6 +7422,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Recursion",
+      "key": "greenhouse:recursionpharmaceuticals",
+      "slug": "recursionpharmaceuticals"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Redapt",
       "key": "greenhouse:redapt",
       "slug": "redapt"
@@ -19809,6 +19815,15 @@
     },
     {
       "ats": "workday",
+      "company": "Guardant Health",
+      "host": "gh.wd1.myworkdayjobs.com",
+      "key": "workday:gh.wd1.myworkdayjobs.com:gh:gh",
+      "site": "gh",
+      "slug": "gh",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "Graham Healthcare Group",
       "host": "ghc.wd1.myworkdayjobs.com",
       "key": "workday:ghc.wd1.myworkdayjobs.com:ghc:ghg_careers",
@@ -28616,6 +28631,15 @@
       "site": "PowerExternal",
       "slug": "williams",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Willis Re",
+      "host": "willisre.wd107.myworkdayjobs.com",
+      "key": "workday:willisre.wd107.myworkdayjobs.com:willisre:careers",
+      "site": "Careers",
+      "slug": "willisre",
+      "wd": "wd107"
     },
     {
       "ats": "workday",
