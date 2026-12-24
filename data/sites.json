@@ -619,7 +619,7 @@
       "boards": [],
       "company": "Encore",
       "key": "02825973dcd54c8b0856ba39",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.encoreglobal.com/"
     },
@@ -1072,7 +1072,7 @@
       "company": "Black & Veatch",
       "error": "public request failed for https://www.bv.com/en-US/Home: HTTP Error 404: Not Found",
       "key": "045274256e4fdb25278f972a",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-24",
       "url": "https://bv.com/Home"
     },
     {
@@ -1390,6 +1390,16 @@
       "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.roche.com/"
+    },
+    {
+      "boards": [
+        "ashby:raptive"
+      ],
+      "company": "Raptive",
+      "key": "0579945152f0c93abbae382b",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://raptive.com/"
     },
     {
       "boards": [
@@ -4251,7 +4261,7 @@
       "boards": [],
       "company": "Kaiser Permanente",
       "key": "1179036c3bc29c6576f52cf2",
-      "last_scanned": "2026-09-13",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://healthy.kaiserpermanente.org/"
     },
@@ -5480,7 +5490,7 @@
       ],
       "company": "McGough",
       "key": "166b205ad08695743cd71d86",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.mcgough.com/"
     },
@@ -10691,7 +10701,7 @@
       ],
       "company": "Endeavor Health",
       "key": "2b1d2fdddc8dbf67851a7f8d",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.endeavorhealth.org/"
     },
@@ -13107,7 +13117,7 @@
       "boards": [],
       "company": "Crocs, Inc.",
       "key": "33519997e052d8f1e0c7b2b1",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.crocs.com/"
     },
@@ -14704,7 +14714,7 @@
       "company": "ZOLL Medical Corporation",
       "error": "public request failed for https://www.lifevest.zoll.com/: HTTP Error 503: Service Unavailable",
       "key": "3981002d65d5397b11bfdb49",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-24",
       "url": "https://www.lifevest.zoll.com/"
     },
     {
@@ -15320,6 +15330,14 @@
     },
     {
       "boards": [],
+      "company": "Summit Credit Union",
+      "key": "3c3516c02df363ce047f36bc",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://www.summitcreditunion.com/"
+    },
+    {
+      "boards": [],
       "company": "Stanislaus Food Products",
       "key": "3c4ab3228ff5ffe9bea02a67",
       "last_scanned": "2026-09-11",
@@ -15344,6 +15362,14 @@
       "last_scanned": "2026-12-08",
       "resolved_roles": 0,
       "url": "https://www.pattersonvet.com/"
+    },
+    {
+      "boards": [],
+      "company": "Open Dental Software",
+      "key": "3c62bdb5a84689de62e901a3",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 1,
+      "url": "https://www.opendental.com/"
     },
     {
       "boards": [],
@@ -16077,7 +16103,7 @@
       "boards": [],
       "company": "Austin Brockenbrough & Associates, LLC",
       "key": "3f633d482be90703815c187b",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://brockenbrough.com/"
     },
@@ -21205,7 +21231,7 @@
       "boards": [],
       "company": "Snaphomz",
       "key": "5280eb16e41ac657dfbac3c0",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.snaphomz.com/"
     },
@@ -22109,7 +22135,7 @@
       "boards": [],
       "company": "Epic",
       "key": "559840392370708ff92c10c1",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.epic.com/"
     },
@@ -22615,7 +22641,7 @@
       ],
       "company": "Arch Insurance Group Inc.",
       "key": "57847a88fa1c6a1d4f98669c",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://insurance.archgroup.com/"
     },
@@ -23874,7 +23900,7 @@
       "boards": [],
       "company": "Packaging Corporation of America",
       "key": "5c2297a068e47c979e0c89ef",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://packagingcorp.com/"
     },
@@ -26081,7 +26107,7 @@
       "boards": [],
       "company": "Smith Seckman Reid, Inc.",
       "key": "659fda6164479860ac679882",
-      "last_scanned": "2026-11-10",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.ssr-inc.com/"
     },
@@ -26631,7 +26657,7 @@
       "boards": [],
       "company": "SOCOTEC",
       "key": "6758f6fe4e168514e3723e07",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.socotec.com/"
     },
@@ -27094,7 +27120,7 @@
       ],
       "company": "Magna International",
       "key": "68fac9ab696490d168347de6",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.magna.com/"
     },
@@ -27371,7 +27397,7 @@
       ],
       "company": "Certa.ai",
       "key": "6a2f38c57137df2cce365b2b",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.certa.ai/"
     },
@@ -27528,6 +27554,14 @@
       "last_scanned": "2026-12-13",
       "resolved_roles": 0,
       "url": "https://ingramcontent.com/"
+    },
+    {
+      "boards": [],
+      "company": "Mobius Logic, Inc.",
+      "key": "6aa8d9618c6a49bceda9bc3e",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://www.mobiuslogic.com/"
     },
     {
       "boards": [
@@ -29219,7 +29253,7 @@
       "boards": [],
       "company": "Riot Games",
       "key": "72103c317239fb223230c278",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.riotgames.com/"
     },
@@ -29570,7 +29604,7 @@
       "boards": [],
       "company": "WoodmenLife",
       "key": "7315670fd8310ed09982e51f",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.woodmenlife.org/"
     },
@@ -29595,7 +29629,7 @@
       "company": "Los Alamos National Laboratory",
       "error": "public request failed for https://www.lanl.gov/: HTTP Error 404: Not Found",
       "key": "732857a52fb2c0b5ef783e9c",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-24",
       "url": "https://www.lanl.gov/"
     },
     {
@@ -37208,8 +37242,9 @@
     {
       "boards": [],
       "company": "Alarm.com",
+      "error": "too many public redirects: https://www.alarm.com/",
       "key": "90e0e53607564153cfd65bc2",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.alarm.com/"
     },
@@ -37440,6 +37475,14 @@
       "last_scanned": "2026-12-07",
       "resolved_roles": 0,
       "url": "https://www.heartflow.com/"
+    },
+    {
+      "boards": [],
+      "company": "Chartway Credit Union",
+      "key": "91a529de69e894abc82bc187",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://chartway.com/"
     },
     {
       "boards": [],
@@ -39884,7 +39927,7 @@
       "boards": [],
       "company": "SouthState Bank",
       "key": "9bce8a5969460c8935127b20",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://southstatebank.com/"
     },
@@ -42101,7 +42144,7 @@
       "boards": [],
       "company": "Hatch",
       "key": "a351c040928902eb71b64a51",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.hatch.com/"
     },
@@ -44617,7 +44660,7 @@
       "company": "JLL",
       "error": "Invalid IPv6 URL",
       "key": "ad067c824f14408f1ded7003",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-24",
       "url": "https://www.jll.com/"
     },
     {
@@ -48839,7 +48882,7 @@
       "boards": [],
       "company": "Crane Currency",
       "key": "bda2e452c51c238c2e49daf3",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.cranecurrency.com/"
     },
@@ -49680,6 +49723,14 @@
       "last_scanned": "2026-09-15",
       "resolved_roles": 0,
       "url": "https://www.prescientedge.com/"
+    },
+    {
+      "boards": [],
+      "company": "Vazkor Technologies",
+      "key": "c10134cdace2b14ec879fbcd",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://www.vazkor.com/"
     },
     {
       "boards": [],
@@ -53182,7 +53233,7 @@
       ],
       "company": "Williams-Sonoma, Inc.",
       "key": "ce352e731996b1ee20ba955e",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.williams-sonomainc.com/"
     },
@@ -53552,7 +53603,7 @@
       "boards": [],
       "company": "Varda Space Industries",
       "key": "cf9447ee11e623947fcb4aff",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://varda.com/"
     },
@@ -58361,6 +58412,14 @@
     },
     {
       "boards": [],
+      "company": "ZOVU",
+      "key": "e175e457ec70b7e325bbd6fa",
+      "last_scanned": "2026-12-24",
+      "resolved_roles": 0,
+      "url": "https://zovuhq.com/"
+    },
+    {
+      "boards": [],
       "company": "Awardco",
       "key": "e17bba4c3ebeb5b2d1a55705",
       "last_scanned": "2026-10-06",
@@ -61919,7 +61978,7 @@
       ],
       "company": "National Laboratory of the Rockies",
       "key": "eecdeef7e74c59d1a34130f8",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.nlr.gov/"
     },
@@ -62432,7 +62491,7 @@
       "boards": [],
       "company": "7-Eleven",
       "key": "f0c03844dd06f4643868360e",
-      "last_scanned": "2026-12-15",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.7-eleven.com/"
     },
@@ -62745,7 +62804,7 @@
       "company": "Schreiber Foods",
       "error": "public request failed for https://www.schreiberfoods.com/en-us: HTTP Error 403: Forbidden",
       "key": "f1d244ea0bed9aee7c6b806d",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.schreiberfoods.com/en-us"
     },
@@ -62855,7 +62914,7 @@
       "boards": [],
       "company": "Kratos Defense and Security Solutions",
       "key": "f25648b04b2943a88af8b3f0",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://www.kratosdefense.com/"
     },

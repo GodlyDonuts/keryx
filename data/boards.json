@@ -2390,6 +2390,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Raptive",
+      "key": "ashby:raptive",
+      "slug": "raptive"
+    },
+    {
+      "ats": "ashby",
       "company": "Realm",
       "key": "ashby:realmalliance",
       "slug": "realmalliance"
@@ -6786,6 +6792,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "MrBeast",
+      "key": "greenhouse:mrbeastyoutube",
+      "slug": "mrbeastyoutube"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Doctors Without Borders/M\u00e9decins Sans Fronti\u00e8res - USA",
       "key": "greenhouse:msfcareers",
       "slug": "msfcareers"
@@ -11132,6 +11144,14 @@
     },
     {
       "ats": "oracle",
+      "company": "BNY",
+      "host": "eofe.fa.us2.oraclecloud.com",
+      "key": "oracle:eofe.fa.us2.oraclecloud.com:cx_3001",
+      "site": "CX_3001",
+      "slug": "eofe"
+    },
+    {
+      "ats": "oracle",
       "company": "Black Box",
       "host": "eoje.fa.us2.oraclecloud.com",
       "key": "oracle:eoje.fa.us2.oraclecloud.com:cx_1001",
@@ -12573,6 +12593,12 @@
       "company": "DellFor Technologies",
       "key": "smartrecruiters:dellfortechnologies",
       "slug": "DellforTechnologies"
+    },
+    {
+      "ats": "smartrecruiters",
+      "company": "Derex Technologies",
+      "key": "smartrecruiters:derextechnologiesinc",
+      "slug": "DerexTechnologiesInc"
     },
     {
       "ats": "smartrecruiters",
@@ -16539,6 +16565,15 @@
     },
     {
       "ats": "workday",
+      "company": "Brixmor Property Group",
+      "host": "brixmor.wd504.myworkdayjobs.com",
+      "key": "workday:brixmor.wd504.myworkdayjobs.com:brixmor:external_career",
+      "site": "External_Career",
+      "slug": "brixmor",
+      "wd": "wd504"
+    },
+    {
+      "ats": "workday",
       "company": "Broadcom",
       "host": "broadcom.wd1.myworkdayjobs.com",
       "key": "workday:broadcom.wd1.myworkdayjobs.com:broadcom:external_career",
@@ -18627,7 +18662,7 @@
     },
     {
       "ats": "workday",
-      "company": "Elevance Health",
+      "company": "CareBridge",
       "host": "elevancehealth.wd1.myworkdayjobs.com",
       "key": "workday:elevancehealth.wd1.myworkdayjobs.com:elevancehealth:ant",
       "site": "ANT",
@@ -23226,6 +23261,15 @@
     },
     {
       "ats": "workday",
+      "company": "North Mississippi Health Services",
+      "host": "nmhs.wd108.myworkdayjobs.com",
+      "key": "workday:nmhs.wd108.myworkdayjobs.com:nmhs:nmhs",
+      "site": "NMHS",
+      "slug": "nmhs",
+      "wd": "wd108"
+    },
+    {
+      "ats": "workday",
       "company": "Nordson",
       "host": "nordsonhcm.wd501.myworkdayjobs.com",
       "key": "workday:nordsonhcm.wd501.myworkdayjobs.com:nordsonhcm:nordsoncareers",
@@ -23367,6 +23411,15 @@
       "site": "Novacore_Careers",
       "slug": "nsminc",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Norfolk State University",
+      "host": "nsu.wd501.myworkdayjobs.com",
+      "key": "workday:nsu.wd501.myworkdayjobs.com:nsu:nsu",
+      "site": "nsu",
+      "slug": "nsu",
+      "wd": "wd501"
     },
     {
       "ats": "workday",
@@ -24186,6 +24239,15 @@
       "site": "plexus_careers",
       "slug": "plexus",
       "wd": "wd504"
+    },
+    {
+      "ats": "workday",
+      "company": "PL Marketing",
+      "host": "plmarketing.wd12.myworkdayjobs.com",
+      "key": "workday:plmarketing.wd12.myworkdayjobs.com:plmarketing:plm",
+      "site": "plm",
+      "slug": "plmarketing",
+      "wd": "wd12"
     },
     {
       "ats": "workday",
