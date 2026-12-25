@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,532 internships · 4,636 new-grad roles · 15,168 total openings**
+**10,515 internships · 4,621 new-grad roles · 15,136 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,229 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,231 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 233 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 358 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 161 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,551 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 356 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 163 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,532 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,169 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 635 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,832 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,190 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 616 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,815 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -58,6 +58,8 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Hilco Vision | Associate Product Manager | Mansfield, MA | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad)**<br><sub>recruiting.ultipro.com</sub> |
+| Inovonics | Manufacturing Test Engineer | Westminster, CO | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23)**<br><sub>recruiting.ultipro.com</sub> |
 | Skyeton | Software Engineer | Fayetteville, NC | Not listed | not available | 2026-12-25 | **[Apply →](https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c)**<br><sub>ats.rippling.com</sub> |
 | Accenture | Epic MyChart Application Developer 6651514 | Atlanta, GA | 2027 | not available | 2026-12-24 | **[Apply →](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/GA---Atlanta/XMLNAME--Epic-MyChart-Application-Developer-6651514_15003577)**<br><sub>accenture.wd103.myworkdayjobs.com</sub> |
 | Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA | Not listed | not available | 2026-12-24 | **[Apply →](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us)**<br><sub>amazon.jobs</sub> |
@@ -68,8 +70,6 @@ Recent full-time opportunities that open the employer's application page directl
 | Derex Technologies | Hyland OnBase Developer | Erie, PA | Not listed | not available | 2026-12-24 | **[Apply →](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502)**<br><sub>jobs.smartrecruiters.com</sub> |
 | Emerson Electric | Software Developer - C#/.NET | Round Rock, TX | Not listed | not available | 2026-12-24 | **[Apply →](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844)**<br><sub>hdjq.fa.us2.oraclecloud.com</sub> |
 | Ford Motor Company | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | 2027 | not available | 2026-12-24 | **[Apply →](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607)**<br><sub>efds.fa.em5.oraclecloud.com</sub> |
-| Gainwell Technologies | Associate Professional Programmer Analyst | Texas | Not listed | not available | 2026-12-24 | **[Apply →](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors)**<br><sub>jobs.gainwelltechnologies.com</sub> |
-| Gainwell Technologies | Associate Software Developer | Remote in USA | Not listed | not available | 2026-12-24 | **[Apply →](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors)**<br><sub>jobs.gainwelltechnologies.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column

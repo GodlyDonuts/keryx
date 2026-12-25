@@ -14622,7 +14622,7 @@
       ],
       "company": "DLR Group",
       "key": "391e90b355f7b733f72c8361",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.dlrgroup.com/"
     },
@@ -30400,7 +30400,7 @@
       "boards": [],
       "company": "Novo Nordisk",
       "key": "764fe6bd4ab0ac1022f62d9a",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.novonordisk.com/"
     },
@@ -32348,7 +32348,7 @@
       "company": "Center for Global Development",
       "error": "public request failed for https://www.cgdev.org/: HTTP Error 403: Forbidden",
       "key": "7cf67974ac40f642b28f61f3",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.cgdev.org/"
     },
     {
@@ -34705,7 +34705,7 @@
       "company": "SPX Technologies",
       "error": "public request failed for https://spx.com/: HTTP Error 403: Forbidden",
       "key": "87293238f5e7c38f3b042627",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.spx.com/"
     },
@@ -36399,7 +36399,7 @@
       "company": "Cushman & Wakefield",
       "error": "public request failed for https://www.cushmanwakefield.com/: HTTP Error 403: Forbidden",
       "key": "8d37c9ef521fadd30b574bd7",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.cushmanwakefield.com/"
     },
     {
@@ -37259,9 +37259,8 @@
     {
       "boards": [],
       "company": "Alarm.com",
-      "error": "too many public redirects: https://www.alarm.com/",
       "key": "90e0e53607564153cfd65bc2",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.alarm.com/"
     },
@@ -37952,7 +37951,7 @@
       "company": "City of New York",
       "error": "public request failed for https://www.nyc.gov:443/: HTTP Error 403: Forbidden",
       "key": "933f905d11093fc22ee903e2",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www1.nyc.gov/"
     },
     {
@@ -41182,7 +41181,7 @@
       "company": "RTX",
       "error": "public request failed for https://rtx.com/: HTTP Error 403: Forbidden",
       "key": "9ffce8358b05b9e90aa3d2e1",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://rtx.com/"
     },
@@ -42172,7 +42171,7 @@
       "company": "Badger Meter",
       "error": "public request failed for https://www.badgermeter.com/: HTTP Error 403: Forbidden",
       "key": "a3523e4641668a90ae081856",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://badgermeter.com/"
     },
@@ -42281,7 +42280,7 @@
       "company": "Peraton",
       "error": "public request failed for https://www.peraton.com/: HTTP Error 403: Forbidden",
       "key": "a39cb85ea53d3e892d69d546",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.peraton.com/"
     },
@@ -43016,7 +43015,7 @@
       "company": "Tempus AI",
       "error": "public request failed for https://www.tempus.com/: HTTP Error 429: Too Many Requests",
       "key": "a6625643cb6c0bce844602cc",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.tempus.com/"
     },
     {
@@ -43418,7 +43417,7 @@
       "company": "T-Mobile",
       "error": "Invalid IPv6 URL",
       "key": "a8106192bed87328c0610b3f",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.t-mobile.com/"
     },
     {
@@ -44677,7 +44676,7 @@
       "company": "JLL",
       "error": "Invalid IPv6 URL",
       "key": "ad067c824f14408f1ded7003",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.jll.com/"
     },
     {
@@ -45380,7 +45379,7 @@
       "company": "Cooper Standard",
       "error": "public redirect lacked a destination: https://www.cooperstandard.com/",
       "key": "afdb2138d8136f32d43ff020",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-25",
       "url": "https://www.cooperstandard.com/"
     },
     {
@@ -49204,7 +49203,7 @@
       "company": "CaVU Consulting, Inc.",
       "error": "public request failed for https://cavuconsultinginc.com/: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>",
       "key": "bf0be1df868a5fd5e96ffbc3",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://cavuconsultinginc.com/"
     },
     {
@@ -50731,7 +50730,7 @@
       "company": "Applied Engineering, Inc.",
       "error": "public request failed for https://go-applied.com/: HTTP Error 403: Forbidden",
       "key": "c4c414ac7670f8ea5169a077",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://go-applied.com/"
     },
     {
@@ -52119,7 +52118,7 @@
       "company": "TE Connectivity",
       "error": "public request failed for https://www.te.com/: HTTP Error 403: Forbidden",
       "key": "ca127094ac4c16f7d0aa9a2a",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.te.com/"
     },
     {
@@ -52450,7 +52449,7 @@
       "company": "Tata Consultancy Services",
       "error": "public request failed for https://www.tcs.com/: HTTP Error 403: Forbidden",
       "key": "cb1b4f4fb4ca317c8023b438",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.tcs.com/"
     },
     {
@@ -53231,7 +53230,7 @@
       "company": "WSP in the U.S.",
       "error": "public request failed for https://www.wsp.com/en-us: HTTP Error 403: Forbidden",
       "key": "ce26e2f6b0157eb94cc09fde",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.wsp.com/en-us"
     },
     {
@@ -53391,7 +53390,7 @@
       "boards": [],
       "company": "Red Arch Solutions",
       "key": "ce95db235cead568374e6684",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.redarchsolutions.com/"
     },
@@ -53516,7 +53515,7 @@
       "company": "Health Advances",
       "error": "public request failed for https://www.healthadvances.com/: HTTP Error 403: Forbidden",
       "key": "cf1c4313f04999630ccef081",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.healthadvances.com/"
     },
@@ -54211,7 +54210,7 @@
       "company": "LG Electronics",
       "error": "public response exceeded 3145728 bytes",
       "key": "d1969c88a763a49135dc78b7",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.lg.com/"
     },
@@ -54219,7 +54218,7 @@
       "company": "KeyBank",
       "error": "public request failed for https://www.key.com/personal/index.jsp?key=com: The read operation timed out",
       "key": "d199e86886d0fb0b5b3f0142",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.key.com/personal/index.jsp?key=com"
     },
     {
@@ -55198,7 +55197,7 @@
       "company": "StubHub",
       "error": "public request failed for https://www.stubhub.com/: HTTP Error 403: Forbidden",
       "key": "d49c81767c2616a63b2227ea",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.stubhub.com/"
     },
     {
@@ -55723,7 +55722,7 @@
       "company": "Axon",
       "error": "public request failed for https://www.axon.com/: HTTP Error 403: Forbidden",
       "key": "d6a5abf47b84616dd2379fa7",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.axon.com/"
     },
@@ -56107,7 +56106,7 @@
       "company": "Blue Cross of Idaho",
       "error": "public request failed for https://www.bcidaho.com/: HTTP Error 403: Forbidden",
       "key": "d8098f8f74524aa93fe71e21",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.bcidaho.com/"
     },
     {
@@ -56679,9 +56678,9 @@
     },
     {
       "company": "Analog Devices",
-      "error": "public request failed for https://www.analog.com/: HTTP Error 403: Forbidden",
+      "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.analog.com/"
     },
     {
@@ -56812,7 +56811,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -58328,8 +58327,16 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.parker.com/"
+    },
+    {
+      "boards": [],
+      "company": "Pitch Aeronautics",
+      "key": "e11da444cd7a6d050b9f1b34",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://www.pitchaero.com/"
     },
     {
       "company": "Upper Peninsula Health Plan (UPHP)",
@@ -58505,7 +58512,7 @@
       "company": "Hearst Television",
       "error": "public request failed for https://www.hearsttelevision.com/: <urlopen error [Errno 111] Connection refused>",
       "key": "e1c09e5e0635ef7a738d4986",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.hearsttelevision.com/"
     },
     {
@@ -58821,7 +58828,7 @@
       "company": "the LEGO Group",
       "error": "public request failed for https://www.lego.com/: HTTP Error 403: Forbidden",
       "key": "e3508d0b32a0d4d029131aa3",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.lego.com/"
     },
     {
@@ -59444,7 +59451,7 @@
       "company": "Henkel",
       "error": "public request failed for https://www.henkel.com/.enodia/challenge?redirect=%2F: HTTP Error 400: Bad Request",
       "key": "e5852b9497738ebf4705599c",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.henkel.com/"
     },
@@ -61028,7 +61035,7 @@
       "company": "Infosys",
       "error": "public request failed for https://www.infosys.com/: HTTP Error 403: Forbidden",
       "key": "eb401d2139ce32943d9ce970",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.infosys.com/"
     },
     {
@@ -62277,7 +62284,7 @@
       "company": "Gartner",
       "error": "public request failed for https://www.gartner.com/: HTTP Error 403: Forbidden",
       "key": "efd334a875d97b8825f47c8c",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.gartner.com/"
     },
     {
@@ -62821,7 +62828,7 @@
       "company": "Schreiber Foods",
       "error": "public request failed for https://www.schreiberfoods.com/en-us: HTTP Error 403: Forbidden",
       "key": "f1d244ea0bed9aee7c6b806d",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.schreiberfoods.com/en-us"
     },
@@ -63406,7 +63413,7 @@
       "company": "Watts Water Technologies",
       "error": "public request failed for https://www.watts.eu/en: HTTP Error 403: Forbidden",
       "key": "f422af31d5f5f39dfb5ac659",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://wattswater.eu/"
     },
     {
@@ -63763,7 +63770,7 @@
       "company": "Rubrik",
       "error": "public request failed for https://www.rubrik.com/: HTTP Error 403: Forbidden",
       "key": "f61cf0c24b28035366bfaa16",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://rubrik.com/"
     },
     {
@@ -65116,7 +65123,7 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.hpe.com/"
     },
     {
