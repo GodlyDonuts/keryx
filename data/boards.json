@@ -20396,6 +20396,15 @@
     },
     {
       "ats": "workday",
+      "company": "HITT Contracting",
+      "host": "hitt.wd503.myworkdayjobs.com",
+      "key": "workday:hitt.wd503.myworkdayjobs.com:hitt:hitt",
+      "site": "hitt",
+      "slug": "hitt",
+      "wd": "wd503"
+    },
+    {
+      "ats": "workday",
       "company": "HKS, Inc.",
       "host": "hksinc.wd501.myworkdayjobs.com",
       "key": "workday:hksinc.wd501.myworkdayjobs.com:hksinc:hkscareers",
@@ -24242,7 +24251,7 @@
       "company": "Plexus",
       "host": "plexus.wd504.myworkdayjobs.com",
       "key": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
-      "site": "plexus_careers",
+      "site": "Plexus_Careers",
       "slug": "plexus",
       "wd": "wd504"
     },
