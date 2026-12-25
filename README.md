@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,568 internships · 4,619 new-grad roles · 15,187 total openings**
+**10,593 internships · 4,706 new-grad roles · 15,299 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,238 | **[View openings →](internships/summer-2027.md)** |
-| 🍂 Fall 2026 | 234 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 360 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 164 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,572 | **[View openings →](internships/unscheduled.md)** |
+| ☀️ Summer 2027 | 5,294 | **[View openings →](internships/summer-2027.md)** |
+| 🍂 Fall 2026 | 230 | **[View openings →](internships/fall-2026.md)** |
+| 🌱 Spring 2027 | 361 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,542 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,183 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 608 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,828 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,218 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 595 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,893 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Applied Materials | 2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA) | Gloucester,MA | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Facilities---Reals-Estate-Technical-Engineer-Intern---Bachelors--Gloucester--MA-_R2633688)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| Applied Materials | 2027 Summer Mechanical Engineer Intern - BS or MS (Austin, TX) | Austin,TX | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Austin--TX-_R2630826)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| Applied Materials | Summer 2027 Process Engineer Intern- Master's (Santa Clara, CA) | Santa Clara,CA | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Process-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629701)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| ASML | Internship - Electrical Engineer | Wilton, CT, USA | Not listed | not available | 2026-12-25 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00357000)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | Internship - Software Engineer | San Diego, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
+| ASML | Internship-Firmware Engineer | San Jose, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Astranis Space Technologies | Embedded Software Developer - Network/Payload Intern - Summer 2027 | San Francisco, CA | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://job-boards.greenhouse.io/astranis/jobs/4704569006)**<br><sub>job-boards.greenhouse.io</sub> |
+| BetaNXT | Product Engineering Intern | Cary, NC | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99)**<br><sub>workforcenow.adp.com</sub> |
+| Bloom Energy | Manufacturing Engineer Intern | San Jose, California | Not listed | not available | 2026-12-25 | **[Apply →](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647)**<br><sub>bloomenergy.wd1.myworkdayjobs.com</sub> |
 | BorgWarner | Advanced Inverter Electrical Engineering Intern | Kokomo Technical Center - Indiana - USA | Not listed | not available | 2026-12-25 | **[Apply →](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Advanced-Inverter-Electrical-Engineering-Intern_R2026-4197)**<br><sub>borgwarner.wd5.myworkdayjobs.com</sub> |
 | BorgWarner | EMC Design Engineer Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | Not listed | not available | 2026-12-25 | **[Apply →](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/EMC-Design-Engineer-Intern--Year-Round-_R2026-4152)**<br><sub>borgwarner.wd5.myworkdayjobs.com</sub> |
-| Brady | Software Development Intern | Milwaukee, WI | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800)**<br><sub>myjobs.adp.com</sub> |
-| Graco | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA (French Lake) | Not listed | not available | 2026-12-25 | **[Apply →](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530)**<br><sub>graco.wd501.myworkdayjobs.com</sub> |
-| Huntsman Corporation | Chemical Engineering Intern | USA - Texas - Houston - The Woodlands - Corporate Office | Not listed | not available | 2026-12-25 | **[Apply →](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---Texas---Houston---The-Woodlands---Corporate-Office/Chemical-Engineering-Intern_J-020025)**<br><sub>huntsman.wd1.myworkdayjobs.com</sub> |
-| Institute of Nuclear Power Operations | Programmer Analyst Co-op - Application Services, Fall 2026 | Atlanta, GA | Fall 2026 | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9)**<br><sub>recruiting.ultipro.com</sub> |
-| Intuitive Machines | Flight Software Intern | Houston, TX | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295)**<br><sub>workforcenow.adp.com</sub> |
-| KLA | Internship Field Service Engineer | Boise, ID | Not listed | not available | 2026-12-25 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Internship-Field-Service-Engineer_2643705-2)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
-| KLA | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | Not listed | not available | 2026-12-25 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
-| KLA | Product Development Engineer Intern | Milpitas, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570)**<br><sub>kla.wd1.myworkdayjobs.com</sub> |
-| Mars | Summer 2027 Mars Food Engineering Internship – Greenville, Mississippi | USA-Mississippi-Greenville | Summer 2027 | not available | 2026-12-25 | **[Apply →](https://mars.wd3.myworkdayjobs.com/external/job/USA-Mississippi-Greenville/Summer-2027-Mars-Food-Engineering-Internship---Greenville--Mississippi_R166741)**<br><sub>mars.wd3.myworkdayjobs.com</sub> |
+| Bose | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | Not listed | not available | 2026-12-25 | **[Apply →](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)**<br><sub>boseallaboutme.wd503.myworkdayjobs.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -58,18 +58,18 @@ Recent full-time opportunities that open the employer's application page directl
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
+| Areté Associates | New Product Introduction Test Engineer New Grad | Healdsburg, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201064605575_1&requisitionId=9201064605575_1)**<br><sub>workforcenow.adp.com</sub> |
+| Areté Associates | Scientist – Data Analytics | Northridge, LA | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173)**<br><sub>workforcenow.adp.com</sub> |
+| Areté Associates | Software Engineer - Scientific Computing | Northridge, LA | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201078586948_1&requisitionId=9201078586948_1)**<br><sub>workforcenow.adp.com</sub> |
+| Areté Associates | Software Engineer - Scientific Computing | Falls Church, VA | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079639196_1&requisitionId=9201079639196_1)**<br><sub>workforcenow.adp.com</sub> |
 | ASML | Software Quality Assurance Engineer | San Jose, CA | 2027 | not available | 2026-12-25 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00361197-1)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Atlantic Bay Mortgage Group | AI Solutions Consultant | Virginia Beach, VA | Not listed | not available | 2026-12-25 | **[Apply →](https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0)**<br><sub>abmgrp.rec.pro.ukg.net</sub> |
+| Baptist Memorial Health Care | Workforce Engineer Entry Level | Memphis, TN | Not listed | not available | 2026-12-25 | **[Apply →](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35748)**<br><sub>fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
 | Genuine Parts Company | PIM Data Analyst | Birmingham, AL | Not listed | not available | 2026-12-25 | **[Apply →](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892)**<br><sub>genpt.wd1.myworkdayjobs.com</sub> |
+| Hidden Level | Electrical Engineer - Digital Hardware | Syracuse, NY | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201484147374_1&requisitionId=9201484147374_1)**<br><sub>workforcenow.adp.com</sub> |
 | Hilco Vision | Associate Product Manager | Mansfield, MA | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad)**<br><sub>recruiting.ultipro.com</sub> |
 | HMSA | Associate Technical Product Manager | Honolulu, HI | Not listed | not available | 2026-12-25 | **[Apply →](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406)**<br><sub>myjobs.adp.com</sub> |
-| Inovonics | Manufacturing Test Engineer | Westminster, CO | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23)**<br><sub>recruiting.ultipro.com</sub> |
-| Leidos | Software Engineer | Orlando, FL | 2027 | not available | 2026-12-25 | **[Apply →](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Orlando-FL/Software-Engineer_R-00199169)**<br><sub>leidos.wd5.myworkdayjobs.com</sub> |
-| Skyeton | Software Engineer | Fayetteville, NC | Not listed | not available | 2026-12-25 | **[Apply →](https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c)**<br><sub>ats.rippling.com</sub> |
-| Stanford University | Predoctoral Research Fellow | Stanford, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190)**<br><sub>careersearch.stanford.edu</sub> |
-| Stanford University | Research Data Analyst | Washington, DC, Stanford, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819)**<br><sub>careersearch.stanford.edu</sub> |
-| Trusted Concepts, Inc. | Junior Software Developer | Aurora, CO, United States | 2026 | not available | 2026-12-25 | **[Apply →](https://twosixtech.com/job/?gh_jid=5838068004)**<br><sub>twosixtech.com</sub> |
-| University of Redlands | Data Analyst - Inland Empire Mental Health Training & Integration Center | Redlands, CA | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c)**<br><sub>recruiting2.ultipro.com</sub> |
+| IBM | Associate Application Developer IBM Tech & Red Hat | Baton Rouge, LA | Not listed | not available | 2026-12-25 | **[Apply →](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806)**<br><sub>careers.ibm.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column

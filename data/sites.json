@@ -1179,7 +1179,7 @@
       "boards": [],
       "company": "PACCAR",
       "key": "04c34b795b267f43cbee8179",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.paccar.com/"
     },
@@ -1904,7 +1904,7 @@
       "boards": [],
       "company": "Allen Institute",
       "key": "0784e0cebe8798f17e12dbbe",
-      "last_scanned": "2026-12-15",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://alleninstitute.org/"
     },
@@ -4103,7 +4103,7 @@
       "boards": [],
       "company": "Bose Corporation",
       "key": "10e8728b114552d7a26c813a",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.bose.com/en_us/index.html"
     },
@@ -4662,6 +4662,14 @@
       "last_scanned": "2026-12-02",
       "resolved_roles": 0,
       "url": "https://enactmi.com/"
+    },
+    {
+      "boards": [],
+      "company": "LEO A DALY",
+      "key": "130bc0bd5f3b2da1b9fcf7e1",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://www.leoadaly.com/"
     },
     {
       "boards": [],
@@ -7345,7 +7353,7 @@
       "boards": [],
       "company": "Deutsche Bank",
       "key": "1de825c82d778f791ba2f2e0",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.db.com/"
     },
@@ -7976,7 +7984,7 @@
       "boards": [],
       "company": "ENGIE North America Inc.",
       "key": "1ffeb011dfddcb4ab2be8bbe",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.engie-na.com/"
     },
@@ -9118,7 +9126,7 @@
       "boards": [],
       "company": "Haag, a Salas O'Brien Company",
       "key": "2437fe01654c63c1c4f21dc6",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://haagglobal.com/"
     },
@@ -15643,7 +15651,7 @@
       "boards": [],
       "company": "Acuity Insurance",
       "key": "3d9a10c5f9e4c025d01f4466",
-      "last_scanned": "2026-11-24",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.acuity.com/"
     },
@@ -15790,7 +15798,7 @@
       "boards": [],
       "company": "Baylor Scott & White Health",
       "key": "3e1fa319dc2a251cdf213016",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.bswhealth.com/"
     },
@@ -16206,7 +16214,7 @@
       ],
       "company": "metalenz",
       "key": "3fb516ec9346064ca1ef3f2a",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.metalenz.com/"
     },
@@ -16348,7 +16356,7 @@
       "company": "Westlake",
       "error": "public request failed for https://www.westlake.com/: HTTP Error 403: Forbidden",
       "key": "404e3fdf893d2af1232ca58a",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.westlake.com/"
     },
@@ -18820,6 +18828,14 @@
       "key": "49727d1a44dd2aaff05a26a7",
       "last_scanned": "2026-12-23",
       "url": "https://www.mitre.org/"
+    },
+    {
+      "boards": [],
+      "company": "NY Creates",
+      "key": "497fe46ede50489c29042e10",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://ny-creates.org/"
     },
     {
       "boards": [],
@@ -21662,7 +21678,7 @@
       "boards": [],
       "company": "ConnectPrep",
       "key": "540381b5211130fa1ef838ce",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.connectprep.com/"
     },
@@ -23096,7 +23112,7 @@
       ],
       "company": "Arconic",
       "key": "596246f55c0afde22da4d89d",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.arconic.com/"
     },
@@ -23830,7 +23846,7 @@
       "boards": [],
       "company": "DSV - Global Transport and Logistics",
       "key": "5bf74d50e170fcec5e0f2efd",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.dsv.com/"
     },
@@ -25436,7 +25452,7 @@
       "boards": [],
       "company": "ZipRecruiter",
       "key": "62efceb32b592527530dff88",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.ziprecruiter.com/"
     },
@@ -26073,6 +26089,16 @@
       "key": "656cc41eecf6feb05118c0e6",
       "last_scanned": "2026-12-23",
       "url": "https://www.jointheportauthority.com/"
+    },
+    {
+      "boards": [
+        "workday:ascendperformancematerials.wd1.myworkdayjobs.com:ascendperformancematerials:ascend"
+      ],
+      "company": "Ascend Performance Materials",
+      "key": "656db5f62a71a8971b00decc",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://www.ascendmaterials.com/"
     },
     {
       "boards": [
@@ -29123,7 +29149,7 @@
       "boards": [],
       "company": "Redwood Materials",
       "key": "7130a681a0e0677f0f254f6c",
-      "last_scanned": "2026-08-27",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.redwoodmaterials.com/"
     },
@@ -30999,7 +31025,7 @@
       "boards": [],
       "company": "Illumio",
       "key": "7841a1b0e2d56f99d228879b",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.illumio.com/"
     },
@@ -31238,6 +31264,14 @@
       "last_scanned": "2026-12-24",
       "resolved_roles": 0,
       "url": "https://flex.com/"
+    },
+    {
+      "boards": [],
+      "company": "LuMATH",
+      "key": "7951fed0d484c2d1958ff70f",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://www.lumath.com/"
     },
     {
       "boards": [],
@@ -33752,7 +33786,7 @@
       "boards": [],
       "company": "Illinois Housing Development Authority",
       "key": "8306c18a1d3d3988af390bfb",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.ihda.org/"
     },
@@ -35500,7 +35534,7 @@
       ],
       "company": "Invenergy",
       "key": "89e55a2e9f001b75c64048b6",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://invenergy.com/"
     },
@@ -42396,7 +42430,7 @@
       "boards": [],
       "company": "PathAI",
       "key": "a3f9e381ae0a3c3eba799984",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.pathai.com/"
     },
@@ -43475,7 +43509,7 @@
       "boards": [],
       "company": "MAT Holdings, Inc.",
       "key": "a872cd35f95afbdcd425e467",
-      "last_scanned": "2026-11-25",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.matholdingsinc.com/"
     },
@@ -43744,7 +43778,7 @@
       "boards": [],
       "company": "Mercury Systems",
       "key": "a95c2772fff499d5e2740f8c",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.mrcy.com/"
     },
@@ -46864,7 +46898,7 @@
       "company": "Applied Materials",
       "error": "public request failed for https://www.appliedmaterials.com/: HTTP Error 403: Forbidden",
       "key": "b5cd5dc20fc3d7d6f0f17f86",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-25",
       "url": "https://www.appliedmaterials.com/"
     },
     {
@@ -53413,7 +53447,7 @@
       "company": "Solar Turbines",
       "error": "public request failed for https://www.solarturbines.com/: The read operation timed out",
       "key": "cea5c5bef940afaa674ce18f",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-25",
       "url": "https://www.solarturbines.com/"
     },
     {
@@ -53670,6 +53704,14 @@
       "last_scanned": "2026-10-10",
       "resolved_roles": 0,
       "url": "https://www.aig.com/"
+    },
+    {
+      "boards": [],
+      "company": "Lockwood, Andrews & Newnam, Inc. (LAN)",
+      "key": "cfbffb408c9e3fc5f77c6dee",
+      "last_scanned": "2026-12-25",
+      "resolved_roles": 0,
+      "url": "https://lan-inc.com/"
     },
     {
       "boards": [],
@@ -60899,7 +60941,7 @@
       ],
       "company": "Acushnet Company",
       "key": "eac585f1d0dc98e6a8f3611c",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://employment.acushnetgolf.com/"
     },
@@ -61983,7 +62025,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-25",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -62408,7 +62450,7 @@
       ],
       "company": "STV",
       "key": "f0429d0b17d1648d60d607b7",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.stvinc.com/"
     },
@@ -62480,7 +62522,7 @@
       "boards": [],
       "company": "Pinterest",
       "key": "f09c21614e7f6aba412f6395",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.pinterest.com/"
     },
@@ -64189,7 +64231,7 @@
       "boards": [],
       "company": "apexanalytix",
       "key": "f7ad51e61456dffb15c8ba89",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.apexanalytix.com/"
     },
@@ -64329,7 +64371,7 @@
       ],
       "company": "PFM",
       "key": "f801c684136adcf66fd13205",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.pfm.com/"
     },
@@ -65137,7 +65179,7 @@
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-25",
       "url": "https://www.medline.com/home.jsp"
     },
     {
@@ -65392,7 +65434,7 @@
       "boards": [],
       "company": "Arm",
       "key": "fc70f469bee56d58a0f391a2",
-      "last_scanned": "2026-11-15",
+      "last_scanned": "2026-12-25",
       "resolved_roles": 0,
       "url": "https://www.arm.com/"
     },

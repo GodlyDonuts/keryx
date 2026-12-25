@@ -752,6 +752,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Cypherpunk Technologies",
+      "key": "ashby:cypherpunk",
+      "slug": "cypherpunk"
+    },
+    {
+      "ats": "ashby",
       "company": "AI Intern to the CEO",
       "key": "ashby:cyvl",
       "slug": "cyvl"
@@ -1256,6 +1262,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Hedge Specialty",
+      "key": "ashby:hedge",
+      "slug": "hedge"
+    },
+    {
+      "ats": "ashby",
       "company": "Helion Energy",
       "key": "ashby:helion",
       "slug": "helion"
@@ -1517,6 +1529,12 @@
       "company": "Koah Labs",
       "key": "ashby:koahlabs",
       "slug": "koahlabs"
+    },
+    {
+      "ats": "ashby",
+      "company": "Kobalt Labs",
+      "key": "ashby:kobalt%20labs",
+      "slug": "Kobalt%20Labs"
     },
     {
       "ats": "ashby",
@@ -2648,6 +2666,12 @@
     },
     {
       "ats": "ashby",
+      "company": "SideShift",
+      "key": "ashby:sideshift",
+      "slug": "sideshift"
+    },
+    {
+      "ats": "ashby",
       "company": "Sierra",
       "key": "ashby:sierra",
       "slug": "Sierra"
@@ -3224,6 +3248,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Zeromatter",
+      "key": "ashby:zeromatter",
+      "slug": "zeromatter"
+    },
+    {
+      "ats": "ashby",
       "company": "ZettaSquared",
       "key": "ashby:zetta2",
       "slug": "zetta2"
@@ -3706,6 +3736,13 @@
       "host": "observepoint.bamboohr.com",
       "key": "bamboohr:observepoint",
       "slug": "observepoint"
+    },
+    {
+      "ats": "bamboohr",
+      "company": "Plus3 IT Systems",
+      "host": "p3it.bamboohr.com",
+      "key": "bamboohr:p3it",
+      "slug": "p3it"
     },
     {
       "ats": "bamboohr",
@@ -7746,6 +7783,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Sitreps",
+      "key": "greenhouse:sitrepsllc",
+      "slug": "sitrepsllc"
+    },
+    {
+      "ats": "greenhouse",
       "company": "SK hynix",
       "key": "greenhouse:skhynixmemorysolutionsamericainc",
       "slug": "skhynixmemorysolutionsamericainc"
@@ -10086,6 +10129,14 @@
     },
     {
       "ats": "oracle",
+      "company": "OPEX",
+      "host": "cbcz.fa.us2.oraclecloud.com",
+      "key": "oracle:cbcz.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "cbcz"
+    },
+    {
+      "ats": "oracle",
       "company": "Worthington Steel",
       "host": "cbdt.fa.us2.oraclecloud.com",
       "key": "oracle:cbdt.fa.us2.oraclecloud.com:cx",
@@ -11278,6 +11329,14 @@
     },
     {
       "ats": "oracle",
+      "company": "Mapei",
+      "host": "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
+      "key": "oracle:fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com:cx",
+      "site": "CX",
+      "slug": "fa-elhu-saasfaprod1"
+    },
+    {
+      "ats": "oracle",
       "company": "Manhattan District Attorney's Office",
       "host": "fa-elzs-saasfaprod1.fa.ocs.oraclecloud.com",
       "key": "oracle:fa-elzs-saasfaprod1.fa.ocs.oraclecloud.com:cx",
@@ -11771,6 +11830,14 @@
       "key": "oracle:fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com:cx_1",
       "site": "CX_1",
       "slug": "fa-ewmy-saasfaprod1"
+    },
+    {
+      "ats": "oracle",
+      "company": "Baptist Memorial Health Care",
+      "host": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com",
+      "key": "oracle:fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "fa-ewpe-saasfaprod1"
     },
     {
       "ats": "oracle",
@@ -13577,6 +13644,12 @@
       "company": "CATHEXIS",
       "key": "workable:cathexis",
       "slug": "cathexis"
+    },
+    {
+      "ats": "workable",
+      "company": "Chekhub",
+      "key": "workable:chekhub",
+      "slug": "chekhub"
     },
     {
       "ats": "workable",
@@ -15617,6 +15690,15 @@
     },
     {
       "ats": "workday",
+      "company": "Ascend Performance Materials",
+      "host": "ascendperformancematerials.wd1.myworkdayjobs.com",
+      "key": "workday:ascendperformancematerials.wd1.myworkdayjobs.com:ascendperformancematerials:ascend",
+      "site": "Ascend",
+      "slug": "ascendperformancematerials",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
       "company": "Ascensus",
       "host": "ascensushr.wd1.myworkdayjobs.com",
       "key": "workday:ascensushr.wd1.myworkdayjobs.com:ascensushr:ascensuscareers",
@@ -17426,7 +17508,7 @@
     },
     {
       "ats": "workday",
-      "company": "Vanderbilt Mortgage and Finance, Inc",
+      "company": "Vanderbilt Mortgage and Finance",
       "host": "claytonhomes.wd1.myworkdayjobs.com",
       "key": "workday:claytonhomes.wd1.myworkdayjobs.com:claytonhomes:vanderbilt",
       "site": "Vanderbilt",
@@ -24119,6 +24201,15 @@
       "site": "1000",
       "slug": "pg",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "PHI Aviation",
+      "host": "phigroup.wd12.myworkdayjobs.com",
+      "key": "workday:phigroup.wd12.myworkdayjobs.com:phigroup:phiaviationcareers",
+      "site": "PHIAviationCareers",
+      "slug": "phigroup",
+      "wd": "wd12"
     },
     {
       "ats": "workday",
