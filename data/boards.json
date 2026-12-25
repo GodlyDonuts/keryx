@@ -6954,6 +6954,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Nova Biomedical",
+      "key": "greenhouse:novabiomedical",
+      "slug": "novabiomedical"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Nutrafol",
       "key": "greenhouse:nutrafol",
       "slug": "nutrafol"
@@ -28372,6 +28378,14 @@
       "key": "workday:wd1.myworkdaysite.com:wf:wellsfargojobs",
       "site": "WellsFargoJobs",
       "slug": "wf"
+    },
+    {
+      "ats": "workday",
+      "company": "Tepa",
+      "host": "wd108.myworkdaysite.com",
+      "key": "workday:wd108.myworkdaysite.com:tepa:tepa",
+      "site": "Tepa",
+      "slug": "tepa"
     },
     {
       "ats": "workday",
