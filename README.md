@@ -4,7 +4,7 @@
 
 **Fresh listings. Fast links. Updated throughout the day.**
 
-> Listings refresh every 15 minutes. Newest roles appear first.
+> Listings refresh several times a day. Newest roles appear first.
 
 ## Find your next role
 

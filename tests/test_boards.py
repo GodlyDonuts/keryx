@@ -3,8 +3,17 @@ from __future__ import annotations
 import unittest
 from unittest.mock import patch
 
-from scripts.boards import board_from_observation, board_from_url, discover_boards, fetch_board
-from scripts.models import Observation
+from scripts.boards import (
+    Board,
+    RateGate,
+    board_from_observation,
+    board_from_url,
+    discover_boards,
+    fetch_board,
+    fetch_direct_boards,
+)
+from scripts.models import Observation, Snapshot
+from scripts.net import RequestError
 
 
 def role(url: str, external_id: str = "source:job") -> Observation:
@@ -19,6 +28,63 @@ def role(url: str, external_id: str = "source:job") -> Observation:
         url=url,
         program="internship",
     )
+
+
+class BoardIsolationTests(unittest.TestCase):
+    def test_unexpected_board_error_does_not_stop_the_others(self) -> None:
+        boards: list[Board] = [
+            {"key": f"{ats}:{slug}", "ats": ats, "slug": slug}
+            for ats in ("lever", "workday")
+            for slug in ("good", "bad")
+        ]
+
+        def fake(board: Board) -> Snapshot:
+            if board["slug"] == "bad":
+                raise RuntimeError("surprise")
+            return Snapshot(board["key"], ())
+
+        with patch("scripts.boards.fetch_board", side_effect=fake):
+            snapshots, errors = fetch_direct_boards(boards)
+        self.assertEqual([item.source_id for item in snapshots], ["lever:good", "workday:good"])
+        self.assertEqual(set(errors), {"ats:lever:bad", "ats:workday:bad"})
+
+    def test_rate_gate_pauses_then_stops_calling(self) -> None:
+        calls = 0
+
+        def limited() -> None:
+            nonlocal calls
+            calls += 1
+            raise RequestError("limited", status=429)
+
+        gate = RateGate(threshold=2, cooldown=5.0, max_trips=2)
+        with (
+            patch("scripts.boards.time.sleep") as sleep,
+            patch("scripts.boards.time.monotonic", return_value=100.0),
+        ):
+            for _ in range(6):
+                with self.assertRaises(OSError):
+                    gate.call(limited)
+        self.assertEqual(calls, 4)
+        sleep.assert_called_with(5.0)
+
+    def test_boards_scraped_from_embedded_json_are_rejected(self) -> None:
+        url = "https://genpact.wd108.myworkdayjobs.com/External_Careers%22%7D%7D"
+        self.assertIsNone(board_from_url(url, "Genpact"))
+        self.assertIsNotNone(board_from_url("https://jobs.ashbyhq.com/Sela%20AI", "Sela AI"))
+
+    def test_oracle_board_with_unread_results_is_incomplete(self) -> None:
+        def fake(url: str) -> object:
+            return {"items": [{"TotalJobsCount": 579, "requisitionList": [{}] * 100}]}
+
+        board: Board = {
+            "key": "oracle:x",
+            "ats": "oracle",
+            "slug": "x",
+            "site": "CX",
+            "host": "x.fa.us2.oraclecloud.com",
+        }
+        with patch("scripts.boards.get_json", side_effect=fake):
+            self.assertFalse(fetch_board(board).complete)
 
 
 class BoardDiscoveryTests(unittest.TestCase):

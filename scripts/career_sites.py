@@ -3,9 +3,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
-import os
 import re
-import tempfile
 from collections.abc import Iterable, Mapping
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import suppress
@@ -18,6 +16,7 @@ from typing import Any
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
 from .boards import Board, board_from_url
+from .files import write_text
 from .models import Observation, Snapshot
 from .net import get_public_html
 from .normalize import clean_text, reported_job_url
@@ -283,8 +282,15 @@ def scan_company_sites(
                 record["boards"] = [board["key"] for board in found_boards]
                 record["resolved_roles"] = len(snapshot.observations)
                 record.pop("error", None)
-            except (OSError, ValueError) as error:
-                message = str(error)
+            except Exception as error:
+                # These are arbitrary third-party pages: whatever one of them breaks, the other
+                # sources must still publish. Keep the failed site's prior record and do not
+                # publish a complete snapshot. Unexpected exception text may quote unsafe input.
+                message = (
+                    str(error)
+                    if isinstance(error, (OSError, ValueError))
+                    else f"unexpected {type(error).__name__} while scanning company site"
+                )
                 errors[f"career-site:{key}"] = message
                 record["error"] = message[:240]
             previous_sites[key] = record
@@ -302,15 +308,4 @@ def scan_company_sites(
 
 
 def save_site_state(path: Path, payload: Mapping[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    descriptor, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
-    temporary = Path(temporary_name)
-    try:
-        with os.fdopen(descriptor, "w", encoding="utf-8") as handle:
-            json.dump(payload, handle, indent=2, sort_keys=True)
-            handle.write("\n")
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+    write_text(path, json.dumps(payload, indent=2, sort_keys=True) + "\n")

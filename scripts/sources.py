@@ -434,6 +434,6 @@ def fetch_upstreams() -> tuple[tuple[Snapshot, ...], dict[str, str]]:
             name = futures[future]
             try:
                 snapshots.append(future.result())
-            except (OSError, ValueError) as error:
-                errors[name] = str(error)
+            except Exception as error:  # one feed must not stop the others
+                errors[name] = f"{type(error).__name__}: {error}"
     return tuple(sorted(snapshots, key=lambda item: item.source_id)), errors

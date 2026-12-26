@@ -2,12 +2,38 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
 from typing import Any
+from unittest.mock import patch
 
-from scripts.render import _latest_table, render_repository
+from scripts.render import _latest_table, _write_database, render_repository
+
+
+class PaginationTests(unittest.TestCase):
+    def test_large_databases_split_into_linked_pages_and_shrink_again(self) -> None:
+        jobs = [{"company": f"Company {index}", "title": "Intern"} for index in range(12)]
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch("scripts.render._MAX_PAGE_BYTES", 700),
+        ):
+            path = Path(directory) / "summer.md"
+            _write_database(path, "Summer", jobs)
+            extra = sorted((Path(directory) / "summer").glob("page-*.md"))
+            self.assertGreaterEqual(len(extra), 2)
+            texts = [file.read_text(encoding="utf-8") for file in (path, *extra)]
+            for index in range(12):
+                self.assertEqual(sum(f"| Company {index} |" in text for text in texts), 1)
+            for file in (path, *extra):
+                for target in re.findall(r"\]\(([^)]+\.md)\)", file.read_text(encoding="utf-8")):
+                    self.assertTrue((file.parent / target).is_file(), f"{file} -> {target}")
+            self.assertIn("**12 open roles**", texts[-1])
+
+            _write_database(path, "Summer", jobs[:1])
+            self.assertEqual(list((Path(directory) / "summer").glob("page-*.md")), [])
+            self.assertNotIn("Page 1", path.read_text(encoding="utf-8"))
 
 
 class RenderTests(unittest.TestCase):

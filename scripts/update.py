@@ -3,7 +3,9 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import sys
+from collections import Counter
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -11,16 +13,22 @@ from typing import Any
 if __package__ in {None, ""}:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts.boards import Board, discover_boards, fetch_direct_boards  # noqa: E402
+from scripts.archive import save_archive, split_closed_jobs  # noqa: E402
+from scripts.boards import Board, RateGate, discover_boards, fetch_direct_boards  # noqa: E402
 from scripts.career_sites import save_site_state, scan_company_sites  # noqa: E402
 from scripts.discovery import prioritized_board_keys, split_jobright_discoveries  # noqa: E402
+from scripts.liveness import verify_workday_jobs  # noqa: E402
 from scripts.models import Observation  # noqa: E402
-from scripts.normalize import reported_job_url  # noqa: E402
+from scripts.normalize import job_id, reported_job_url  # noqa: E402
 from scripts.render import render_repository  # noqa: E402
 from scripts.sources import fetch_upstreams  # noqa: E402
 from scripts.state import eligible, merge_state  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+# One inexpensive request per board, so these are read on every run instead of in rotation.
+_EVERY_RUN_ATS = frozenset({"ashby", "greenhouse", "lever"})
+# GitHub rejects any push containing a file over 100 MiB, which would freeze every listing.
+_FILE_WARNING_BYTES = 50 * 1024 * 1024
 
 
 def _load_json(path: Path, fallback: dict[str, Any]) -> dict[str, Any]:
@@ -41,15 +49,41 @@ def _bounded_ats_batch(
 ) -> list[Board]:
     """Keep rate-limited public boards useful without overwhelming their guest endpoints."""
 
-    workable = [board for board in boards if board.get("ats") == "workable"]
-    others = [board for board in boards if board.get("ats") != "workable"]
-    workable.sort(
+    # Reordering every run means a rate limit does not always cost the same boards their turn.
+    ordered = sorted(
+        boards,
         key=lambda board: (
             board["key"] not in priority_keys,
             hashlib.sha256(f"{quarter}:{board['key']}".encode()).hexdigest(),
-        )
+        ),
     )
+    workable = [board for board in ordered if board.get("ats") == "workable"]
+    others = [board for board in ordered if board.get("ats") != "workable"]
     return [*others, *workable[:4]]
+
+
+def _failure_reasons(errors: dict[str, str]) -> str:
+    reasons: Counter[str] = Counter()
+    for name, error in errors.items():
+        kind = name.split(":", 2)[1] if name.startswith("ats:") else name.split(":", 1)[0]
+        status = re.search(r"HTTP (?:Error )?(\d{3})", error)
+        if status:
+            reason = f"HTTP {status.group(1)}"
+        else:
+            reason = "timeout" if "timed out" in error else "other"
+        reasons[f"{kind} {reason}"] += 1
+    return ", ".join(f"{reason}={count}" for reason, count in reasons.most_common(12))
+
+
+def _warn_about_large_files(root: Path) -> None:
+    for directory in ("archive", "data", "internships", "new-grad"):
+        for path in sorted((root / directory).rglob("*")):
+            if path.is_file() and path.stat().st_size > _FILE_WARNING_BYTES:
+                size = path.stat().st_size // (1024 * 1024)
+                print(
+                    f"::warning::{path.relative_to(root)} is {size} MiB; "
+                    "GitHub rejects files over 100 MiB"
+                )
 
 
 def _quarantine_report(observations: list[Observation]) -> dict[str, Any]:
@@ -117,6 +151,7 @@ def main() -> int:
         for board in boards
         if (
             board["key"] not in existing_keys
+            or board["ats"] in _EVERY_RUN_ATS
             or _poll_slot(board["key"]) == slot
             or board["key"] in priority_keys
         )
@@ -126,7 +161,8 @@ def main() -> int:
         priority_keys,
         quarter=int(now.timestamp() // 900),
     )
-    direct, direct_errors = fetch_direct_boards(boards_to_poll)
+    workday_gate = RateGate()
+    direct, direct_errors = fetch_direct_boards(boards_to_poll, workday_gate=workday_gate)
     snapshots = (*upstreams, *site_snapshots, *direct)
     site_observations = [item for snapshot in site_snapshots for item in snapshot.observations]
     direct_observations = [item for snapshot in direct for item in snapshot.observations]
@@ -136,13 +172,30 @@ def main() -> int:
     previous = _load_json(
         ROOT / "data/jobs.json", {"schema_version": 2, "country": "United States", "jobs": []}
     )
+    confirmed_live, confirmed_gone = verify_workday_jobs(
+        previous["jobs"],
+        observed_ids={job_id(observation) for observation in observations},
+        today=today,
+        gate=workday_gate,
+    )
     payload = merge_state(
         previous,
         observations,
         complete_sources=complete_sources,
         today=today,
+        confirmed_live=confirmed_live,
+        confirmed_gone=confirmed_gone,
     )
-    render_repository(ROOT, payload, boards, _quarantine_report(observations))
+    payload, archived = split_closed_jobs(payload, today=today)
+    # Archive first: if a later write fails, a role is recorded twice rather than lost.
+    save_archive(ROOT / "archive/closed", archived)
+    render_repository(
+        ROOT,
+        payload,
+        boards,
+        _quarantine_report(observations),
+        updated_at=now.strftime("%Y-%m-%d %H:%M UTC"),
+    )
     save_site_state(ROOT / "data/sites.json", next_site_payload)
 
     open_jobs = sum(job.get("status") == "open" for job in payload["jobs"])
@@ -156,6 +209,11 @@ def main() -> int:
         f"{len(site_boards)} ATS boards, resolved {len(site_observations)} direct links, and "
         f"prioritized {len(priority_keys)} known employer boards."
     )
+    print(
+        f"Checked unlisted Workday postings: {len(confirmed_live)} still live, "
+        f"{len(confirmed_gone)} removed. Archived {sum(map(len, archived.values()))} closed roles."
+    )
+    _warn_about_large_files(ROOT)
     errors = {**upstream_errors, **site_errors, **direct_errors}
     if errors:
         by_kind: dict[str, int] = {}
@@ -169,6 +227,7 @@ def main() -> int:
             by_kind[kind] = by_kind.get(kind, 0) + 1
         summary = ", ".join(f"{kind}={count}" for kind, count in sorted(by_kind.items()))
         print(f"warning: {len(errors)} sources unavailable this run ({summary})", file=sys.stderr)
+        print(f"  reasons: {_failure_reasons(errors)}", file=sys.stderr)
         for name, error in sorted(errors.items())[:8]:
             print(f"  {name}: {error}", file=sys.stderr)
         if len(errors) > 8:

@@ -5,9 +5,10 @@ import json
 import re
 import socket
 import time
+from http.client import HTTPException
 from typing import Any, cast
-from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin, urlsplit
+from urllib.error import HTTPError
+from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 _MAX_BYTES = 50 * 1024 * 1024
@@ -32,7 +33,18 @@ _NETWORK_HOST_SUFFIXES = (
     ".myworkdaysite.com",
     ".oraclecloud.com",
 )
+_RETRYABLE_STATUSES = frozenset({408, 429, 500, 502, 503, 504})
+_MAX_RETRY_AFTER_SECONDS = 10.0
 _HOST_LABEL = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
+
+
+class RequestError(OSError):
+    """A failed request, keeping the HTTP status and a short body when a server answered."""
+
+    def __init__(self, message: str, *, status: int | None = None, body: bytes = b"") -> None:
+        super().__init__(message)
+        self.status = status
+        self.body = body
 
 
 class _NoRedirects(HTTPRedirectHandler):
@@ -113,6 +125,31 @@ def _validated_public_url(url: str) -> str:
     return url
 
 
+def _retry_delay(error: Exception, attempt: int) -> float | None:
+    """Return how long to wait before retrying, or None when retrying cannot help."""
+
+    backoff: float = 0.5 * (2**attempt)
+    if not isinstance(error, HTTPError):
+        return backoff
+    if error.code not in _RETRYABLE_STATUSES:
+        return None
+    if error.code != 429:
+        return backoff
+    # Hammering a host that asked us to slow down only prolongs the block.
+    try:
+        requested = float(error.headers.get("Retry-After") or "")
+    except ValueError:
+        return None
+    return max(requested, backoff) if requested <= _MAX_RETRY_AFTER_SECONDS else None
+
+
+def _error_body(error: HTTPError) -> bytes:
+    try:
+        return error.read(2_048)
+    except (OSError, HTTPException):
+        return b""
+
+
 def _request(
     url: str,
     *,
@@ -134,11 +171,20 @@ def _request(
             if len(payload) > _MAX_BYTES:
                 raise ValueError(f"response exceeded {_MAX_BYTES} bytes")
             return payload
-        except (HTTPError, URLError, TimeoutError) as error:
+        except (OSError, HTTPException) as error:
             last_error = error
+            delay = _retry_delay(error, attempt)
+            if delay is None:
+                break
             if attempt < 2:
-                time.sleep(0.5 * (2**attempt))
-    raise OSError(f"request failed for {url}: {last_error}")
+                time.sleep(delay)
+    if isinstance(last_error, HTTPError):
+        raise RequestError(
+            f"request failed for {url}: {last_error}",
+            status=last_error.code,
+            body=_error_body(last_error),
+        )
+    raise RequestError(f"request failed for {url}: {last_error}")
 
 
 def get_text(url: str) -> str:
@@ -165,9 +211,14 @@ def get_public_html(url: str, *, timeout: float = 10.0) -> tuple[str, str]:
             location = error.headers.get("Location")
             if not location:
                 raise OSError(f"public redirect lacked a destination: {current}") from error
-            current = urljoin(current, location)
+            # Sites commonly send unescaped spaces here, which http.client refuses to request.
+            current = urljoin(current, quote(location, safe="%/:=&?~#+!$,;'@()*[]"))
             continue
-        except (URLError, TimeoutError) as error:
+        except HTTPException as error:
+            # Truncated and malformed responses are not OSErrors, and their text can quote the
+            # redirect URL, so report only the kind of failure.
+            raise OSError(f"public site sent a broken response: {type(error).__name__}") from error
+        except OSError as error:
             raise OSError(f"public request failed for {current}: {error}") from error
         if len(payload) > _MAX_HTML_BYTES:
             raise ValueError(f"public response exceeded {_MAX_HTML_BYTES} bytes")

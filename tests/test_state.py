@@ -69,6 +69,63 @@ class StateTests(unittest.TestCase):
         state = merge_state(state, [], complete_sources=set(), today="2026-08-02")
         self.assertEqual(state["jobs"][0]["missed_runs"], 0)
 
+    def test_closed_role_stops_changing(self) -> None:
+        state = merge_state({"jobs": []}, [role()], complete_sources={"feed"}, today="2026-08-01")
+        for today in ("2026-08-02", "2026-08-03"):
+            state = merge_state(state, [], complete_sources={"feed"}, today=today)
+        later = merge_state(state, [], complete_sources={"feed"}, today="2026-08-09")
+        self.assertEqual(later, state)
+
+    def test_role_unseen_for_a_month_closes_even_if_its_source_is_dead(self) -> None:
+        state = merge_state({"jobs": []}, [role()], complete_sources={"feed"}, today="2026-08-01")
+        state = merge_state(state, [], complete_sources=set(), today="2026-08-31")
+        self.assertEqual(state["jobs"][0]["status"], "open")
+        state = merge_state(state, [], complete_sources=set(), today="2026-09-01")
+        self.assertEqual(state["jobs"][0]["status"], "closed")
+
+    def test_records_without_last_seen_get_a_full_grace_period(self) -> None:
+        state = merge_state({"jobs": []}, [role()], complete_sources={"feed"}, today="2026-08-01")
+        del state["jobs"][0]["last_seen"]
+        state = merge_state(state, [], complete_sources=set(), today="2026-12-26")
+        self.assertEqual(state["jobs"][0]["status"], "open")
+        self.assertEqual(state["jobs"][0]["last_seen"], "2026-12-26")
+
+    def test_link_checks_close_or_renew_a_role(self) -> None:
+        state = merge_state({"jobs": []}, [role()], complete_sources={"feed"}, today="2026-08-01")
+        ids = {state["jobs"][0]["id"]}
+        live = merge_state(
+            state, [], complete_sources=set(), today="2026-12-26", confirmed_live=ids
+        )
+        self.assertEqual(live["jobs"][0]["status"], "open")
+        self.assertEqual(live["jobs"][0]["last_seen"], "2026-12-26")
+        gone = merge_state(
+            state, [], complete_sources=set(), today="2026-08-02", confirmed_gone=ids
+        )
+        self.assertEqual(gone["jobs"][0]["closed_at"], "2026-08-02")
+
+    def test_dead_employer_link_is_not_reused_for_a_jobright_listing(self) -> None:
+        direct = role("ats:workday:example", "https://example.wd5.myworkdayjobs.com/C/job/A/I_R1")
+        listing = role("jobright-swe-internships", "https://jobright.ai/jobs/info/1")
+        state = merge_state(
+            {"jobs": []}, [direct, listing], complete_sources=set(), today="2026-08-01"
+        )
+        self.assertEqual(len(state["jobs"]), 1)
+        ids = {state["jobs"][0]["id"]}
+
+        live = merge_state(
+            state, [listing], complete_sources=set(), today="2026-08-02", confirmed_live=ids
+        )
+        self.assertEqual([job["url"] for job in live["jobs"]], [direct.url])
+        self.assertEqual(live["jobs"][0]["link_checked"], "2026-08-02")
+
+        gone = merge_state(
+            live, [listing], complete_sources=set(), today="2026-08-03", confirmed_gone=ids
+        )
+        self.assertEqual(
+            {job["url"]: job["status"] for job in gone["jobs"]},
+            {direct.url: "closed", listing.url: "open"},
+        )
+
     def test_duplicates_merge_provenance(self) -> None:
         first = role("community", "https://company.com/job?gh_jid=123")
         second = role("ats:greenhouse:example", "https://job-boards.greenhouse.io/example/jobs/123")

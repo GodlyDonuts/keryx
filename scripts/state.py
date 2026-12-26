@@ -4,6 +4,7 @@ import hashlib
 import re
 from collections import defaultdict
 from copy import deepcopy
+from datetime import date, timedelta
 from typing import Any
 
 from .discovery import company_key
@@ -337,6 +338,7 @@ def _current_jobs(
             "academic_eligibility": academic_eligibility,
             "status": "open",
             "first_seen": today,
+            "last_seen": today,
             "last_changed": today,
             "closed_at": None,
             "missed_runs": 0,
@@ -415,13 +417,26 @@ def merge_state(
     complete_sources: set[str],
     today: str,
     close_after_misses: int = 2,
+    close_after_unseen_days: int = 30,
+    confirmed_live: set[str] | None = None,
+    confirmed_gone: set[str] | None = None,
 ) -> dict[str, Any]:
+    confirmed_live = confirmed_live or set()
+    confirmed_gone = confirmed_gone or set()
+    unseen_cutoff = (
+        date.fromisoformat(today) - timedelta(days=close_after_unseen_days)
+    ).isoformat()
     previous_jobs = {
         str(job["id"]): deepcopy(job)
         for job in previous_payload.get("jobs", [])
         if isinstance(job, dict) and job.get("id")
     }
-    current = _current_jobs(observations, today, list(previous_jobs.values()))
+    current = _current_jobs(
+        observations,
+        today,
+        # A Jobright listing must not keep reusing an employer link known to be dead.
+        [job for identifier, job in previous_jobs.items() if identifier not in confirmed_gone],
+    )
     merged: dict[str, dict[str, Any]] = {}
     migrated_previous_ids: set[str] = set()
 
@@ -470,6 +485,10 @@ def merge_state(
             if _material(job) != _material(previous)
             else previous.get("last_changed") or today
         )
+        if identifier in confirmed_live:
+            job["link_checked"] = today
+        elif previous.get("link_checked"):
+            job["link_checked"] = previous["link_checked"]
         merged[identifier] = job
 
     for identifier, previous in previous_jobs.items():
@@ -494,12 +513,26 @@ def merge_state(
             _protect_link(job, previous_source_list, reported_previous.url)
         elif job.get("link_status") != "unverified":
             continue
-        if previous_sources and previous_sources.issubset(complete_sources):
-            job["missed_runs"] = int(job.get("missed_runs", 0)) + 1
-            if job["missed_runs"] >= close_after_misses and job.get("status") == "open":
-                job["status"] = "closed"
-                job["closed_at"] = today
-                job["last_changed"] = today
+        # Closed roles are settled. Counting further misses rewrote every one of them every run.
+        if job.get("status") == "open":
+            if identifier in confirmed_live:
+                job["last_seen"] = today
+                job["link_checked"] = today
+                job["missed_runs"] = 0
+            else:
+                # Records from before this field existed start their grace period now.
+                job.setdefault("last_seen", today)
+                if previous_sources and previous_sources.issubset(complete_sources):
+                    job["missed_runs"] = int(job.get("missed_runs", 0)) + 1
+                # A source that disappears never completes again, so age is the only signal left.
+                if (
+                    identifier in confirmed_gone
+                    or int(job.get("missed_runs", 0)) >= close_after_misses
+                    or job["last_seen"] < unseen_cutoff
+                ):
+                    job["status"] = "closed"
+                    job["closed_at"] = today
+                    job["last_changed"] = today
         merged[identifier] = job
 
     for job in merged.values():

@@ -1,17 +1,23 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Mapping
+import threading
+import time
+from collections.abc import Callable, Mapping
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import UTC, datetime
-from typing import TypedDict
+from typing import TypedDict, TypeVar
 from urllib.parse import urlencode, urlsplit
 
 from .models import Observation, Snapshot
-from .net import get_json, get_text, post_json
+from .net import RequestError, get_json, get_text, post_json
 from .normalize import clean_text, infer_program, is_technical, iso_date, sanitize_job_url
 
 _BOARD_COMPONENT = re.compile(r"(?:[A-Za-z0-9._-]|%[0-9A-Fa-f]{2}){1,128}")
+# Quotes, braces, and brackets come from URLs scraped out of embedded JSON, never real boards.
+_ENCODED_DELIMITER = re.compile(r"%(?:22|3c|3e|5c|7b|7d)", re.IGNORECASE)
+_WORKDAY_WORKERS = 6
+_T = TypeVar("_T")
 _RESERVED_BOARD_COMPONENTS = (
     "assets",
     "embed",
@@ -39,9 +45,51 @@ class Board(TypedDict, total=False):
     wd: str
 
 
+class RateGate:
+    """Pause a shared host after repeated 429 responses, then stop calling it for this run."""
+
+    def __init__(self, *, threshold: int = 12, cooldown: float = 20.0, max_trips: int = 3) -> None:
+        self._threshold = threshold
+        self._cooldown = cooldown
+        self._max_trips = max_trips
+        self._lock = threading.Lock()
+        self._consecutive = 0
+        self._trips = 0
+        self._resume_at = 0.0
+
+    def call(self, request: Callable[[], _T]) -> _T:
+        with self._lock:
+            if self._trips >= self._max_trips:
+                raise OSError("skipped after repeated rate limiting (HTTP 429)")
+            delay = self._resume_at - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+        try:
+            result = request()
+        except RequestError as error:
+            if error.status == 429:
+                self._record_limit()
+            raise
+        with self._lock:
+            self._consecutive = 0
+        return result
+
+    def _record_limit(self) -> None:
+        with self._lock:
+            self._consecutive += 1
+            if self._consecutive >= self._threshold:
+                self._consecutive = 0
+                self._trips += 1
+                self._resume_at = time.monotonic() + self._cooldown
+
+
 def _safe_component(value: object) -> bool:
     text = str(value or "")
-    return text not in {".", ".."} and _BOARD_COMPONENT.fullmatch(text) is not None
+    return (
+        text not in {".", ".."}
+        and _BOARD_COMPONENT.fullmatch(text) is not None
+        and _ENCODED_DELIMITER.search(text) is None
+    )
 
 
 def _reserved_component(value: object) -> bool:
@@ -546,6 +594,7 @@ def _bamboohr(board: Board) -> Snapshot:
 def _oracle(board: Board) -> Snapshot:
     source_id, _, source_url = _source(board)
     rows: dict[str, Mapping[str, object]] = {}
+    complete = True
     for term in ("intern", "co-op", "new grad"):
         for offset in (0, 100):
             finder = (
@@ -578,6 +627,9 @@ def _oracle(board: Board) -> Snapshot:
                 isinstance(total, int) and offset + len(requisitions) >= total
             ):
                 break
+        else:
+            # More results exist than were read, so absence here does not mean a role closed.
+            complete = False
 
     observations: list[Observation] = []
     for identifier, row in rows.items():
@@ -610,7 +662,7 @@ def _oracle(board: Board) -> Snapshot:
         )
         if observation:
             observations.append(observation)
-    return Snapshot(source_id, tuple(observations), complete=True)
+    return Snapshot(source_id, tuple(observations), complete=complete)
 
 
 def _workday(board: Board) -> Snapshot:
@@ -677,16 +729,32 @@ def fetch_board(board: Board) -> Snapshot:
 
 
 def fetch_direct_boards(
-    boards: list[Board], *, max_workers: int = 16
+    boards: list[Board], *, max_workers: int = 16, workday_gate: RateGate | None = None
 ) -> tuple[tuple[Snapshot, ...], dict[str, str]]:
     snapshots: list[Snapshot] = []
     errors: dict[str, str] = {}
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        futures = {executor.submit(fetch_board, board): board["key"] for board in boards}
+    gate = workday_gate or RateGate()
+
+    def fetch_workday(board: Board) -> Snapshot:
+        return gate.call(lambda: fetch_board(board))
+
+    # Every Workday tenant sits behind one shared rate limiter, so those boards get a small pool.
+    with (
+        ThreadPoolExecutor(max_workers=max_workers) as executor,
+        ThreadPoolExecutor(max_workers=min(max_workers, _WORKDAY_WORKERS)) as workday_executor,
+    ):
+        futures = {
+            (
+                workday_executor.submit(fetch_workday, board)
+                if board.get("ats") == "workday"
+                else executor.submit(fetch_board, board)
+            ): board["key"]
+            for board in boards
+        }
         for future in as_completed(futures):
             key = futures[future]
             try:
                 snapshots.append(future.result())
-            except (OSError, ValueError, KeyError) as error:
-                errors[f"ats:{key}"] = str(error)
+            except Exception as error:  # one board must not stop the others
+                errors[f"ats:{key}"] = str(error) or type(error).__name__
     return tuple(sorted(snapshots, key=lambda item: item.source_id)), errors

@@ -2,13 +2,12 @@ from __future__ import annotations
 
 import hashlib
 import json
-import os
 import re
-import tempfile
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, urlsplit
 
+from .files import write_text
 from .normalize import canonical_url, reported_job_url
 from .qualifications import ACADEMIC_EXTRACTOR_VERSION
 
@@ -32,6 +31,8 @@ _DATABASES = (
         "US New-Graduate Roles — Cycle Not Stated",
     ),
 )
+# GitHub refuses to display or silently truncates larger Markdown files.
+_MAX_PAGE_BYTES = 200_000
 _LINK_STATUSES = frozenset(
     {"ats-verified", "cross-source", "platform-structured", "source-reported", "unverified"}
 )
@@ -56,20 +57,6 @@ _CYCLE_LABELS = {
     "2026": "2026",
     "unscheduled": "Not listed",
 }
-
-
-def _write(path: Path, text: str) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    descriptor, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
-    temporary = Path(temporary_name)
-    try:
-        with os.fdopen(descriptor, "w", encoding="utf-8") as handle:
-            handle.write(text)
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
 
 
 def _cell(value: object) -> str:
@@ -148,7 +135,81 @@ def _academic_eligibility(job: dict[str, Any]) -> str:
     return f"{_cell(eligibility.get('summary'))}<br><sub>{' · '.join(details)}</sub>"
 
 
-def _markdown(title: str, jobs: list[dict[str, Any]], *, count_label: str = "open roles") -> str:
+def _job_row(job: dict[str, Any]) -> str:
+    return (
+        "| "
+        + " | ".join(
+            (
+                _cell(job.get("company")),
+                _cell(job.get("title")),
+                _cell(job.get("location")),
+                _academic_eligibility(job),
+                _cell(job.get("posted_at")),
+                _source_links(job),
+                _apply_link(job),
+            )
+        )
+        + " |"
+    )
+
+
+def _paginate(rows: list[str]) -> list[list[str]]:
+    pages: list[list[str]] = [[]]
+    size = 0
+    for row in rows:
+        row_size = len(row.encode("utf-8")) + 1
+        if pages[-1] and size + row_size > _MAX_PAGE_BYTES:
+            pages.append([])
+            size = 0
+        pages[-1].append(row)
+        size += row_size
+    return pages
+
+
+def _page_navigation(stem: str, page: int, total: int) -> str:
+    """Link sibling pages; page 1 lives beside the directory holding the others."""
+
+    def link(target: int, label: str) -> str:
+        if target == 1:
+            return f"[{label}](../{stem}.md)"
+        return f"[{label}]({f'{stem}/' if page == 1 else ''}page-{target}.md)"
+
+    numbers = " ".join(
+        f"**{number}**" if number == page else link(number, str(number))
+        for number in range(1, total + 1)
+    )
+    items = [f"Page {page} of {total}"]
+    if page > 1:
+        items.append(link(page - 1, "← Newer"))
+    items.append(numbers)
+    if page < total:
+        items.append(link(page + 1, "Older →"))
+    return " · ".join(items)
+
+
+def _write_database(path: Path, title: str, jobs: list[dict[str, Any]]) -> None:
+    pages = _paginate([_job_row(job) for job in jobs])
+    directory = path.with_suffix("")
+    for number, rows in enumerate(pages, start=1):
+        navigation = _page_navigation(path.stem, number, len(pages)) if len(pages) > 1 else ""
+        write_text(
+            path if number == 1 else directory / f"page-{number}.md",
+            _markdown(title, rows, count=len(jobs), navigation=navigation),
+        )
+    for stale in directory.glob("page-*.md"):
+        suffix = stale.stem.removeprefix("page-")
+        if suffix.isdigit() and int(suffix) > len(pages):
+            stale.unlink()
+
+
+def _markdown(
+    title: str,
+    rows: list[str],
+    *,
+    count: int,
+    count_label: str = "open roles",
+    navigation: str = "",
+) -> str:
     lines = [
         f"# {title}",
         "",
@@ -160,10 +221,12 @@ def _markdown(title: str, jobs: list[dict[str, Any]], *, count_label: str = "ope
         "> **Not stated** means no requirement was detected in available posting text; "
         "**not available** means Keryx did not receive the full posting text.",
         "",
-        f"**{len(jobs)} {count_label}**",
+        f"**{count} {count_label}**",
         "",
     ]
-    if not jobs:
+    if navigation:
+        lines.extend([navigation, ""])
+    if not rows:
         lines.extend(["_No open roles currently indexed._", ""])
         return "\n".join(lines)
     lines.extend(
@@ -172,23 +235,10 @@ def _markdown(title: str, jobs: list[dict[str, Any]], *, count_label: str = "ope
             "|---|---|---|---|---|---|---|",
         ]
     )
-    for job in jobs:
-        lines.append(
-            "| "
-            + " | ".join(
-                (
-                    _cell(job.get("company")),
-                    _cell(job.get("title")),
-                    _cell(job.get("location")),
-                    _academic_eligibility(job),
-                    _cell(job.get("posted_at")),
-                    _source_links(job),
-                    _apply_link(job),
-                )
-            )
-            + " |"
-        )
+    lines.extend(rows)
     lines.append("")
+    if navigation:
+        lines.extend([navigation, ""])
     return "\n".join(lines)
 
 
@@ -208,13 +258,14 @@ def _sort_jobs(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def _count_table(counts: dict[tuple[str, str], int]) -> str:
+def _count_table(counts: dict[tuple[str, str], int], updated_at: str | None = None) -> str:
     internships = sum(count for (program, _), count in counts.items() if program == "internship")
     new_grad = sum(count for (program, _), count in counts.items() if program == "new-grad")
     return "\n".join(
         (
             f"**{internships:,} internships · {new_grad:,} new-grad roles · "
-            f"{internships + new_grad:,} total openings**",
+            f"{internships + new_grad:,} total openings**"
+            + (f"<br><sub>Last updated {updated_at}</sub>" if updated_at else ""),
             "",
             "### 🎓 Internships",
             "",
@@ -401,6 +452,8 @@ def render_repository(
     payload: dict[str, Any],
     boards: object,
     quarantine: object | None = None,
+    *,
+    updated_at: str | None = None,
 ) -> None:
     _validate_publishable_jobs(payload["jobs"])
     open_jobs = [job for job in payload["jobs"] if job.get("status") == "open"]
@@ -410,19 +463,32 @@ def render_repository(
             [job for job in open_jobs if job["program"] == program and job["cycle"] == cycle]
         )
         counts[(program, cycle)] = len(jobs)
-        _write(root / relative_path, _markdown(title, jobs))
+        _write_database(root / relative_path, title, jobs)
 
     closed = _sort_jobs([job for job in payload["jobs"] if job.get("status") == "closed"])
-    _write(
-        root / "archive/closed.md",
-        _markdown("Closed US Opportunities", closed, count_label="closed roles"),
+    closed_rows = _paginate([_job_row(job) for job in closed])[0]
+    closed_note = (
+        f"Showing the {len(closed_rows)} most recently posted. The rest are in "
+        "[data/jobs.json](../data/jobs.json) and the monthly files in [closed](closed)."
+        if len(closed_rows) < len(closed)
+        else ""
     )
-    _write(root / "data/jobs.json", json.dumps(payload, indent=2, sort_keys=True) + "\n")
-    _write(
+    write_text(
+        root / "archive/closed.md",
+        _markdown(
+            "Recently Closed US Opportunities",
+            closed_rows,
+            count=len(closed),
+            count_label="closed roles",
+            navigation=closed_note,
+        ),
+    )
+    write_text(root / "data/jobs.json", json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    write_text(
         root / "data/boards.json",
         json.dumps({"schema_version": 1, "boards": boards}, indent=2, sort_keys=True) + "\n",
     )
-    _write(
+    write_text(
         root / "data/quarantine.json",
         json.dumps(
             quarantine or {"schema_version": 1, "quarantined": []},
@@ -438,7 +504,7 @@ def render_repository(
         readme,
         "<!-- COUNTS:START -->",
         "<!-- COUNTS:END -->",
-        _count_table(counts),
+        _count_table(counts, updated_at),
     )
     readme = _replace_generated_block(
         readme,
@@ -452,4 +518,4 @@ def render_repository(
         "<!-- LATEST-NEW-GRAD:END -->",
         _latest_table(open_jobs, "new-grad"),
     )
-    _write(readme_path, readme)
+    write_text(readme_path, readme)
