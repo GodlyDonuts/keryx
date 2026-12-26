@@ -272,6 +272,10 @@ def external_identity(url: str, fallback: str) -> str:
     return canonical or fallback
 
 
+def is_workday_host(host: object) -> bool:
+    return str(host or "").endswith((".myworkdayjobs.com", ".myworkdaysite.com"))
+
+
 def job_id(observation: Observation) -> str:
     identity = external_identity(observation.url, observation.external_id)
     digest = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:24]

@@ -26,7 +26,8 @@ from scripts.state import eligible, merge_state  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 # One inexpensive request per board, so these are read on every run instead of in rotation.
-_EVERY_RUN_ATS = frozenset({"ashby", "greenhouse", "lever"})
+# Greenhouse stays in rotation: reading all of its boards at once gets the runner rate limited.
+_EVERY_RUN_ATS = frozenset({"ashby", "lever"})
 # GitHub rejects any push containing a file over 100 MiB, which would freeze every listing.
 _FILE_WARNING_BYTES = 50 * 1024 * 1024
 

@@ -83,6 +83,14 @@ class StateTests(unittest.TestCase):
         state = merge_state(state, [], complete_sources=set(), today="2026-09-01")
         self.assertEqual(state["jobs"][0]["status"], "closed")
 
+    def test_unseen_workday_role_waits_for_a_link_check(self) -> None:
+        url = "https://example.wd5.myworkdayjobs.com/C/job/A/I_R1"
+        state = merge_state(
+            {"jobs": []}, [role(url=url)], complete_sources={"feed"}, today="2026-08-01"
+        )
+        state = merge_state(state, [], complete_sources=set(), today="2026-12-26")
+        self.assertEqual(state["jobs"][0]["status"], "open")
+
     def test_records_without_last_seen_get_a_full_grace_period(self) -> None:
         state = merge_state({"jobs": []}, [role()], complete_sources={"feed"}, today="2026-08-01")
         del state["jobs"][0]["last_seen"]

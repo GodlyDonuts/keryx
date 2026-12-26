@@ -48,7 +48,7 @@ class Board(TypedDict, total=False):
 class RateGate:
     """Pause a shared host after repeated 429 responses, then stop calling it for this run."""
 
-    def __init__(self, *, threshold: int = 12, cooldown: float = 20.0, max_trips: int = 3) -> None:
+    def __init__(self, *, threshold: int = 12, cooldown: float = 15.0, max_trips: int = 8) -> None:
         self._threshold = threshold
         self._cooldown = cooldown
         self._max_trips = max_trips

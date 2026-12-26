@@ -14,6 +14,7 @@ from .normalize import (
     is_recruiting_platform_url,
     is_technical,
     is_us_role,
+    is_workday_host,
     job_id,
     reported_job_url,
 )
@@ -528,7 +529,12 @@ def merge_state(
                 if (
                     identifier in confirmed_gone
                     or int(job.get("missed_runs", 0)) >= close_after_misses
-                    or job["last_seen"] < unseen_cutoff
+                    or (
+                        job["last_seen"] < unseen_cutoff
+                        # Workday often refuses CI traffic for long stretches, so not seeing its
+                        # roles proves nothing. Those close only when a link check says so.
+                        and not is_workday_host(job.get("url_host"))
+                    )
                 ):
                     job["status"] = "closed"
                     job["closed_at"] = today
