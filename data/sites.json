@@ -1072,7 +1072,7 @@
       "company": "Black & Veatch",
       "error": "public request failed for https://www.bv.com/en-US/Home: HTTP Error 404: Not Found",
       "key": "045274256e4fdb25278f972a",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://bv.com/Home"
     },
     {
@@ -1234,7 +1234,7 @@
       "company": "QTS Data Centers",
       "error": "public requests require HTTPS and a hostname",
       "key": "04fb7e4bae6512e5a0fd2a39",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.qtsdatacenters.com/"
     },
     {
@@ -1450,7 +1450,7 @@
       "company": "BAE Systems",
       "error": "public request failed for https://www.baesystems.com/: HTTP Error 403: Forbidden",
       "key": "05c19cb6138277917363a4de",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.baesystems.com/"
     },
@@ -2713,7 +2713,7 @@
       "company": "MaineHealth",
       "error": "public request failed for https://www.mainehealth.org/: HTTP Error 403: Forbidden",
       "key": "0b0a931d9b71f4c8c05a7565",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://mainehealth.org/"
     },
@@ -3857,7 +3857,7 @@
       "company": "AtkinsR\u00e9alis",
       "error": "public request failed for https://www.atkinsrealis.com/: HTTP Error 403: Forbidden",
       "key": "0fd47b58cc44aa68dc5a8df2",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.atkinsrealis.com/"
     },
     {
@@ -4170,7 +4170,7 @@
       "company": "Spencer's",
       "error": "public request failed for https://www.spencersonline.com/: The read operation timed out",
       "key": "112703b500260463204131f5",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.spencersonline.com/"
     },
     {
@@ -4287,7 +4287,7 @@
       "boards": [],
       "company": "Entegris",
       "key": "117d2342a49b7473ff4e21f5",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.entegris.com/"
     },
@@ -4944,7 +4944,7 @@
       "company": "MGM Resorts International",
       "error": "public request failed for https://www.mgmresorts.com/: The read operation timed out",
       "key": "140330e7771ea6fe479caadf",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://mgmresorts.com/"
     },
     {
@@ -5345,7 +5345,7 @@
       "company": "United Airlines",
       "error": "public request failed for https://www.united.com/: The read operation timed out",
       "key": "15c9c7cc00095b88622bc47e",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.united.com/"
     },
     {
@@ -6189,7 +6189,7 @@
       "company": "Mayo Clinic",
       "error": "public request failed for https://www.mayoclinic.org/: HTTP Error 403: Forbidden",
       "key": "19affc59acf2df264a06b2b1",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.mayoclinic.org/"
     },
     {
@@ -8308,7 +8308,7 @@
       "company": "Eames Institute",
       "error": "public request failed for https://www.eamesinstitute.org/: HTTP Error 429: Too Many Requests",
       "key": "2116e93ad7788e7fe80ff735",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.eamesinstitute.org/"
     },
     {
@@ -10380,7 +10380,7 @@
       "company": "Wesco",
       "error": "public request failed for https://www.wesco.com/us/en.html: HTTP Error 403: Forbidden",
       "key": "29881ac2f6968f00950555ff",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.wesco.com/us/en.html"
     },
     {
@@ -11205,7 +11205,7 @@
       "company": "Nokia",
       "error": "public request failed for https://www.nokia.com/: HTTP Error 403: Forbidden",
       "key": "2ced4544077d31a1eecf34ba",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.nokia.com/"
     },
     {
@@ -11495,7 +11495,7 @@
       "company": "Chewy",
       "error": "public request failed for https://www.chewy.com/: HTTP Error 429: Too Many Requests",
       "key": "2def7651800388563e300806",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.chewy.com/"
     },
@@ -11660,7 +11660,7 @@
       "company": "Symetra",
       "error": "public request failed for https://www.symetra.com/: HTTP Error 403: Forbidden",
       "key": "2e7748d42a674ec9af478a4f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.symetra.com/"
     },
     {
@@ -11790,7 +11790,7 @@
       "boards": [],
       "company": "Vantive",
       "key": "2ee678f40e940769fb8095e6",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.vantive.com/"
     },
@@ -12059,7 +12059,7 @@
       "company": "Study.com",
       "error": "public request failed for https://study.com/: HTTP Error 403: HTTP Forbidden",
       "key": "2fc7837d4fee139473ce78a7",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://study.com/"
     },
     {
@@ -13746,7 +13746,7 @@
       "company": "Blackstone",
       "error": "public request failed for https://www.blackstone.com/: HTTP Error 403: Forbidden",
       "key": "35a8631fb1d999800e12421d",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://blackstone.com/"
     },
     {
@@ -14162,7 +14162,7 @@
       "boards": [],
       "company": "PUMA Group",
       "key": "375cb130015f1befd3a7f442",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://us.puma.com/"
     },
@@ -14723,7 +14723,7 @@
       "company": "ZOLL Medical Corporation",
       "error": "public request failed for https://www.lifevest.zoll.com/: HTTP Error 503: Service Unavailable",
       "key": "3981002d65d5397b11bfdb49",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.lifevest.zoll.com/"
     },
     {
@@ -15104,6 +15104,13 @@
       "url": "https://www.wearelegence.com/"
     },
     {
+      "company": "Dexter",
+      "error": "public request failed for https://dextergroup.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
+      "key": "3b33e6fc22d6cc4714644dfc",
+      "last_scanned": "2026-12-26",
+      "url": "https://dextergroup.com/"
+    },
+    {
       "boards": [],
       "company": "Citi",
       "key": "3b3a311763e782cfab7c1cc3",
@@ -15221,7 +15228,7 @@
       "company": "Oracle",
       "error": "public request failed for https://www.oracle.com/: HTTP Error 403: Forbidden",
       "key": "3bdd3eb53277825b1e794d32",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.oracle.com/"
     },
     {
@@ -15415,7 +15422,7 @@
       "company": "Sigma Defense Systems LLC",
       "error": "public request failed for https://sigmadefense.com/: HTTP Error 403: Forbidden",
       "key": "3c7efded776a6bed34f6a659",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://sigmadefense.com/"
     },
     {
@@ -15524,7 +15531,7 @@
       "company": "Litera",
       "error": "public request failed for https://www.litera.com/: HTTP Error 403: Forbidden",
       "key": "3ce2e46824bc25e5b9299d16",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.litera.com/"
     },
@@ -18076,7 +18083,7 @@
       "company": "Watts Water Technologies",
       "error": "public request failed for https://www.suntouch.com/: HTTP Error 403: Forbidden",
       "key": "46f48c5dbefd17ab4ab7387c",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.suntouch.com/"
     },
     {
@@ -18629,7 +18636,7 @@
       "company": "Monster Energy",
       "error": "public request failed for https://www.monsterenergy.com/: HTTP Error 403: Forbidden",
       "key": "48ce825020fb14b448c689c1",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.monsterenergy.com/"
     },
     {
@@ -19222,7 +19229,7 @@
       "boards": [],
       "company": "Kittelson & Associates, Inc.",
       "key": "4b19d9cd0ac72e3faf780b47",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 1,
       "url": "https://kittelson.com/"
     },
@@ -20478,7 +20485,7 @@
       "boards": [],
       "company": "Brown University Health",
       "key": "4f89302a38465ea56e80869d",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.brownhealth.org/"
     },
@@ -21021,7 +21028,7 @@
       "company": "UtiliSave LLC",
       "error": "public request failed for https://www.utilisave.com/: HTTP Error 403: Forbidden",
       "key": "5186dd360709ce1923409885",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.utilisave.com/"
     },
     {
@@ -21072,7 +21079,7 @@
       ],
       "company": "Quad",
       "key": "51ae2006e13488bf7c1be80b",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.quad.com/"
     },
@@ -21424,7 +21431,7 @@
       "company": "PRISM",
       "error": "public request failed for https://www.prismrisk.gov/: HTTP Error 403: Forbidden",
       "key": "5360a23973b9762798eb4207",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.prismrisk.gov/"
     },
     {
@@ -21505,7 +21512,7 @@
       "company": "OUTRIGGER Hospitality Group",
       "error": "public request failed for https://www.outrigger.com/: HTTP Error 403: Forbidden",
       "key": "538cb00c88a3760717f4f40b",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://outrigger.com/"
     },
     {
@@ -21733,7 +21740,7 @@
       "company": "Citadel Securities",
       "error": "public request failed for https://www.citadelsecurities.com/: HTTP Error 403: Forbidden",
       "key": "544ccf2d499bbbed703cd8da",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.citadelsecurities.com/"
     },
     {
@@ -23682,7 +23689,7 @@
       "company": "PayPal",
       "error": "public request failed for https://www.paypal.com/home: HTTP Error 403: Forbidden",
       "key": "5b7226be326c6aef246f678d",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.paypal.com/home"
     },
@@ -23780,7 +23787,7 @@
       "company": "Danfoss",
       "error": "public request failed for https://www.danfoss.com/: HTTP Error 403: Forbidden",
       "key": "5bc77ee3ceb507e30e9142a8",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.danfoss.com/"
     },
@@ -24496,7 +24503,7 @@
       "company": "Hearst Magazines",
       "error": "public request failed for https://www.hearst.com/magazines: HTTP Error 403: Forbidden",
       "key": "5e807a14fa6d26b3dce5570e",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.hearst.com/magazines"
     },
     {
@@ -24672,7 +24679,7 @@
       "company": "NYC Department of Health and Mental Hygiene",
       "error": "public request failed for https://www.nyc.gov/site/doh/index.page: HTTP Error 403: Forbidden",
       "key": "5f5455cb55ab782f858c1360",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.nyc.gov/site/doh/index.page"
     },
     {
@@ -25024,7 +25031,7 @@
       "company": "Concordia Plan Services",
       "error": "public request failed for https://www.concordiaplans.org/: HTTP Error 403: Forbidden",
       "key": "610f37fe5833468394056493",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.concordiaplans.org/"
     },
     {
@@ -26376,7 +26383,7 @@
       "company": "SAP",
       "error": "public request failed for https://www.sap.com/: HTTP Error 403: Forbidden",
       "key": "66654736107967ac46480871",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.sap.com/"
     },
     {
@@ -27628,7 +27635,7 @@
       "company": "KAYAK",
       "error": "Invalid IPv6 URL",
       "key": "6aaf571413e3013f3f9e423a",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.kayak.com/"
     },
@@ -28230,7 +28237,7 @@
       "company": "Littelfuse",
       "error": "public request failed for https://www.littelfuse.com/: HTTP Error 403: Forbidden",
       "key": "6cffbf51787f841d31a22c00",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.littelfuse.com/"
     },
     {
@@ -28390,7 +28397,7 @@
       "boards": [],
       "company": "CliquePrize - Local Giveaway Marketing for Small Businesses",
       "key": "6db5e355800d70b885a2b908",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.cliqueprize.com/"
     },
@@ -28465,7 +28472,7 @@
       "company": "Ipsos in US",
       "error": "public request failed for https://ipsos-na.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ipsos-na.com'. (_ssl.c:1081)>",
       "key": "6dec96f49534b008cf989eae",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://ipsos-na.com/"
     },
     {
@@ -28771,7 +28778,7 @@
       "company": "NYS Department of Environmental Conservation",
       "error": "public requests require HTTPS and a hostname",
       "key": "6f461d6ba5efc6fff034ae4f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.dec.ny.gov/"
     },
     {
@@ -28812,7 +28819,7 @@
       "company": "AMETEK",
       "error": "public request failed for https://www.ametek.com/: HTTP Error 429: Too Many Requests",
       "key": "6f7a496616e23cc98021694f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.ametek.com/"
     },
@@ -29381,7 +29388,7 @@
       "company": "lululemon",
       "error": "public request failed for https://shop.lululemon.com/: The read operation timed out",
       "key": "724a849cab816744a470e140",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://shop.lululemon.com/"
     },
     {
@@ -29529,7 +29536,7 @@
       ],
       "company": "Q2",
       "key": "72b1aea32b341f75c81ed499",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.q2.com/"
     },
@@ -30251,7 +30258,7 @@
       "company": "Veolia",
       "error": "public request failed for https://www.veolia.com/fr: HTTP Error 403: Forbidden",
       "key": "758bb7a5a9954dd8bd1dcafe",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.veolia.com/fr"
     },
@@ -31227,7 +31234,7 @@
       "company": "Progress Rail, A Caterpillar Company",
       "error": "public request failed for https://www.progressrail.com/: The read operation timed out",
       "key": "78fe5c8d76bf36c0d55e9107",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.progressrail.com/"
     },
@@ -31747,7 +31754,7 @@
       "company": "DoorDash",
       "error": "public request failed for https://www.doordash.com/: HTTP Error 403: Forbidden",
       "key": "7abe6bdcaa1530edecd6b65c",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.doordash.com/"
     },
     {
@@ -31770,7 +31777,7 @@
       "company": "Mayo Clinic Healthcare London",
       "error": "public request failed for https://www.mayoclinic.org/uk: HTTP Error 403: Forbidden",
       "key": "7ac988bf4c81feb7758eeabe",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://mayoclinichealthcare.co.uk/"
     },
     {
@@ -31929,7 +31936,7 @@
       "company": "Citadel",
       "error": "public request failed for https://www.citadel.com/: HTTP Error 403: Forbidden",
       "key": "7b436ef8b89ee85c4a6535e9",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.citadel.com/"
     },
     {
@@ -32191,7 +32198,7 @@
       "company": "NYC Department of Finance",
       "error": "public request failed for https://www.nyc.gov/html/dof/html/home/home.shtml: HTTP Error 403: Forbidden",
       "key": "7c3c6ecb4868096b03b06902",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.nyc.gov/html/dof/html/home/home.shtml"
     },
     {
@@ -32390,7 +32397,7 @@
       "company": "Center for Global Development",
       "error": "public request failed for https://www.cgdev.org/: HTTP Error 403: Forbidden",
       "key": "7cf67974ac40f642b28f61f3",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.cgdev.org/"
     },
     {
@@ -34747,7 +34754,7 @@
       "company": "SPX Technologies",
       "error": "public request failed for https://spx.com/: HTTP Error 403: Forbidden",
       "key": "87293238f5e7c38f3b042627",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.spx.com/"
     },
@@ -36440,7 +36447,7 @@
       "company": "Cushman & Wakefield",
       "error": "public request failed for https://www.cushmanwakefield.com/: HTTP Error 403: Forbidden",
       "key": "8d37c9ef521fadd30b574bd7",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.cushmanwakefield.com/"
     },
     {
@@ -37833,7 +37840,7 @@
       "company": "Zoro.com",
       "error": "public request failed for https://www.zoro.com:443/: HTTP Error 403: Forbidden",
       "key": "92cac02590451a9f81388f82",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://zoro.com/"
     },
     {
@@ -37992,7 +37999,7 @@
       "company": "City of New York",
       "error": "public request failed for https://www.nyc.gov:443/: HTTP Error 403: Forbidden",
       "key": "933f905d11093fc22ee903e2",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www1.nyc.gov/"
     },
     {
@@ -39310,7 +39317,7 @@
       "company": "Meijer",
       "error": "public request failed for https://www.meijer.com/: HTTP Error 403: Forbidden",
       "key": "98d54458ad464986308c6906",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.meijer.com/"
     },
     {
@@ -41222,7 +41229,7 @@
       "company": "RTX",
       "error": "public request failed for https://rtx.com/: HTTP Error 403: Forbidden",
       "key": "9ffce8358b05b9e90aa3d2e1",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://rtx.com/"
     },
@@ -42212,7 +42219,7 @@
       "company": "Badger Meter",
       "error": "public request failed for https://www.badgermeter.com/: HTTP Error 403: Forbidden",
       "key": "a3523e4641668a90ae081856",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://badgermeter.com/"
     },
@@ -42321,7 +42328,7 @@
       "company": "Peraton",
       "error": "public request failed for https://www.peraton.com/: HTTP Error 403: Forbidden",
       "key": "a39cb85ea53d3e892d69d546",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.peraton.com/"
     },
@@ -43056,7 +43063,7 @@
       "company": "Tempus AI",
       "error": "public request failed for https://www.tempus.com/: HTTP Error 429: Too Many Requests",
       "key": "a6625643cb6c0bce844602cc",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.tempus.com/"
     },
     {
@@ -43458,7 +43465,7 @@
       "company": "T-Mobile",
       "error": "Invalid IPv6 URL",
       "key": "a8106192bed87328c0610b3f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.t-mobile.com/"
     },
     {
@@ -44671,7 +44678,7 @@
       "company": "InterPro Pipe + Steel",
       "error": "Invalid IPv6 URL",
       "key": "acd20a19a0c4812b24754ab2",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.interprosteel.com/"
     },
     {
@@ -46898,7 +46905,7 @@
       "company": "Applied Materials",
       "error": "public request failed for https://www.appliedmaterials.com/: HTTP Error 403: Forbidden",
       "key": "b5cd5dc20fc3d7d6f0f17f86",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.appliedmaterials.com/"
     },
     {
@@ -48112,7 +48119,7 @@
       "boards": [],
       "company": "Meta",
       "key": "ba98b741dc977433833e60f1",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.meta.com/"
     },
@@ -48973,7 +48980,7 @@
       "boards": [],
       "company": "Astera Labs",
       "key": "bdad71b09275e2a3b39ac071",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.asteralabs.com/"
     },
@@ -49244,7 +49251,7 @@
       "company": "CaVU Consulting, Inc.",
       "error": "public request failed for https://cavuconsultinginc.com/: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>",
       "key": "bf0be1df868a5fd5e96ffbc3",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://cavuconsultinginc.com/"
     },
     {
@@ -50771,7 +50778,7 @@
       "company": "Applied Engineering, Inc.",
       "error": "public request failed for https://go-applied.com/: HTTP Error 403: Forbidden",
       "key": "c4c414ac7670f8ea5169a077",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://go-applied.com/"
     },
     {
@@ -52159,7 +52166,7 @@
       "company": "TE Connectivity",
       "error": "public request failed for https://www.te.com/: HTTP Error 403: Forbidden",
       "key": "ca127094ac4c16f7d0aa9a2a",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.te.com/"
     },
     {
@@ -52438,7 +52445,7 @@
       "boards": [],
       "company": "MedPro Group",
       "key": "cafd18d13c3e5fa2b61430a3",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.medpro.com/"
     },
@@ -52490,7 +52497,7 @@
       "company": "Tata Consultancy Services",
       "error": "public request failed for https://www.tcs.com/: HTTP Error 403: Forbidden",
       "key": "cb1b4f4fb4ca317c8023b438",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.tcs.com/"
     },
     {
@@ -53271,7 +53278,7 @@
       "company": "WSP in the U.S.",
       "error": "public request failed for https://www.wsp.com/en-us: HTTP Error 403: Forbidden",
       "key": "ce26e2f6b0157eb94cc09fde",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.wsp.com/en-us"
     },
     {
@@ -53447,7 +53454,7 @@
       "company": "Solar Turbines",
       "error": "public request failed for https://www.solarturbines.com/: The read operation timed out",
       "key": "cea5c5bef940afaa674ce18f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.solarturbines.com/"
     },
     {
@@ -53556,7 +53563,7 @@
       "company": "Health Advances",
       "error": "public request failed for https://www.healthadvances.com/: HTTP Error 403: Forbidden",
       "key": "cf1c4313f04999630ccef081",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.healthadvances.com/"
     },
@@ -54080,7 +54087,7 @@
       "boards": [],
       "company": "Optum",
       "key": "d0ef8490fc0f92c259772f8f",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://nm.optum.com/"
     },
@@ -54259,7 +54266,7 @@
       "company": "LG Electronics",
       "error": "public response exceeded 3145728 bytes",
       "key": "d1969c88a763a49135dc78b7",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.lg.com/"
     },
@@ -55246,7 +55253,7 @@
       "company": "StubHub",
       "error": "public request failed for https://www.stubhub.com/: HTTP Error 403: Forbidden",
       "key": "d49c81767c2616a63b2227ea",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.stubhub.com/"
     },
     {
@@ -55771,7 +55778,7 @@
       "company": "Axon",
       "error": "public request failed for https://www.axon.com/: HTTP Error 403: Forbidden",
       "key": "d6a5abf47b84616dd2379fa7",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.axon.com/"
     },
@@ -56155,7 +56162,7 @@
       "company": "Blue Cross of Idaho",
       "error": "public request failed for https://www.bcidaho.com/: HTTP Error 403: Forbidden",
       "key": "d8098f8f74524aa93fe71e21",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.bcidaho.com/"
     },
     {
@@ -56729,7 +56736,7 @@
       "company": "Analog Devices",
       "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.analog.com/"
     },
     {
@@ -56860,7 +56867,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -58376,7 +58383,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.parker.com/"
     },
     {
@@ -58561,7 +58568,7 @@
       "company": "Hearst Television",
       "error": "public request failed for https://www.hearsttelevision.com/: <urlopen error [Errno 111] Connection refused>",
       "key": "e1c09e5e0635ef7a738d4986",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.hearsttelevision.com/"
     },
     {
@@ -58877,7 +58884,7 @@
       "company": "the LEGO Group",
       "error": "public request failed for https://www.lego.com/: HTTP Error 403: Forbidden",
       "key": "e3508d0b32a0d4d029131aa3",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.lego.com/"
     },
     {
@@ -59500,7 +59507,7 @@
       "company": "Henkel",
       "error": "public request failed for https://www.henkel.com/.enodia/challenge?redirect=%2F: HTTP Error 400: Bad Request",
       "key": "e5852b9497738ebf4705599c",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.henkel.com/"
     },
@@ -61084,7 +61091,7 @@
       "company": "Infosys",
       "error": "public request failed for https://www.infosys.com/: HTTP Error 403: Forbidden",
       "key": "eb401d2139ce32943d9ce970",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.infosys.com/"
     },
     {
@@ -62333,7 +62340,7 @@
       "company": "Gartner",
       "error": "public request failed for https://www.gartner.com/: HTTP Error 403: Forbidden",
       "key": "efd334a875d97b8825f47c8c",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.gartner.com/"
     },
     {
@@ -63819,7 +63826,7 @@
       "company": "Rubrik",
       "error": "public request failed for https://www.rubrik.com/: HTTP Error 403: Forbidden",
       "key": "f61cf0c24b28035366bfaa16",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://rubrik.com/"
     },
     {
@@ -64491,7 +64498,7 @@
       "company": "WSP",
       "error": "public request failed for https://www.wsp.com/: HTTP Error 403: Forbidden",
       "key": "f87ce539e493ffa8dd66c10d",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.wsp.com/"
     },
     {
@@ -65172,14 +65179,14 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.hpe.com/"
     },
     {
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.medline.com/home.jsp"
     },
     {

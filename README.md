@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,593 internships · 4,706 new-grad roles · 15,299 total openings**
+**10,567 internships · 4,657 new-grad roles · 15,224 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,294 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,293 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 230 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 361 | **[View openings →](internships/spring-2027.md)** |
-| ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,542 | **[View openings →](internships/unscheduled.md)** |
+| 🌱 Spring 2027 | 357 | **[View openings →](internships/spring-2027.md)** |
+| ❄️ Winter 2027 | 165 | **[View openings →](internships/winter-2027.md)** |
+| 📅 Season not listed | 4,522 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,218 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 595 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,893 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,198 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 591 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,868 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -65,11 +65,11 @@ Recent full-time opportunities that open the employer's application page directl
 | ASML | Software Quality Assurance Engineer | San Jose, CA | 2027 | not available | 2026-12-25 | **[Apply →](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00361197-1)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Atlantic Bay Mortgage Group | AI Solutions Consultant | Virginia Beach, VA | Not listed | not available | 2026-12-25 | **[Apply →](https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0)**<br><sub>abmgrp.rec.pro.ukg.net</sub> |
 | Baptist Memorial Health Care | Workforce Engineer Entry Level | Memphis, TN | Not listed | not available | 2026-12-25 | **[Apply →](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35748)**<br><sub>fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com</sub> |
+| Britebound | Junior Software Engineer | Boston, MA | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627)**<br><sub>recruiting.ultipro.com</sub> |
 | Genuine Parts Company | PIM Data Analyst | Birmingham, AL | Not listed | not available | 2026-12-25 | **[Apply →](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892)**<br><sub>genpt.wd1.myworkdayjobs.com</sub> |
 | Hidden Level | Electrical Engineer - Digital Hardware | Syracuse, NY | Not listed | not available | 2026-12-25 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201484147374_1&requisitionId=9201484147374_1)**<br><sub>workforcenow.adp.com</sub> |
 | Hilco Vision | Associate Product Manager | Mansfield, MA | Not listed | not available | 2026-12-25 | **[Apply →](https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad)**<br><sub>recruiting.ultipro.com</sub> |
 | HMSA | Associate Technical Product Manager | Honolulu, HI | Not listed | not available | 2026-12-25 | **[Apply →](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406)**<br><sub>myjobs.adp.com</sub> |
-| IBM | Associate Application Developer IBM Tech & Red Hat | Baton Rouge, LA | Not listed | not available | 2026-12-25 | **[Apply →](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806)**<br><sub>careers.ibm.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
