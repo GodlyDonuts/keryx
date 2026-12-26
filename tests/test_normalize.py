@@ -90,6 +90,8 @@ class NormalizeTests(unittest.TestCase):
     def test_technical_filter_excludes_unrelated_internship(self) -> None:
         self.assertTrue(is_technical("Software Engineer Intern"))
         self.assertFalse(is_technical("Human Resources Intern"))
+        self.assertFalse(is_technical("barista - Store# 05961 - LOS ALAMITOS & ST CLOUD"))
+        self.assertTrue(is_technical("Cloud Intern - St. Cloud, MN"))
 
     def test_url_cleaner_keeps_only_bounded_job_identity_parameters(self) -> None:
         value = (

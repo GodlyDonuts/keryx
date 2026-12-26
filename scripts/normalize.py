@@ -47,6 +47,7 @@ _TECH = re.compile(
     r"backend|full[ -]?stack|devops|infrastructure)\b",
     re.IGNORECASE,
 )
+_ST_CLOUD = re.compile(r"\b(?:st|saint)\.?\s+cloud\b", re.IGNORECASE)
 _INTERN = re.compile(r"\b(?:intern(?:ship)?|co[ -]?op)\b", re.IGNORECASE)
 _NEW_GRAD = re.compile(
     r"\b(?:new grad(?:uate)?|university grad(?:uate)?|college grad(?:uate)?|early career|"
@@ -299,7 +300,9 @@ def infer_program(title: str) -> Program | None:
 
 
 def is_technical(title: str, description: str = "") -> bool:
-    return bool(_TECH.search(f"{title} {description[:2_000]}"))
+    # St. Cloud is a city in Florida and Minnesota, not evidence of a cloud computing role.
+    text = _ST_CLOUD.sub(" ", f"{title} {description[:2_000]}")
+    return bool(_TECH.search(text))
 
 
 def infer_cycle(*, title: str, description: str, program: Program, hint: str | None = None) -> str:

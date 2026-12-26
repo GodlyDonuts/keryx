@@ -2,37 +2,44 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
+from collections import Counter
+from collections.abc import Callable
+from datetime import UTC, date, datetime
+from functools import partial
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote, urlsplit
 
 from .files import write_text
-from .normalize import canonical_url, reported_job_url
+from .normalize import reported_job_url
+from .presentation import ALL_FIELDS, LEGEND, TABLE_HEADER, Field, job_field, job_row
 from .qualifications import ACADEMIC_EXTRACTOR_VERSION
 
 _DATABASES = (
-    ("internship", "summer-2027", Path("internships/summer-2027.md"), "Summer 2027 US Internships"),
-    ("internship", "fall-2026", Path("internships/fall-2026.md"), "Fall 2026 US Internships"),
-    ("internship", "spring-2027", Path("internships/spring-2027.md"), "Spring 2027 US Internships"),
-    ("internship", "winter-2027", Path("internships/winter-2027.md"), "Winter 2027 US Internships"),
+    ("internship", "summer-2027", Path("internships/summer-2027.md"), "Summer 2027 internships"),
+    ("internship", "spring-2027", Path("internships/spring-2027.md"), "Spring 2027 internships"),
+    ("internship", "winter-2027", Path("internships/winter-2027.md"), "Winter 2027 internships"),
+    ("internship", "fall-2026", Path("internships/fall-2026.md"), "Fall 2026 internships"),
     (
         "internship",
         "unscheduled",
         Path("internships/unscheduled.md"),
-        "US Internships — Cycle Not Stated",
+        "Internships with no season listed",
     ),
-    ("new-grad", "2027", Path("new-grad/2027.md"), "2027 US New-Graduate Roles"),
-    ("new-grad", "2026", Path("new-grad/2026.md"), "2026 US New-Graduate Roles"),
+    ("new-grad", "2027", Path("new-grad/2027.md"), "2027 new-grad roles"),
+    ("new-grad", "2026", Path("new-grad/2026.md"), "2026 new-grad roles"),
     (
         "new-grad",
         "unscheduled",
         Path("new-grad/unscheduled.md"),
-        "US New-Graduate Roles — Cycle Not Stated",
+        "New-grad roles with no start year listed",
     ),
 )
 # GitHub refuses to display or silently truncates larger Markdown files.
 _MAX_PAGE_BYTES = 200_000
+_MAX_PAGE_ROWS = 500
+_LATEST_PER_COMPANY = 2
 _LINK_STATUSES = frozenset(
     {"ats-verified", "cross-source", "platform-structured", "source-reported", "unverified"}
 )
@@ -59,106 +66,12 @@ _CYCLE_LABELS = {
 }
 
 
-def _cell(value: object) -> str:
-    text = " ".join(str(value or "—").replace("|", "/").split())
-    return (
-        text.replace("\\", "\\\\")
-        .replace("[", "\\[")
-        .replace("]", "\\]")
-        .replace("<", "&lt;")
-        .replace(">", "&gt;")
-        .replace("://", "&#58;//")
-    )
-
-
-def _source_links(job: dict[str, Any]) -> str:
-    links = []
-    for source in job.get("sources", [])[:4]:
-        label = _cell(source.get("label"))
-        url = canonical_url(str(source.get("url") or ""))
-        links.append(f"[{label}]({url})" if url else label)
-    return ", ".join(links) or "—"
-
-
-def _markdown_destination(url: str) -> str:
-    return quote(url, safe=":/?#@!$&'*+,;=%~._-")
-
-
-def _apply_link(job: dict[str, Any]) -> str:
-    raw_url = job.get("url")
-    url = raw_url if isinstance(raw_url, str) else ""
-    host = str(job.get("url_host") or (urlsplit(url).hostname if url else "") or "external site")
-    if not url:
-        return f"link unavailable<br><sub>{_cell(host)}</sub>"
-    if host == "jobright.ai":
-        return (
-            f"[view job · Jobright]({_markdown_destination(url)})<br><sub>discovery listing</sub>"
-        )
-    status = {
-        "ats-verified": "ATS checked",
-        "cross-source": "cross-checked",
-        "platform-structured": "recognized recruiting platform",
-    }.get(str(job.get("link_status")), "source reported")
-    return f"[apply · {_cell(host)}]({_markdown_destination(url)})<br><sub>{status}</sub>"
-
-
-def _front_page_apply_link(job: dict[str, Any]) -> str:
-    raw_url = job.get("url")
-    url = raw_url if isinstance(raw_url, str) else ""
-    if not url:
-        return "link unavailable"
-    host = str(job.get("url_host") or urlsplit(url).hostname or "employer site")
-    if host == "jobright.ai":
-        return f"**[View job →]({_markdown_destination(url)})**<br><sub>Jobright</sub>"
-    return f"**[Apply →]({_markdown_destination(url)})**<br><sub>{_cell(host)}</sub>"
-
-
-def _academic_eligibility(job: dict[str, Any]) -> str:
-    eligibility = job.get("academic_eligibility")
-    if not isinstance(eligibility, dict) or eligibility.get("status") == "unavailable":
-        return "not available<br><sub>posting text not indexed</sub>"
-    status = str(eligibility.get("status") or "")
-    source = _cell(eligibility.get("source_label") or "source text")
-    provenance = "direct ATS text" if eligibility.get("confidence") == "direct-ats" else source
-    checked_at = _cell(eligibility.get("checked_at"))
-    if status == "not-found":
-        return f"not stated<br><sub>{provenance} · checked {checked_at}</sub>"
-    details = []
-    if status.startswith("explicit-"):
-        details.append(f"graduation: {_cell(eligibility.get('requirement_level'))}")
-    if eligibility.get("currently_enrolled"):
-        details.append(f"enrollment: {_cell(eligibility.get('currently_enrolled_level'))}")
-    if eligibility.get("return_to_school"):
-        details.append(f"return to school: {_cell(eligibility.get('return_to_school_level'))}")
-    details.append(provenance)
-    details.append(f"checked {checked_at}")
-    return f"{_cell(eligibility.get('summary'))}<br><sub>{' · '.join(details)}</sub>"
-
-
-def _job_row(job: dict[str, Any]) -> str:
-    return (
-        "| "
-        + " | ".join(
-            (
-                _cell(job.get("company")),
-                _cell(job.get("title")),
-                _cell(job.get("location")),
-                _academic_eligibility(job),
-                _cell(job.get("posted_at")),
-                _source_links(job),
-                _apply_link(job),
-            )
-        )
-        + " |"
-    )
-
-
 def _paginate(rows: list[str]) -> list[list[str]]:
     pages: list[list[str]] = [[]]
     size = 0
     for row in rows:
         row_size = len(row.encode("utf-8")) + 1
-        if pages[-1] and size + row_size > _MAX_PAGE_BYTES:
+        if pages[-1] and (size + row_size > _MAX_PAGE_BYTES or len(pages[-1]) >= _MAX_PAGE_ROWS):
             pages.append([])
             size = 0
         pages[-1].append(row)
@@ -187,56 +100,66 @@ def _page_navigation(stem: str, page: int, total: int) -> str:
     return " · ".join(items)
 
 
-def _write_database(path: Path, title: str, jobs: list[dict[str, Any]]) -> None:
-    pages = _paginate([_job_row(job) for job in jobs])
-    directory = path.with_suffix("")
+def _write_database(
+    root: Path,
+    relative_path: Path,
+    title: str,
+    jobs: list[dict[str, Any]],
+    *,
+    today: date,
+    header: Callable[[Path], list[str]] = lambda _: [],
+) -> None:
+    pages = _paginate([job_row(job, today=today) for job in jobs])
+    directory = relative_path.with_suffix("")
     for number, rows in enumerate(pages, start=1):
-        navigation = _page_navigation(path.stem, number, len(pages)) if len(pages) > 1 else ""
-        write_text(
-            path if number == 1 else directory / f"page-{number}.md",
-            _markdown(title, rows, count=len(jobs), navigation=navigation),
+        page = relative_path if number == 1 else directory / f"page-{number}.md"
+        navigation = (
+            _page_navigation(relative_path.stem, number, len(pages)) if len(pages) > 1 else ""
         )
-    for stale in directory.glob("page-*.md"):
+        home = _relative_link(page, Path("README.md"))
+        intro = [f"[← All listings]({home}) · **{len(jobs):,} open roles** · newest first", ""]
+        write_text(
+            root / page,
+            _markdown(title, rows, intro=[*intro, *header(page)], navigation=navigation),
+        )
+    for stale in (root / directory).glob("page-*.md"):
         suffix = stale.stem.removeprefix("page-")
         if suffix.isdigit() and int(suffix) > len(pages):
             stale.unlink()
 
 
-def _markdown(
-    title: str,
-    rows: list[str],
-    *,
-    count: int,
-    count_label: str = "open roles",
-    navigation: str = "",
-) -> str:
-    lines = [
-        f"# {title}",
-        "",
-        "> Generated automatically by Keryx. US roles only. "
-        "Academic requirements are deterministic hints, not eligibility decisions. "
-        "Use the employer link to confirm current details.",
-        "> **Required**, **preferred**, and merely **stated** conditions remain distinct; "
-        "preferred qualifications are never treated as eligibility gates.",
-        "> **Not stated** means no requirement was detected in available posting text; "
-        "**not available** means Keryx did not receive the full posting text.",
-        "",
-        f"**{count} {count_label}**",
-        "",
-    ]
+def _relative_link(page: Path, target: Path) -> str:
+    return Path(os.path.relpath(target, page.parent)).as_posix()
+
+
+def _field_path(database: Path, field: Field) -> Path:
+    return database.with_suffix("") / f"{field.slug}.md"
+
+
+def _field_menu(
+    page: Path, database: Path, counts: dict[str, int], total: int, current: Field | None
+) -> list[str]:
+    """Link every non-empty field for this term, with the current one in bold."""
+
+    items = ["**All**" if current is None else f"[All]({_relative_link(page, database)}) {total:,}"]
+    for field in ALL_FIELDS:
+        count = counts.get(field.slug, 0)
+        if field == current:
+            items.append(f"**{field.label}**")
+        elif count:
+            link = _relative_link(page, _field_path(database, field))
+            items.append(f"[{field.label}]({link}) {count:,}")
+    return [" &nbsp;·&nbsp; ".join(items), ""]
+
+
+def _markdown(title: str, rows: list[str], *, intro: list[str], navigation: str = "") -> str:
+    lines = [f"# {title}", "", *intro]
+    if not rows:
+        return "\n".join([*lines, "_No roles here right now. Check back soon._", ""])
+    lines.extend([LEGEND, ""])
     if navigation:
         lines.extend([navigation, ""])
-    if not rows:
-        lines.extend(["_No open roles currently indexed._", ""])
-        return "\n".join(lines)
-    lines.extend(
-        [
-            "| Company | Role | Location | Academic eligibility | Posted | Seen in | Apply |",
-            "|---|---|---|---|---|---|---|",
-        ]
-    )
-    lines.extend(rows)
-    lines.append("")
+    lines.extend([*TABLE_HEADER, *rows, ""])
     if navigation:
         lines.extend([navigation, ""])
     return "\n".join(lines)
@@ -258,89 +181,77 @@ def _sort_jobs(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def _count_table(counts: dict[tuple[str, str], int], updated_at: str | None = None) -> str:
-    internships = sum(count for (program, _), count in counts.items() if program == "internship")
-    new_grad = sum(count for (program, _), count in counts.items() if program == "new-grad")
+def _browse_table(program: str, heading: str, counts: dict[tuple[str, str, str], int]) -> list[str]:
+    databases = [(cycle, path) for kind, cycle, path, _ in _DATABASES if kind == program]
+
+    def linked(count: int, path: Path) -> str:
+        return f"[{count:,}]({path.as_posix()})" if count else "–"
+
+    lines = [
+        f"| {heading} | "
+        + " | ".join(_CYCLE_LABELS[cycle].replace(" ", "&nbsp;") for cycle, _ in databases)
+        + " |",
+        "|---|" + "---:|" * len(databases),
+    ]
+    for field in ALL_FIELDS:
+        cells = [
+            linked(counts.get((program, cycle, field.slug), 0), _field_path(path, field))
+            for cycle, path in databases
+        ]
+        lines.append(f"| {field.label} | {' | '.join(cells)} |")
+    totals = [
+        f"**{linked(sum(counts.get((program, cycle, f.slug), 0) for f in ALL_FIELDS), path)}**"
+        for cycle, path in databases
+    ]
+    lines.append(f"| **Everything** | {' | '.join(totals)} |")
+    return lines
+
+
+def _count_table(counts: dict[tuple[str, str, str], int], updated_at: str | None = None) -> str:
+    totals = {
+        program: sum(count for (kind, _, _), count in counts.items() if kind == program)
+        for program in ("internship", "new-grad")
+    }
+    updated = f" · Updated {updated_at}" if updated_at else ""
     return "\n".join(
-        (
-            f"**{internships:,} internships · {new_grad:,} new-grad roles · "
-            f"{internships + new_grad:,} total openings**"
-            + (f"<br><sub>Last updated {updated_at}</sub>" if updated_at else ""),
+        [
+            f"**{totals['internship']:,} internships · {totals['new-grad']:,} new-grad roles**"
+            f"{updated}",
             "",
-            "### 🎓 Internships",
+            "### 🎓 Internships and co-ops",
             "",
-            "| Recruiting term | Open roles | Browse |",
-            "|---|---:|---|",
-            f"| ☀️ Summer 2027 | {counts.get(('internship', 'summer-2027'), 0):,} | "
-            "**[View openings →](internships/summer-2027.md)** |",
-            f"| 🍂 Fall 2026 | {counts.get(('internship', 'fall-2026'), 0):,} | "
-            "**[View openings →](internships/fall-2026.md)** |",
-            f"| 🌱 Spring 2027 | {counts.get(('internship', 'spring-2027'), 0):,} | "
-            "**[View openings →](internships/spring-2027.md)** |",
-            f"| ❄️ Winter 2027 | {counts.get(('internship', 'winter-2027'), 0):,} | "
-            "**[View openings →](internships/winter-2027.md)** |",
-            f"| 📅 Season not listed | {counts.get(('internship', 'unscheduled'), 0):,} | "
-            "**[View openings →](internships/unscheduled.md)** |",
+            *_browse_table("internship", "Field", counts),
             "",
-            "### 🚀 New-graduate roles",
+            "### 🚀 New-grad and entry-level jobs",
             "",
-            "| Start year | Open roles | Browse |",
-            "|---|---:|---|",
-            f"| 2027 | {counts.get(('new-grad', '2027'), 0):,} | "
-            "**[View openings →](new-grad/2027.md)** |",
-            f"| 2026 | {counts.get(('new-grad', '2026'), 0):,} | "
-            "**[View openings →](new-grad/2026.md)** |",
-            f"| Year not listed | {counts.get(('new-grad', 'unscheduled'), 0):,} | "
-            "**[View openings →](new-grad/unscheduled.md)** |",
-        )
+            *_browse_table("new-grad", "Field", counts),
+        ]
     )
 
 
-def _front_page_eligibility(job: dict[str, Any]) -> str:
-    eligibility = job.get("academic_eligibility")
-    if not isinstance(eligibility, dict) or eligibility.get("status") == "unavailable":
-        return "not available"
-    if eligibility.get("status") == "not-found":
-        return "not stated"
-
-    levels = []
-    for key in ("requirement_level", "currently_enrolled_level", "return_to_school_level"):
-        level = eligibility.get(key)
-        if level in _REQUIREMENT_LEVELS and level not in levels:
-            levels.append(str(level))
-    detail = f"<br><sub>{' / '.join(levels)}</sub>" if levels else ""
-    return f"{_cell(eligibility.get('summary'))}{detail}"
-
-
-def _latest_table(jobs: list[dict[str, Any]], program: str, *, limit: int = 12) -> str:
+def _latest_table(jobs: list[dict[str, Any]], program: str, *, today: date, limit: int = 10) -> str:
     candidates = _sort_jobs([job for job in jobs if job.get("program") == program])
     direct = [job for job in candidates if job.get("url_host") != "jobright.ai"]
     fallbacks = [job for job in candidates if job.get("url_host") == "jobright.ai"]
-    latest = [*direct, *fallbacks][:limit]
+    # One employer posting in bulk should not fill the whole front page.
+    per_company: Counter[str] = Counter()
+    latest: list[dict[str, Any]] = []
+    for job in [*direct, *fallbacks]:
+        company = str(job.get("company") or "").casefold()
+        if per_company[company] >= _LATEST_PER_COMPANY:
+            continue
+        per_company[company] += 1
+        latest.append(job)
+        if len(latest) == limit:
+            break
     if not latest:
-        return "_No open roles currently indexed._"
-
-    rows = [
-        "| Company | Role | Location | Term | Eligibility | Posted | Apply |",
-        "|---|---|---|---|---|---:|---|",
-    ]
+        return "_No roles here right now. Check back soon._"
+    rows = []
     for job in latest:
-        rows.append(
-            "| "
-            + " | ".join(
-                (
-                    _cell(job.get("company")),
-                    _cell(job.get("title")),
-                    _cell(job.get("location")),
-                    _cell(_CYCLE_LABELS.get(str(job.get("cycle")), job.get("cycle"))),
-                    _front_page_eligibility(job),
-                    _cell(job.get("posted_at")),
-                    _front_page_apply_link(job),
-                )
-            )
-            + " |"
-        )
-    return "\n".join(rows)
+        cycle = str(job.get("cycle"))
+        term = None if cycle == "unscheduled" else _CYCLE_LABELS.get(cycle)
+        rows.append(job_row(job, today=today, term=term))
+    return "\n".join([*TABLE_HEADER, *rows])
 
 
 def _replace_generated_block(text: str, start: str, end: str, body: str) -> str:
@@ -453,35 +364,50 @@ def render_repository(
     boards: object,
     quarantine: object | None = None,
     *,
+    today: date | None = None,
     updated_at: str | None = None,
 ) -> None:
+    today = today or datetime.now(UTC).date()
     _validate_publishable_jobs(payload["jobs"])
     open_jobs = [job for job in payload["jobs"] if job.get("status") == "open"]
-    counts: dict[tuple[str, str], int] = {}
+    counts: dict[tuple[str, str, str], int] = {}
     for program, cycle, relative_path, title in _DATABASES:
         jobs = _sort_jobs(
             [job for job in open_jobs if job["program"] == program and job["cycle"] == cycle]
         )
-        counts[(program, cycle)] = len(jobs)
-        _write_database(root / relative_path, title, jobs)
+        by_field: dict[str, list[dict[str, Any]]] = {field.slug: [] for field in ALL_FIELDS}
+        for job in jobs:
+            by_field[job_field(job.get("title")).slug].append(job)
+        field_counts = {slug: len(items) for slug, items in by_field.items()}
+        counts.update({(program, cycle, slug): count for slug, count in field_counts.items()})
+        menu = partial(_field_menu, database=relative_path, counts=field_counts, total=len(jobs))
+        _write_database(
+            root, relative_path, title, jobs, today=today, header=partial(menu, current=None)
+        )
+        for field in ALL_FIELDS:
+            _write_database(
+                root,
+                _field_path(relative_path, field),
+                f"{title}: {field.label}",
+                by_field[field.slug],
+                today=today,
+                header=partial(menu, current=field),
+            )
 
     closed = _sort_jobs([job for job in payload["jobs"] if job.get("status") == "closed"])
-    closed_rows = _paginate([_job_row(job) for job in closed])[0]
-    closed_note = (
-        f"Showing the {len(closed_rows)} most recently posted. The rest are in "
-        "[data/jobs.json](../data/jobs.json) and the monthly files in [closed](closed)."
-        if len(closed_rows) < len(closed)
-        else ""
-    )
+    closed_rows = _paginate([job_row(job, today=today) for job in closed])[0]
+    closed_intro = [f"[← All listings](../README.md) · **{len(closed):,} closed roles**", ""]
+    if len(closed_rows) < len(closed):
+        closed_intro.extend(
+            [
+                f"Showing the {len(closed_rows)} most recently posted. The rest are in "
+                "[data/jobs.json](../data/jobs.json) and the monthly files in [closed](closed).",
+                "",
+            ]
+        )
     write_text(
         root / "archive/closed.md",
-        _markdown(
-            "Recently Closed US Opportunities",
-            closed_rows,
-            count=len(closed),
-            count_label="closed roles",
-            navigation=closed_note,
-        ),
+        _markdown("Recently closed roles", closed_rows, intro=closed_intro),
     )
     write_text(root / "data/jobs.json", json.dumps(payload, indent=2, sort_keys=True) + "\n")
     write_text(
@@ -510,12 +436,12 @@ def render_repository(
         readme,
         "<!-- LATEST-INTERNSHIPS:START -->",
         "<!-- LATEST-INTERNSHIPS:END -->",
-        _latest_table(open_jobs, "internship"),
+        _latest_table(open_jobs, "internship", today=today),
     )
     readme = _replace_generated_block(
         readme,
         "<!-- LATEST-NEW-GRAD:START -->",
         "<!-- LATEST-NEW-GRAD:END -->",
-        _latest_table(open_jobs, "new-grad"),
+        _latest_table(open_jobs, "new-grad", today=today),
     )
     write_text(readme_path, readme)

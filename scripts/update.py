@@ -194,7 +194,8 @@ def main() -> int:
         payload,
         boards,
         _quarantine_report(observations),
-        updated_at=now.strftime("%Y-%m-%d %H:%M UTC"),
+        today=now.date(),
+        updated_at=now.strftime("%b %d, %Y, %H:%M UTC"),
     )
     save_site_state(ROOT / "data/sites.json", next_site_payload)
 

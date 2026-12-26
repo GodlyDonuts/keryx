@@ -5,6 +5,7 @@ import json
 import re
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 from typing import Any
 from unittest.mock import patch
@@ -17,21 +18,25 @@ class PaginationTests(unittest.TestCase):
         jobs = [{"company": f"Company {index}", "title": "Intern"} for index in range(12)]
         with (
             tempfile.TemporaryDirectory() as directory,
-            patch("scripts.render._MAX_PAGE_BYTES", 700),
+            patch("scripts.render._MAX_PAGE_BYTES", 300),
         ):
             path = Path(directory) / "summer.md"
-            _write_database(path, "Summer", jobs)
+            today = date(2026, 12, 26)
+            _write_database(Path(directory), Path("summer.md"), "Summer", jobs, today=today)
             extra = sorted((Path(directory) / "summer").glob("page-*.md"))
             self.assertGreaterEqual(len(extra), 2)
             texts = [file.read_text(encoding="utf-8") for file in (path, *extra)]
             for index in range(12):
-                self.assertEqual(sum(f"| Company {index} |" in text for text in texts), 1)
+                self.assertEqual(sum(f"| **Company {index}** |" in text for text in texts), 1)
             for file in (path, *extra):
                 for target in re.findall(r"\]\(([^)]+\.md)\)", file.read_text(encoding="utf-8")):
-                    self.assertTrue((file.parent / target).is_file(), f"{file} -> {target}")
+                    self.assertTrue(
+                        target.endswith("README.md") or (file.parent / target).is_file(),
+                        f"{file} -> {target}",
+                    )
             self.assertIn("**12 open roles**", texts[-1])
 
-            _write_database(path, "Summer", jobs[:1])
+            _write_database(Path(directory), Path("summer.md"), "Summer", jobs[:1], today=today)
             self.assertEqual(list((Path(directory) / "summer").glob("page-*.md")), [])
             self.assertNotIn("Page 1", path.read_text(encoding="utf-8"))
 
@@ -59,7 +64,7 @@ class RenderTests(unittest.TestCase):
             "url_host": "jobs.example.com",
         }
 
-        table = _latest_table([fallback, direct], "internship", limit=1)
+        table = _latest_table([fallback, direct], "internship", today=date(2026, 8, 16), limit=1)
 
         self.assertIn("Z Company", table)
         self.assertNotIn("A Company", table)
@@ -123,22 +128,21 @@ class RenderTests(unittest.TestCase):
             summer = (root / "internships/summer-2027.md").read_text(encoding="utf-8")
             self.assertIn("**1 open roles**", summer)
             self.assertIn("Example", summer)
-            self.assertIn("apply · jobs.example.com", summer)
-            self.assertIn("cross-checked", summer)
-            self.assertIn("Academic eligibility", summer)
-            self.assertIn("Dec 2026–Jun 2027", summer)
-            self.assertIn("graduation: required", summer)
-            self.assertIn("enrollment: preferred", summer)
-            self.assertIn("checked 2026-08-01", summer)
-            self.assertIn("Source A", summer)
+            self.assertIn("**[Apply](https://jobs.example.com/1)**", summer)
+            self.assertIn("🎓 Graduating Dec 2026–Jun 2027 (required)", summer)
+            self.assertIn("🎓 Current students (preferred)", summer)
+            self.assertIn("(summer-2027/software.md) 1", summer)
+            software = (root / "internships/summer-2027/software.md").read_text(encoding="utf-8")
+            self.assertIn("**Example**", software)
+            self.assertIn("(../../README.md)", software)
             archive = (root / "archive/closed.md").read_text(encoding="utf-8")
             self.assertIn("**0 closed roles**", archive)
             readme = (root / "README.md").read_text(encoding="utf-8")
-            self.assertIn("**1 internships · 0 new-grad roles · 1 total openings**", readme)
-            self.assertIn("☀️ Summer 2027 | 1", readme)
+            self.assertIn("**1 internships · 0 new-grad roles**", readme)
+            self.assertIn("| 💻 Software & IT | [1](internships/summer-2027/software.md) |", readme)
             self.assertIn("Software Engineer Intern", readme)
-            self.assertIn("Dec 2026–Jun 2027<br><sub>required / preferred</sub>", readme)
-            self.assertIn("**[Apply →](https://jobs.example.com/1)**", readme)
+            self.assertIn("Summer 2027 · 🎓 Graduating Dec 2026–Jun 2027 (required)", readme)
+            self.assertIn("**[Apply](https://jobs.example.com/1)**", readme)
             self.assertNotIn("old", readme)
             stored = json.loads((root / "data/jobs.json").read_text(encoding="utf-8"))
             self.assertEqual(stored["country"], "United States")
@@ -231,7 +235,6 @@ class RenderTests(unittest.TestCase):
             "source=trusted-feed&campaign=fall%7C2026#apply)",
             summer,
         )
-        self.assertIn("source reported", summer)
 
     def test_jobright_discovery_is_not_labeled_as_direct_apply(self) -> None:
         url = "https://jobright.ai/jobs/info/abc123?utm_source=git"
@@ -272,10 +275,10 @@ class RenderTests(unittest.TestCase):
             readme = (root / "README.md").read_text(encoding="utf-8")
             summer = (root / "internships/summer-2027.md").read_text(encoding="utf-8")
 
-        self.assertIn("**[View job →]", readme)
-        self.assertNotIn("**[Apply →]", readme)
-        self.assertIn("[view job · Jobright]", summer)
-        self.assertNotIn("[apply · jobright.ai]", summer)
+        self.assertIn("[View on Jobright]", readme)
+        self.assertNotIn("[Apply]", readme)
+        self.assertIn("[View on Jobright]", summer)
+        self.assertNotIn("[Apply]", summer)
 
     def test_render_does_not_hide_a_clickable_url_based_on_status(self) -> None:
         url = "https://careers.example.com/jobs/123?source=trusted-feed"
