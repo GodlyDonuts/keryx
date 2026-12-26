@@ -13,6 +13,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from difflib import SequenceMatcher
 from html.parser import HTMLParser
+from http.client import InvalidURL
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlsplit, urlunsplit
@@ -283,8 +284,14 @@ def scan_company_sites(
                 record["boards"] = [board["key"] for board in found_boards]
                 record["resolved_roles"] = len(snapshot.observations)
                 record.pop("error", None)
-            except (OSError, ValueError) as error:
-                message = str(error)
+            except (OSError, ValueError, InvalidURL) as error:
+                # A malformed redirect can include an unsafe URL in its exception text.
+                # Keep the failed site's prior record and do not publish a complete snapshot.
+                message = (
+                    "invalid URL during company site request"
+                    if isinstance(error, InvalidURL)
+                    else str(error)
+                )
                 errors[f"career-site:{key}"] = message
                 record["error"] = message[:240]
             previous_sites[key] = record
