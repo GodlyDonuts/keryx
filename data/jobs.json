@@ -4092,6 +4092,11 @@
           "url": "https://job-boards.greenhouse.io/waymo"
         },
         {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        },
+        {
           "id": "simplify-internships",
           "label": "Simplify",
           "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
@@ -8168,6 +8173,39 @@
       "url": "https://jobright.ai/jobs/info/6b2320b7714c4b0694cf2467?utm_campaign=1066&utm_source=git",
       "url_fingerprint": "4ccb0dc225bc4c94386f7ab6",
       "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Dimensional Innovations",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_02601e96f3356205a6552931",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Overland Park, KS",
+      "missed_runs": 0,
+      "posted_at": "2026-09-29",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Creative Technology Intern",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288",
+      "url_fingerprint": "02601e96f3356205a6552931",
+      "url_host": "www.paycomonline.net"
     },
     {
       "academic_eligibility": {
@@ -12665,7 +12703,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Nashua, NH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -15863,6 +15901,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "WSP in the U.S.",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_04ce678f09cd26e09565c434",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Overland Park, KS, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Mechanical Engineering (Thermal Generation) Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6aa181a82f936e4a53dabf97?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "5b6c734ec8b75134a5a3a4b3",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-12",
       "company": "SRI",
       "cycle": "2026",
@@ -16247,7 +16318,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Newton, MA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -27900,7 +27971,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Nashua, NH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -33900,19 +33971,24 @@
       "cycle": "unscheduled",
       "first_seen": "2026-12-06",
       "id": "job_0a02794a9c7a92eeb46457b0",
-      "last_changed": "2026-12-06",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_checked": "2026-12-26",
       "link_status": "ats-verified",
       "location": "Fremont, California",
       "missed_runs": 0,
-      "posted_at": null,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
           "id": "ats:workday:bloomenergy.wd1.myworkdayjobs.com:bloomenergy:bloomenergycareers",
           "label": "Workday direct",
           "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers"
+        },
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
         }
       ],
       "sponsorship": null,
@@ -43072,7 +43148,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Decatur, AL, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -51187,6 +51263,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "City of Mountain View",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_0f11fbef283fbc7dc4c25291",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Mountain View, CA",
+      "missed_runs": 0,
+      "posted_at": "2026-12-21",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Information Technology Intern - GIS",
+      "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+      "url_fingerprint": "0f11fbef283fbc7dc4c25291",
+      "url_host": "www.governmentjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "ByteDance",
       "cycle": "unscheduled",
       "first_seen": "2026-08-03",
@@ -51580,6 +51689,39 @@
       "title": "Product Management Intern",
       "url": "https://jobright.ai/jobs/info/6b062a08460ce5352ae3ebf7?utm_campaign=1047&utm_source=git",
       "url_fingerprint": "3d8e198254243c42921fb30d",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_0f37013f4529ffe262d909f8",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Rochester, New York, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b140bbe19a2251d9057f455?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "1d5b4fa46eb75037d64b6eb0",
       "url_host": "jobright.ai"
     },
     {
@@ -52907,6 +53049,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "WSP in the U.S.",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_0fb62d85957990d669fac0d4",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "South Jordan, UT, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Civil Engineering Intern- Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6b2eaea5a1c613142a3b2337?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "7df3c9d396cc74bc8a1b8556",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-17",
       "company": "Veolia",
       "cycle": "unscheduled",
@@ -53146,6 +53321,39 @@
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Mechanical-Engineer-Intern--Gilbert-AZ_R10258213-1",
       "url_fingerprint": "3075f4b597f0f2c345d9cac7",
       "url_host": "ngc.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_0fd232d4aa25715332ec72ef",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Rochester, NY, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b140bd677e3753873e205c9?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "a41004622db2079c3930ea01",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -55034,8 +55242,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Developer",
-      "url": "https://jobright.ai/jobs/info/6b0765d7b624dcc57de79f66?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "772815e747ad2b7e9618c432",
+      "url": "https://jobright.ai/jobs/info/6af49666cd7be4db20d866b7?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "402d965f829f07b1c4307f1b",
       "url_host": "jobright.ai"
     },
     {
@@ -56755,6 +56963,39 @@
       "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7",
       "url_fingerprint": "ca2ca6cc9a7193b1082ee568",
       "url_host": "jobs.ashbyhq.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Black & Veatch",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_10da54d8705319bc2c23ab89",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Overland Park, KS, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Civil Engineer Intern - Geotech Job Details / Black & Veatch Family of Companies",
+      "url": "https://jobright.ai/jobs/info/6afb7085c96cba79575bef52?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "00a83e5a1dd17455e66b9fda",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -59444,8 +59685,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Summer Associate Internship (Business Intelligence Analyst)",
-      "url": "https://jobright.ai/jobs/info/6af61bc78cc703bba47afe4b?utm_campaign=1066&utm_source=git",
-      "url_fingerprint": "b3dd200ba730fba4dc94404a",
+      "url": "https://jobright.ai/jobs/info/6aa16332ef23570cae2439e8?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "c6006ddcb1ba583a4702e7db",
       "url_host": "jobright.ai"
     },
     {
@@ -59874,6 +60115,39 @@
       "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117",
       "url_fingerprint": "11d8bab68a73649504e8a58e",
       "url_host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_11da76294fb0e1bbd69edb7f",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Emerging Trends & Technology)",
+      "url": "https://jobright.ai/jobs/info/6aa1632eef23570cae2439e0?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "c97861c3f6270493f5d3d560",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -64646,16 +64920,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-14",
       "id": "job_133ad4e091af651cc88ba500",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Lisle, IL, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -64665,7 +64940,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aa8290a654b2a9424cfb17e?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "376b43a8043b72f1901e6074",
@@ -66575,6 +66850,39 @@
       "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer--Fall-2027-_01879739",
       "url_fingerprint": "9e715406cc9c9506b3268eda",
       "url_host": "globalhr.wd5.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_13d235e25a2df1cffb6df16d",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Carlsbad, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern (Carlsbad, CA)",
+      "url": "https://jobright.ai/jobs/info/6b140b4cb9c61e97cf3d1d1b?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "87f3e2d7c326112ac076b251",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -69347,7 +69655,7 @@
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
       "location": "Denver, CO",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-09-22",
       "program": "internship",
       "sources": [
@@ -70610,7 +70918,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Lincoln, NE, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -81687,16 +81995,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "Kiewit",
       "cycle": "summer-2027",
       "first_seen": "2026-09-10",
       "id": "job_185e26f85443d1de3be97c85",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Lenexa, KS, United States",
-      "missed_runs": 3,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -81706,7 +82015,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Safety Internship - Infrastructure East (Summer 2027)",
       "url": "https://jobright.ai/jobs/info/6aeb6679f40efa43f4a16e89?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "2291d59ebf6260123062c368",
@@ -84150,16 +84459,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-16",
       "id": "job_18fc541a8b89f0e59977d5ff",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Columbus, OH, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -84169,7 +84479,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6ad254e1f04335fc70ed4d2d?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "0b7db46f0b1bccdd5cab3ef1",
@@ -94699,8 +95009,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineer 1",
-      "url": "https://jobright.ai/jobs/info/6ad17439e2d41540d4a70d2a?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "8bef3e0ddb20ef1b2bc64d99",
+      "url": "https://jobright.ai/jobs/info/6b1c27248765b02ed79b5f0e?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "715739d02e49eb73438ad935",
       "url_host": "jobright.ai"
     },
     {
@@ -104414,7 +104724,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Uniontown, OH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -104676,8 +104986,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineer (SWE Level 0 and 1)",
-      "url": "https://jobright.ai/jobs/info/6b0e6ab9fdad843b97fdce57?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "aca5d6790d1e0603e7d20689",
+      "url": "https://jobright.ai/jobs/info/6b0e1d70aef74e7327648270?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "87862c3b85478d18e26410c9",
       "url_host": "jobright.ai"
     },
     {
@@ -105030,8 +105340,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Quantitative Research Engineer \u2013 PhD Graduate (US)",
-      "url": "https://jobright.ai/jobs/info/6b123eb316fb26a9adf300e0?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "f7864ed369f1fe9ed23d86db",
+      "url": "https://jobright.ai/jobs/info/6ada8b8f3a69033df225a566?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "7ed2af09d04326d2f244aee9",
       "url_host": "jobright.ai"
     },
     {
@@ -131649,16 +131959,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-30",
       "id": "job_26fa54cdca642224bd4e14e3",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Raleigh, NC, United States",
-      "missed_runs": 2,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -131668,7 +131979,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6ae22b4805a39c3e2c7176f4?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "de7dbabf6dc7074a308f2a6f",
@@ -132060,6 +132371,11 @@
           "id": "ats:greenhouse:imanage",
           "label": "Greenhouse direct",
           "url": "https://job-boards.greenhouse.io/imanage"
+        },
+        {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
         },
         {
           "id": "simplify-internships",
@@ -137836,6 +138152,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "New York State Office of Mental Health",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_28e0c9f1b88e9876e65d5617",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Albany, NY, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-data-internships",
+          "label": "Jobright \u00b7 Data Analysis",
+          "url": "https://github.com/jobright-ai/2026-Data-Analysis-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Graduate Intern Research Analyst",
+      "url": "https://jobright.ai/jobs/info/6b1306c527e95e21ac71633e?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "bf010a3354c55c1727f75de6",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Tesla",
       "cycle": "unscheduled",
       "first_seen": "2026-08-22",
@@ -139918,6 +140267,39 @@
       "url": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Kentwood-Michigan/Manufacturing-Engineering-Intern-3_JR-18900",
       "url_fingerprint": "12142d1a3dbf4d58b80f198c",
       "url_host": "tranetechnologies.wd12.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "NVIDIA",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_297bc112d96f150bb2600cdb",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "NVIDIA 2027 Internships: Hardware Physical Design / VLSI",
+      "url": "https://jobright.ai/jobs/info/6b073a2cfbcb892eea5e19b6?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "cf2f1dc027418e726b56e540",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -143338,7 +143720,7 @@
       "link_status": "source-reported",
       "location": "Fredericksburg, VA, United States",
       "missed_runs": 0,
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -146233,7 +146615,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Little Rock, AR, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -149210,6 +149592,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_2c41af69c6223b066e29c4fd",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Security Standards Governance)",
+      "url": "https://jobright.ai/jobs/info/6aa16316ef23570cae2439ca?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "94380675528b55b70c13a64b",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Atlassian",
       "cycle": "unscheduled",
       "first_seen": "2026-10-05",
@@ -151888,6 +152303,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Marvell Technology",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_2ceaca517f9cdd96adfb0dd3",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Ph.D. Intern - Architecture, DSP & Systems Architecture",
+      "url": "https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "0abb9705fdce63be4a3fee66",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Altera Corporation",
       "cycle": "unscheduled",
       "first_seen": "2026-09-25",
@@ -154049,7 +154497,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Diego, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -157927,6 +158375,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Los Alamos National Laboratory",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_2ea7de28604e08d09c295669",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Los Alamos, NM, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Intelligence and Space Research Division Graduate Internship Program",
+      "url": "https://jobright.ai/jobs/info/6b3012e1a1c613142a3b40a9?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "df34dd97753a0ed89967f9aa",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "The Retail Odyssey Company",
       "cycle": "2026",
       "first_seen": "2026-11-01",
@@ -158326,8 +158807,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Quality Assurance Analyst",
-      "url": "https://jobright.ai/jobs/info/6b11a64d3e3468f6f3db9570?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "b31e309cfd023177776e9862",
+      "url": "https://jobright.ai/jobs/info/6b11a8952334ce8f253c0edc?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "6f914094647ab85815239d34",
       "url_host": "jobright.ai"
     },
     {
@@ -162151,6 +162632,39 @@
       "title": "Bridge Design & Structural Engineering Internship",
       "url": "https://jobright.ai/jobs/info/6ab0ab393dbb1f8967cf3548?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "5120f089ac305efb77fb6378",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Marmon Foodservice Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_2fdbcddc9ede005778ad3cef",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Amherst, NH, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Mechanical Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b1324638871bada0e27fef2?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "d4d1fc5f8c52a874ef3d1a14",
       "url_host": "jobright.ai"
     },
     {
@@ -169906,7 +170420,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Yorktown Heights, NY, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -174751,6 +175265,11 @@
           "id": "ats:greenhouse:summer_intern_program",
           "label": "Greenhouse direct",
           "url": "https://job-boards.greenhouse.io/summer_intern_program"
+        },
+        {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
         }
       ],
       "sponsorship": null,
@@ -191964,7 +192483,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Springdale, AR, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -194607,8 +195126,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Summer Associate Internship (Data Scientist)",
-      "url": "https://jobright.ai/jobs/info/6aa1c3eeef23570cae2460f6?utm_campaign=1066&utm_source=git",
-      "url_fingerprint": "ee757c3f0524dcc3f31d774c",
+      "url": "https://jobright.ai/jobs/info/6aa16332ef23570cae2439e7?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "b364e125bfb2f8522592960e",
       "url_host": "jobright.ai"
     },
     {
@@ -207940,6 +208459,39 @@
       "url": "https://careers.haskell.com/jobs/7415?icims=1&lang=en-us",
       "url_fingerprint": "efa8b797b55b810edf2afeba",
       "url_host": "careers.haskell.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Mission Technologies, a division of HII",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_3dfdd9ffbfd9ea8f72bfa268",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Syracuse, New York, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6aa1c96c2f936e4a53dae1cd?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "1e1c1a26c49172b32f647c94",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -221486,6 +222038,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "NVIDIA",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_41d9bfbf9c60004b47a0255d",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "NVIDIA 2027 Internships: Software Engineering",
+      "url": "https://jobright.ai/jobs/info/6b073a67fbcb892eea5e19e7?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "9bb521f8c131897ee0d44364",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-26",
         "confidence": "direct-ats",
         "currently_enrolled": true,
@@ -222004,16 +222589,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-30",
       "id": "job_41ff84f88b122aeb17183b95",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Mooresville, NC, United States",
-      "missed_runs": 2,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -222023,7 +222609,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b074f2a20135524ca72bbc1?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "4582cc6715741f872768f594",
@@ -233872,7 +234458,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Meridian, ID, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -238651,6 +239237,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "People, Technology and Processes",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_46de503919567d9ebf666d41",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "White Sands Missile Range, NM",
+      "missed_runs": 0,
+      "posted_at": "2026-09-24",
+      "program": "new-grad",
+      "sources": [
+        {
+          "id": "simplify-new-grad",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/New-Grad-Positions"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "GIS Analyst",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113",
+      "url_fingerprint": "46de503919567d9ebf666d41",
+      "url_host": "www.paycomonline.net"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-23",
       "company": "Acosta",
       "cycle": "2026",
@@ -241089,6 +241708,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_476f7de3f0123208cf111630",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Carlsbad, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b05bbff2cb8a4d8561c61ad?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "1331cb1697241bc9a89d8655",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "BorgWarner",
       "cycle": "unscheduled",
       "first_seen": "2026-11-04",
@@ -242358,6 +243010,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "PACCAR",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_47d643bea21c24138cfc4f75",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Columbus, MS, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Manufacturing Engineering Data Analytics Intern Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6af7df4535427cce9bb2a5db?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "7cbdcf6ba86eebe374394fba",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Viking Forest Products",
       "cycle": "summer-2027",
       "first_seen": "2026-12-09",
@@ -243570,12 +244255,12 @@
       "cycle": "summer-2027",
       "first_seen": "2026-11-11",
       "id": "job_483b68c6d1cd226bbea76fdb",
-      "last_changed": "2026-12-25",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "cross-source",
       "location": "San Francisco, CA",
       "missed_runs": 0,
-      "posted_at": "2026-12-25",
+      "posted_at": null,
       "program": "internship",
       "sources": [
         {
@@ -245727,7 +246412,7 @@
       "link_status": "source-reported",
       "location": "Seattle, Washington, United States",
       "missed_runs": 0,
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -252077,7 +252762,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Nashua, NH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -255494,6 +256179,39 @@
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-Intern_01874282",
       "url_fingerprint": "db60d7c094b6427d045aa9c4",
       "url_host": "globalhr.wd5.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_4bc0168a6d2a8cd493ae269b",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Information Security Analyst)",
+      "url": "https://jobright.ai/jobs/info/6aa1682bdbc0e60e37e111ad?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "5a33e4aaccefcfde5cd3c54c",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -259215,8 +259933,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Summer Associate Internship (Payments AI Engineer)",
-      "url": "https://jobright.ai/jobs/info/6aa16333ef23570cae2439e9?utm_campaign=1048&utm_source=git",
-      "url_fingerprint": "59651fae2549b44ae135fa15",
+      "url": "https://jobright.ai/jobs/info/6aa168692f936e4a53dab860?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "52570a165e0ded2ab80265c3",
       "url_host": "jobright.ai"
     },
     {
@@ -264547,6 +265265,39 @@
       "url": "https://www.stellarindustries.com/careers/quality-engineer-intern-summer-2027/",
       "url_fingerprint": "30d188e42015e6905fbbfb3a",
       "url_host": "www.stellarindustries.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Los Alamos National Laboratory",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_4e834f7b2c398a781b4d6465",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Los Alamos, New Mexico, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Intelligence and Space Research Division Undergraduate Internship",
+      "url": "https://jobright.ai/jobs/info/6abebbd3d9621c5b28390d92?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "fbb1c9ddaa3d53ee2792befa",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -272852,13 +273603,18 @@
       "link_status": "ats-verified",
       "location": "Dallas, TX",
       "missed_runs": 0,
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-11-05",
       "program": "internship",
       "sources": [
         {
           "id": "ats:oracle:eodr.fa.us2.oraclecloud.com:cx_1001",
           "label": "Oracle direct",
           "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
+        },
+        {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
         },
         {
           "id": "jobright-engineering-internships",
@@ -277041,6 +277797,39 @@
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Software-Engineering-Co-op-Intern---Spring-2027_334160",
       "url_fingerprint": "992b1e5d81269f9199e6d68f",
       "url_host": "caci.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_523affe3bc40b201e5bc7aea",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Technical Risk Analyst - Security)",
+      "url": "https://jobright.ai/jobs/info/6aa1684e500b01124c77c7ab?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "700fe0aa6aa2e2b22496fdcc",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -287559,7 +288348,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Houston, TX, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -291466,7 +292255,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "St. Charles, MO, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -292762,16 +293551,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-22",
       "id": "job_56eeed2f26ec23271cebabb8",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Lake Oswego, OR, United States",
-      "missed_runs": 35,
-      "posted_at": "2026-12-18",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -292781,7 +293571,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Structural Engineering (Substation) Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "5eaa7a2860846f2ef06f918a",
@@ -294677,8 +295467,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)",
-      "url": "https://jobright.ai/jobs/info/6a7284f8e2b7476e7b213b46?utm_campaign=1047&utm_source=git",
-      "url_fingerprint": "a6105cb71ad4b210aa266b85",
+      "url": "https://jobright.ai/jobs/info/6a73f27132ebbc14ffb516e4?utm_campaign=1047&utm_source=git",
+      "url_fingerprint": "4d8bdac2cb292edbca81ea32",
       "url_host": "jobright.ai"
     },
     {
@@ -294697,7 +295487,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Poughkeepsie, NY, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -298268,7 +299058,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Orlando, FL, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -315062,6 +315852,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_5dd950dab7228d0572027161",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Lynchburg, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51f?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "bf9d4f6133a3dc9dc41bbbe7",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-26",
         "confidence": "direct-ats",
         "currently_enrolled": true,
@@ -324357,16 +325180,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-30",
       "id": "job_60c9064f9e9e2b50ff7d562b",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Greensboro, NC, United States",
-      "missed_runs": 5,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -324376,7 +325200,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6ae22b59eb7e8f715a60b152?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "59cef79089f28bd2bcea7f7b",
@@ -326746,7 +327570,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "Bellevue, WA",
+      "location": "Bellevue, Washington",
       "missed_runs": 0,
       "posted_at": "2026-12-04",
       "program": "internship",
@@ -326757,6 +327581,11 @@
           "url": "https://wd1.myworkdaysite.com/snap"
         },
         {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        },
+        {
           "id": "simplify-internships",
           "label": "Simplify",
           "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
@@ -326764,9 +327593,9 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Research Intern",
-      "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
-      "url_fingerprint": "5635dfb85999d8310c75a692",
+      "title": "Research Intern 2027",
+      "url": "https://wd1.myworkdaysite.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+      "url_fingerprint": "d32d00be40a79ae4a287d1d6",
       "url_host": "wd1.myworkdaysite.com"
     },
     {
@@ -336243,6 +337072,39 @@
       "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Intern--Cyber-IT_R9672",
       "url_fingerprint": "7b272c3490fb2e767d0e46e1",
       "url_host": "ilitch.wd5.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_643863253f18b4c11fbc061a",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Pensacola, FL, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Technical Risk Analyst - Security)",
+      "url": "https://jobright.ai/jobs/info/6ada50ed4c3adc437cecb9da?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "62df24212633511162f15aad",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -348059,7 +348921,7 @@
       "link_status": "cross-source",
       "location": "Olathe, KS",
       "missed_runs": 0,
-      "posted_at": "2026-12-24",
+      "posted_at": null,
       "program": "internship",
       "sources": [
         {
@@ -348160,6 +349022,39 @@
       "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Entry-Level-or-Associate-Manufacturing-Operations-Analyst_JR2026517119-1",
       "url_fingerprint": "7b5accc5e828f4ae6aed5215",
       "url_host": "boeing.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Yazaki North America",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_67d972612c20fb0a86f85329",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Canton, MI, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Cyber Security Intern",
+      "url": "https://jobright.ai/jobs/info/6b135e018871bada0e282334?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "4f2b4b749e640e0bb5025ffa",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -349136,7 +350031,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "North Providence, RI, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -350179,7 +351074,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Mountain View, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -350406,6 +351301,39 @@
       "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101",
       "url_fingerprint": "97e32c2e48ddb583d55a8a85",
       "url_host": "job-boards.eu.greenhouse.io"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "People, Technology and Processes",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_6886e5fccef8ec5ea502e20a",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Aberdeen Proving Ground, MD",
+      "missed_runs": 0,
+      "posted_at": "2026-09-24",
+      "program": "new-grad",
+      "sources": [
+        {
+          "id": "simplify-new-grad",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/New-Grad-Positions"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Web Developer / Graphics Design Specialist",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223",
+      "url_fingerprint": "6886e5fccef8ec5ea502e20a",
+      "url_host": "www.paycomonline.net"
     },
     {
       "academic_eligibility": {
@@ -353329,6 +354257,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_697cc26db1616b47ee4de9e2",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Salt Lake City, UT, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b140b43b9c61e97cf3d1d09?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "d727f5e54616dde420d18936",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Tesla",
       "cycle": "spring-2027",
       "first_seen": "2026-11-04",
@@ -353539,16 +354500,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-30",
       "id": "job_69932221d30f4672e6e7a0ec",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Irvine, CA, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -353558,7 +354520,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b0dd7df621caf01dbd9eee2?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "a8ca53cc13fe6eaab5c64ccc",
@@ -355350,6 +356312,39 @@
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C27--1727-Cityline-Dr--CITYLINE-C27/Software-Platform-Intern--Summer-2027-_01870211",
       "url_fingerprint": "29736e822d166113d422b34f",
       "url_host": "globalhr.wd5.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Central Arizona Project",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_6a14278ed6b1e8b8becc4829",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Phoenix, AZ",
+      "missed_runs": 0,
+      "posted_at": "2026-12-17",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Data Science Intern - Water Resources",
+      "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+      "url_fingerprint": "6a14278ed6b1e8b8becc4829",
+      "url_host": "www.governmentjobs.com"
     },
     {
       "academic_eligibility": {
@@ -360976,7 +361971,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Santa Clara, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -363845,16 +364840,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-16",
       "id": "job_6c539770588ae1b20497821f",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Tacoma, WA, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -363864,7 +364860,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6acff24078d51ae69ce090a9?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "4b098b35e70f37a097f8eb0f",
@@ -368274,16 +369270,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-20",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-11-26",
       "id": "job_6da27919dadb0f88f233787c",
-      "last_changed": "2026-12-20",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Tempe, AZ, United States",
-      "missed_runs": 29,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -368293,7 +369290,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6afddb0d8cffea7c97c8d957?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "0564ca37f0fc13be5e4c9994",
@@ -369103,16 +370100,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-22",
       "id": "job_6ddbf4499d3249ded914eb31",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Billings, MT, United States",
-      "missed_runs": 35,
-      "posted_at": "2026-12-18",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -369122,7 +370120,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil/Structural Engineering (Substation) Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "e439050aa7f376e69c084c76",
@@ -373664,7 +374662,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Charlotte, North Carolina, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -379198,6 +380196,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Kiewit",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_70da310480a9849bc29b073a",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Boston, MA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Safety Internship - Infrastructure East (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6af769a63ba46d7b6c1667b7?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "ff5dda009db4b36a8c8874e5",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Micron Technology",
       "cycle": "unscheduled",
       "first_seen": "2026-09-22",
@@ -380695,6 +381726,39 @@
       "url": "https://job-boards.greenhouse.io/muonspace/jobs/5247733007",
       "url_fingerprint": "b2f2b5c6633a01b7bb3d813a",
       "url_host": "job-boards.greenhouse.io"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Bloom Energy",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_715537d95a38bed5cdfa9c12",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "San Jose, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Controls Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b13382127e95e21ac71829d?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "59fb42dbd8eed6ef5f6651dd",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -382716,16 +383780,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-16",
       "id": "job_71d115f8dcf85c9810e3346d",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Lakewood, CO, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -382735,7 +383800,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6acd5de1002e496d4bef206e?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "bd60638c587f384b95dd8363",
@@ -391148,7 +392213,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "New York, NY, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -410784,8 +411849,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "GTM Engineer",
-      "url": "https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "ac51d49620cc88c45c50646d",
+      "url": "https://jobright.ai/jobs/info/6b2c0bcfc59bb841665fae5e?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "cb55f295eb06b3e280dc3c25",
       "url_host": "jobright.ai"
     },
     {
@@ -412521,7 +413586,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Jose, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -413159,6 +414224,39 @@
       "title": "Product Management Intern",
       "url": "https://jobright.ai/jobs/info/6afccd17d163750294926dac?utm_campaign=1047&utm_source=git",
       "url_fingerprint": "abec0f9daedc1456f603578b",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_7a9c8918ab2f35a950cb4760",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Salt Lake City, UT, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern Job Details / L3HHCM20",
+      "url": "https://jobright.ai/jobs/info/6b140bda05340fd786c5246e?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "29679df297e38f5789f0249f",
       "url_host": "jobright.ai"
     },
     {
@@ -413946,16 +415044,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "Ededge Learning",
       "cycle": "unscheduled",
       "first_seen": "2026-12-14",
       "id": "job_7ade9554f3e3f30c4414820f",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "United States",
-      "missed_runs": 4,
-      "posted_at": "2026-12-23",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -413965,10 +415064,10 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Data Analyst Intern",
-      "url": "https://jobright.ai/jobs/info/6b2bffd4a09435ffa576f6e6?utm_campaign=1066&utm_source=git",
-      "url_fingerprint": "3a967f8630ed9beeba1edf8a",
+      "url": "https://jobright.ai/jobs/info/6b2ffa78241a73c892d4523e?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "a1aa25004a58981c259835da",
       "url_host": "jobright.ai"
     },
     {
@@ -416959,12 +418058,12 @@
       "cycle": "unscheduled",
       "first_seen": "2026-09-09",
       "id": "job_7bc0b88d75fdafa698bdf9cc",
-      "last_changed": "2026-11-15",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
       "location": "San Antonio, TX",
       "missed_runs": 0,
-      "posted_at": null,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -427712,6 +428811,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "NVIDIA",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_7ed9771ceb3f02db526a6817",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "PhD Research Intern, AI for Climate and Weather Simulation - 2027",
+      "url": "https://jobright.ai/jobs/info/6ae56a79d7424a2a828ed2eb?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "bd6035efdf59b2d96303bfad",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Barry-Wehmiller",
       "cycle": "summer-2027",
       "first_seen": "2026-09-03",
@@ -428453,7 +429585,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Omaha, NE, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -433498,6 +434630,39 @@
       "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010801",
       "url_fingerprint": "8096b0a6ec3520643aafef81",
       "url_host": "hdjq.fa.us2.oraclecloud.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Black & Veatch",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_8099cbc661ac35af262b4130",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Tampa, FL, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Civil Engineer Intern - Water (Southeast Region)",
+      "url": "https://jobright.ai/jobs/info/6b20c90b0f54700d33890422?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "7c6430bd455da2eef796e8aa",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -441370,12 +442535,12 @@
       "cycle": "unscheduled",
       "first_seen": "2026-09-18",
       "id": "job_82bd641e81b022c341fd87c0",
-      "last_changed": "2026-12-24",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Salt Lake City, UT, United States",
       "missed_runs": 0,
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
         {
@@ -441387,8 +442552,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Intern, Software Engineer (Salt Lake City, UT)",
-      "url": "https://jobright.ai/jobs/info/6b140b4a05340fd786c522df?utm_campaign=1079&utm_source=git",
-      "url_fingerprint": "064d97caf74c31e0a04de4a3",
+      "url": "https://jobright.ai/jobs/info/6b11ca57a7230599b17dc535?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "c473b7f3d43857af0448ef22",
       "url_host": "jobright.ai"
     },
     {
@@ -447419,7 +448584,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Detroit, MI, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -450169,6 +451334,39 @@
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1",
       "url_fingerprint": "697ba3602f160c63968cb293",
       "url_host": "selinc.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Distinct Engineering Solutions, Inc.",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_85614f10c18f06a38440d65c",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Woodbridge, NJ, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-business-analyst-internships",
+          "label": "Jobright \u00b7 Business Analysis",
+          "url": "https://github.com/jobright-ai/2026-Business-Analyst-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Business Analyst Intern",
+      "url": "https://jobright.ai/jobs/info/6b2fff9f253dbcd7bb0238dc?utm_campaign=1067&utm_source=git",
+      "url_fingerprint": "c212a2aa953b4f5b52fa3b68",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -457665,8 +458863,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Reporting Analyst",
-      "url": "https://jobright.ai/jobs/info/6b243072d32cd76f641e6c19?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "d195a64cc5ceb0c4822ae452",
+      "url": "https://jobright.ai/jobs/info/6b2431d2426e365208324c99?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "6d1f073c0e240385a9e3b4b9",
       "url_host": "jobright.ai"
     },
     {
@@ -464380,6 +465578,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Microsoft",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_8980ba1f0bee6a4247f6f46e",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Redmond, WA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Research Intern - AI System Architecture Modeling and Performance",
+      "url": "https://jobright.ai/jobs/info/6b2ffdce241a73c892d452b7?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "3ce4935968ee5559b32f5d52",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "TikTok",
       "cycle": "unscheduled",
       "first_seen": "2026-08-14",
@@ -467478,16 +468709,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-10",
       "id": "job_8a54e31547db5ba5912de644",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Arlington, VA, United States",
-      "missed_runs": 33,
-      "posted_at": "2026-12-18",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -467497,7 +468729,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Electrical Engineering Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "1158ee669e3516aa870a707f",
@@ -477821,6 +479053,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "WSP in the U.S.",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_8da349116061e7d39c5be039",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Lakewood, CO, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Electrical Engineering (ESSP) Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "90faf4601524b4dc7b5d0aee",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-26",
       "company": "Northrop Grumman",
       "cycle": "unscheduled",
@@ -481615,7 +482880,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Vienna, VA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -490237,16 +491502,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-18",
+      "closed_at": null,
       "company": "BAE Systems",
       "cycle": "summer-2027",
       "first_seen": "2026-12-17",
       "id": "job_91dbb1fd5abaddcdaa07840b",
-      "last_changed": "2026-12-18",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Iowa, United States",
-      "missed_runs": 39,
-      "posted_at": "2026-12-16",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -490256,7 +491522,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
       "url": "https://jobright.ai/jobs/info/6b1042f92359c0f0a54e9488?utm_campaign=1079&utm_source=git",
       "url_fingerprint": "80513f0a117f47bc4f9dd4bd",
@@ -490538,7 +491804,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Mason, OH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -492635,7 +493901,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Montgomery, AL, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -502486,7 +503752,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Andover, MA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -505103,7 +506369,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Diego, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-23",
       "program": "internship",
       "sources": [
@@ -510997,6 +512263,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "City of Eagan",
+      "cycle": "spring-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_97f5dbdfe3bff5c33ac95c84",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Eagan, MN",
+      "missed_runs": 0,
+      "posted_at": "2026-12-08",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Geographic Information Systems Intern - GIS, Utilities",
+      "url": "https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+      "url_fingerprint": "97f5dbdfe3bff5c33ac95c84",
+      "url_host": "www.governmentjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-23",
       "company": "Acosta",
       "cycle": "2026",
@@ -516345,6 +517644,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "MP+F",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_997501b1b0a9ca973643ee5f",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Nashville, TN",
+      "missed_runs": 0,
+      "posted_at": "2026-09-14",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Data Analytics Intern",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067",
+      "url_fingerprint": "997501b1b0a9ca973643ee5f",
+      "url_host": "www.paycomonline.net"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Amazon",
       "cycle": "unscheduled",
       "first_seen": "2026-12-10",
@@ -519200,10 +520532,10 @@
       "cycle": "summer-2027",
       "first_seen": "2026-12-12",
       "id": "job_9a44c691cb1f5503f4967f62",
-      "last_changed": "2026-12-25",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "Winston-Salem, NC, NYC",
+      "location": "New York - Lower Manhattan",
       "missed_runs": 0,
       "posted_at": "2026-12-11",
       "program": "internship",
@@ -519226,7 +520558,7 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Data & AI Intern",
+      "title": "Intern, Data & AI",
       "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
       "url_fingerprint": "14262242dfdd0f6a6157a67c",
       "url_host": "theclearinghouse.wd108.myworkdayjobs.com"
@@ -519959,8 +521291,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Forecast Analyst",
-      "url": "https://jobright.ai/jobs/info/6aff76476f4ca73dfeb44605?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "d425e11a41e559c1a0f98982",
+      "url": "https://jobright.ai/jobs/info/6afccb1594232f5ac42d1e52?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "48a47568beba6a699fba023c",
       "url_host": "jobright.ai"
     },
     {
@@ -522055,16 +523387,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-10-16",
       "id": "job_9b08f92ff0bdfbe4faa0cc67",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "New York, NY, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -522074,10 +523407,10 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
-      "title": "Civil Engineering Intern- Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6af4d7bacbd2ee75d155d97b?utm_campaign=1048&utm_source=git",
-      "url_fingerprint": "e9835ccb8a407c15ae8d0882",
+      "status": "open",
+      "title": "Civil Engineering Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6ad7b3f83dc655658d8ef1df?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "16b9440fad76e2af54684db6",
       "url_host": "jobright.ai"
     },
     {
@@ -528765,8 +530098,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "PREMIER Software Development Internship",
-      "url": "https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-      "url_fingerprint": "8bb81fb832de6e1ed73a1081",
+      "url": "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+      "url_fingerprint": "bcf03e9a6ed272a27170d9de",
       "url_host": "firstpremier.wd503.myworkdayjobs.com"
     },
     {
@@ -529193,8 +530526,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Summer Associate (Business Intelligence & Data Analytics)",
-      "url": "https://jobright.ai/jobs/info/6aa1632eef23570cae2439e1?utm_campaign=1066&utm_source=git",
-      "url_fingerprint": "c07289fe554e91df3455d07f",
+      "url": "https://jobright.ai/jobs/info/6aa16840ef23570cae243ab8?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "c01dfd859e6b4fb32284f403",
       "url_host": "jobright.ai"
     },
     {
@@ -530778,6 +532111,39 @@
       "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437584",
       "url_fingerprint": "9d8c7c3da7ff06ad8bd482b7",
       "url_host": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Smith Seckman Reid, Inc.",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_9d8d6088eab3bd50d8170619",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Tampa, FL, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Commissioning (Mechanical or Electrical) Intern",
+      "url": "https://jobright.ai/jobs/info/6ab6bd9a634ec6aa7c0d4501?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "7f51ceb44a3823a09bd6489f",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -534652,16 +536018,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-17",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-12-16",
       "id": "job_9e9d54ef8978e5faee1132d0",
-      "last_changed": "2026-12-17",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Diego, CA, United States",
-      "missed_runs": 44,
-      "posted_at": "2026-12-15",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -534671,7 +536038,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Structural Engineering Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aff38b897dcc4fc8dca9f06?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "a96718b6bf491c28e1a31d7a",
@@ -541425,7 +542792,7 @@
       "last_seen": "2026-12-26",
       "link_status": "platform-structured",
       "location": "Remote in USA",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-17",
       "program": "internship",
       "sources": [
@@ -545757,6 +547124,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_a2036d9d22af52d35f82a0ed",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Bristol, PA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6af82a4886a9b19681af7f6d?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "0a096ffba96663b39c7d1730",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-26",
       "company": "Northrop Grumman",
       "cycle": "unscheduled",
@@ -549432,7 +550832,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "Pittsburgh, PA or Remote (US)",
+      "location": "Remote in USA, Pittsburgh, PA",
       "missed_runs": 0,
       "posted_at": "2026-11-12",
       "program": "internship",
@@ -549455,7 +550855,7 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Research Intern (PhD), Autonomy",
+      "title": "Research Intern - Autonomy",
       "url": "https://job-boards.greenhouse.io/stackav/jobs/5287594007",
       "url_fingerprint": "5a1ccf006cd29b68487a7798",
       "url_host": "job-boards.greenhouse.io"
@@ -556388,6 +557788,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_a4fee68fb210bad90ec8cd0c",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Lynchburg, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineer Intern Job Details / L3HHCM20",
+      "url": "https://jobright.ai/jobs/info/6b140c0994d171c12f0e3deb?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "9669f9e424f8e6541fdab1a8",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-26",
         "confidence": "direct-ats",
         "evidence": "A deep understanding of computer science, obtained through the pursuit of a PhD in Computer Science, Machine Learning, or a closely related field, with the expectation of graduating in winter 2027 or spring/summer 2028",
@@ -561584,6 +563017,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_a67a53f2c531030b26a69567",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Product Security Engineer)",
+      "url": "https://jobright.ai/jobs/info/6aa168692f936e4a53dab862?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "10dd1093f425fd9a2e0b2265",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-18",
       "company": "Whatnot",
       "cycle": "summer-2027",
@@ -563537,7 +565003,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Poughkeepsie, NY, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -565680,7 +567146,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Springdale, AR, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -568676,6 +570142,39 @@
       "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineer---Embedded-Software-Firmware-Development---Embedded-Image-Processing--_2636711-1",
       "url_fingerprint": "7a3d5dafa30beefc0a92ab0e",
       "url_host": "kla.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Ededge Learning",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_a885fbea507946c4c9e405a2",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-data-internships",
+          "label": "Jobright \u00b7 Data Analysis",
+          "url": "https://github.com/jobright-ai/2026-Data-Analysis-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Business Analyst Intern",
+      "url": "https://jobright.ai/jobs/info/6b2ffa842b2cc6cccfe76272?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "4e1c179b80057d9367bde145",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -576519,8 +578018,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0f764aa4a88ed18814c8c2?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "55f3558773bd86e4cdef6bdb",
+      "url": "https://jobright.ai/jobs/info/6b0f76645f38f8f66eaa1079?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "c5e94c79db1cc7a6f3f64c9c",
       "url_host": "jobright.ai"
     },
     {
@@ -576983,7 +578482,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Seattle, WA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -593369,6 +594868,39 @@
       "url": "https://jobright.ai/jobs/info/6b0495ab58147eafa2993ead?utm_campaign=Data%20Analysis&utm_source=1103",
       "url_fingerprint": "027c0ddb886baf8b6a3e1224",
       "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Marketlab",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_b016218f185331182ba772aa",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Caledonia, MI",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "new-grad",
+      "sources": [
+        {
+          "id": "simplify-new-grad",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/New-Grad-Positions"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Product Management Specialist - New Product Development",
+      "url": "https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97",
+      "url_fingerprint": "1cc405cf4e3086425c6e2eb6",
+      "url_host": "recruiting.ultipro.com"
     },
     {
       "academic_eligibility": {
@@ -616354,16 +617886,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-09",
       "id": "job_b6c4cc7ff946702ac60662bf",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Dallas, TX, United States",
-      "missed_runs": 3,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -616373,7 +617906,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aa074ebdbc0e60e37e0dc76?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "aacd6f02e5c0f80b03308a4e",
@@ -618355,8 +619888,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineer (Associate, Experienced or Senior) / Bixby",
-      "url": "https://jobright.ai/jobs/info/6b2c0dbfa09435ffa576fd46?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "b4031f21226665dc3f162554",
+      "url": "https://jobright.ai/jobs/info/6b2c51ad3e6a59afa76cd59f?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "7fa0fd2c023429fa1b86698b",
       "url_host": "jobright.ai"
     },
     {
@@ -620328,7 +621861,7 @@
         "summary": "Current student status"
       },
       "closed_at": null,
-      "company": "Cypherpunk Technologies",
+      "company": "Cypherpunk",
       "cycle": "summer-2027",
       "first_seen": "2026-12-25",
       "id": "job_b835556ebc56109756c2d566",
@@ -620344,6 +621877,11 @@
           "id": "ats:ashby:cypherpunk",
           "label": "Ashby direct",
           "url": "https://jobs.ashbyhq.com/cypherpunk"
+        },
+        {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
         },
         {
           "id": "speedy-internships",
@@ -625100,16 +626638,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-12-19",
       "id": "job_b96f0096a680f263fd3f4eca",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Minneapolis, MN, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -625119,7 +626658,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b25b1c4095adb91852871d9?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "eae3901e2e9a841bb51e380c",
@@ -625602,7 +627141,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+      "location": "Bentonville, AR",
       "missed_runs": 0,
       "posted_at": "2026-09-10",
       "program": "internship",
@@ -625620,7 +627159,7 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Summer 2027 Intern: Intern: Sr Data Science",
+      "title": "Senior Data Scientist Intern",
       "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032",
       "url_fingerprint": "a1e6b66cf2214293ee8fbed8",
       "url_host": "walmart.wd504.myworkdayjobs.com"
@@ -631038,16 +632577,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-12-16",
       "id": "job_bb2d82ec7384caa02730ff65",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Portland, OR, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -631057,7 +632597,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b21bfab3e9ec7da8310dd43?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "48555804ee9fd38882bfc5be",
@@ -637085,7 +638625,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Richmond, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -645234,8 +646774,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineer, 2027 Graduate U.S.",
-      "url": "https://jobright.ai/jobs/info/6aa8771a82e82a31997c6138?utm_campaign=Software%20Engineering&utm_source=1103",
-      "url_fingerprint": "12a5f3b99663b15fbc82027c",
+      "url": "https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103",
+      "url_fingerprint": "a0689e527ded767a0042f63e",
       "url_host": "jobright.ai"
     },
     {
@@ -645555,16 +647095,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-12",
+      "closed_at": null,
       "company": "Navy Federal Credit Union",
       "cycle": "unscheduled",
       "first_seen": "2026-09-09",
       "id": "job_bfaececdf8c04109c36ec29e",
-      "last_changed": "2026-12-12",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Vienna, VA, United States",
-      "missed_runs": 52,
-      "posted_at": "2026-12-05",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -645574,10 +647115,10 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Summer Associate Internship (Product Strategist - Student Loans)",
-      "url": "https://jobright.ai/jobs/info/6aa16833500b01124c77c792?utm_campaign=1047&utm_source=git",
-      "url_fingerprint": "f07ffa8ea4be78ec7e098f4d",
+      "url": "https://jobright.ai/jobs/info/6aa1631f3272060a8e3ef868?utm_campaign=1047&utm_source=git",
+      "url_fingerprint": "a755d5fafa83476414469c1c",
       "url_host": "jobright.ai"
     },
     {
@@ -654597,6 +656138,39 @@
       "url": "https://jobs.garuda.vc/companies/mytra-2/jobs/93721412-robotics-intern-winter-2026#content",
       "url_fingerprint": "69bca0561e6a7e7457774e3f",
       "url_host": "jobs.garuda.vc"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "BAE Systems",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_c27de413880e93f778d6eb65",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Fort Wayne, IN, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Programmer Analyst Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6b0a2e530dcf7f64923b6679?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "547e27e1f4ae258870539a7e",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -665022,7 +666596,7 @@
       "link_status": "ats-verified",
       "location": "USA",
       "missed_runs": 0,
-      "posted_at": "2026-12-24",
+      "posted_at": null,
       "program": "internship",
       "sources": [
         {
@@ -666648,7 +668222,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Chandler, AZ, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -666709,7 +668283,7 @@
         "summary": "No academic timing requirement detected"
       },
       "closed_at": null,
-      "company": "Cypherpunk Technologies",
+      "company": "Cypherpunk",
       "cycle": "summer-2027",
       "first_seen": "2026-12-25",
       "id": "job_c5de69f6e3e4a3d50c11cbaa",
@@ -669993,16 +671567,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "NVIDIA",
       "cycle": "unscheduled",
       "first_seen": "2026-12-04",
       "id": "job_c6d5eb3c7f56ee697206b4d6",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Redmond, WA, United States",
-      "missed_runs": 3,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -670012,7 +671587,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "PhD Research Intern, Robotic Perception and Learning - 2027",
       "url": "https://jobright.ai/jobs/info/6b0763026c5083822fdc91e3?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "f041539131e07afae37d8965",
@@ -673339,16 +674914,16 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": null,
+      "closed_at": "2026-12-26",
       "company": "Neuralink",
       "cycle": "2026",
       "first_seen": "2026-08-15",
       "id": "job_c7b957497b651e9665e6daa7",
-      "last_changed": "2026-12-20",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Austin, TX, United States",
-      "missed_runs": 1,
+      "missed_runs": 2,
       "posted_at": "2026-12-19",
       "program": "new-grad",
       "sources": [
@@ -673359,7 +674934,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "open",
+      "status": "closed",
       "title": "Embedded Software Engineer, Implant Embedded Systems",
       "url": "https://jobright.ai/jobs/info/6a3e6aa48bfad862bc99f961?utm_campaign=Software%20Engineering&utm_source=1103",
       "url_fingerprint": "d30ea5b556ebc066a1dfb746",
@@ -677940,16 +679515,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-11-10",
       "id": "job_c90f7227e19164bc0b39cb44",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Atlanta, GA, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -677959,7 +679535,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6af232e8905985ccaa40a86b?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "628a3b64a06ee7b544c60496",
@@ -679807,6 +681383,39 @@
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Engineering-Intern---Huntsville-AL_R10249837",
       "url_fingerprint": "c68588819ae670ce15c2f6a5",
       "url_host": "ngc.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "NVIDIA",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_c997697d201e8db2213ed023",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "NVIDIA 2027 Internships: Hardware ASIC Design",
+      "url": "https://jobright.ai/jobs/info/6b073a246c5083822fdc8022?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "37df8408da26db2e94aa5bed",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -684863,7 +686472,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Washington, DC, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-19",
       "program": "new-grad",
       "sources": [
@@ -685207,12 +686816,12 @@
       "cycle": "unscheduled",
       "first_seen": "2026-09-09",
       "id": "job_cb12350bc19e39ec25824814",
-      "last_changed": "2026-12-24",
+      "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
       "location": "San Antonio, TX",
       "missed_runs": 0,
-      "posted_at": null,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -685571,8 +687180,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Business Data Analyst I",
-      "url": "https://jobright.ai/jobs/info/6af4b9c6cd7be4db20d88091?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "6f7eabab89b13516aa7ad261",
+      "url": "https://jobright.ai/jobs/info/6af4f17d3a9a26aee70a2061?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "0bff72d01de5769494296dcc",
       "url_host": "jobright.ai"
     },
     {
@@ -686108,7 +687717,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "York, SC, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -686497,6 +688106,39 @@
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Spring-2027-Co-op--Flow-Cytometry--Translational-Research-_R1608753",
       "url_fingerprint": "e7c3eda69b5ed12d8daf4c7e",
       "url_host": "bristolmyerssquibb.wd5.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_cb6d4094cc03639156b5240e",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Melbourne, FL, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern (Melbourne, FL) Job Details / L3HHCM20",
+      "url": "https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e4e?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "4504d851653c56f7dd98e0b9",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -691515,8 +693157,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Product Line Intern - Parts Supply",
-      "url": "https://jobright.ai/jobs/info/6af5f99979862a378dcef5b0?utm_campaign=1047&utm_source=git",
-      "url_fingerprint": "45f166bd9c8dbc020e438eec",
+      "url": "https://jobright.ai/jobs/info/6af5eb7780054650a5e7a12f?utm_campaign=1047&utm_source=git",
+      "url_fingerprint": "3d18015f77143c722c7577bc",
       "url_host": "jobright.ai"
     },
     {
@@ -691958,6 +693600,11 @@
           "id": "ats:greenhouse:summer_intern_program",
           "label": "Greenhouse direct",
           "url": "https://job-boards.greenhouse.io/summer_intern_program"
+        },
+        {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
         },
         {
           "id": "simplify-internships",
@@ -698276,7 +699923,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Jose, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -701813,16 +703460,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-11-26",
       "id": "job_cff05a261cde365c6b0966f6",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Onalaska, WI, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -701832,7 +703480,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6aff71de6f4ca73dfeb442ee?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "f0956022f59ab5b5d294c025",
@@ -702390,6 +704038,39 @@
       "url": "https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007",
       "url_fingerprint": "30871b948f0c4a93ec7988c8",
       "url_host": "lucidmotors.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "People, Technology and Processes",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_d012c225b041b21a142fac7d",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "New Mexico, Fort Cavazos, TX",
+      "missed_runs": 0,
+      "posted_at": "2026-09-24",
+      "program": "new-grad",
+      "sources": [
+        {
+          "id": "simplify-new-grad",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/New-Grad-Positions"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Web Developer / Graphics Design Specialist",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103",
+      "url_fingerprint": "d012c225b041b21a142fac7d",
+      "url_host": "www.paycomonline.net"
     },
     {
       "academic_eligibility": {
@@ -705883,6 +707564,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Marvell Technology",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_d1257a43fbc12f8a1fd53b07",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Santa Clara, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Ph.D. Intern - AI/ML & Design Automation",
+      "url": "https://jobright.ai/jobs/info/6aa37ba683233ca167c8ae56?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "f1b3551e02f42a24752387b2",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-21",
         "confidence": "direct-ats",
         "extractor_version": 1,
@@ -708406,7 +710120,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Cleveland, OH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -708919,16 +710633,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-02",
       "id": "job_d1e6e5df02da4c4b8a7a587d",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Brentwood, TN, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -708938,10 +710653,10 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern - Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6a97146ab22f636c81415b5f?utm_campaign=1048&utm_source=git",
-      "url_fingerprint": "7bf2d24603e6d9bc4368b561",
+      "url": "https://jobright.ai/jobs/info/6b2b2d46fa9450e2fd07e8d2?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "6c713d174976a7e88a4d3eb4",
       "url_host": "jobright.ai"
     },
     {
@@ -710073,6 +711788,39 @@
       "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
       "url_fingerprint": "69f204c480b9dc9f31b27e68",
       "url_host": "lthc.wd1.myworkdayjobs.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Corevanta Labs",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_d25d8ada28e8226648872076",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Atlanta, GA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-business-analyst-internships",
+          "label": "Jobright \u00b7 Business Analysis",
+          "url": "https://github.com/jobright-ai/2026-Business-Analyst-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Business Analyst Intern",
+      "url": "https://jobright.ai/jobs/info/6b3023774eb7c84abddaa8cc?utm_campaign=1067&utm_source=git",
+      "url_fingerprint": "2ca09ca9c9153c3e75cab111",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -712431,6 +714179,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Isuzu North America Corporation",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_d307b26556767a1b44dbf299",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Anaheim, CA",
+      "missed_runs": 0,
+      "posted_at": "2026-07-30",
+      "program": "new-grad",
+      "sources": [
+        {
+          "id": "simplify-new-grad",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/New-Grad-Positions"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Automotive Diagnostic Software Engineer",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
+      "url_fingerprint": "d307b26556767a1b44dbf299",
+      "url_host": "www.paycomonline.net"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Verkada",
       "cycle": "unscheduled",
       "first_seen": "2026-10-29",
@@ -712775,7 +714556,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "LA",
+      "location": "Los Angeles, California",
       "missed_runs": 0,
       "posted_at": "2026-10-14",
       "program": "internship",
@@ -712793,9 +714574,9 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Generative Media Research Intern",
-      "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179",
-      "url_fingerprint": "d636aa1673c66c01d29776af",
+      "title": "2027 Generative Media Research Intern",
+      "url": "https://wd1.myworkdaysite.com/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179",
+      "url_fingerprint": "4d9f878a6c2df67886293091",
       "url_host": "wd1.myworkdaysite.com"
     },
     {
@@ -720049,7 +721830,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Santa Clara, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -723702,6 +725483,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "American Society of Anesthesiologists",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_d6324347b4118ece1b9b5a21",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Schaumburg, IL",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "simplify-internships",
+          "label": "Simplify",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Quality Summer Intern - Product Management",
+      "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+      "url_fingerprint": "45bf2449f42447813a7adc8d",
+      "url_host": "recruiting2.ultipro.com"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-26",
         "confidence": "direct-ats",
         "currently_enrolled": true,
@@ -724168,6 +725982,39 @@
       "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97252",
       "url_fingerprint": "d64c086ca913fe32f2ad0a8a",
       "url_host": "emit.fa.ca3.oraclecloud.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "Toshiba America Electronic Components, Inc.",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_d64dd5dabd5c7ada6b40ff6a",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "San Jose, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "5052 Servo Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6ae0e05ade23f466ec8b9c7a?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "401655a8440352ec9583637c",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -731374,8 +733221,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Data Monitor",
-      "url": "https://jobright.ai/jobs/info/6b2b9fd27906d2159fe46093?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "f9652140d573c8790aba9004",
+      "url": "https://jobright.ai/jobs/info/6b2b9fd2b9c5ea21ace086cc?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "68b2c75a9cfe96805455d122",
       "url_host": "jobright.ai"
     },
     {
@@ -735438,7 +737285,7 @@
       "link_status": "source-reported",
       "location": "Clifton, NJ, United States",
       "missed_runs": 0,
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -735450,8 +737297,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Software Engineering Intern",
-      "url": "https://jobright.ai/jobs/info/6acfe6e22cc4e9d17e90b0f8?utm_campaign=1079&utm_source=git",
-      "url_fingerprint": "42df066d3de12c5326e1983a",
+      "url": "https://jobright.ai/jobs/info/6b04c5f6b4933fb9f436163f?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "84c5e207fb9d5e34db80bad8",
       "url_host": "jobright.ai"
     },
     {
@@ -740345,8 +742192,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Radiology Data Management Specialist",
-      "url": "https://jobright.ai/jobs/info/6b2c3be53e6a59afa76cca0c?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "008cb245aac5b3d80bab6b67",
+      "url": "https://jobright.ai/jobs/info/6b2c49308933287d3733914a?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "abfb0d579742532f4fecc7b0",
       "url_host": "jobright.ai"
     },
     {
@@ -748132,16 +749979,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-12-05",
       "id": "job_dd53edd57871976a016be914",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "West Palm Beach, FL, United States",
-      "missed_runs": 30,
-      "posted_at": "2026-12-19",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -748151,7 +749999,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Construction Engineering Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "73c39f53b776905e0cc96723",
@@ -748390,8 +750238,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Data Analyst I",
-      "url": "https://jobright.ai/jobs/info/6b131af21d0a5ca530b40963?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "dbf3b70275ba1ccac4b78cc8",
+      "url": "https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "a4a59d67eaaf8aceea155f75",
       "url_host": "jobright.ai"
     },
     {
@@ -750360,7 +752208,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+      "location": "Bentonville, AR",
       "missed_runs": 0,
       "posted_at": "2026-09-10",
       "program": "internship",
@@ -750383,7 +752231,7 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "Summer 2027 Intern:: Data Science III",
+      "title": "Data Science Intern 3",
       "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030",
       "url_fingerprint": "77e74d7dde469e81c0bac5fc",
       "url_host": "walmart.wd504.myworkdayjobs.com"
@@ -754690,6 +756538,11 @@
           "url": "https://job-boards.greenhouse.io/eginterns"
         },
         {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
+        },
+        {
           "id": "simplify-internships",
           "label": "Simplify",
           "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
@@ -756814,8 +758667,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Enterprise Transformation (Value Assurance), Analyst - Officer",
-      "url": "https://jobright.ai/jobs/info/6b04e0e52d88b678f117a5c1?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "bbf46d9b6e12cc6536fe269b",
+      "url": "https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "25a4543def320fab5a9bb98f",
       "url_host": "jobright.ai"
     },
     {
@@ -763397,7 +765250,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Schiller Park, IL, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -777953,6 +779806,39 @@
     },
     {
       "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_e64c84cf368cc5429a6a167b",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Rochester, NY, United States, 14610-1839",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6af82a4842ae65e2c8f3b3cd?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "d1cae97b50938327d499f479",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
         "checked_at": "2026-12-26",
         "confidence": "direct-ats",
         "evidence": "Education: Anticipated Associate's or Bachelor's graduation preferably between Spring 2026 \u2013 Spring 2027",
@@ -780273,7 +782159,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "San Jose, CA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-25",
       "program": "internship",
       "sources": [
@@ -790709,8 +792595,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Data Scientist, 2027 Graduate U.S.",
-      "url": "https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103",
-      "url_fingerprint": "da4f3d8ff5dd1449ef60317f",
+      "url": "https://jobright.ai/jobs/info/6abd3b9c064da25272dfc29a?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url_fingerprint": "354ddfd17f436240a33154ef",
       "url_host": "jobright.ai"
     },
     {
@@ -793268,7 +795154,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Oklahoma City, OK, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -799343,6 +801229,11 @@
           "url": "https://job-boards.greenhouse.io/enfos"
         },
         {
+          "id": "intern-engine",
+          "label": "Internship Engine",
+          "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"
+        },
+        {
           "id": "simplify-internships",
           "label": "Simplify",
           "url": "https://github.com/SimplifyJobs/Summer2027-Internships"
@@ -800088,7 +801979,7 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "Tyler Technologies",
       "cycle": "summer-2027",
       "first_seen": "2026-09-22",
@@ -800097,7 +801988,7 @@
       "last_seen": "2026-12-26",
       "link_status": "platform-structured",
       "location": "Yarmouth, ME, Orono, ME, Falmouth, ME",
-      "missed_runs": 2,
+      "missed_runs": 0,
       "posted_at": "2026-09-21",
       "program": "internship",
       "sources": [
@@ -800108,7 +801999,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Software Development Intern - Summer 2027",
       "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
       "url_fingerprint": "d68019241649e8a34bd1a489",
@@ -804977,6 +806868,39 @@
       "url": "https://lifeattiktok.com/search/7675845333947812149",
       "url_fingerprint": "eef3d353eadc78c0577232cb",
       "url_host": "lifeattiktok.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "WSP in the U.S.",
+      "cycle": "summer-2027",
+      "first_seen": "2026-12-26",
+      "id": "job_eef59ff6b55630395ae54dcf",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Ann Arbor, MI, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Electrical Engineering (ESSP) Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "4de949bbf5421839202c264f",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -814488,7 +816412,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Overland Park, KS, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -819195,7 +821119,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Atlanta, GA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -821727,16 +823651,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-26",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-30",
       "id": "job_f3d8472d00b429d9027e73a5",
       "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Worcester, MA, United States",
-      "missed_runs": 2,
-      "posted_at": "2026-12-25",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -821746,7 +823671,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Civil Engineering Intern- Summer 2027",
       "url": "https://jobright.ai/jobs/info/6abc281fb23c6fb2b81a5925?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "35a2a7eefec1c38ce651884f",
@@ -821809,7 +823734,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Overland Park, KS, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -834646,16 +836571,17 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
-      "closed_at": "2026-12-19",
+      "closed_at": null,
       "company": "WSP in the U.S.",
       "cycle": "summer-2027",
       "first_seen": "2026-09-19",
       "id": "job_f7cb1ebae5801f2901bbf8bb",
-      "last_changed": "2026-12-19",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Phoenix, AZ, United States",
-      "missed_runs": 35,
-      "posted_at": "2026-12-18",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -834665,7 +836591,7 @@
         }
       ],
       "sponsorship": null,
-      "status": "closed",
+      "status": "open",
       "title": "Electrical Engineering (ESSP) Intern - Summer 2027",
       "url": "https://jobright.ai/jobs/info/6b04b8f213646880439e4c12?utm_campaign=1048&utm_source=git",
       "url_fingerprint": "5db682982679af3123e8b72e",
@@ -837725,6 +839651,39 @@
         "status": "unavailable",
         "summary": "Posting text unavailable"
       },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_f8a34d1cf722ce996f1af028",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "San Diego, CA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6af82a4942ae65e2c8f3b3d1?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "747d0041cff3bad9b941be96",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
       "closed_at": "2026-12-17",
       "company": "Trusted Concepts, Inc.",
       "cycle": "unscheduled",
@@ -839800,6 +841759,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_f9501a639b48e091948f3118",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Rochester, NY, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6af82a4434e2d29dcb7534ee?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "ae8563da2ccfd230316c7869",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Johns Hopkins Applied Physics Laboratory",
       "cycle": "unscheduled",
       "first_seen": "2026-08-25",
@@ -841064,7 +843056,7 @@
       "last_seen": "2026-12-26",
       "link_status": "cross-source",
       "location": "Los Alamos, NM, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -845919,6 +847911,39 @@
       "url": "https://belaytechnologies.applytojob.com/apply/qGeznN8NRh/Junior-Software-Engineer",
       "url_fingerprint": "fafd30aeebb239858fded29a",
       "url_host": "belaytechnologies.applytojob.com"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
+      "company": "L3Harris Technologies",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_faffb1f76a3d6add0b4e6870",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Melbourne, FL, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-swe-internships",
+          "label": "Jobright \u00b7 Software Engineering",
+          "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Software Engineering Intern (Melbourne, FL)",
+      "url": "https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51e?utm_campaign=1079&utm_source=git",
+      "url_fingerprint": "a2a8b77e09bfdc9a856fbcd9",
+      "url_host": "jobright.ai"
     },
     {
       "academic_eligibility": {
@@ -851041,7 +853066,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "East Hartford, CT, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-24",
       "program": "internship",
       "sources": [
@@ -854323,6 +856348,39 @@
         "summary": "Posting text unavailable"
       },
       "closed_at": null,
+      "company": "Navy Federal Credit Union",
+      "cycle": "unscheduled",
+      "first_seen": "2026-12-26",
+      "id": "job_fd77a7eeb4c93c997a7ec184",
+      "last_changed": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "link_status": "source-reported",
+      "location": "Vienna, VA, United States",
+      "missed_runs": 0,
+      "posted_at": "2026-12-26",
+      "program": "internship",
+      "sources": [
+        {
+          "id": "jobright-engineering-internships",
+          "label": "Jobright \u00b7 Engineering",
+          "url": "https://github.com/jobright-ai/2026-Engineer-Internship"
+        }
+      ],
+      "sponsorship": null,
+      "status": "open",
+      "title": "Summer Associate Internship (Technical Risk Analyst)",
+      "url": "https://jobright.ai/jobs/info/6aa1684fef23570cae243acc?utm_campaign=1048&utm_source=git",
+      "url_fingerprint": "d800bfe279efb7fabceb6013",
+      "url_host": "jobright.ai"
+    },
+    {
+      "academic_eligibility": {
+        "confidence": "metadata-only",
+        "extractor_version": 1,
+        "status": "unavailable",
+        "summary": "Posting text unavailable"
+      },
+      "closed_at": null,
       "company": "Sierra Space",
       "cycle": "2027",
       "first_seen": "2026-10-07",
@@ -854983,7 +857041,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Andover, MA, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -856433,7 +858491,7 @@
       "last_changed": "2026-12-26",
       "last_seen": "2026-12-26",
       "link_status": "ats-verified",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "location": "Palo Alto, CA, Seattle, WA, SF, NYC",
       "missed_runs": 0,
       "posted_at": "2026-10-01",
       "program": "internship",
@@ -856456,7 +858514,7 @@
       ],
       "sponsorship": null,
       "status": "open",
-      "title": "PhD Machine Learning Internship 2027 (USA)",
+      "title": "Machine Learning Intern",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
       "url_fingerprint": "4e0b895ccc61d4588567e8d8",
       "url_host": "www.pinterestcareers.com"
@@ -858123,7 +860181,7 @@
       "last_seen": "2026-12-26",
       "link_status": "source-reported",
       "location": "Manchester, NH, United States",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
@@ -861124,7 +863182,7 @@
       "link_status": "source-reported",
       "location": "Vienna, VA, United States",
       "missed_runs": 0,
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "program": "internship",
       "sources": [
         {
@@ -861136,8 +863194,8 @@
       "sponsorship": null,
       "status": "open",
       "title": "Summer Associate Internship (Associate Business Intelligence Analyst)",
-      "url": "https://jobright.ai/jobs/info/6aa1630aef23570cae2439c3?utm_campaign=1066&utm_source=git",
-      "url_fingerprint": "a33a41ed0b065647dacb89d0",
+      "url": "https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git",
+      "url_fingerprint": "176b558670b077559876f887",
       "url_host": "jobright.ai"
     },
     {

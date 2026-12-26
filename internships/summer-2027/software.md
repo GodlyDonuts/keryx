@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **1,491 open roles** · newest first
+[← All listings](../../README.md) · **1,495 open roles** · newest first
 
-[All](../summer-2027.md) 4,898 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
+[All](../summer-2027.md) 4,936 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 967 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,030 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,7 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Americo Financial Life and Annuity** | Software Development Intern | Kansas City, MO | Dec&nbsp;26 | **[Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)** |
+| **BAE Systems** | Programmer Analyst Intern - Summer 2027 | Fort Wayne, IN | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b0a2e530dcf7f64923b6679?utm_campaign=1079&utm_source=git) |
 | **Berkshire Hathaway Specialty Insurance** | Technology Intern | Stevens Point, WI | Dec&nbsp;26 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1)** |
 | **ByteDance** | Software Engineer intern (Global Traffic Architecture) - 2027 Summer | San Jose, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2c31fa7906d2159fe4999a?utm_campaign=1079&utm_source=git) |
 | **Chartway Credit Union** | Core Developer Intern - Core Developer | Virginia Beach, VA | Dec&nbsp;26 | **[Apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway)** |
@@ -117,6 +118,7 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | **Western Digital** | Summer 2027 Internship - Information Technology | San Jose, CA | Dec&nbsp;22 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000168625309)** |
 | **ASML** | Software Engineer Intern | Wilton, CT | Dec&nbsp;21 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361)** |
 | **Bessemer Trust** | Software Engineer Intern | Woodbridge Township, NJ | Dec&nbsp;21 | **[Apply](https://myjobs.adp.com/bessemer/job/5001244571500)** |
+| **City of Mountain View** | Information Technology Intern - GIS | Mountain View, CA | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0)** |
 | **Element Biosciences** | Software Development Intern | San Diego, CA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004)** |
 | **Sargent & Lundy** | Software Engineer Intern - Summer 2027 | Chicago, IL | Dec&nbsp;21 | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889)** |
 | **State Street** | Software Engineer/AI Engineering Technology Intern | Boston, MA; Quincy, MA | Dec&nbsp;21 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460)** |
@@ -214,7 +216,7 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | **TikTok** | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Dec&nbsp;11 | **[Apply](https://lifeattiktok.com/search/7716921021072296245)** |
 | **ABB** | Computer Engineering Intern | Greenville, SC | Dec&nbsp;10 | **[Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883)** |
 | **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | Dec&nbsp;10 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586)** |
-| **Cypherpunk Technologies** | Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | New York City | Dec&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)** |
+| **Cypherpunk** | Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | New York City | Dec&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)** |
 | **Draper** | Software Engineering Intern | Cambridge, MA | Dec&nbsp;10 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1)** |
 | **ENFOS** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Durham, NC; Chicago, IL | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009)** |
 | **General Dynamics Information Technology** | Cloud Developer Intern | Falls Church, VA | Dec&nbsp;10 | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3)** |
@@ -508,7 +510,5 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | **Nintendo** | Software Engineer Intern - CPU Profiler | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4469762009)** |
 | **Nintendo** | Software Engineer Intern - Platform Security | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4469778009)** |
 | **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1)** |
-| **Revantage Corporate Services** | Insurance Technology & AI Analytics Intern | Dallas, TX; Chicago, IL | Oct&nbsp;28 | **[Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539)** |
-| **RTX** | Software Engineer Co-op (January 2027) | US-MA-MARLBOROUGH-MA2 | Oct&nbsp;28 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Co-op--January-2027-_01885371)** |
 
 Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older →](software/page-2.md)

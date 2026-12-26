@@ -633,6 +633,14 @@
     },
     {
       "boards": [],
+      "company": "Distinct Engineering Solutions, Inc.",
+      "key": "02959eab1d1e0e7ad92ee5a1",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://www.distinct-esi.com/"
+    },
+    {
+      "boards": [],
       "company": "Gradiant",
       "key": "029932b321ccd154f906969d",
       "last_scanned": "2026-12-20",
@@ -19436,7 +19444,7 @@
       ],
       "company": "Tanium",
       "key": "4b955a1c992efb1f1848a5b6",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.tanium.com/"
     },
@@ -30306,7 +30314,7 @@
       "boards": [],
       "company": "Toshiba America Electronic Components, Inc.",
       "key": "75bc4bd8c190319175be9803",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://toshiba.semicon-storage.com/"
     },
@@ -65220,7 +65228,7 @@
       "boards": [],
       "company": "Snap Inc.",
       "key": "fb93d593c77ea8cdbec42f4f",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.snap.com/"
     },

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **295 open roles** · newest first
+[← All listings](../../README.md) · **296 open roles** · newest first
 
-[All](../unscheduled.md) 2,863 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,868 &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -165,6 +165,7 @@
 | **M&T Bank** | Forward Deployed Digital Product Analyst New Grad - IS | Wilmington, DE | Sep&nbsp;28 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst---Wilmington--DE-_R89998)** |
 | **M&T Bank** | Management Development Program Forward Deployed Digital Product Analyst | Wilmington, DE | Sep&nbsp;28 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product--Wilmington--DE-_R89996)** |
 | **M&T Bank** | Management Development Program New Grad - IS Forward Deployed Product Analyst | Wilmington, DE | Sep&nbsp;28 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst--Wilmington--DE-_R89997)** |
+| **People, Technology and Processes** | GIS Analyst | White Sands Missile Range, NM | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113)** |
 | **Vanasse Hangen Brustlin** | Transportation Safety Analyst | Washington, DC; Raleigh, NC +1 more | Sep&nbsp;23 | **[Apply](https://careers-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false)** |
 | **Nidec** | Sales & Pricing Analyst | Eden Prairie, MN | Sep&nbsp;16 | **[Apply](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaEden-Prairie-MN/Sales---Pricing-Analyst_R0013020)** |
 | **Wabtec** | Procurement Analyst (Entry Level) | Duquesne, PA | Sep&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015241616)** |

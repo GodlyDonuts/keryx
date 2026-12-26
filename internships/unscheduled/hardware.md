@@ -1,16 +1,21 @@
 # Internships with no season listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **325 open roles** · newest first
+[← All listings](../../README.md) · **329 open roles** · newest first
 
-[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 797
+[All](../unscheduled.md) 3,855 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,418 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **AAR** | Product Line Intern - Electronics | Chicago, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af5eb7880054650a5e7a130?utm_campaign=1047&utm_source=git) |
+| **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725)** |
 | **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723)** |
+| **NVIDIA** | NVIDIA 2027 Internships: Hardware ASIC Design | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a246c5083822fdc8022?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Engineering | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a6f20135524ca72b10f?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | NVIDIA 2027 Internships: Hardware Physical Design / VLSI | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a2cfbcb892eea5e19b6?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | PhD Research Intern, Robotic Perception and Learning - 2027 | Redmond, WA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b0763026c5083822fdc91e3?utm_campaign=1048&utm_source=git) |
+| **Smith Seckman Reid, Inc.** | Commissioning (Mechanical or Electrical) Intern | Tampa, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ab6bd9a634ec6aa7c0d4501?utm_campaign=1048&utm_source=git) |
 | **ASML** | Internship - Electrical Engineer | Wilton, CT | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00357000)** |
 | **ASML** | Internship-Firmware Engineer | San Jose, CA | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390)** |
 | **Astera Labs** | Product Applications Engineer Intern (Custom Silicon)<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)** |
@@ -199,7 +204,6 @@
 | **Badger Meter** | Firmware Test Engineer Intern | Milwaukee, WI | — | **[Apply](https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US---WI---Milwaukee-HQ/Firmware-Test-Engineer-Intern_4675)** |
 | **Barry-Wehmiller** | Electrical Engineering Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Electrical-Engineering-Intern_R023449)** |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385)** |
-| **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725)** |
 | **BlueScope** | Electrical Engineering Co-Op | OH-Delta | — | **[Apply](https://bluescopenac.wd5.myworkdayjobs.com/BNACareers/job/OH-Delta/Electrical-Engineering-Co-Op_REQ-2346)** |
 | **Booz Allen** | Hardware Test Engineer Intern | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)** |
 | **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |

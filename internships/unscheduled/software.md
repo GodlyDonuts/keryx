@@ -1,8 +1,8 @@
 # Internships with no season listed: 💻 Software & IT
 
-[← All listings](../../README.md) · **785 open roles** · newest first
+[← All listings](../../README.md) · **804 open roles** · newest first
 
-[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 797
+[All](../unscheduled.md) 3,855 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,418 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,25 +12,48 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 |---|---|---|---:|---|
 | **ByteDance** | Cloud Acceleration Research Intern (DPU & AI Infra) - 2027 Start (PhD) | Seattle, WA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b250dde6b78cb6383702fe8?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Software Engineer - Intern (CIS) - 2027 Start | Seattle, WA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7?utm_campaign=1079&utm_source=git) |
+| **Docusign** | Software Engineer Intern | Seattle, Washington | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2312931088b4cc18e46dca?utm_campaign=1079&utm_source=git) |
 | **Garda Capital Partners** | Software Engineer Intern (C#) | Wayzata, MN | Dec&nbsp;26 | **[Apply](https://www.gardacp.com/careers/6238021004/)** |
+| **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20?utm_campaign=1079&utm_source=git) |
 | **IBM** | AI Software Engineer Intern 2027 | Poughkeepsie, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ae4c71977c09cb3bd4ae936?utm_campaign=1048&utm_source=git) |
+| **L3Harris Technologies** | Software Engineer Intern | Lynchburg, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51f?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineer Intern | Rochester, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4434e2d29dcb7534ee?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineer Intern | Lynchburg, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140c0994d171c12f0e3deb?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Rochester, New York | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140bbe19a2251d9057f455?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Rochester, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140bd677e3753873e205c9?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Carlsbad, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b05bbff2cb8a4d8561c61ad?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Salt Lake City, UT | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140b43b9c61e97cf3d1d09?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Bristol, PA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4886a9b19681af7f6d?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Clifton, NJ | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b04c5f6b4933fb9f436163f?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Rochester, NY, 14610-1839 | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4842ae65e2c8f3b3cd?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | San Diego, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4942ae65e2c8f3b3d1?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern (Carlsbad, CA) | Carlsbad, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140b4cb9c61e97cf3d1d1b?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern (Melbourne, FL) | Melbourne, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51e?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern (Melbourne, FL) | Melbourne, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e4e?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Software Engineering Intern | Salt Lake City, UT | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b140bda05340fd786c5246e?utm_campaign=1079&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Emerging Trends & Technology) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1632eef23570cae2439e0?utm_campaign=1048&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Information Security Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1682bdbc0e60e37e111ad?utm_campaign=1048&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Product Security Engineer) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168692f936e4a53dab862?utm_campaign=1048&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Technology Operations Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168bfef23570cae243adc?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | NVIDIA 2027 Internships: Software Engineering | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a67fbcb892eea5e19e7?utm_campaign=1079&utm_source=git) |
 | **Palantir Technologies** | Software Engineer, Internship | Denver, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a5fd8fa8c7fd835513bb729?utm_campaign=1079&utm_source=git) |
 | **Palantir Technologies** | Software Engineer, Internship - Defense Tech | Washington, D.C. | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a429849ff87fd527f984c59?utm_campaign=1079&utm_source=git) |
+| **Swivel** | DevOps Intern | San Antonio, TX | Dec&nbsp;26 | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/DevOps-Intern_R0015484)** |
 | **Swivel** | Software Engineering Intern | San Antonio, TX | Dec&nbsp;26 | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482)** |
 | **Thomson Reuters** | Software Engineer Co-Op | Rochester, NY | Dec&nbsp;26 | **[Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587)** |
+| **Yazaki North America** | Cyber Security Intern | Canton, MI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b135e018871bada0e282334?utm_campaign=1048&utm_source=git) |
 | **American Industrial Transport - AITX** | Technology - Software Development & QA Internship | St. Charles, MO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126a2fcb4e76ecee63f9f9?utm_campaign=1079&utm_source=git) |
 | **American Industrial Transport - AITX** | Technology- Data & Analytics Internship | St. Charles, MO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126a30085aa0770a933eff?utm_campaign=1066&utm_source=git) |
 | **ASML** | Internship - Software Engineer | San Diego, CA | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214)** |
 | **ByteDance** | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | Seattle, WA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b250de4b389ac6326abebf7?utm_campaign=1079&utm_source=git) |
 | **Celestica** | Student Intern, Software Testing | Austin, TX | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afac8249f4a6de7cc397e33?utm_campaign=1079&utm_source=git) |
 | **Deutsche Bank** | Deutsche Bank Internship Programme - Technology, Data and Innovation (TDI) – Cary 2027 | Cary, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a83b5519b859b22776706eb?utm_campaign=1079&utm_source=git) |
-| **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20?utm_campaign=1079&utm_source=git) |
 | **General Atomics Aeronautical Systems** | Intern - Computer Engineer | Fredericksburg, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1cabff959ce4f699bfc4c4?utm_campaign=1079&utm_source=git) |
 | **General Atomics Aeronautical Systems** | Intern - Software Engineer | Herndon, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1cac052e69ff207dfbc7e3?utm_campaign=1079&utm_source=git) |
 | **Hewlett Packard Enterprise** | Technology Solutions Intern | Sunnyvale, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7ea91ed0bb05350718a4?utm_campaign=1047&utm_source=git) |
 | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops | Columbus, OH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1c6330c556152b40921f37?utm_campaign=1079&utm_source=git) |
 | **L3Harris Technologies** | Intern, Software Engineer | Clifton, NJ | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad68e8052aa6152bb696b47?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | Intern, Software Engineer (Salt Lake City, UT) | Salt Lake City, UT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11ca57a7230599b17dc535?utm_campaign=1079&utm_source=git) |
 | **Progress Rail, A Caterpillar Company** | Software Test Engineer Intern, Advanced Rail Technology | Southlake, TX | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ae511c9d45dc30fb7d34f1f?utm_campaign=1079&utm_source=git) |
 | **Semgrep** | Software Engineer Intern | San Francisco, CA | Dec&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987)** |
 | **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | Dec&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |
@@ -39,11 +62,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Cummins** | Information Technology Summer Internship Positions | Columbus, IN | Dec&nbsp;24 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402)** |
 | **Cummins** | Technical Information Systems - Co-Op Positions<br><sub>🎓 Current students (stated)</sub> | Columbus, IN | Dec&nbsp;24 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436)** |
 | **Cummins** | Technical Information Systems Summer Internship Positions | Columbus, IN | Dec&nbsp;24 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488)** |
-| **Docusign** | Software Engineer Intern | Seattle, Washington | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2312931088b4cc18e46dca?utm_campaign=1079&utm_source=git) |
-| **Garmin** | Software Engineer Intern | Olathe, KS | Dec&nbsp;24 | **[Apply](https://careers-garmin.icims.com/jobs/23236/job)** |
 | **General Atomics Aeronautical Systems** | Intern - Software/ Computer Engineering, Computer Science | San Diego, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2da404236dc79e96def544?utm_campaign=1079&utm_source=git) |
-| **L3Harris Technologies** | Intern, Software Engineer (Salt Lake City, UT) | Salt Lake City, UT | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b140b4a05340fd786c522df?utm_campaign=1079&utm_source=git) |
-| **L3Harris Technologies** | Software Engineering Intern | Clifton, NJ | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6acfe6e22cc4e9d17e90b0f8?utm_campaign=1079&utm_source=git) |
 | **Open Dental Software** | Software Engineer Intern (Programmer) | Salem, OR | Dec&nbsp;24 | **[Apply](https://www.opendental.com/site/employment.html#intern)** |
 | **Parker Hannifin** | Data Analytics IT Intern | Marysville, OH | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad7cf6054bbabbab070280b?utm_campaign=1066&utm_source=git) |
 | **ZOVU** | Mobile Application Developer Internship (Remote) | New York, NY | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d5e0c7dc005e5d757556f?utm_campaign=1079&utm_source=git) |
@@ -491,24 +510,5 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
 | **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle Campus | — | **[Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310)** |
 | **First Financial Bank** | Intern, Information Security | OH - Cincinnati - 5th St | — | **[Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---5th-St/Intern--Information-Security_R9469)** |
-| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1)** |
-| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549)** |
-| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547)** |
-| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547-2)** |
-| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559-1)** |
-| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559)** |
-| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1)** |
-| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550)** |
-| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
-| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
-| **First Quality** | INTERN OR CO-OP - Information Technology | US SC Anderson | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403)** |
-| **Foot Locker** | Technology - IOS Mobile Engineering - Intern | New York City, NY | — | **[Apply](https://us-corp-footlocker.icims.com/jobs/75798/job)** |
-| **Fresenius Medical Care North America** | Software Engineering Co-op | Lawrence, MA | — | **[Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309)** |
-| **Game Plan Tech** | Software Engineering Intern | Reston, VA | — | **[Apply](https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea)** |
-| **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
-| **Garmin** | Software Engineer Intern | Brea, CA | — | **[Apply](https://careers-garmin.icims.com/jobs/20129/job)** |
-| **Garmin** | Software Engineering Intern - Web/Mobile | Yarmouth, ME | — | **[Apply](https://careers-garmin.icims.com/jobs/22650/job)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

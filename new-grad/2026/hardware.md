@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **28 open roles** · newest first
+[← All listings](../../README.md) · **27 open roles** · newest first
 
-[All](../2026.md) 586 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
+[All](../2026.md) 585 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -23,7 +23,6 @@
 | **Littelfuse** | Firmware Engineer | Highland | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29d5698c05d77f41274ba9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **the LEGO Group** | Embedded Firmware Engineer | Boston, MA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b297e8814df4cb6e63d198a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Neuralink** | Embedded Software Engineer, Implant Embedded Systems | Austin, TX | Dec&nbsp;19 | [View on Jobright](https://jobright.ai/jobs/info/6a3e6aa48bfad862bc99f961?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
 | **Yaskawa America, Inc. - Drives & Motion Division** | Embedded Software Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/8a2317d2-a61e-4259-a857-722d164a211c/OpportunityDetail?opportunityId=0a0e8f3a-fbce-46b0-914a-29ed393f4e4c)** |

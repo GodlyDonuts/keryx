@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,863 open roles** · newest first
+[← All listings](../../README.md) · **2,868 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Apogee Engineering** | Junior Systems Architect | Wright-Patterson AFB, OH | May&nbsp;28 | **[Apply](https://careers-apogeeusa.icims.com/jobs/1447/job?mobile=true&needsRedirect=false)** |
+| **Nightwing Intelligence Solutions** | Software Engineer - Full Stack | Dulles, VA | May&nbsp;28 | **[Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer---Full-Stack_JR101686)** |
+| **SpaceX** | Software Engineer - Starlink Mobile | Sunnyvale, CA | May&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8567634002)** |
+| **SpaceX** | Software Engineer - Starlink Mobile | Redmond, WA | May&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8568939002)** |
+| **SRI International** | Electronics Design Engineer | Princeton, NJ | May&nbsp;28 | **[Apply](https://careers-sri.icims.com/jobs/6365/job?mobile=true&needsRedirect=false)** |
 | **Apple** | SoC Performance Analysis Engineer | Austin, TX | May&nbsp;27 | **[Apply](https://jobs.apple.com/en-us/details/200664332)** |
 | **SpaceX** | Software Engineer - Hardware Test & Automation - Starlink | Redmond, WA | May&nbsp;27 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8565155002)** |
 | **T-Rex Solutions** | Web Developer | Odenton, MD | May&nbsp;27 | **[Apply](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8566159002)** |

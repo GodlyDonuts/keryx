@@ -1,13 +1,14 @@
 # Summer 2027 internships: 🧭 Product & program
 
-[← All listings](../../README.md) · **185 open roles** · newest first
+[← All listings](../../README.md) · **186 open roles** · newest first
 
-[All](../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
+[All](../summer-2027.md) 4,936 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,495 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 967 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,030 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Dec&nbsp;26 | **[Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)** |
 | **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b076329fbcb892eea5e2aeb?utm_campaign=1047&utm_source=git) |
 | **apexanalytix** | Product Management (Discovery) Intern - Summer 2027 | Greensboro, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af4764e3a9a26aee709d650?utm_campaign=1047&utm_source=git) |
 | **iA** | Product Management Intern | Binghamton, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1)** |

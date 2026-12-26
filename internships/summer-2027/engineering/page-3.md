@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,007 open roles** · newest first
+[← All listings](../../../README.md) · **1,030 open roles** · newest first
 
-[All](../../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 702
+[All](../../summer-2027.md) 4,936 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,495 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 967 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,29 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Tarrant Regional Water District** | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX | — | **[Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215)** |
+| **The Andersons** | Engineering Co-Op (Summer 2027) | Maumee, OH | — | **[Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Engineering-Co-Op--Summer-2027-_R12655)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Knoxville, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Knoxville-TN/Assistant-Project-Engineer-Intern---Summer-2027_R-100655)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Memphis, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Memphis-TN/Assistant-Project-Engineer-Intern---Summer-2027_R-100656)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Oklahoma City, OK | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Oklahoma-City-OK/Assistant-Project-Engineer-Intern---Summer-2027_R-100647)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Sterling, VA | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Sterling-VA/Assistant-Project-Engineer-Intern---Summer-2027_R-100649)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Greensboro, NC | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Greensboro-NC/Assistant-Project-Engineer-Intern---Summer-2027_R-100652)** |
+| **The Christman Company** | Estimating Engineer Intern – Summer 2027 | Knoxville, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Knoxville-TN/Estimating-Engineer-Intern---Summer-2027_R-100669)** |
+| **The Christman Company** | Estimating Engineer Intern – Summer 2027 | Sterling, VA | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Sterling-VA/Estimating-Engineer-Intern---Summer-2027_R-100667)** |
+| **The Christman Company** | Estimating Engineer Intern – Summer 2027 | Detroit, MI | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Detroit-MI/Estimating-Engineer-Intern---Summer-2027_R-100838)** |
+| **This is CNY** | Process Integration Engineering Intern - Summer 2027 | Marcy, New York | — | **[Apply](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Process-Integration-Engineering-Intern---Summer-2027_26-931)** |
+| **This is CNY** | Wets/Cleans Engineering Intern - Summer 2027 | Marcy, New York | — | **[Apply](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Wets-Cleans-Engineering-Intern---Summer-2027_26-940)** |
+| **Vermeer** | Manufacturing Engineer Intern - Summer 2027 | Pella, Iowa, USA - The Center | — | **[Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Manufacturing-Engineer-Intern---Summer-2027_REQ-22141)** |
+| **Vestal Corporation** | Intern - Civil Engineer - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/128/)** |
+| **Vestal Corporation** | Intern - Mechanical Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/127/)** |
+| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | San Antonio, Texas | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/132/)** |
+| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/129/)** |
+| **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together Building AR Bentonville Home Off… | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)** |
+| **Walmart** | Summer 2027 Intern: Field Supply Chain - Process Engineer | (USA) Change Building AR Bentonville Home Office | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Summer-2027-Intern--Field-Supply-Chain---Process-Engineer_R-2617825)** |
+| **Watts Water** | Engineering Intern, Summer 2027 | Woodland, CA | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Woodland-CA/Engineering-Intern--Summer-2027_10018043)** |
+| **Watts Water** | Heat Pump Product Engineering Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Heat-Pump-Product-Support-Summer-Intern-2027_10017704)** |
+| **Watts Water** | Manufacturing Engineer Intern Summer 2027 | St Pauls, NC | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/St-Pauls-NC/Manufacturing-Engineer-Intern-Summer-2027_10017388)** |
+| **Watts Water** | NPD Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/NPD-Engineer-Intern--Summer-2027_10017809-1)** |
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Production-Engineer-Intern--Summer-2027_10017356)** |
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017592)** |
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017591)** |

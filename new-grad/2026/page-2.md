@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **586 open roles** · newest first
+[← All listings](../../README.md) · **585 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **California State University-San Bernardino** | Business Systems Analyst (Business Systems Analyst I), Strategic Enrollment Management | San Bernardino, CA | Oct&nbsp;13 | **[Apply](https://careers.csusb.edu/sb/en-us/job/563149/business-systems-analyst-business-systems-analyst-i-strategic-enrollment-management)** |
 | **Concept Solutions, LLC** | Associates Software Engineer – Go (Golang) | Washington, DC | Oct&nbsp;12 | **[Apply](https://www.concept-solutions.com/careers/jobs/associates-software-engineer-go-golang-4579798/)** |
 | **TriNet** | Software Engineer | Remote in USA, Atlanta, GA | Oct&nbsp;12 | **[Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087)** |
 | **Harbor Freight Tools** | Application Analyst (Retail Software)- Remote | Agoura Hills, California | Oct&nbsp;10 | **[Apply](https://harbor-freight-tools.careerarc.com/job-listings/harbor-freight-tools-jobs-application-analyst-retail-software-remote-52953839?campaign_id=44948&career_site_id=44948&src=106)** |

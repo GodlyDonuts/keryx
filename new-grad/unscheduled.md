@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,863 open roles** · newest first
+[← All listings](../README.md) · **2,868 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 295
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -33,6 +33,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **MACOM** | Product Engineer | Lowell, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech)** |
 | **MACOM** | Product Engineer - RF/MMIC | Lowell, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech)** |
 | **MACOM** | Product Engineer 1 - RF/Microwave Module Products | Nashua, NH | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech)** |
+| **Marketlab** | Product Management Specialist - New Product Development | Caledonia, MI | Dec&nbsp;26 | **[Apply](https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97)** |
 | **MIT Lincoln Laboratory** | Communications and Networks Software Development Engineer Assistant Staff | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Communications-and-Networks-Software-Development-Engineer-Assistant-Staff-MA-02420/1451789000/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Data Analyst | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Data Analysts | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/?ats=successfactors)** |
@@ -509,6 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **University of Chicago** | Software Engineer | Chicago, IL | Dec&nbsp;11 | **[Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052)** |
 | **Zotec Partners** | Software Engineer 1 | Carmel, IN | Dec&nbsp;11 | **[Apply](https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I)** |
 | **Aero Simulation** | Computer Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176)** |
-| **Aero Simulation** | Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

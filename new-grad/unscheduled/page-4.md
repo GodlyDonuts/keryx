@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,863 open roles** · newest first
+[← All listings](../../README.md) · **2,868 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false)** |
 | **iManage** | Applied AI Engineer New Grad | Chicago, IL | Sep&nbsp;30 | **[Apply](https://imanagecom.applytojob.com/apply/2sEdqwy08T/Applied-AI-Engineer-New-Or-Recent-Grad)** |
 | **Micron Technology** | Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation | Boise, ID | Sep&nbsp;30 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer---HIG-HBM-PSE---Design-Validation_JR112996)** |
 | **NUVACORE** | CPU Design & Verification Engineer — New College Grad | Austin, TX | Sep&nbsp;30 | **[Apply](https://jobs.lever.co/nuvacore/0fa8362f-cff1-408b-a55f-18725dc311a1)** |
@@ -56,6 +57,9 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **E-Space** | DSP Software Engineer | Santa Clara, CA | Sep&nbsp;24 | **[Apply](https://jobs.lever.co/espace/134f3928-5b13-41dd-af7e-83a5436a10be/apply)** |
 | **Goaly** | Founding Senior Applied AI Engineer | Palo Alto, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/goaly/70f6bbdd-e300-4a47-9875-ba2dfa4ded18/application?embed=true)** |
 | **Micron Technology** | Product Development Failure Analysis Engineer New Grad - HBM PYE | Boise, ID | Sep&nbsp;24 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Senior-or-Staff-HBM-PYE-Product-Development-Failure-Analysis-Engineer_JR110624)** |
+| **People, Technology and Processes** | GIS Analyst | White Sands Missile Range, NM | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113)** |
+| **People, Technology and Processes** | Web Developer / Graphics Design Specialist | Aberdeen Proving Ground, MD | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223)** |
+| **People, Technology and Processes** | Web Developer / Graphics Design Specialist | New Mexico, Fort Cavazos, TX | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103)** |
 | **SpaceX** | Full Stack Software Engineer - Components | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8839057002)** |
 | **Crane Co** | Test Engineer 1-2 | Lynnwood, WA | Sep&nbsp;23 | **[Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineer-II_JR102551)** |
 | **Framatome** | Computer Science Engineer 1 - Cranberry Township | Cranberry Township, PA | Sep&nbsp;23 | **[Apply](https://careers-framatome.icims.com/jobs/3408/job?mobile=true&needsRedirect=false)** |
@@ -506,9 +510,5 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TikTok** | Software Engineer Graduate - Recommendation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672517471946000645)** |
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670282906426476853)** |
 | **Auburn University** | Student Developer & Data Analyst | Auburn, AL | Aug&nbsp;11 | **[Apply](https://jobs.auburn.edu/jobs/10020?icims=1&lang=en-us)** |
-| **Axos Bank** | Data Engineer | San Diego, CA | Aug&nbsp;11 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA--Data-Engineer_JR5192-1)** |
-| **Blue Origin** | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA; Space Coast, FL +6 more | Aug&nbsp;11 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306)** |
-| **Blue Origin** | Software Development Engineer 1 Intern | Seattle, WA; Space Coast, FL +6 more | Aug&nbsp;11 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275)** |
-| **ByteDance** | Agent Evaluation & Evolution Researcher Graduate - Applied Machine Learning Ark | Seattle, WA | Aug&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7672391176102676741/detail)** |
 
 Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) · [Older →](page-5.md)

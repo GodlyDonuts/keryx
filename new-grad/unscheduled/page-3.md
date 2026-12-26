@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,863 open roles** · newest first
+[← All listings](../../README.md) · **2,868 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Generalist** | Research Assistant | Somerville, MA | Nov&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/generalist/316558d9-8813-4b82-b520-e2bf0bb03018/application?embed=true)** |
 | **Lasting Change** | AI Applications Developer | Fort Wayne, IN | Nov&nbsp;9 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554)** |
 | **Markon** | Software Engineer Level 0 | Annapolis Junction, MD | Nov&nbsp;9 | **[Apply](https://markonsolutions.jibeapply.com/jobs/8806?icims=1&lang=en-us)** |
 | **National Laboratory of the Rockies** | Postdoctoral Researcher in Scientific Machine Learning and Cross-scale Predictive Modeling | Golden, CO | Nov&nbsp;9 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher-in-Scientific-Machine-Learning-and-Cross-scale-Predictive-Modeling_R14604)** |
@@ -509,6 +510,5 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Focused** | Prototype Engineer | Austin, TX | Sep&nbsp;30 | **[Apply](https://jobs.ashbyhq.com/focused/dac4ee5b-0004-42d2-a6e2-0f1fffe60ce9/application?embed=true)** |
 | **Frontier Technology** | Associate Software Developer | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7097/job?mobile=true&needsRedirect=false)** |
 | **Frontier Technology** | Associate Software Developer | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7096/job?mobile=true&needsRedirect=false)** |
-| **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false)** |
 
 Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-4.md)

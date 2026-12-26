@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **811 open roles** · newest first
+[← All listings](../../../README.md) · **814 open roles** · newest first
 
-[All](../../unscheduled.md) 2,863 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 295
+[All](../../unscheduled.md) 2,868 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Canonical** | Software Engineer - Secure Container Images | Remote in Christmas Island; Remote in Mali +251 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/canonical/jobs/8130859)** |
+| **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
 | **Fidelity Investments** | Software Engineer - Leap Program | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870)** |
 | **ITA International** | Junior Power Platform Developer | Remote in USA | Aug&nbsp;14 | **[Apply](https://careers-ita-intl.icims.com/jobs/4470/job?mobile=true&needsRedirect=false)** |
 | **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002)** |
@@ -127,6 +129,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **WonderBotz** | Junior Software Engineer | Princeton, NJ | Aug&nbsp;3 | **[Apply](https://wonderbotz.applytojob.com/apply/RrI9QanYDY/Junior-Software-Engineer)** |
 | **Visionist** | Software Engineer - Inference | Laurel, MD | Aug&nbsp;1 | **[Apply](https://jobs.jobvite.com/visionist/job/otszAfwO?nl=1&nl=1&fr=false)** |
 | **Freedom Technology Solutions Group** | Junior Software Engineer | Annapolis Junction, MD | Jul&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007)** |
+| **Isuzu North America Corporation** | Automotive Diagnostic Software Engineer | Anaheim, CA | Jul&nbsp;30 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236)** |
 | **Hyper** | AI & Technology Analyst - Rotational Program | Richmond, VA | Jul&nbsp;29 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4248567)** |
 | **SpaceX** | Software Engineer - Power Optimization | Redmond, WA | Jul&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8647459002)** |
 | **The Boeing Company** | Entry-Level Software Engineer-Developers | Seal Beach, CA; El Segundo, CA | Jul&nbsp;28 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026518452)** |

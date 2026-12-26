@@ -1,8 +1,8 @@
 # Internships with no season listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **785 open roles** · newest first
+[← All listings](../../../README.md) · **804 open roles** · newest first
 
-[All](../../unscheduled.md) 3,810 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 797
+[All](../../unscheduled.md) 3,855 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,418 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,26 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1)** |
+| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549)** |
+| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547)** |
+| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547-2)** |
+| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559-1)** |
+| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559)** |
+| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1)** |
+| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550)** |
+| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
+| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Quality** | INTERN OR CO-OP - Information Technology | US SC Anderson | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403)** |
+| **Foot Locker** | Technology - IOS Mobile Engineering - Intern | New York City, NY | — | **[Apply](https://us-corp-footlocker.icims.com/jobs/75798/job)** |
+| **Fresenius Medical Care North America** | Software Engineering Co-op | Lawrence, MA | — | **[Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309)** |
+| **Game Plan Tech** | Software Engineering Intern | Reston, VA | — | **[Apply](https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea)** |
+| **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
+| **Garmin** | Software Engineer Intern | Brea, CA | — | **[Apply](https://careers-garmin.icims.com/jobs/20129/job)** |
+| **Garmin** | Software Engineer Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/23236/job)** |
+| **Garmin** | Software Engineering Intern - Web/Mobile | Yarmouth, ME | — | **[Apply](https://careers-garmin.icims.com/jobs/22650/job)** |
 | **Generac** | Intern IT - Desk Support | Waukesha, WI - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287)** |
 | **General Dynamics Mission Systems** | Enterprise Software Asset Management Data Quality - Intern | Scottsdale, AZ +3 | — | **[Apply](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job)** |
 | **General Dynamics Mission Systems** | Network Developer Intern | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job)** |
@@ -241,7 +261,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **SWBC** | DevOps Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/collegeinternships/job/San-Antonio-TX/DevOps-Intern_R0015484-1)** |
 | **SWBC** | Software Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/collegeinternships/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-1)** |
 | **SWBC** | Software Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swbccareers/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-2)** |
-| **Swivel** | DevOps Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/DevOps-Intern_R0015484)** |
 | **Symbotic** | Co-op - Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111)** |
 | **Symbotic** | Intern- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963)** |
 | **Syska Hennessy Group** | Software Developer - Innovation Summer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938)** |

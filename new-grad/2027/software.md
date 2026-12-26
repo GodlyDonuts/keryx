@@ -85,7 +85,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Wolverine Trading** | New Grad C++ Software Engineer | Chicago, IL | Dec&nbsp;22 | **[Apply](https://careers.wolve.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c)** |
 | **Amazon** | Front-End Engineer – 2027 (US) | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b060baa45a65b5da366dc2a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Amentum** | C/C++ Software Developer | Dahlgren, VA | Dec&nbsp;21 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/C-C---Software-Developer_R0178942)** |
-| **Atlassian** | Software Engineer, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6aa8771a82e82a31997c6138?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Atlassian** | Software Engineer, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | 2027 Entry Level Software Engineer | San Diego, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b170228bacfefb9f725b60d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | 2027 Entry Level Software Engineer | California | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6aa81b223a9f0a4fe6f171e0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Garner Health** | Associate Software Engineer | New York City, NY | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004)** |

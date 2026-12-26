@@ -1,13 +1,14 @@
 # Summer 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **452 open roles** · newest first
+[← All listings](../../README.md) · **457 open roles** · newest first
 
-[All](../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 964 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
+[All](../summer-2027.md) 4,936 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,495 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 967 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,030 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **BAE Systems** | Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1042f92359c0f0a54e9488?utm_campaign=1079&utm_source=git) |
 | **DLR Group** | Electrical Engineering Intern / Summer 2027 | Cleveland, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abeee9b372c01f6cd7269fc?utm_campaign=1048&utm_source=git) |
 | **Haag, a Salas O'Brien Company** | Electrical Engineering Intern (Summer 2027) | Newton, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1aa92ef23570cae245831?utm_campaign=1048&utm_source=git) |
 | **LEO A DALY** | Intern, Electrical (Summer 2027) | Omaha, NE | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa0d78f3b5aa83237b0b220?utm_campaign=1048&utm_source=git) |
@@ -18,10 +19,13 @@
 | **STMicroelectronics** | Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Dec&nbsp;26 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598)** |
 | **Teradyne** | Mixed-Signal and Analog Circuit Design Engineer Intern | Agoura Hills, CA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-%28Teradyne,-Agoura-Hills,-CA%29-CA-91301/1456052600/?ats=successfactors)** |
 | **WSP** | Electrical Engineering (Substation) Intern - Summer 2027 | Meridian, ID | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ae240f0eb7e8f715a60bf75?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b04b8f213646880439e4c12?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Generation) Intern - Summer 2027 | Overland Park, KS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa18181500b01124c77cebb?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Arlington, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1?utm_campaign=1048&utm_source=git) |
 | **Yazaki** | Electric Engineer Intern - Electronic Hardware | Canton, MI | Dec&nbsp;26 | **[Apply](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors)** |
 | **Yazaki** | Electrical Engineer Intern - Electronic Hardware | Canton, MI | Dec&nbsp;26 | **[Apply](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors)** |
-| **Astranis Space Technologies** | Embedded Software Developer - Network/Payload Intern - Summer 2027 | San Francisco, CA | Dec&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006)** |
 | **Hidden Level** | Embedded Software Engineer Intern | Syracuse, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1)** |
 | **IBM** | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA; Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725)** |
 | **IBM** | Hardware and Systems Developer Intern | Austin, TX | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110)** |
@@ -424,6 +428,7 @@
 | **Amazon** | Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA | Redmond, WA | — | **[Apply](https://www.amazon.jobs/jobs/10571374/apply)** |
 | **Amazon** | Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10567914/apply)** |
 | **Applied Materials** | 2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA) | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineering-Intern---BS-or-MS--Gloucester--MA-_R2630812)** |
+| **Astranis Space Technologies** | Embedded Software Developer - Network/Payload Intern - Summer 2027 | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006)** |
 | **BranchPattern** | Electrical Engineering Intern - Summer 2027 | Kansas City, Missouri | — | **[Apply](https://improvinglife.bamboohr.com/careers/250/)** |
 | **CACI** | Electrical Engineering Intern - Summer 2027 | Sarasota, FL | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Electrical-Engineering-Intern---Summer-2027_332614)** |
 | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/RF-Systems-Engineering-Intern---Summer-2027_335455)** |

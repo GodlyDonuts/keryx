@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../README.md) · **811 open roles** · newest first
+[← All listings](../../README.md) · **814 open roles** · newest first
 
-[All](../unscheduled.md) 2,863 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
+[All](../unscheduled.md) 2,868 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -404,6 +404,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Visa** | Software Engineer | Austin, TX | Sep&nbsp;28 | **[Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer_REF088588W)** |
 | **Cone Health** | Analytic Developer | Remote in USA | Sep&nbsp;25 | **[Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Market-Street---4411/Analytic-Developer_JR155338)** |
 | **E-Space** | DSP Software Engineer | Santa Clara, CA | Sep&nbsp;24 | **[Apply](https://jobs.lever.co/espace/134f3928-5b13-41dd-af7e-83a5436a10be/apply)** |
+| **People, Technology and Processes** | Web Developer / Graphics Design Specialist | Aberdeen Proving Ground, MD | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223)** |
+| **People, Technology and Processes** | Web Developer / Graphics Design Specialist | New Mexico, Fort Cavazos, TX | Sep&nbsp;24 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103)** |
 | **SpaceX** | Full Stack Software Engineer - Components | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8839057002)** |
 | **Framatome** | Computer Science Engineer 1 - Cranberry Township | Cranberry Township, PA | Sep&nbsp;23 | **[Apply](https://careers-framatome.icims.com/jobs/3408/job?mobile=true&needsRedirect=false)** |
 | **Fulgent Therapeutics** | Solutions/Software Analyst/Scientist/Engineer - Workflow | El Monte, CA | Sep&nbsp;23 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e86d60edaf14f62bd0b3f719f912c645/jobs/423885)** |
@@ -508,7 +510,5 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673630747427719429/detail)** |
 | **ByteDance** | Multi-Cloud CDN Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7670355132899526965/detail)** |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673626856724023557/detail)** |
-| **Canonical** | Software Engineer - Secure Container Images | Remote in Christmas Island; Remote in Mali +251 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/canonical/jobs/8130859)** |
-| **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

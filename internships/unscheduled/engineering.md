@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **1,412 open roles** · newest first
+[← All listings](../../README.md) · **1,418 open roles** · newest first
 
-[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 797
+[All](../unscheduled.md) 3,855 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,6 +13,9 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Dec&nbsp;26 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Defectivity--Materials---Contamination-Analysis-_J-00357005)** |
 | **Benesch** | Geotechnical Engineering Internship | Lincoln, NE | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad97bcdb0725dc268ddcc7a?utm_campaign=1048&utm_source=git) |
 | **Benesch** | Municipal Engineering Internship | Detroit, MI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1a1c13272060a8e3f1251?utm_campaign=1048&utm_source=git) |
+| **Black & Veatch** | Civil Engineer Intern - Geotech | Overland Park, KS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6afb7085c96cba79575bef52?utm_campaign=1048&utm_source=git) |
+| **Black & Veatch** | Civil Engineer Intern - Water (Southeast Region) | Tampa, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b20c90b0f54700d33890422?utm_campaign=1048&utm_source=git) |
+| **Bloom Energy** | Controls Engineering Intern | San Jose, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b13382127e95e21ac71829d?utm_campaign=1048&utm_source=git) |
 | **Blue Ventis** | Manufacturing Engineering Intern | Decatur, AL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2ff63a4eb7c84abddaa3d9?utm_campaign=1048&utm_source=git) |
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Bismarck) | Bismarck, ND | Dec&nbsp;26 | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Bismarck-ND/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Bismarck-_R4904)** |
 | **Burns & McDonnell** | Civil Engineering Intern - Transportation, Roadway (Springdale) | Springdale, AR | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2fdcc1253dbcd7bb0232d4?utm_campaign=1048&utm_source=git) |
@@ -23,13 +26,17 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Gentherm** | Engineering Intern | Racine, WI | Dec&nbsp;26 | **[Apply](https://careers.gentherm.com/job/Novi-Engineering-Intern-MI-48377/606611617/)** |
 | **Hydromenta Systems** | Facilities Engineering Intern | Andover, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2fdbbb76ff64cd1eb499a8?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Manufacturing Engineering Intern | Mason, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2fdacc241a73c892d44bda?utm_campaign=1048&utm_source=git) |
+| **Marmon Foodservice Technologies** | Mechanical Engineering Intern | Amherst, NH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1324638871bada0e27fef2?utm_campaign=1048&utm_source=git) |
 | **Marmon Foodservice Technologies** | Process Engineering Intern | Manchester, NH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b133ff17a4d7d5d6e91dfcf?utm_campaign=1048&utm_source=git) |
 | **Midrex Technologies, Inc.** | Intern - Engineering: Mechanical Engineering | Charlotte, North Carolina | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af7233882422864006420ce?utm_campaign=1048&utm_source=git) |
+| **Mission Technologies, a division of HII** | Engineering Intern | Syracuse, New York | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1c96c2f936e4a53dae1cd?utm_campaign=1048&utm_source=git) |
 | **Nortek Data Center Cooling** | Engineering Intern | Oklahoma City, OK | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1c7dc2f936e4a53dae10d?utm_campaign=1048&utm_source=git) |
 | **Overaa Construction** | Project Engineer Intern | Richmond, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa3d88a422289703bd638f4?utm_campaign=1048&utm_source=git) |
 | **Partly** | Solutions Engineer Intern, US | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abdd7d9064da25272dff39e?utm_campaign=1079&utm_source=git) |
 | **StructaLink Group** | Mechanical Engineering - Intern | Andover, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2ff787253dbcd7bb0235eb?utm_campaign=1048&utm_source=git) |
+| **Swivel** | Quality Engineering Intern | San Antonio, TX | Dec&nbsp;26 | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Quality-Engineering-Intern_R0015483)** |
 | **TAIRC** | Director of Engineering | Indiana | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2f8868a1c613142a3b31ca?utm_campaign=1079&utm_source=git) |
+| **Toshiba America Electronic Components, Inc.** | 5052 Servo Engineer Intern | San Jose, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ae0e05ade23f466ec8b9c7a?utm_campaign=1048&utm_source=git) |
 | **Vishay Intertechnology** | Process Engineer Intern | Columbus, NE | Dec&nbsp;26 | **[Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Columbus-NE/Process-Engineer-Intern_JR-20358-1)** |
 | **Vishay Intertechnology** | R&D Engineer Intern | Columbus, NE | Dec&nbsp;26 | **[Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Columbus-NE/R-D-Engineer-Intern_JR-20357-1)** |
 | **ZOLL Medical** | Manufacturing Engineering Co-Op | Pawtucket, RI | Dec&nbsp;26 | **[Apply](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pawtucket-RI/Manufacturing-Engineering-Co-Op_R21171)** |
@@ -503,12 +510,5 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Wabtec** | Transducer Manufacturing Engineering Co-Op (January-June 2027) | Waltham, MA | Sep&nbsp;25 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015687756)** |
 | **WSP** | Civil Engineering Intern<br><sub>🎓 Current students (required)</sub> | Arlington, TX | Sep&nbsp;25 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26963)** |
 | **AECOM** | Engineering Intern - AECOM Hiring Event - Arlington, VA | Baltimore, MD | Sep&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000151671819)** |
-| **AECOM** | Engineering Intern - Rail/Transit - Hiring Event with AECOM - Philadelphia | Philadelphia, PA | Sep&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000151671649)** |
-| **Michael Baker International** | Mechanical Engineering Intern<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;24 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309936)** |
-| **Michael Baker International** | Mechanical Engineering Intern<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;24 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/309936)** |
-| **Reflect Orbital** | Mission Operations Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc)** |
-| **RTX** | Systems Engineering CNS Intern - Onsite | US-FL-MELBOURNE-312 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Systems-Engineering-CNS-Intern---Onsite_01876732)** |
-| **Ateme** | Lab Engineer Intern | Englewood, CO | Sep&nbsp;23 | **[Apply](https://careers.ateme.com/en-GB/jobs/8445632-lab-engineer-intern)** |
-| **Enpro Inc.** | Engineering Intern | Harwood Heights, IL | Sep&nbsp;23 | **[Apply](https://careers.enpro.com/jobs/engineering-intern-harwood-heights-illinois-united-states)** |
 
 Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)

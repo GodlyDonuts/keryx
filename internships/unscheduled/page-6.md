@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,810 open roles** · newest first
+[← All listings](../../README.md) · **3,855 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 797
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,418 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,52 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Cambridge Investment Research** | Software Engineering Intern | Fairfield, IA +2 | — | **[Apply](https://cir.wd108.myworkdayjobs.com/en-US/cir_external_career_site/job/Fairfield-IA/Software-Engineering-Intern_R-2025-219)** |
+| **Canadian Solar** | IE Engineer Intern | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IE-Engineer-Intern_10000945)** |
+| **Canadian Solar** | IT Intern | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IT-Intern_10000932)** |
+| **Canadian Solar** | Raw Material Test Engineer (INTERN) | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/Raw-Material-Test-Engineer--INTERN-_10001423)** |
+| **Carnegie Mellon University** | AI Security Research Intern - (September 2026 – May 2027) | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Security-Research-Intern----September-2026---May-2027-_2025067-1)** |
+| **Carnegie Mellon University** | Cyber Range Development Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291)** |
+| **Carnegie Mellon University** | Engineering Outreach Intern - College of Engineering - Dean's Office | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Engineering-Outreach-Intern---College-of-Engineering---Dean-s-Office_2024675)** |
+| **Carnegie Mellon University** | Learning Engineering Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Learning-Engineering-Intern_2025286-2)** |
+| **Carnegie Mellon University** | Security Services Intern - Fall Semester | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Security-Services-Intern---Fall-Semester_2024907-1)** |
+| **Carnegie Mellon University** | Undergraduate Research Intern - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Undergraduate-Research-Intern---College-of-Engineering---Department-of-Biomedical-Engineering_2025457)** |
+| **Carpenter Technology** | Design Engineer Intern | Latrobe, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063)** |
+| **Carpenter Technology** | EH&S Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137)** |
+| **Carpenter Technology** | Engineering Technical Training/Writing Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Technical-Writing-Intern_26977)** |
+| **Carpenter Technology** | Maintenance Intern - Electrical | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Electrical_26884)** |
+| **Carpenter Technology** | Mechanical Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062)** |
+| **Carpenter Technology** | Process Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_26978)** |
+| **Carpenter Technology** | Project Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Project-Engineering-Intern_27044)** |
+| **Carpenter Technology** | Reliability Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045)** |
+| **Carpenter Technology** | Reliability Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976)** |
+| **Cboe Global Markets** | Data Pipeline Engineer Intern | Kansas City, MO | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Kansas-City-MO/Data-Pipeline-Engineer-Intern_R-4738)** |
+| **Cboe Global Markets** | Software Engineer Intern | Chicago, IL +2 | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Software-Engineer-Intern_R-4654)** |
+| **Cboe Global Markets** | Software Engineer Intern - C++ | Kansas City, MO | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Kansas-City-MO/Software-Engineer-Intern--C---_R-4726)** |
+| **CEC Entertainment** | Information Technology Internship | Support Center; 1707 Market Place Blvd. +3 more | — | **[Apply](https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/Support-Center-1707-Market-Place-Blvd-Suite-200-Irving-TX/Information-Technology-Internship_R95289)** |
+| **CF Industries** | Intern, Instrumentation and Electrical Technician | Claremore, OK | — | **[Apply](https://cfindustries.wd1.myworkdayjobs.com/careers/job/ClaremoreOK/Intern--Instrumentation-and-Electrical-Technician_R0008017)** |
+| **Charles Schwab** | 2027 Model Risk Software Engineering Intern - Southlake Only | Southlake, TX | — | **[Apply](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job)** |
+| **Charter Manufacturing** | Automation and Controls Engineer Intern - Year Round | Charter Steel - Saukville, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Saukville-WI/Automation-and-Controls-Engineer-Intern---Year-Round_R08074)** |
+| **Charter Manufacturing** | Finance Reporting & Analytics Intern (Year-Round) | Charter Manufacturing Company, Inc - Mequon, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Reporting---Analytics-Intern--Year-Round-_R08142)** |
+| **Charter Manufacturing** | IT Support Technician Intern (Year-Round) | Charter Dura-Bar - Woodstock, IL | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/IT-Support-Technician-Intern--Year-Round-_R07769)** |
+| **Charter Manufacturing** | Mechanical Engineer Intern (Year-Round) | Charter Steel - Fostoria, OH | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Fostoria-OH/Mechanical-Engineer-Intern--Year-Round-_R08108)** |
+| **Charter Manufacturing** | Mechanical Engineer Intern (Year-Round) | Charter Steel - Cleveland, OH | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Cleveland-OH/Mechanical-Engineer-Intern--Year-Round-_R08089)** |
+| **Charter Manufacturing** | Process Engineer Intern | Charter Dura-Bar - Woodstock, IL | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/Process-Engineer-Intern_R08306)** |
+| **Chemours** | Chemical Engineer Spring Intern | US - DE - Newark | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---DE---Newark/Chemical-Engineer-Spring-Intern_JR15102)** |
+| **Chemours** | Chemical Engineering Spring Co-op | US - TN - New Johnsonville | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---TN---New-Johnsonville/Chemical-Engineering-Spring-Co-op_JR14977)** |
+| **Chemours** | Chemical Engineering Spring- Summer Co-op | US - NJ - Deepwater | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223)** |
+| **Chemours** | Electrical Engineer Co-Op | US - WV - Parkersburg | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436)** |
+| **Chemours** | Electrical Engineer Spring Co-op | US - TX - Corpus Christi | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---TX---Corpus-Christi/Electrical-Engineer-Spring-Co-op_JR14978)** |
+| **Chemours** | Mechanical Engineer Co-op | US - WV - Parkersburg | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Mechanical-Engineer-Co-op_JR15439)** |
+| **Chemours** | Mechanical Engineering Spring- Summer Co-op | US - NJ - Deepwater | — | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Mechanical-Engineering-Spring--Summer-Co-op_JR15224)** |
+| **Cigna Group** | Health and Clinical Outcomes Research Intern (Master's/PhD Students) | Bloomfield, CT | — | **[Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344)** |
+| **Cirrus Logic** | 2027 Internship - Embedded Software Test Engineer | Austin, TX | — | **[Apply](https://jobs.eu.lever.co/cirrus/db51b041-8f20-48e0-af08-be71201a8175)** |
+| **Cirrus Logic** | 2027 Internship - Software Engineer - AI/ML | Austin, TX | — | **[Apply](https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61)** |
+| **Cisco** | Firmware Engineer II - Co-op - United States | Maynard, MA | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Maynard-Massachusetts-US/Firmware-Engineer-II--Co-op----United-States_2026913)** |
+| **Cisco** | Security Engineer I (Intern) - United States | RTP, North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885)** |
+| **Cisco** | Site Reliability Engineer I - Intern - United States | North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867)** |
+| **Cisco** | Software Consulting Engineer I (Intern) United States | USA-RESEARCH TRIANGLE PARK | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180)** |
+| **Cisco** | Software Engineer Data & AI I - Intern - United States | Fulton, MD | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704)** |
 | **Cisco** | Systems Quality Engineer II (Co-op) - United States | Maynard, Massachusetts | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-II--Co-op----United-States_2026915)** |
 | **Cisive** | Intern- Software Developer | Remote - Maryland | — | **[Apply](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Intern--Software-Developer_JR100211)** |
 | **Cisive** | Software Development Intern | Remote - Maryland | — | **[Apply](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290)** |
@@ -156,7 +202,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
 | **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
 | **First Quality** | Controls Engineer Intern | US PA Lock Haven | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R12306)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R10171)** |
@@ -202,6 +248,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Garmin** | Embedded Software Engineer Intern - Audio Products | Portland, OR | — | **[Apply](https://careers-garmin.icims.com/jobs/19887/job)** |
 | **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
 | **Garmin** | Software Engineer Intern | Brea, CA | — | **[Apply](https://careers-garmin.icims.com/jobs/20129/job)** |
+| **Garmin** | Software Engineer Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/23236/job)** |
 | **Garmin** | Software Engineering Intern - Web/Mobile | Yarmouth, ME | — | **[Apply](https://careers-garmin.icims.com/jobs/22650/job)** |
 | **GDIT** | Security Technical Intern | USA MD Windsor Mill - 2270 Rolling Run Dr (MDS0… | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525)** |
 | **GE Aerospace** | Unison Engineering Part-time Co-op - US - Fall 2027 | Saint George UT US 1 | — | **[Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Saint-George-UT-US-1/Unison-Engineering-Part-time-Co-op---US---Fall-2027_R5040164-1)** |
@@ -463,52 +510,5 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Invesco** | Early Career Intern - Corporate Functions Data Office (Finance) | Atlanta, Georgia | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Corporate-Functions-Data-Office_R-15350-1)** |
 | **Invesco** | Early Career Intern - Digital Asset Product | New York, New York | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/New-York-New-York/Early-Career-Intern---Digital-Asset_R-15476-1)** |
 | **Invesco** | Early Career Intern - ETF Product | Downers Grove, Illinois | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Downers-Grove-Illinois/Early-Career-Intern-ETF-Product_R-15546-1)** |
-| **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1)** |
-| **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145)** |
-| **IPConfigure Inc** | Software Development Internship for Video Surveillance Software | Norfolk, Virginia | — | **[Apply](https://ipconfigure.bamboohr.com/careers/71/)** |
-| **IPConfigure Inc** | Software Technical Support Engineer Intern | Norfolk, Virginia | — | **[Apply](https://ipconfigure.bamboohr.com/careers/76/)** |
-| **iRhythm Technologies** | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA | — | **[Apply](https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785)** |
-| **Ixana** | Internship - Embedded Hardware Engineer FPGA Design - On-site. West Lafayette - USA | West Lafayette, IN | — | **[Apply](https://app.dover.io/apply/job/4a34a955-615f-4b8a-8fca-5707d23d9bb4/)** |
-| **IXL Learning** | Software Engineer - Intern | San Mateo, CA | — | **[Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002)** |
-| **Jain Global** | Quant Modelling Intern | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Modelling-Intern_JR100616)** |
-| **Jain Global** | Quant Research Intern, Systematic Trading | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603)** |
-| **Jain Global** | Quantitative Research Intern – Equity Arbitrage | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617-1)** |
-| **Jain Global** | Quantitative Research Intern – Equity Arbitrage | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617)** |
-| **Johns Manville** | Business Analytics & Strategy Intern | Denver CO WHQ | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Denver-CO-WHQ/Business-Analytics---Strategy-Intern_R26_2002)** |
-| **Johns Manville** | Sales Internship- Roofing Systems | Work From Home NC | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Work-From-Home-NC/Sales-Internship--Roofing-Systems_R26_1466)** |
-| **Johns Manville** | Sales Internship- Roofing Systems | Work From Home NV | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Work-From-Home-NV/Sales-Internship--Roofing-Systems_R26_1465)** |
-| **Johnson & Johnson** | Software Test Engineering Co-op - Beatbox | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--Beatbox-_R-098707)** |
-| **Johnson & Johnson** | Software Test Engineering Co-op - RLM | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--RLM-_R-098669)** |
-| **Johnson Controls** | Air Cooled Chiller Engineering Intern | New Freedom-Pennsylvania-United States of Ameri… | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314)** |
-| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1)** |
-| **Johnson Controls** | HVAC Controls Systems Intern | Glendale-Wisconsin-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/HVAC-Controls-Systems-Intern_WD30282521-1)** |
-| **Johnson Controls** | Software/Controls Engineering Grad Intern - Fall Intern | Salem, VA | — | **[Apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1)** |
-| **Keysight Technologies** | Embedded Software Engineer Intern | Cambridge, MA | — | **[Apply](https://careers-keysight.icims.com/jobs/55093/job)** |
-| **Keysight Technologies** | R&D Software Engineer - Intern | Colorado Springs, CO | — | **[Apply](https://careers-keysight.icims.com/jobs/56415/job)** |
-| **Keysight Technologies** | R&D Software Engineering - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/63801/job)** |
-| **Keysight Technologies** | Software Engineer - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/58488/job)** |
-| **Keysight Technologies** | Software Verification Engineering Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/61986/job)** |
-| **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161-1)** |
-| **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161)** |
-| **Kion Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356)** |
-| **Kion Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356-1)** |
-| **KLA** | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389)** |
-| **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701)** |
-| **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1)** |
-| **KLA** | Algorithm Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512)** |
-| **KLA** | Applications Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296)** |
-| **KLA** | Computer Vision/Machine Learning Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921)** |
-| **KLA** | Electrical Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897)** |
-| **KLA** | Engineering AI Analytics for Robotics Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387)** |
-| **KLA** | Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-Intern_2642277)** |
-| **KLA** | Firmware Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Firmware-Intern_2642154)** |
-| **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745)** |
-| **KLA** | Machine Learning Engineer Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562)** |
-| **KLA** | Marketing Analyst Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982)** |
-| **KLA** | Mechanical Design Engineer Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechanical-Design-Engineer-Intern_2643835-1)** |
-| **KLA** | Mechanical Engineering Intern | USA-CA-Milpitas-KLA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790)** |
-| **KLA** | Mechanical Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486)** |
-| **KLA** | Mechatronics Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518)** |
-| **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

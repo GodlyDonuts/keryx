@@ -1,8 +1,8 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **59 open roles** · newest first
+[← All listings](../../README.md) · **60 open roles** · newest first
 
-[All](../spring-2027.md) 326 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 55 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
+[All](../spring-2027.md) 327 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 55 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,10 @@
 |---|---|---|---:|---|
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
 | **NVIDIA** | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a5620135524ca72b0ee?utm_campaign=1079&utm_source=git) |
-| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | Dec&nbsp;24 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;14 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
 | **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
 | **Veradigm** | Software Development Intern | Raleigh, NC | Dec&nbsp;11 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267)** |
+| **City of Eagan** | Geographic Information Systems Intern - GIS, Utilities | Eagan, MN | Dec&nbsp;8 | **[Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0)** |
 | **Uhaul** | Software Development Intern | Phoenix, AZ | Dec&nbsp;8 | **[Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023)** |
 | **Moog** | Intern, IT Computer Science - Data Analytics | Buffalo, NY | Dec&nbsp;2 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766)** |
 | **Firefly Aerospace** | Internship - Software Engineering - Spring 2027 | Cedar Park, TX | Nov&nbsp;25 | **[Apply](https://fireflyspace.com/careers/?job=JR100188#jobopenings)** |
@@ -51,6 +51,7 @@
 | **Blue Origin** | Software Developer Intern (Spring 2027) 🇺🇸 | Seattle, WA (multiple US) | Jun&nbsp;10 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027--Software-Developer-Internship---Undergraduate_R66216)** |
 | **GE Appliances** | Digital Technology Intern (Spring 2027) | Louisville, KY | Jun&nbsp;1 | **[Apply](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Digital-Technology-Spring-2027-Intern_REQ-25831)** |
 | **ASM** | Software Engineering Intern (Spring 2027) | United States | Apr&nbsp;23 | **[Apply](https://www.asm.com/open-vacancies/software-engineering-intern-spring-2027-4830113101?gh_jid=4830113101)** |
+| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | — | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
 | **Johnson & Johnson** | Software Engineering Co-Op - Spring 2027 | Cincinnati, OH | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741)** |
 | **Medpace** | Software Development Co-Op - Spring 2027 | Cincinnati, OH | — | **[Apply](https://uscareers-medpace.icims.com/jobs/12922/job)** |
 | **Medpace** | Software QA Test Engineer Intern - Spring 2027 | Cincinnati, OH | — | **[Apply](https://uscareers-medpace.icims.com/jobs/12923/job)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **964 open roles** · newest first
+[← All listings](../../../README.md) · **967 open roles** · newest first
 
-[All](../../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,491 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 702
+[All](../../summer-2027.md) 4,936 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,495 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,030 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Federal Home Loan Bank of Indianapolis** | MPP Data Analytics Intern | Indianapolis, IN | Oct&nbsp;28 | **[Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641)** |
+| **Regeneron Pharmaceuticals** | AI/ML & Data Engineering Intern | Cambridge, MA; Armonk, NY +3 more | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560)** |
 | **Regeneron Pharmaceuticals** | Data Analytics Intern - Dashboards & Business Process Automation | Armonk, NY; Warren, NJ +1 more | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559)** |
 | **T-Mobile** | Associate AI Engineer Intern | Frisco, TX; Overland Park, KS | Oct&nbsp;28 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492)** |
 | **Assurant** | AI and Data Science Intern | Atlanta, GA | Oct&nbsp;27 | **[Apply](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Georgia-Virtual/Summer-2027--AI-and-Data-Science-Internship_R-116105)** |
@@ -154,8 +156,8 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **General Motors** | AI/ML Engineer Intern - Autonomous Vehicles: Simulation | Sunnyvale, CA | Oct&nbsp;1 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511)** |
 | **Pinterest** | Data Science Intern<br><sub>🎓 Current students (stated)</sub> | Palo Alto, CA; Seattle, WA | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097)** |
 | **Pinterest** | Machine Learning Intern | Palo Alto, CA; Seattle, WA | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090)** |
+| **Pinterest** | Machine Learning Intern | Palo Alto, CA; Seattle, WA | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140)** |
 | **Pinterest** | PhD Data Science Internship 2027 (USA)<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA; Palo Alto, CA +2 more | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169)** |
-| **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA; Palo Alto, CA +2 more | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140)** |
 | **The Federal Reserve System** | Data Science and Business Analytics Intern<br><sub>🛂 No visa sponsorship</sub> | Chicago, IL | Oct&nbsp;1 | **[Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609)** |
 | **The Federal Reserve System** | Data Science Intern | Chicago, IL | Oct&nbsp;1 | **[Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern--PhD-Data-Science-or-Computer-Science_R-0000033634)** |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Oct&nbsp;1 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556)** |
@@ -243,6 +245,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **ibotta** | Data Engineer Intern | Denver, CO | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2/application?embed=true)** |
 | **Intuit** | AI Research Intern | Mountain View, CA | Sep&nbsp;14 | **[Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776)** |
 | **Intuit** | AI Scientist Intern | Mountain View, CA; Atlanta, GA +1 more | Sep&nbsp;14 | **[Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536)** |
+| **MP+F** | Data Analytics Intern | Nashville, TN | Sep&nbsp;14 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067)** |
 | **Waymo** | 2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics<br><sub>🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;14 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8197899)** |
 | **Genworth Financial** | Data Analytics Intern - Summer 2027 | Richmond, VA | Sep&nbsp;11 | **[Apply](https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1)** |
 | **Leidos** | AI/ML Intern<br><sub>🇺🇸 US citizens only</sub> | Huntsville, AL | Sep&nbsp;11 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/AI-ML-Intern_R-00192042)** |
@@ -260,8 +263,8 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Cox** | Data Governance and Management Intern | Atlanta, GA | Sep&nbsp;10 | **[Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Data-Governance-and-Management-Intern---Summer-2027_R202682353)** |
 | **Ketjen** | Ketjen Summer 2027 Data Science Internship | Houston, Texas | Sep&nbsp;10 | **[Apply](https://albemarle.wd5.myworkdayjobs.com/ketjenexternal/job/Houston-Texas-United-States-of-America/Ketjen-Summer-2027-Data-Science-Internship_REQ-31411)** |
 | **LabCorp** | Intern - Data Science - Oncology<br><sub>🛂 No visa sponsorship</sub> | Baltimore MD | Sep&nbsp;10 | **[Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Baltimore-MD/Intern---Data-Science---Oncology_2630590)** |
-| **Walmart** | Summer 2027 Intern: Intern: Sr Data Science | (USA) ISD Office - DGTC AR BENTONVILLE Home Off… | Sep&nbsp;10 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032)** |
-| **Walmart** | Summer 2027 Intern:: Data Science III | (USA) ISD Office - DGTC AR BENTONVILLE Home Off… | Sep&nbsp;10 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030)** |
+| **Walmart** | Data Science Intern 3 | Bentonville, AR | Sep&nbsp;10 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030)** |
+| **Walmart** | Senior Data Scientist Intern | Bentonville, AR | Sep&nbsp;10 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032)** |
 | **DV Trading** | AI Engineer Intern | Chicago, IL | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005)** |
 | **Navy Federal** | Summer Associate Intern - Business Intelligence & Data Analytics | Winchester, VA; Pensacola, FL +1 more | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107)** |
 | **Navy Federal** | Summer Associate Internship (Associate Business Intelligence Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32080)** |
