@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,567 internships · 4,657 new-grad roles · 15,224 total openings**
+**10,569 internships · 4,656 new-grad roles · 15,225 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,293 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,286 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 230 | **[View openings →](internships/fall-2026.md)** |
 | 🌱 Spring 2027 | 357 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 165 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,522 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,531 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,198 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 591 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,868 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,194 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 575 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,887 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links

@@ -3700,7 +3700,7 @@
       "boards": [],
       "company": "California State University San Marcos",
       "key": "0f279e9935294430ac5b144b",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://csusm.edu/"
     },
@@ -22247,7 +22247,7 @@
       "boards": [],
       "company": "Duolingo",
       "key": "55ce9729aca3e491aa2b144e",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.duolingo.com/"
     },
@@ -23861,7 +23861,7 @@
       "boards": [],
       "company": "Arcadis",
       "key": "5bf84ccfb650dd5d1dc5ba22",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.arcadis.com/"
     },
@@ -31867,7 +31867,7 @@
       "boards": [],
       "company": "ATCS",
       "key": "7b243f66ab6d4ba98cf03456",
-      "last_scanned": "2026-10-30",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://atcsplc.com/"
     },
@@ -32542,7 +32542,7 @@
       "boards": [],
       "company": "Skyryse",
       "key": "7dad5cf257aabe70cc080fe7",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.skyryse.com/"
     },
@@ -34861,7 +34861,7 @@
       "boards": [],
       "company": "Hyundai America Technical Center, Inc. (HATCI)",
       "key": "879596179b2fd2630dbdfad1",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.hatci.com/"
     },
@@ -39140,7 +39140,7 @@
       "company": "American Honda Motor Company, Inc.",
       "error": "public request failed for https://www.honda.com/: HTTP Error 403: Forbidden",
       "key": "9834116ab23187904b9ae3e6",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-26",
       "url": "https://www.honda.com/"
     },
     {
@@ -40240,7 +40240,7 @@
       "boards": [],
       "company": "Futurewei Technologies, Inc.",
       "key": "9ca7db2dfb631d8f717727d4",
-      "last_scanned": "2026-08-26",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.futurewei.com/"
     },
@@ -45427,7 +45427,7 @@
       "company": "Cooper Standard",
       "error": "public redirect lacked a destination: https://www.cooperstandard.com/",
       "key": "afdb2138d8136f32d43ff020",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.cooperstandard.com/"
     },
     {
@@ -59962,7 +59962,7 @@
       "company": "Yardi",
       "error": "public request failed for https://www.yardi.com/: HTTP Error 403: Forbidden",
       "key": "e75de160003411315217bfbe",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.yardi.com/"
     },
@@ -59970,7 +59970,7 @@
       "company": "ServiceNow",
       "error": "public request failed for https://www.servicenow.com/: HTTP Error 403: Forbidden",
       "key": "e76619ad9660a1c181a33522",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-26",
       "url": "https://www.servicenow.com/"
     },
     {
@@ -61530,6 +61530,14 @@
     },
     {
       "boards": [],
+      "company": "Integrated Packaging Machinery",
+      "key": "ed29fe75aa4afa3142b4fe6b",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://www.callipm.com/"
+    },
+    {
+      "boards": [],
       "company": "Millennium",
       "key": "ed2dd1f8b9c8ed9889b33926",
       "last_scanned": "2026-12-24",
@@ -62614,6 +62622,14 @@
       "last_scanned": "2026-12-19",
       "resolved_roles": 0,
       "url": "https://hollandco.com/"
+    },
+    {
+      "boards": [],
+      "company": "EngineeRD",
+      "key": "f1037bef817fdba28cfdf20a",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://engineerd.com/"
     },
     {
       "boards": [],
