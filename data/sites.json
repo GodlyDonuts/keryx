@@ -981,7 +981,7 @@
       "boards": [],
       "company": "Gentherm",
       "key": "0406f29a9713dec10c1e86e5",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 1,
       "url": "https://gentherm.com/"
     },
@@ -1353,7 +1353,7 @@
       "boards": [],
       "company": "TRC Companies, Inc.",
       "key": "055a76f82d2f8151a864d62e",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.trccompanies.com/"
     },
@@ -3346,7 +3346,7 @@
       ],
       "company": "ASM Global",
       "key": "0dcd1a7a11fc0e4202d8af38",
-      "last_scanned": "2026-09-20",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://asmglobal.com/"
     },
@@ -10609,6 +10609,14 @@
       "url": "https://www.SPCco.com/"
     },
     {
+      "boards": [],
+      "company": "General Proximity",
+      "key": "2aa4c59e9de6fdf11d9a393f",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://www.generalproximity.bio/"
+    },
+    {
       "boards": [
         "greenhouse:users"
       ],
@@ -14673,7 +14681,7 @@
       ],
       "company": "Gridmatic",
       "key": "395780701cfd916090c7d0a4",
-      "last_scanned": "2026-09-07",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.gridmatic.com/"
     },
@@ -15033,7 +15041,7 @@
       "boards": [],
       "company": "DPR Construction",
       "key": "3ac742f7ab5a93584ac7a65b",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.dpr.com/"
     },
@@ -16045,7 +16053,7 @@
       "company": "Cohesity",
       "error": "public request failed for https://www.cohesity.com/: HTTP Error 403: Forbidden",
       "key": "3f2a969f66e8da0d1b6f7b43",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.cohesity.com/"
     },
@@ -16736,7 +16744,7 @@
       "boards": [],
       "company": "DZYNE Technologies",
       "key": "41a5f156b5a354016fb1f982",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://dzynetech.com/"
     },
@@ -23233,7 +23241,7 @@
       ],
       "company": "Range",
       "key": "59ce016cc24c381f0c8fe34a",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.range.com/"
     },
@@ -23795,7 +23803,7 @@
       "boards": [],
       "company": "Nominal",
       "key": "5bca2def56096bf848de1b46",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.nominal.io/"
     },
@@ -25434,7 +25442,7 @@
       ],
       "company": "Thomson Reuters",
       "key": "62dc16cbdbe08bfa1b2f003b",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://thomsonreuters.com/"
     },
@@ -30735,7 +30743,7 @@
       "boards": [],
       "company": "City and County of San Francisco",
       "key": "774c53a84290db65f628350a",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://sf.gov/"
     },
@@ -38253,7 +38261,7 @@
       "company": "Live Nation Entertainment",
       "error": "public request failed for https://www.livenationentertainment.com/: HTTP Error 429: Too Many Requests",
       "key": "943e1c49fdcf837a6a09d970",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.livenationentertainment.com/"
     },
@@ -39811,7 +39819,7 @@
       "boards": [],
       "company": "Pursuit Aerospace",
       "key": "9ae6cbc31e2ee083c857590e",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://pursuitaero.com/"
     },
@@ -41735,7 +41743,7 @@
       "boards": [],
       "company": "Allen Control Systems",
       "key": "a1b707684dc359c6b482ba56",
-      "last_scanned": "2026-11-12",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.allencontrolsystems.com/"
     },
@@ -42932,7 +42940,7 @@
       "boards": [],
       "company": "Ardmore Roderick",
       "key": "a5d963669341d734f1bebd5b",
-      "last_scanned": "2026-09-22",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.ardmoreroderick.com/"
     },
@@ -42959,7 +42967,7 @@
       ],
       "company": "Solstice Advanced Materials",
       "key": "a5e331c62a9c4a9a24a0a517",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.solstice.com/"
     },
@@ -45830,7 +45838,7 @@
       ],
       "company": "Granite Construction",
       "key": "b177c2860fcb78f283f2a816",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.graniteconstruction.com/"
     },
@@ -46175,7 +46183,7 @@
       "company": "American Water",
       "error": "public request failed for https://amwater.com/: HTTP Error 403: Forbidden",
       "key": "b2ee4d3cd408cf0b837d199a",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://amwater.com/"
     },
@@ -47438,7 +47446,7 @@
       "company": "Lam Research",
       "error": "public request failed for https://www.lamresearch.com/: HTTP Error 403: Forbidden",
       "key": "b7dfaf71220fd37125f1a150",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.lamresearch.com/"
     },
@@ -47573,7 +47581,7 @@
       ],
       "company": "Netic",
       "key": "b877e1f86d807496f3f02059",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.netic.ai/"
     },
@@ -49908,7 +49916,7 @@
       "boards": [],
       "company": "CEC",
       "key": "c1793febf3489b708bb0edaa",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://cecfg.com/"
     },
@@ -52213,7 +52221,7 @@
       "boards": [],
       "company": "US Foods",
       "key": "ca3468495dbcaa142f961863",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.usfoods.com/"
     },
@@ -59014,7 +59022,7 @@
       "boards": [],
       "company": "Balfour Beatty US",
       "key": "e3ea2823fea025604f45ff33",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.balfourbeattyus.com/"
     },
@@ -63485,7 +63493,7 @@
       "company": "Watts Water Technologies",
       "error": "public request failed for https://www.watts.eu/en: HTTP Error 403: Forbidden",
       "key": "f422af31d5f5f39dfb5ac659",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://wattswater.eu/"
     },
     {
@@ -63531,7 +63539,7 @@
       "boards": [],
       "company": "Saab, Inc.",
       "key": "f4544289a70f8f837e24c732",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 1,
       "url": "https://www.saab.com/markets/united-states"
     },
