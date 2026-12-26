@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **877 open roles** · newest first
+[← All listings](../../../README.md) · **878 open roles** · newest first
 
-[All](../../2027.md) 1,202 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 88 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 54
+[All](../../2027.md) 1,207 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 30 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 55
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - per diem; 3161-504-H | Jamaica, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31731)** |
+| **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - Per-diem; 3161-523-H | Jamaica, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31711)** |
 | **Chekhub** | Junior Frontend Engineer | Raleigh, NC | — | **[Apply](https://apply.workable.com/chekhub/j/B38331ACEB/)** |
 | **Chewy** | Software Engineer I | Bellevue, WA +2 | — | **[Apply](https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Bellevue-WA/Software-Engineer-I_R30985-1)** |
 | **Choice Health at** | Physical Therapist - Kissimmee/ St Cloud | Altamonte Springs, FL | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=026d2af3-da01-4dc8-a714-353f3f03daba&jobId=574820)** |
@@ -132,7 +134,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **ICF** | Appian Developer- Remote | Reston, VA | — | **[Apply](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/Appian-Developer--Remote_R2603675)** |
 | **Imagine One** | Software Tester | Washington | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=585422)** |
 | **IMC Trading** | 2027 Launchpad Software Engineer Program | Chicago, IL | — | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101)** |
-| **Impact Advisors** | Entry-Level Cloud ERP Implementation Consultant | Chicago, IL | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/Chicago-IL/Entry-Level-Cloud-ERP-Implementation-Consultant_R101838)** |
+| **Impact Advisors** | Entry-Level Cloud ERP Implementation Consultant | Chicago, IL | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/Chicago-IL/Entry-Level-Cloud-ERP-Implementation-Consultant_R101838)** |
 | **Independent Software** | Azure Cloud Engineer - Entry Level | Annapolis Junction, MD | — | **[Apply](https://independentsoftware.applytojob.com/apply/Dh3mY1P8Ox/Azure-Cloud-Engineer-Entry-Level)** |
 | **Independent Software** | Azure Cloud Engineer - Junior Level | Annapolis Junction, MD | — | **[Apply](https://independentsoftware.applytojob.com/apply/omj1OSmRUI/Azure-Cloud-Engineer-Junior-Level)** |
 | **Inductive Automation** | Software Solutions Engineer I - Hybrid - Folsom - CA | Folsom, CA | — | **[Apply](https://jobs.ashbyhq.com/inductive-automation-llc/1942308d-84ac-4feb-83f0-5d16a1f2c0bf)** |
@@ -317,7 +319,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Symbotic** | New Grad- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Software-Engineer_R6770)** |
 | **Synectic Solutions** | Software Developer II | Norco, CA | — | **[Apply](https://synecsolu.applytojob.com/apply/iEkrgj9sWZ/Software-Developer-II)** |

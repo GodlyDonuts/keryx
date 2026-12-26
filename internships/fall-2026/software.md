@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **67 open roles** · newest first
 
-[All](../fall-2026.md) 231 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 39 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 24
+[All](../fall-2026.md) 230 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 40 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 24
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -42,7 +42,9 @@
 | **RTX** | Digital Technology Intern | East Hartford, CT | Aug&nbsp;18 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Digital-Technology-Intern----Hybrid-_01867766)** |
 | **University of St. Thomas** | Digital Innovation & Learning Technology Intern | St Paul, MN | Aug&nbsp;18 | **[Apply](https://studentemployment-stthomas.icims.com/jobs/9527/job?mobile=true&needsRedirect=false)** |
 | **Crowe** | Data Analytics Developer Intern - Consulting Practice | Chicago, IL | Aug&nbsp;14 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041)** |
-| **Inbulks** | Junior Front End Developer Intern | Long Island City, Queens, NY | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | LA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |
 | **ByteDance** | Data Platform Engineer Intern - Global Engineering CDN | San Jose, CA | Aug&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7538139519473092882/detail)** |
 | **Johnson & Johnson** | Software Engineer Coop<br><sub>🛂 No visa sponsorship</sub> | Cincinnati, Ohio | Aug&nbsp;7 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineer-Coop_R-092820)** |
 | **ByteDance** | GPU/AI Application Platform Engineer Intern - Server Platform | San Jose, CA | Aug&nbsp;6 | **[Apply](https://jobs.bytedance.com/en/position/7668475133954197765/detail)** |
@@ -72,6 +74,4 @@
 | **Skydio** | Software Engineer Intern (Fall 2026 / Winter 2027) | San Mateo, CA | May&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee)** |
 | **Atomic Semi** | Infrastructure Software Engineering Intern<br><sub>🇺🇸 US citizens only</sub> | San Francisco, CA; Austin, TX | May&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e)** |
 | **TikTok** | Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Apr&nbsp;16 | **[Apply](https://lifeattiktok.com/search/7629248119245261061)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Los Angeles, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |
+| **Inbulks** | Junior Front End Development Analyst/Intern - 4DS Corp | Long Island City, NY | May&nbsp;2021 | **[Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753)** |

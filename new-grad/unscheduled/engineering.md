@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **744 open roles** · newest first
+[← All listings](../../README.md) · **743 open roles** · newest first
 
-[All](../unscheduled.md) 2,968 &nbsp;·&nbsp; [💻 Software & IT](software.md) 805 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 307
+[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -167,7 +167,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **NVIDIA** | Verification and Validation Engineer | Austin, TX | Dec&nbsp;1 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676)** |
 | **Stock Yards Bank & Trust** | Enterprise Automation Engineer 1 | Louisville, KY | Dec&nbsp;1 | **[Apply](https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393)** |
 | **TE Connectivity** | R&D/Product DVL Engineer 1 New Grad | Carpinteria, CA | Dec&nbsp;1 | **[Apply](https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors)** |
-| **Anduril** | Optical Engineer New Grad | Waltham, MA | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)** |
 | **Broadcom** | Test Engineer - Ate | San Jose, CA | Nov&nbsp;30 | **[Apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896)** |
 | **NVIDIA** | Optical Package Test Engineer New Grad | Santa Clara, CA | Nov&nbsp;30 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525)** |
 | **Tesla** | Engineering Technician - Sensors | Palo Alto, CA; Fremont, CA | Nov&nbsp;30 | **[Apply](https://www.tesla.com/careers/search/job/291301)** |
@@ -510,5 +509,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Cleveland, OH | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Celina, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Houston, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

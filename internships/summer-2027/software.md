@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **1,509 open roles** · newest first
+[← All listings](../../README.md) · **1,508 open roles** · newest first
 
-[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 732
+[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -102,7 +102,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **AeroVironment** | Software Engineer Intern | Simi Valley, CA | Dec&nbsp;22 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620)** |
 | **Amentum** | Software Engineer Intern | Huntsville, AL | Dec&nbsp;22 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117)** |
 | **Bloom Energy** | System Test Engineering Software Intern | Fremont, CA | Dec&nbsp;22 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946)** |
-| **CYLNDR Studios** | Junior Developer Intern | Durham, NC, NYC | Dec&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153)** |
+| **CYLNDR Studios** | CYLNDR Studios Internship - Jr. Developer | Durham, NC; New York, NY | Dec&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153)** |
 | **Illinois Tool Works** | Software Development Intern | Florida | Dec&nbsp;22 | **[Apply](https://careers.itw.com/global/en/job/JR11781)** |
 | **Illinois Tool Works** | Software Development Intern | Pennsylvania; Delaware +16 more | Dec&nbsp;22 | **[Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781)** |
 | **Infleqtion** | Quantum Software Intern | Chicago, IL | Dec&nbsp;22 | **[Apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply)** |
@@ -177,7 +177,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **Tesla** | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Dec&nbsp;17 | **[Apply](https://www.tesla.com/careers/search/job/293242)** |
 | **Tesla** | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | Dec&nbsp;17 | **[Apply](https://www.tesla.com/careers/search/job/293239)** |
 | **Veolia** | Manufacturing Software Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | Boulder, CO | Dec&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749)** |
-| **Anduril** | Software Engineer Intern - Connected Warfare<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Washington, DC | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007)** |
+| **Anduril** | 2027 Software Engineer Intern - Connected Warfare<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Washington, District of Columbia | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007)** |
 | **Collaborative Robotics** | Software Engineer Intern - Autonomy | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true)** |
 | **Collaborative Robotics** | Software Engineer Intern - Autonomy | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true)** |
 | **Figure** | Developer Productivity Intern \[Summer 2027\] | San Jose, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006)** |
@@ -219,7 +219,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **General Dynamics Information Technology** | Cloud Developer Intern | Falls Church, VA | Dec&nbsp;10 | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3)** |
 | **IDEMIA** | Full Stack Software Engineer Intern | Eden Prairie, MN | Dec&nbsp;10 | **[Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false)** |
 | **Planet** | Intern, Software Engineer - Enterprise AI<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489)** |
-| **Samsung Research America** | Software Engineer Intern - Knox Security<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002)** |
+| **Samsung Research America** | 2027 Summer Intern, Software Engineer, Knox Security<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002)** |
 | **Sphere Entertainment Co** | Technology Operations Graduate Student Associate Intern | Burbank, CA | Dec&nbsp;10 | **[Apply](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007)** |
 | **Universal Health Services** | Software Engineer Intern | King of Prussia, PA | Dec&nbsp;10 | **[Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us)** |
 | **Universal Health Services** | Software Engineer Intern | King of Prussia, PA | Dec&nbsp;10 | **[Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us)** |
@@ -232,8 +232,8 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **Motorola Solutions** | Audio Software Engineering Intern | Plantation, FL | Dec&nbsp;9 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567)** |
 | **OCLC** | Software Engineer Intern | Dublin, OH | Dec&nbsp;9 | **[Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995)** |
 | **Kentucky Farm Bureau** | Application Programmer Analyst Intern | Louisville, KY | Dec&nbsp;8 | **[Apply](https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false)** |
-| **LinkedIn** | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249)** |
-| **Lucid Motors** | IT AI Engineering Intern<br><sub>🎓 Current students (preferred)</sub> | Newark, CA | Dec&nbsp;8 | **[Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007)** |
+| **LinkedIn** | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA, United States (Hybrid) | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249)** |
+| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027<br><sub>🎓 Current students (preferred)</sub> | Newark, CA | Dec&nbsp;8 | **[Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007)** |
 | **Medpace** | Software Development Co-op | Cincinnati, OH | Dec&nbsp;8 | **[Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us)** |
 | **OCLC** | Software Engineer Intern | Dublin, OH | Dec&nbsp;8 | **[Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996)** |
 | **OCLC** | Software Engineer Intern | Dublin, OH | Dec&nbsp;8 | **[Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994)** |
@@ -285,7 +285,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **Ralliant** | Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required) · 🇺🇸 US citizens only</sub> | Beaverton, OR | Nov&nbsp;30 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320)** |
 | **Ralliant** | Software Platform Engineer Intern<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required) · 🇺🇸 US citizens only</sub> | Beaverton, OR | Nov&nbsp;30 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321)** |
 | **Signet Jewelers** | Developer Intern | Dallas, TX | Nov&nbsp;30 | **[Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731)** |
-| **Atoms** | Software Engineer Intern<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | Seattle, WA; SF, LA +1 more | Nov&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002)** |
+| **Atoms** | Software Engineering Intern - 2027 Summer Term<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | San Francisco, CA | Nov&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002)** |
 | **Apex** | Flight Software Engineer Intern | LA | Nov&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3/application?embed=true)** |
 | **Apex** | Software Engineering Operating Systems Intern | LA | Nov&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true)** |
 | **Coinbase** | Security Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Nov&nbsp;25 | **[Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869)** |
@@ -339,10 +339,10 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **ENFOS** | Software Engineer Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Durham, NC | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/enfos/jobs/4469165009)** |
 | **HeartFlow** | Platform Engineering Intern (Summer 2027)<br><sub>🎓 Graduating 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | San Francisco, California | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004)** |
 | **Lawrence Livermore National Laboratory (LLNL)** | Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027<br><sub>🇺🇸 US citizens only</sub> | Livermore, CA | Nov&nbsp;19 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990016984696)** |
-| **Lucid Motors** | Infotainment Software Intern<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007)** |
-| **Lucid Motors** | Intern - Motor Control Software Development and Validation Engineer - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007)** |
-| **Lucid Motors** | Intern - Software Engineer - SDET - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007)** |
-| **Lucid Motors** | Intern - Software QA Engineer - Infotainment - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007)** |
+| **Lucid Motors** | Intern, Infotainment Software, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007)** |
+| **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007)** |
+| **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007)** |
+| **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007)** |
 | **PTC** | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | Nov&nbsp;19 | **[Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015)** |
 | **Ralliant** | Software Engineer Intern | Beaverton, OR | Nov&nbsp;19 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11266)** |
 | **Ralliant** | Software Engineer Intern | Beaverton, OR | Nov&nbsp;19 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231)** |
@@ -352,7 +352,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **State Street** | Software Engineer Intern | Boston, MA | Nov&nbsp;18 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272)** |
 | **State Street** | Software Engineer Intern | Boston, MA | Nov&nbsp;18 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1)** |
 | **Constellation Energy** | IT Software Developer Intern | San Diego, CA | Nov&nbsp;17 | **[Apply](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us)** |
-| **Road Commission for Oakland County** | Geographic Information Systems Internship | Oakland County, Michigan | Nov&nbsp;17 | **[Apply](https://rcoc.bamboohr.com/careers/314/)** |
+| **Road Commission for Oakland County** | Geographic Information Systems Intern | Michigan | Nov&nbsp;17 | **[Apply](https://rcoc.bamboohr.com/careers/314/)** |
 | **State Street** | Software Engineer Intern | Quincy, MA | Nov&nbsp;17 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236)** |
 | **State Street** | Software Engineer Intern | Quincy, MA | Nov&nbsp;17 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238)** |
 | **State Street** | Software Engineer Intern - Integration Services | Quincy, MA | Nov&nbsp;17 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234)** |
@@ -383,7 +383,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **RTX** | Software Engineering Intern (Summer 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-121 | Nov&nbsp;11 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146)** |
 | **RTX** | Software Engineering Intern (Summer 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-143 | Nov&nbsp;11 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055)** |
 | **Vertiv** | Software Engineering Intern (Graduate) (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Huntsville, AL | Nov&nbsp;11 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817)** |
-| **Addepar** | Software Engineering Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | New York City, NY | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927531002)** |
+| **Addepar** | Software Engineering Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927531002)** |
 | **Beli** | Software Engineer Intern - Summer 2027 | New York City, NY | Nov&nbsp;10 | **[Apply](https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027)** |
 | **Hunt Oil Company** | Application Developer Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;10 | **[Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104)** |
 | **Minitab** | Cybersecurity Intern (Summer 2027) | State College, Pennsylvania | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200356003)** |
@@ -471,7 +471,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **Sierra Nevada Corporation** | Software Engineer Intern (Summer 2027)<br><sub>🇺🇸 US citizens only</sub> | Southern Pines, NC | Nov&nbsp;2 | **[Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031230)** |
 | **T-Mobile** | Summer 2027 Software Engineering Internship | New York, New York | Nov&nbsp;2 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Summer-2027-Software-Engineering-Internship_REQ380886)** |
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Philadelphia, Pennsylvania | Nov&nbsp;2 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-Software-Engineering-Internship_REQ380882)** |
-| **Wellmark** | Software Engineer Internship – AI Platform Team | Des Moines, IA | Nov&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670)** |
+| **Wellmark** | Software Engineer Intern - AI Platform Team | Des Moines, IA | Nov&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670)** |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Software Engineer<br><sub>🛂 No visa sponsorship</sub> | Holtsville, New York | Nov&nbsp;2 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626)** |
 | **Zebra Technologies** | 2027 Summer Internship (US) - Software/AI Engineer (Handheld Mobile Computers)<br><sub>🛂 No visa sponsorship</sub> | Holtsville, New York | Nov&nbsp;2 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-AI-Engineer--Handheld-Mobile-Computers-_JR103632)** |
 | **Zoox** | Information Technology & Applications Intern \[Summer 2027\]<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | Foster City, CA | Nov&nbsp;2 | **[Apply](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558)** |

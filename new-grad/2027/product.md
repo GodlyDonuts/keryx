@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **29 open roles** · newest first
+[← All listings](../../README.md) · **30 open roles** · newest first
 
-[All](../2027.md) 1,202 &nbsp;·&nbsp; [💻 Software & IT](software.md) 877 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 88 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 54
+[All](../2027.md) 1,207 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 55
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -16,6 +16,7 @@
 | **TikTok** | Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7e7e42b56bea5779c063a7?utm_campaign=Product%20Management&utm_source=1103) |
 | **TikTok** | Product Manager Graduate (Signal and Identity Product) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103) |
 | **TikTok** | Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27cac58adab3bec5610456?utm_campaign=Product%20Management&utm_source=1103) |
+| **Anduril** | 2027 New Grad Product Manager | Costa Mesa, California; Washington, District of Columbia | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007)** |
 | **Anduril** | 2027 Early Career Technical Program Manager | Costa Mesa, California; Seattle, Washington +1 more | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268883007?gh_jid=5268883007)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | King of Prussia, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381585009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | Pittsburgh, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381588009)** |

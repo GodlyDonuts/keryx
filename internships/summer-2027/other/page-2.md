@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research, business & other
 
-[← All listings](../../../README.md) · **732 open roles** · newest first
+[← All listings](../../../README.md) · **733 open roles** · newest first
 
-[All](../../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,509 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 | **RTX** | Advanced Measurements Research and Development Intern (Summer 2027) (Onsite) | US-CT-MIDDLETOWN-220A | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurements-Research-and-Development-Intern--Summer-2027---Onsite-_01864777)** |
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Sep&nbsp;14 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049)** |

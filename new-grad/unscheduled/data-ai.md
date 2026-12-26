@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **550 open roles** · newest first
 
-[All](../unscheduled.md) 2,968 &nbsp;·&nbsp; [💻 Software & IT](software.md) 805 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 307
+[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -88,10 +88,10 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Ernst & Young** | Financial Services Organization Senior Engineer - Service Delivery Center - Agentic AI Engineering | Dallas, TX | Dec&nbsp;14 | **[Apply](https://careers.ey.com/ey/job/Dallas-FSO-SDC-Senior-Engineer-Agentic-AI-Engineering-TX-75270/1466100633/)** |
 | **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;14 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **United Airlines** | Associate Analyst - Operations Performance & Analytics | Chicago, IL | Dec&nbsp;14 | **[Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108)** |
+| **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
 | **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
 | **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
 | **ByteDance** | Research Scientist Graduate - AI-Native Database Systems | San Jose, CA | Dec&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7709968441256888629/detail)** |
 | **Intetics** | Data Surveyor | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/A9705ADC16/apply)** |
 | **Intetics** | Field Data Researcher | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply)** |
@@ -383,6 +383,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **ByteDance** | Research Scientist - DPU & AI Infrastructure | Seattle, WA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673946040656267573/detail)** |
 | **ByteDance** | Research Scientist Graduate - DPU & AI Infra - PhD | San Jose, CA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673941558289205509/detail)** |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932)** |
+| **QualityAI** | Entry Level Moderator - Data Collection | Redmond, WA | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Smarter Agent** | Junior Data Engineer - Multiple Teams | Collingswood, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/SmarterAgent/743999706496509)** |
 | **Dexis Consulting Group** | Computer Operator 1 - Testing and Data Collection | Aberdeen Proving Ground, MD | Aug&nbsp;17 | **[Apply](https://dexisonline.com/jobs/?gh_jid=4724778005)** |
 | **Pennsylvania State University** | Artificial Intelligence / Machine Learning Verification and Validation Engineer - Information Science Divisio… | State College, PA; Reston, VA | Aug&nbsp;17 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Artificial-Intelligence---Machine-Learning-Verification-and-Validation-Engineer_REQ_0000080734-1)** |
@@ -509,6 +510,5 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **IMC Trading** | Graduate Machine Learning Researcher | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907416101)** |
 | **Olsson** | Entry-Level Civil Engineer - Data Center | Des Moines, IA; Lincoln, NE +2 more | Jun&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5275707008)** |
 | **Pennsylvania State University** | Data Extraction Programming | State College, PA | Jun&nbsp;20 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Data-Extraction-Programming_REQ_0000075672-1)** |
-| **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | Jun&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../README.md) · **805 open roles** · newest first
+[← All listings](../../README.md) · **804 open roles** · newest first
 
-[All](../unscheduled.md) 2,968 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 307
+[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -78,7 +78,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Nova Biomedical** | Software Engineer 1 | Waltham, MA | Dec&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009)** |
 | **Seagate Technology** | Test Infrastructure Software Engineer | Shakopee, MN; Longmont, CO | Dec&nbsp;22 | **[Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/?ats=successfactors)** |
 | **Tangram Flex** | Software Engineer 1 | Dayton, OH | Dec&nbsp;22 | **[Apply](https://tangramflex.bamboohr.com/careers/157/)** |
-| **Zendrop** | AI-First Fullstack Developer, Early Career | West Palm Beach, Florida | Dec&nbsp;22 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
+| **Zendrop** | AI-First Fullstack Developer – Early Career | West Palm Beach, FL | Dec&nbsp;22 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
 | **Alloy Partners** | Software Engineer - Digital Health & AI | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply)** |
 | **CenturyLink** | Software Engineer 2 | San Jose, CA | Dec&nbsp;21 | **[Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors)** |
 | **CenturyLink** | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA | Dec&nbsp;21 | **[Apply](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors)** |
@@ -356,12 +356,12 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Apple** | Graphics Software Content Engineer | Orlando, FL | Oct&nbsp;15 | **[Apply](https://jobs.apple.com/en-us/details/200689345)** |
 | **Arcfield** | Software Engineer 1 | Rome, NY | Oct&nbsp;15 | **[Apply](https://careers.arcfield.com/jobs/8780?icims=1)** |
 | **Micron Technology** | Computer Engineer New Grad - Central Engineering | Boise, ID | Oct&nbsp;15 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1)** |
-| **SirenOpt** | Software Engineer - Early Career - C++ & Systems | San Leandro, CA | Oct&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Oct&nbsp;14 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1)** |
 | **Boeing** | Entry Level Software Engineer-Developer - Development | Tinker Air Force Base, Oklahoma City, OK | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Developer--Development-_JR2026522764)** |
 | **Boeing** | Entry Level Software Engineer-Developer - Development | Oklahoma City, OK | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Developer--Development-_JR2026522577)** |
 | **Boeing** | Entry-Level Flight Simulation Software Engineer | Berkeley, MO | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Entry-Level-Flight-Simulation-Software-Engineer_JR2026523155)** |
 | **i360technologies** | Oracle Analytics FDI Developer | Washington, DC | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009)** |
+| **SirenOpt** | Software Engineer (Early Career) – C++ & Systems | San Leandro, California | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **Apple** | OS Software Engineer - Evaluation | Cupertino, CA | Oct&nbsp;13 | **[Apply](https://jobs.apple.com/en-us/details/200688625)** |
 | **Boeing** | Entry-Level Software Engineer Developer | Richardson, TX | Oct&nbsp;13 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382)** |
 | **CWILL** | Pop-Up & Email Marketing R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | Cary, NC | Oct&nbsp;13 | **[Apply](https://apply.workable.com/cwill-us/j/7DB1CEF480/apply)** |

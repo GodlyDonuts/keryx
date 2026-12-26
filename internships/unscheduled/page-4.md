@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **4,460 open roles** · newest first
+[← All listings](../../README.md) · **4,461 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 421 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 4 of 9 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AECOM** | Civil Engineering Intern | Buffalo, NY | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152529489)** |
+| **AECOM** | Digital Engineering Intern - BIM – AECOM Hunt | Dallas, TX | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152538940)** |
 | **AECOM** | Engineering Intern - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152506769)** |
 | **AECOM** | Engineering Intern II | Chicago, IL | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152461444)** |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - ASU - SSEBE Civil & Environmental Engineering Career Fair | Arizona City, AZ | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152547609)** |
@@ -395,6 +397,7 @@ Page 4 of 9 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
 | **digest.pro** | Intern .NET+Angular Developer | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-netangular-developer/)** |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-front-end-developer-angular/)** |
+| **Eulerity** | Backend Developer Intern | New York, New York | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Hermeus** | Environmental, Health, and Safety (EHS) Intern - 2027 | Los Angeles, CA | Sep&nbsp;1 | **[Apply](https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652)** |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op<br><sub>🎓 Current students (required)</sub> | United States | Sep&nbsp;1 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769634)** |
@@ -507,8 +510,5 @@ Page 4 of 9 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Starfish Space** | Skillbridge Internship | Tukwila, Washington | Jun&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/starfish-space-inc/a861c3d5-e80b-4e9d-82dd-a104ea5ecd58)** |
 | **Dyna Robotics** | Research Internship | Redwood City, CA | Jun&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/dyna-robotics/5a431519-ee6b-4cb7-8a3a-422727053a09)** |
 | **TransMarket Group** | DevOps/SRE Intern | Chicago, Illinois | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007)** |
-| **Energy Vault** | Intern, Power Electronics Engineering – Power Systems | United States | Jun&nbsp;1 | **[Apply](https://jobs.lever.co/EnergyVault/cc3ec6ea-b462-448a-96a7-819a308c290c)** |
-| **NewsBreak** | Research Intern, Agent RL Training | Mountain View, California | May&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4684555006)** |
-| **Periodic Labs** | Research Intern, Thin Films<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | May&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/periodic-labs/2cfb099d-42f1-4dff-93f4-1862b13f914a)** |
 
 Page 4 of 9 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) · [Older →](page-5.md)

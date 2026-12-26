@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **5,372 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,509 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 732
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **TikTok** | Product Solutions and Operations Intern - Commerce Ads | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673340525029673221)** |
 | **ByteDance** | Self-Built Engineer Intern - CDN Platform | San Jose, CA | Aug&nbsp;13 | **[Apply](https://jobs.bytedance.com/en/position/7670364362450733317/detail)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Salt Lake City, UT | Aug&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361721009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Denver, Colorado | Aug&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360750009)** |
@@ -184,8 +185,8 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **TikTok** | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA | Aug&nbsp;3 | **[Apply](https://lifeattiktok.com/search/7668642761473902901)** |
 | **TikTok** | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA | Aug&nbsp;3 | **[Apply](https://lifeattiktok.com/search/7668582146236631349)** |
 | **TikTok** | Software Engineer Intern - Trust and Safety Engineering | Seattle, WA | Aug&nbsp;3 | **[Apply](https://lifeattiktok.com/search/7662684280234232117)** |
-| **HPR (Hyannis Port Research)** | FPGA Engineer Intern | Needham, MA | Aug&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003)** |
 | **Heliux** | Software Engineer (Internship, Summer 2027) | San Francisco, CA (HQ) | Jul&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef)** |
+| **HPR (Hyannis Port Research)** | FPGA Engineering Intern - Summer 2027 | Needham, MA | Jul&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003)** |
 | **RTX** | Software Engineer Intern | Anaheim, CA | Jul&nbsp;30 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineering-Intern--Summer-2027-_01863012)** |
 | **RTX** | Software Engineer Intern | McKinney, TX | Jul&nbsp;30 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Software-Engineering-Intern--Summer-2027-_01863072)** |
 | **RTX** | Software Engineer Intern | State College, PA | Jul&nbsp;29 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-PA-STATE-COLLEGE-5A--302-Science-Park-Rd--BLDG-5A/Software-Engineering-Intern--Summer-2027-_01862842)** |
@@ -229,7 +230,7 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Salesforce** | Associate Product Manager Intern (APM) | San Francisco, CA | Jul&nbsp;14 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Associate-Product-Manager--APM-_JR348039-1)** |
 | **Akuna Capital** | Quantitative Development & Strategy Intern, Summer 2027<br><sub>🎓 Graduating By Aug 2028 (required) · 🎓 Current students (stated)</sub> | Chicago, IL | Jul&nbsp;13 | **[Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481)** |
 | **Hudson River Trading** | Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027 | London, United Kingdom; New York, NY +1 more | Jul&nbsp;13 | **[Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837)** |
-| **Hudson River Trading** | Software Engineer Intern - C++ or Python | Austin, TX; Chicago, IL | Jul&nbsp;13 | **[Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083)** |
+| **Hudson River Trading** | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin, TX; Chicago, Illinois +3 more | Jul&nbsp;13 | **[Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083)** |
 | **Arrowstreet Capital** | Quantitative Developer Intern | Boston, MA | Jul&nbsp;9 | **[Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506)** |
 | **Arrowstreet Capital** | Quantitative Researcher Intern | Boston, MA | Jul&nbsp;9 | **[Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505)** |
 | **Flow Traders** | Quantitative Trading Intern (Summer 2027)<br><sub>🎓 Expected 2028 graduation (preferred) · 🎓 Current students (stated)</sub> | New York, NY | Jul&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166)** |
@@ -238,8 +239,8 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **JPMorganChase** | Corporate Analyst Development Program Summer Analyst (2027) 🛂 | New York, NY (multiple US) | Jul&nbsp;8 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765749)** |
 | **Two Sigma** | AI Research Scientist Intern (MS / PhD) | New York, NY | Jul&nbsp;8 | **[Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Research-Scientist-Internship-2027-Summer/14022)** |
 | **Certified Group** | Future Internship Opportunities 2027<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Allentown, PA; Amarillo, TX +30 more | Jul&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/certifiedgroup/jobs/4306008009)** |
-| **Tower Research Capital** | Quantitative Developer Intern | Chicago, IL, NYC | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334)** |
-| **Tower Research Capital** | Quantitative Trader Intern | Chicago, IL, NYC | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128)** |
+| **Tower Research Capital** | Quantitative Developer Intern - Summer 2027 | New York, Chicago | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334)** |
+| **Tower Research Capital** | Quantitative Trader/Researcher Intern - Summer 2027 | New York, Chicago | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128)** |
 | **Optiver** | Quantitative Research Intern (PhD, Austin) | Austin, TX | Jul&nbsp;2 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/austin/quantitative-research-intern-phd-summer-2027/)** |
 | **Optiver** | Quantitative Research Intern (PhD, Chicago) | Chicago, IL | Jul&nbsp;2 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-research-intern-phd-summer-2027/)** |
 | **IMC Trading** | Quantitative Research Intern (PhD) - Summer 2027<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago | Jul&nbsp;1 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101)** |
@@ -272,11 +273,11 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **TikTok** | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA | Jun&nbsp;15 | **[Apply](https://lifeattiktok.com/search/7629188397976586501)** |
 | **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
 | **Solar Turbines (Caterpillar)** | Gas Compressor Data Analyst Intern 🛂 | San Diego, CA | Jun&nbsp;12 | **[Apply](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Internship--Gas-Compressor-Data-Analyst_R0000375786)** |
+| **Anduril** | 2027 Electrical Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Atlanta, Georgia; Boston, Massachusetts +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007)** |
 | **Anduril** | 2027 Manufacturing Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Atlanta, Georgia; Boston, Massachusetts +6 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007)** |
 | **Anduril** | 2027 Mechanical Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Atlanta, Georgia; Boston, Massachusetts +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007)** |
-| **Anduril** | Electrical Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Boston, MA; Seattle, WA +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007)** |
 | **Voloridge** | Quantitative Research Intern 2027 | Jupiter, FL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
-| **Anduril** | Software Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required) · 🇺🇸 US citizens only</sub> | Boston, MA; Seattle, WA +4 more | Jun&nbsp;10 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007)** |
+| **Anduril** | 2027 Software Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required) · 🇺🇸 US citizens only</sub> | Atlanta, Georgia; Boston, Massachusetts +7 more | Jun&nbsp;10 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007)** |
 | **ByteDance** | Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure | Seattle, WA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623552847531493685/detail)** |
 | **Susquehanna International Group (SIG)** | Electricity + Natural Gas Analyst Intern | Ardmore, PA | Jun&nbsp;4 | **[Apply](https://careers-sig.icims.com/jobs/10945/job?mobile=true&needsRedirect=false)** |
 | **TSMC Arizona** | Engineering Intern (12 roles: process, equipment, CIM / software) | Phoenix, AZ | Jun&nbsp;4 | **[Apply](https://ro.careers.tsmc.com/job/Phoenix-Summer-2027-TSMC-AZ-Internship-Opportunities-Engineering-Roles-AZ-85001/1361003166/)** |
@@ -509,6 +510,5 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **GE Vernova** | GE Vernova Engineering Automation Internship - Summer 2027 | Charleroi USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2)** |
 | **GE Vernova** | GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027 | Charleroi USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2)** |
 | **GE Vernova** | GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027 | Charleroi USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-1)** |
-| **GE Vernova** | GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027 | Charleroi USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-1)** |
 
 Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) **9** [10](page-10.md) [11](page-11.md) · [Older →](page-10.md)

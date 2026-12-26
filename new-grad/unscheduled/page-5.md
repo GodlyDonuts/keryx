@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,968 open roles** · newest first
+[← All listings](../../README.md) · **2,963 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 805 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 307
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **FSH Technologies** | Engineer New Grad | Philadelphia, PA, NYC | Aug&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/FSH/71b6506a-10c2-4498-9cff-1009e0582bda/application?embed=true)** |
-| **K2 Space** | Flight Software Engineer | Seattle, WA | Aug&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373556008)** |
-| **LPL Financial Holdings** | Data Engineering New Grad | Austin, TX; Fort Mill, SC +1 more | Aug&nbsp;10 | **[Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1)** |
-| **LPL Financial Holdings** | Product Management New Grad - Product | Austin, TX; Fort Mill, SC +1 more | Aug&nbsp;10 | **[Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1)** |
 | **LPL Financial Holdings** | Software Engineering New Grad | Austin, TX; Fort Mill, SC +1 more | Aug&nbsp;10 | **[Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475)** |
 | **Micron Technology** | Electrical Engineer New Grad - DRAM Design Engineering | Boise, ID | Aug&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR107861)** |
 | **Micron Technology** | Memory Design Engineer - HBM | Richardson, TX | Aug&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Memory-Design-Engineer--HBM_JR108043)** |
@@ -426,8 +422,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;13 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;13 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;13 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
-| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
-| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;11 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
@@ -510,5 +504,11 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Fortinet** | Senior Software Development Engineer | Sunnyvale, CA | May&nbsp;19 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22913)** |
 | **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | May&nbsp;19 | **[Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-1)** |
 | **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | May&nbsp;19 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-2)** |
+| **Woodard & Curran** | Health & Safety Coordinator (Entry-level) | Montana | May&nbsp;19 | **[Apply](https://jobs.lever.co/woodardcurran/1fbd57ad-148c-4ade-ade2-72fe9512e4d2)** |
+| **RTX** | Intelligence Analyst | Westminster, CO | May&nbsp;18 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-BUCKLEY-SFB-CUST--18500-E-6th-Ave--BUCKLEY-SFB-External-Site/Intelligence-Analyst_01846084)** |
+| **Susquehanna International Group (SIG)** | Power Analyst | Bala Cynwyd, PA | May&nbsp;18 | **[Apply](https://careers-sig.icims.com/jobs/10365/job?mobile=true&needsRedirect=false)** |
+| **Ambarella** | Senior ASIC Design Engineer | United States | May&nbsp;16 | **[Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Sr-ASIC-Design-Engineer_JR100082)** |
+| **Micron Technology** | Mixed Signal Design Engineer New Grad | Richardson, TX | May&nbsp;16 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Staff-Mixed-Signal-Design-Engine--HBM_JR93217)** |
+| **NVIDIA** | Research Scientist - Physical AI - Foundation Models | Canada, Santa Clara, CA | May&nbsp;16 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032)** |
 
 Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) · [Older →](page-6.md)

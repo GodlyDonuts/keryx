@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,968 open roles** · newest first
+[← All listings](../../README.md) · **2,963 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 805 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 307
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Brillient Corporation** | Software Engineer/AI Developer | Reston, VA | Dec&nbsp;10 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/80ef43593980fecedceb9296e2c34af5/jobs/396088)** |
 | **Broadview Federal Credit Union** | AI Context Engineer | Albany, NY | Dec&nbsp;10 | **[Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1)** |
 | **CIS Secure** | Modeling and Simulation Analyst | Aberdeen Proving Ground, MD | Dec&nbsp;10 | **[Apply](https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false)** |
 | **Eaton** | Electrical Engineer - Research & Development Engineering | Manhattan, KS | Dec&nbsp;10 | **[Apply](https://eaton.eightfold.ai/careers/job/687240646339)** |
@@ -193,7 +192,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **TikTok** | Data Scientist Graduate - Product | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7714180602812221701)** |
 | **Worldpac** | Associate AI Engineer | Oak Brook, IL | Dec&nbsp;1 | **[Apply](https://worldpac.wd108.myworkdayjobs.com/worldpac_careers/job/Oakbrook-IL/Associate-AI-Engineer_R-0002820-1)** |
 | **Amazon** | Software Developer Engineer | San Jose; CA +3 more | Nov&nbsp;30 | **[Apply](https://amazon.jobs/en/jobs/10616800/software-dev-engineer)** |
-| **Anduril** | Optical Engineer New Grad | Waltham, MA | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)** |
 | **Booz Allen** | Software Engineer | Rome, NY | Nov&nbsp;30 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410)** |
 | **Broadcom** | Test Engineer - Ate | San Jose, CA | Nov&nbsp;30 | **[Apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896)** |
 | **Citco** | Analyst – Technology Solutions - Financial Statement & Regulatory Reporting | Malvern, PA | Nov&nbsp;30 | **[Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22240)** |
@@ -510,5 +508,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **TTM Technologies** | Electrical Design Engineer 1 | Farmingdale, NY | Nov&nbsp;9 | **[Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517)** |
 | **Wolverine Trading** | C++ Software Engineer New Grad | Chicago, IL | Nov&nbsp;9 | **[Apply](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq)** |
 | **WSP** | Environmental Data Analytics Specialist | Seattle, WA; Redmond, WA +1 more | Nov&nbsp;9 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98898)** |
+| **M&T Bank** | Technology Development Program - Software Engineering - Data & API Engineering | Buffalo, NY | Nov&nbsp;8 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data---API-Engineering-_R92036)** |
+| **Shield AI** | Engineer 1 New Grad - Software - Perception<br><sub>🎓 Expected 2026 graduation (stated) · 🎓 Current students (required)</sub> | Washington, DC | Nov&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true)** |
 
 Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-3.md)

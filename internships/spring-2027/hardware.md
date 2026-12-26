@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **48 open roles** · newest first
 
-[All](../spring-2027.md) 371 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 141 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 48
+[All](../spring-2027.md) 371 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 140 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -29,7 +29,7 @@
 | **Exowatt** | Robotics & Physical AI Spring Intern (Miami)<br><sub>🎓 Current students (stated)</sub> | Miami, FL | Nov&nbsp;17 | **[Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c)** |
 | **Tesla** | Electrical Engineer Intern - High Speed Hardware Design | Palo Alto, CA | Nov&nbsp;14 | **[Apply](https://www.tesla.com/careers/search/job/289951)** |
 | **RTX** | Digital Hardware Design Engineer Co-op | Cedar Rapids, IA | Nov&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Digital-Hardware-Design-Engineer-Co-op--Winter-Spring--Onsite-_01871518)** |
-| **Samsung Research America** | Robotics Lab Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
+| **Samsung Research America** | 2027 Spring Intern, Robotics Lab<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
 | **RTX** | Electrical Engineer Co-op - Winter/Spring 2027 | Cedar Rapids, IA | Oct&nbsp;30 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Electrical-Engineering-Co-op--Winter-Spring-2027-_01885823)** |
 | **RTX** | Hardware Electrical Engineering Co-op | Cambridge, MA | Oct&nbsp;28 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598)** |
 | **Rivian** | Electronics Design Engineering Intern - Low Voltage Electronics | Champaign, IL | Oct&nbsp;13 | **[Apply](https://careers.rivian.com/jobs/34370?icims=1)** |

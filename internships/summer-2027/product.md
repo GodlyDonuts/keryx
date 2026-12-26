@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🧭 Product & program
 
-[← All listings](../../README.md) · **186 open roles** · newest first
+[← All listings](../../README.md) · **185 open roles** · newest first
 
-[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,509 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 732
+[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -97,14 +97,13 @@
 | **NVIDIA** | Product Management Space Compute MBA Intern | Canada, Santa Clara, CA | Nov&nbsp;9 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628)** |
 | **TikTok** | GEO Content Product Manager Intern | San Jose, CA | Nov&nbsp;7 | **[Apply](https://lifeattiktok.com/search/7696000178264361269)** |
 | **DwyerOmega** | Product Management Intern - Pressure & Force | Michigan City, IN; Sunbury, OH | Nov&nbsp;6 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741)** |
-| **Honeywell** | Product Management Intern - MBA<br><sub>🎓 Graduating Dec 2027 or later (required)</sub> | Atlanta, GA | Nov&nbsp;6 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658)** |
+| **Honeywell** | Product Management Intern (MBA)<br><sub>🎓 Graduating Dec 2027 or later (required)</sub> | Atlanta, GA | Nov&nbsp;6 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658)** |
 | **TikTok** | POI Content Product Manager Intern | San Jose, CA | Nov&nbsp;6 | **[Apply](https://lifeattiktok.com/search/7696000179569854725)** |
 | **Invesco** | Digital Product Management Intern | Atlanta, GA | Nov&nbsp;5 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Digital-Product-Management_R-15876-1)** |
 | **Applied Materials** | Data Intelligence/Technical Program Manager Intern | Santa Clara, CA | Nov&nbsp;2 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705)** |
-| **ParetoHealth** | Product Manager Intern<br><sub>🎓 Current students (stated)</sub> | Philadelphia, PA | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006)** |
+| **ParetoHealth** | Product Manager Summer Intern<br><sub>🎓 Current students (stated)</sub> | Philadelphia, Pennsylvania | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006)** |
 | **Snowflake** | Product Management Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | US-CA-Menlo Park | Oct&nbsp;30 | **[Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf)** |
 | **Cloudflare** | Product Manager Intern | Austin, TX | Oct&nbsp;29 | **[Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790)** |
-| **Hive Financial Systems** | Product & Program Management Intern | Atlanta, GA | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007)** |
 | **Amazon** | Product Manager Intern - ALA | Seattle, WA | Oct&nbsp;23 | **[Apply](https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship)** |
 | **Amazon** | Technical Product Manager Intern | Seattle, WA; Arlington, VA | Oct&nbsp;23 | **[Apply](https://amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027)** |
 | **Intercontinental Exchange** | Product Management Intern | Atlanta, GA | Oct&nbsp;23 | **[Apply](https://ice.jibeapply.com/jobs/14065?icims=1)** |
@@ -124,10 +123,10 @@
 | **C3.ai** | AI Product Manager Intern - Summer 2027 | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://c3.ai/job-description/8860563002?gh_jid=8860563002)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82784)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/82784)** |
+| **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784)** |
+| **BNY** | 2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82782)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82782)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/82782)** |
-| **BNY** | Product Management Intern<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784)** |
-| **BNY** | Product Management Intern - Program Management<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82782)** |
 | **Acuity** | Finance AI Product Management Intern | Atlanta, GA | Sep&nbsp;29 | **[Apply](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Product-Management-Intern-Onsite-GA-30309/1434874300/?ats=successfactors)** |
 | **Acuity** | Product Management Technology Intern | Conyers, GA | Sep&nbsp;29 | **[Apply](https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors)** |
 | **UL Solutions** | 2027 Summer Intern: Product Management Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL | Sep&nbsp;28 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625)** |
@@ -162,7 +161,7 @@
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Pittsburgh, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381608009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | White Plains, NY | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381601009)** |
 | **Brunswick** | Product Management Intern - Oils & Lubricants | Fond du Lac, WI | Aug&nbsp;25 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213)** |
-| **DTCC** | Product Management Intern \[2027 Internship Program\]<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Jersey City, NJ | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410)** |
+| **DTCC** | Product Management Intern - 2027 Internship Program<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Tampa, FL; Jersey City, NJ | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410)** |
 | **Vertiv** | DC Power Product Management MBA Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;25 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Ft. Lauderdale, FL | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380264009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Memphis, TN | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380953009)** |

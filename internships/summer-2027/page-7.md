@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **5,372 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,509 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 732
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,7 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Honeywell** | Software Engineer Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Pittsford, NY | Sep&nbsp;17 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088)** |
-| **Honeywell** | Software Engineer Co-Op - Spring/Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Pittsford, NY | Sep&nbsp;17 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158088)** |
+| **Honeywell** | Software Engineer Co-Op - Spring/Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Pittsford, NY | Sep&nbsp;17 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088)** |
 | **Invesco** | Early Career Intern - Private Markets Product | Atlanta, GA | Sep&nbsp;17 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Private-Markets-Product_R-15545-1)** |
 | **LabCorp** | Intern – Network Infrastructure & Automation Engineering<br><sub>🛂 No visa sponsorship</sub> | Durham NC | Sep&nbsp;17 | **[Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Network-Infrastructure---Automation-Engineering_2632795)** |
 | **Lennox International** | AI & Analytics Intern | Richardson, TX | Sep&nbsp;17 | **[Apply](https://uscareers-lennox.icims.com/jobs/54804/job?mobile=true&needsRedirect=false)** |
@@ -70,7 +69,7 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Cleveland, OH | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403137009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Milwaukee, WI | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Dallas, TX | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405896009)** |
-| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Undergraduate Student Intern - Summer 2027 | Livermore, CA | Sep&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015289136)** |
+| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Undergraduate Student Intern - Summer 2027 | Livermore, CA | Sep&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015289136)** |
 | **ManTech** | Computer Network Operations Developer Intern | Aurora, CO; San Antonio, TX +2 more | Sep&nbsp;16 | **[Apply](https://mantech.avature.net/en_US/careers/JobDetail/66031)** |
 | **Raths, Raths & Johnson, Inc** | Structural Engineer Intern - Summer 2027 | Willowbrook | Sep&nbsp;16 | **[Apply](https://apply.workable.com/raths-raths-and-johnson/j/A482CB0523/)** |
 | **Rendezvous Robotics** | GNC Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408587009)** |
@@ -159,7 +158,7 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Stantec** | Transportation Engineering Intern - Infrastructure (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Houston, TX | Sep&nbsp;15 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007774)** |
 | **Verizon Communications** | Marketing Technology Intern - Consumer Group | Basking Ridge, Bernards, NJ | Sep&nbsp;15 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Summer-2027-Internship_R-1100887)** |
 | **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner | Los Angeles, California | Sep&nbsp;15 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8198582)** |
-| **Wellmark** | Software Engineer Internship – Technology Business Development & Client Solutions | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000149684819)** |
+| **Wellmark** | Software Engineer Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000149684819)** |
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Sep&nbsp;14 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049)** |
 | **AI Intern to the CEO** | Software Engineering Intern - SWE/ML (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Boston, Massachusetts | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/cyvl/8bfc4116-b0bb-47f8-bca1-7069a37db328)** |
 | **Amgen** | Grad Intern – Digital Product – Technology, AI & Data (Summer 2027) | United States - Remote | Sep&nbsp;14 | **[Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Digital-Product---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255744)** |
@@ -382,9 +381,9 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Pilot Company** | Program Intern, Infrastructure Support | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148577368)** |
 | **Robert Bosch Venture Capital** | Product Management AI-Tool Intern - 8 months/40hrs per week | Farmington Hills, MI | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000148575999)** |
 | **Rocket Lab** | Additive Manufacturing Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003)** |
+| **Rocket Lab** | Flight Software Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated) · 🇺🇸 US citizens only</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003)** |
 | **Rocket Lab** | Fluid Component Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003)** |
 | **Rocket Lab** | Turbomachinery Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003)** |
-| **Rocket Lab Corporation** | Flight Software Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated) · 🇺🇸 US citizens only</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003)** |
 | **RTX** | Software Engineer Intern | Aurora, CO | Sep&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Software-Engineering-Intern--Summer-2027---Open-_01873623)** |
 | **RTX** | Software Engineering Intern (Summer 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-166 | Sep&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Software-Engineering-Intern--Summer-2027-_01872878)** |
 | **Saronic** | EHS Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Sep&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7)** |
@@ -476,6 +475,7 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Vertiv** | Product Material Compliance Engineering Intern (Summer 2027) | Westerville, OH | Sep&nbsp;8 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279284)** |
 | **Vertiv** | Sustaining Engineering Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Anderson, SC | Sep&nbsp;8 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279302)** |
 | **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate & MBA | San Jose, CA | Sep&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000148348049)** |
+| **Castelion** | Embedded Software Engineering Intern - Spring/Summer 2027<br><sub>🎓 Current students (required) · 🇺🇸 US citizens only</sub> | Torrance, CA | Sep&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009)** |
 | **Castelion** | Mechanical Engineer Intern (Spring/Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Torrance, CA | Sep&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386032009)** |
 | **Ernst & Young** | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT; Indianapolis, IN +10 more | Sep&nbsp;7 | **[Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **Ernst & Young** | Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics | SF, LA; San Jose, CA +3 more | Sep&nbsp;7 | **[Apply](https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |

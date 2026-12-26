@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔬 Research, business & other
 
-[← All listings](../../README.md) · **54 open roles** · newest first
+[← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../2027.md) 1,202 &nbsp;·&nbsp; [💻 Software & IT](software.md) 877 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 88 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../2027.md) 1,207 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -25,6 +25,7 @@
 | **Affirm** | Internal Auditor I, Early Career<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York, New York | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003)** |
 | **Momentum** | 2027 Launch Graduate Program: Associate Recruiting Coordinator<br><sub>🎓 Graduating Winter 2026–Spring 2027 (stated)</sub> | Dallas, Texas | Nov&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8947897002)** |
 | **Anduril** | 2027 Early Career Test & Evaluation Operations Analyst | Costa Mesa, California | Nov&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296757007?gh_jid=5296757007)** |
+| **Anduril** | 2027 Early Career Business Operations Analyst - Connected Warfare | Costa Mesa, California; Seattle, Washington +1 more | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007)** |
 | **Veeva Systems** | Associate Business Consultant - Entry-Level Life Sciences Consulting<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Massachusetts - Boston | Oct&nbsp;14 | **[Apply](https://jobs.lever.co/veeva/e2f879c3-cfdd-4d1b-b866-7f0987576865)** |
 | **Veeva Systems** | Associate Business Consultant - Entry-Level Life Sciences Consulting<br><sub>🎓 Expected 2027 graduation (stated)</sub> | New York - New York City | Oct&nbsp;14 | **[Apply](https://jobs.lever.co/veeva/c1d438b2-42e0-4f35-bcdd-42ec61ffd5d5)** |
 | **Anduril** | 2027 Early Career Associate Product Designer | Costa Mesa, California | Oct&nbsp;13 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007)** |

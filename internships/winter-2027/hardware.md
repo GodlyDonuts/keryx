@@ -18,7 +18,7 @@
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763486)** |
 | **Rivian and Volkswagen Group Technologies** | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)<br><sub>🎓 Current students (stated)</sub> | Champaign, Illinois | Sep&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e)** |
 | **Peter Basso Associates** | Electrical Engineering Co-op - Winter 2027 Term | Troy, MI | Sep&nbsp;18 | **[Apply](https://peterbassoassociates.applytojob.com/apply/0tmq3y5TRh/Electrical-Engineering-Coop-Winter-2027-Term)** |
-| **Anduril** | Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA; Costa Mesa, CA | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007)** |
+| **Anduril** | Winter 2027 Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Aug&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014629016)** |
 | **Figure** | Firmware Engineering Intern \[Winter 2027\] | San Jose, CA | Sep&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4601309006)** |

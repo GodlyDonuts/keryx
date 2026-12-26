@@ -18,9 +18,9 @@
 | **Johnson Controls** | Software Engineer Co-op | Burlington, MA | Oct&nbsp;9 | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408)** |
 | **RTX** | Software Engineer Co-op | Marlborough, MA; Tewksbury, MA | Oct&nbsp;6 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Co-op--January-2027-_01878330)** |
 | **Rivian** | Software Engineer Intern Co-op - Product Lifecycle Management | Palo Alto, CA | Sep&nbsp;22 | **[Apply](https://careers.rivian.com/jobs/33746?icims=1)** |
-| **Anduril** | Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007)** |
+| **Anduril** | Winter 2027 Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, Massachusetts | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)** |
 | **SK hynix** | Software Engineer Intern | San Jose, CA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009)** |
-| **Stripe** | Software Engineer Intern - Summer or Winter | Seattle; WA +2 more | Sep&nbsp;1 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
+| **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | Aug&nbsp;31 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
 | **Tesla** | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Aug&nbsp;27 | **[Apply](https://www.tesla.com/careers/search/job/281623)** |
 | **Western Digital** | Software Engineering Co-op (Winter 2027) | Milpitas, CA | Jul&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000138184309)** |
 | **Rippling** | Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) | San Francisco; CA / New York +2 more | Jun&nbsp;27 | **[Apply](https://ats.rippling.com/rippling/jobs/00cbc991-d2fb-452c-a8b6-2978f109a484)** |

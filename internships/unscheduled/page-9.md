@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **4,460 open roles** · newest first
+[← All listings](../../README.md) · **4,461 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 421 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 9 of 9 · [← Newer](page-8.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **RTX** | Intern - Instrumentation Design Engineering 2027 (Onsite) | US-CT-MIDDLETOWN-220A | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Intern---Instrumentation-Design-Engineering-2027--Onsite-_01866644)** |
+| **RTX** | Intern - Systems Engineer (Onsite) | US-IA-CEDAR RAPIDS-193 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Intern---Systems-Engineer--Onsite-_01868046)** |
 | **RTX** | Intern Conversion/ Systems Engineer I (Onsite) | US-IA-CEDAR RAPIDS-130 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Intern-Conversion--Systems-Engineer-I--Onsite-_01863596)** |
 | **RTX** | Intern Conversion/ Systems Engineer I (Onsite) | US-IA-CEDAR RAPIDS-130 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Intern-Conversion--Systems-Engineer-I--Onsite-_01863190)** |
 | **RTX** | Intern Conversion/Systems Engineer I (Onsite) | US-IA-CEDAR RAPIDS-130 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Intern-Conversion-Systems-Engineer-I--Onsite-_01866833)** |
@@ -366,7 +368,6 @@ Page 9 of 9 · [← Newer](page-8.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TruStage** | Information Technology - Technology Compliance Internship (Hybrid - Madison WI) | Madison, WI | — | **[Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375)** |
 | **Twelve** | Product Intern, Retail Kitting | Brooklyn, New York | — | **[Apply](https://twelvenyc.bamboohr.com/careers/205/)** |
 | **Twenty-Six Defense** | Intern - Software Engineering | Roanoke, VA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/esacareersite/jobs/10780)** |
-| **Two Six Technologies** | Systems Software Engineering Intern<br><sub>🎓 Current students (required)</sub> | Arlington, VA | — | **[Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)** |
 | **Uber** | Software Engineering Intern - PhD | San Francisco, CA +2 | — | **[Apply](https://www.uber.com/global/en/careers/list/306243)** |
 | **UMB** | AI Intern | Kansas City MO | — | **[Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796)** |
 | **UMB** | IT Quantum Intern | Kansas City MO | — | **[Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840)** |

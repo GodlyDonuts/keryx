@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,968 open roles** · newest first
+[← All listings](../README.md) · **2,963 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 805 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 72 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 307
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 306
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -215,7 +215,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Seagate Technology** | Test Infrastructure Software Engineer | Shakopee, MN; Longmont, CO | Dec&nbsp;22 | **[Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/?ats=successfactors)** |
 | **Tangram Flex** | Software Engineer 1 | Dayton, OH | Dec&nbsp;22 | **[Apply](https://tangramflex.bamboohr.com/careers/157/)** |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Dec&nbsp;22 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635)** |
-| **Zendrop** | AI-First Fullstack Developer, Early Career | West Palm Beach, Florida | Dec&nbsp;22 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
+| **Zendrop** | AI-First Fullstack Developer – Early Career | West Palm Beach, FL | Dec&nbsp;22 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
 | **AECOM** | Entry-Level Civil Engineer | Columbia, SC | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000168317409)** |
 | **Alloy Partners** | Software Engineer - Digital Health & AI | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply)** |
 | **BGE, Inc** | HOUSTON - Structural Engineering - Transportation, New Grad | 10777 Westheimer Road; Suite 400 +2 more | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517422008)** |
@@ -362,7 +362,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Adobe** | Research Scientist New Grad | San Jose, CA | Dec&nbsp;16 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591)** |
 | **AECOM** | Entry-Level Civil Engineer | Columbia, SC | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000167537619)** |
 | **Analytical Mechanics Associates** | Data Analyst | Indiana | Dec&nbsp;16 | **[Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886)** |
-| **Anduril** | Product Manager New Grad | Washington, DC; Costa Mesa, CA | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007)** |
 | **Applied Materials** | Marketing Analyst - New College Grad-Master's | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818)** |
 | **Arista Networks** | Hardware Design Engineer - High Speed Networking | Nashua, NH | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000167532719)** |
 | **Cheiron** | Associate Product Manager - Technical | Los Altos, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true)** |
@@ -478,10 +477,10 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Amazon** | Systems Development Engineer | Seattle, WA; Arlington, VA | Dec&nbsp;11 | **[Apply](https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us)** |
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Dec&nbsp;11 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1)** |
 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://jobs.apple.com/en-us/details/200698930)** |
+| **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
 | **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
 | **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980510002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980511002)** |
 | **BNSF Railway** | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA | Dec&nbsp;11 | **[Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-%28Remote-US%29-US-76131/1413334400/?ats=successfactors)** |
@@ -510,5 +509,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Amazon** | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA; North Reading, MA +1 more | Dec&nbsp;10 | **[Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027)** |
 | **Amentum** | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL | Dec&nbsp;10 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863)** |
 | **Booyah** | Junior Data Analyst | Denver, CO | Dec&nbsp;10 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836)** |
+| **Brillient Corporation** | Software Engineer/AI Developer | Reston, VA | Dec&nbsp;10 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/80ef43593980fecedceb9296e2c34af5/jobs/396088)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

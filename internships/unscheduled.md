@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../README.md) · **4,460 open roles** · newest first
+[← All listings](../README.md) · **4,461 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 421 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -81,6 +81,7 @@ Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **City of New York** | Data Science Graduate Intern | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e671b76ff64cd1eb47c1e?utm_campaign=1066&utm_source=git) |
 | **ConnectPrep** | Data Analyst Internship<br><sub>🇺🇸 US citizens only</sub> | Washington, District of Columbia, United States… | Dec&nbsp;25 | **[Apply](https://apply.workable.com/connectprep/j/620BFD5091/)** |
 | **Deutsche Bank** | Deutsche Bank Internship Programme - Technology, Data and Innovation (TDI) – Cary 2027 | Cary, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a83b5519b859b22776706eb?utm_campaign=1079&utm_source=git) |
+| **Duolingo** | Data Scientist, Intern (PhD) | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad1310ee2d41540d4a6ee3f?utm_campaign=1066&utm_source=git) |
 | **General Atomics** | Intern - Computer Engineer | Fredericksburg, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0a1368b80cc2b409d86a20?utm_campaign=1079&utm_source=git) |
 | **General Atomics Aeronautical Systems** | Intern - Computer Engineer | Fredericksburg, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1cabff959ce4f699bfc4c4?utm_campaign=1079&utm_source=git) |
 | **General Atomics Aeronautical Systems** | Intern - Software Engineer | Herndon, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1cac052e69ff207dfbc7e3?utm_campaign=1079&utm_source=git) |
@@ -509,6 +510,5 @@ Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Zuru** | Toys / Sales Intern | Bentonville / United States | Dec&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/zuru/ce131172-be1c-4ae4-959a-6d7a3c04c7da)** |
 | **AbbVie** | 2027 Health Economics and Outcomes Research (HEOR) Intern (PhD) | Mettawa, IL | Dec&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017329316)** |
 | **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Dec&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017347686)** |
-| **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | North Chicago, IL | Dec&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017348396)** |
 
 Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) [7](unscheduled/page-7.md) [8](unscheduled/page-8.md) [9](unscheduled/page-9.md) · [Older →](unscheduled/page-2.md)

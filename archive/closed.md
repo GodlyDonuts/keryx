@@ -110,7 +110,6 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Danfoss** | Electrical Engineering Intern, Summer 2027 | Loves Park, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11a43f2334ce8f253c0434?utm_campaign=1048&utm_source=git) |
 | **Deutsche Bank** | BIN Sponsorship Product Analyst | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea?utm_campaign=Product%20Management&utm_source=1103) |
 | **Dexter** | Industrial Engineering Intern- Summer 2027 | Elkhart, IN | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a85e948d34f700f87fbf101?utm_campaign=1048&utm_source=git) |
-| **Duolingo** | Data Scientist, Intern (PhD) | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad1310ee2d41540d4a6ee3f?utm_campaign=1066&utm_source=git) |
 | **EngineeRD** | Forward Deployed Engineer Intern | United States | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2f0899241a73c892d43d1b?utm_campaign=1048&utm_source=git) |
 | **Futurewei Technologies, Inc.** | Intern, AI for Material Science | San Jose, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2f43c42b2cc6cccfe75045?utm_campaign=1048&utm_source=git) |
 | **General Atomics** | Intern - Aerospace/ Aeronautical Engineering | San Diego, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0a0ccfb80cc2b409d86961?utm_campaign=1048&utm_source=git) |
@@ -508,3 +507,4 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Insight** | Workspace Engineer Intern | Chicago, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c03da8933287d37336ee5?utm_campaign=1048&utm_source=git) |
 | **Intuitive** | AI Research Intern | Sunnyvale, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c877f3e6a59afa76ce52c?utm_campaign=1048&utm_source=git) |
 | **KBX Logistics** | Summer 2027 Business Analytics & Insights Intern | Green Bay, WI | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ab1f0dd191d8c340dbdd472?utm_campaign=1067&utm_source=git) |
+| **Kiewit** | Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027) | Lenexa, KS | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c12e6b9c5ea21ace0ad55?utm_campaign=1048&utm_source=git) |

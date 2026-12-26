@@ -51,7 +51,7 @@
 | **Wabtec** | Firmware Engineering Co-Op | Waltham, MA | Nov&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016605126)** |
 | **Figure** | Integration & Test - Mechanical Engineering Intern \[Winter 2027\]<br><sub>🎓 Graduating By 2026 (stated)</sub> | San Jose, CA | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4726631006)** |
 | **AECOM** | Digital Engineering Intern - BIM | Dallas, TX | Oct&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000158556674)** |
-| **Anduril** | Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, OH; Costa Mesa, CA | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007)** |
+| **Anduril** | Winter 2027 Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, Ohio; Costa Mesa, California | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007)** |
 | **Keysight Technologies** | R&D Software Engineer Intern | Santa Rosa, CA | Oct&nbsp;20 | **[Apply](https://jobs.keysight.com/jobs/55110?icims=1)** |
 | **NVIDIA** | Product Management MBA Intern | Santa Clara, CA | Oct&nbsp;15 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905)** |
 | **Hitachi** | Research Intern - Knowledge Engineering & Generative AI | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396)** |
@@ -75,13 +75,13 @@
 | **Rivian** | Supply Chain Data, AI and Business Intelligence Co-op Intern | Normal, IL | Sep&nbsp;18 | **[Apply](https://careers.rivian.com/jobs/33800?icims=1)** |
 | **Tesla** | Product Manager Intern - Residential Energy Engineering | Palo Alto, CA | Sep&nbsp;18 | **[Apply](https://www.tesla.com/careers/search/job/283841)** |
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027) | Los Altos, CA | Sep&nbsp;16 | **[Apply](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f)** |
-| **Anduril** | Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA; Costa Mesa, CA | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007)** |
-| **Anduril** | Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007)** |
+| **Anduril** | Winter 2027 Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007)** |
+| **Anduril** | Winter 2027 Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, Massachusetts | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)** |
 | **Anduril** | Winter 2027 Test & Evaluation Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007)** |
 | **Skyworks** | Product/Test Engineering Co-op | Milpitas, CA | Sep&nbsp;14 | **[Apply](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-%28Jan-June-2027%29-CA-95035/1429765300/?ats=successfactors)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |
 | **SK hynix** | Software Engineer Intern | San Jose, CA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009)** |
-| **Stripe** | Software Engineer Intern - Summer or Winter | Seattle; WA +2 more | Sep&nbsp;1 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
+| **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | Aug&nbsp;31 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
 | **Tesla** | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Aug&nbsp;27 | **[Apply](https://www.tesla.com/careers/search/job/281623)** |
 | **Netflix** | Machine Learning Scientist Intern - AI | Los Gatos, CA | Aug&nbsp;26 | **[Apply](https://explore.jobs.netflix.net/careers/job/790317916733)** |
 | **Procter & Gamble** | Analytics & Insights Intern - Advanced Analytics | Cincinnati, OH | Aug&nbsp;24 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697)** |

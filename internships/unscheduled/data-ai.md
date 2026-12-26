@@ -1,8 +1,8 @@
 # Internships with no season listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **421 open roles** · newest first
+[← All listings](../../README.md) · **422 open roles** · newest first
 
-[All](../unscheduled.md) 4,460 &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+[All](../unscheduled.md) 4,461 &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -19,6 +19,7 @@
 | **Southern Farm Bureau Life Insurance Company** | Business Intelligence/Data Insights Intern | Jackson, MS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa054dfea127c37946966f3?utm_campaign=1066&utm_source=git) |
 | **City of New York** | Data Science Graduate Intern | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e671b76ff64cd1eb47c1e?utm_campaign=1066&utm_source=git) |
 | **ConnectPrep** | Data Analyst Internship<br><sub>🇺🇸 US citizens only</sub> | Washington, District of Columbia, United States… | Dec&nbsp;25 | **[Apply](https://apply.workable.com/connectprep/j/620BFD5091/)** |
+| **Duolingo** | Data Scientist, Intern (PhD) | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad1310ee2d41540d4a6ee3f?utm_campaign=1066&utm_source=git) |
 | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA (French Lake) | Dec&nbsp;25 | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530)** |
 | **Hubbell Incorporated** | Finance - AI Strategy | Shelton, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b00ee10af6fea8c089b59aa?utm_campaign=1067&utm_source=git) |
 | **InterPro Pipe + Steel** | Inventory and Procurement Data Analytics Intern | Pueblo, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b22408819685f257d0ad42e?utm_campaign=1066&utm_source=git) |

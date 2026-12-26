@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **4,460 open roles** · newest first
+[← All listings](../../README.md) · **4,461 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 421 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 7 of 9 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Hitachi Energy** | Controls Engineering Internship/Co-op | Auburn Hills, Michigan | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Auburn-Hills-Michigan-United-States/Controls-Engineering-Internship-Co-op_R0143858)** |
+| **Hitachi Energy** | Intern - Industrial Engineering | Batesburg-Leesville, South Carolina | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Batesburg-Leesville-South-Carolina-United-States-of-America/Intern---Industrial-Engineering_R0144157)** |
 | **Hitachi Energy** | Intern - Manufacturing Engineer | Hagerstown, Maryland | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern---Manufacturing-Engineer_R0152728)** |
 | **Hitachi Energy** | Mechanical Engineering Internship/Co-op | Auburn Hills, Michigan | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Auburn-Hills-Michigan-United-States/Mechanical-Engineering-Internship-Co-op_R0143857)** |
 | **Hitachi Energy** | Robotics Intern | Novi, Michigan | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119)** |
@@ -75,7 +77,7 @@ Page 7 of 9 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **IMEG** | Structural Engineering Intern / San Francisco, CA | San Francisco, CA | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/San-Francisco-CA/Structural-Engineering-Intern---San-Francisco--CA_R-16875)** |
 | **IMEG** | Technology Design Intern - St. Louis, MO | St. Louis, MO | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/St-Louis-MO/Technology-Design-Intern---St-Louis--MO_R-16440)** |
 | **IMEG** | Transportation Engineering Intern / Fort Lauderdale, FL | Fort Lauderdale, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Fort-Lauderdale-FL/Transportation-Engineering-Intern---Fort-Lauderdale--FL_R-16506)** |
-| **Impact Advisors** | Cloud ERP Implementation Intern | Remote - USA | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
+| **Impact Advisors** | Cloud ERP Implementation Intern | US Remote | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
 | **Ingredion** | Functional Fiber Research Intern | Bridgewater, NJ | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Functional-Fiber-Research-Intern_Req-40204-1)** |
 | **Ingredion** | Process Engineer Co-op 2027 (May-Dec) | North Kansas City, MO | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/North-Kansas-City-MO/Process-Engineer-Co-op-2027--May-Dec-_Req-40188-1)** |
 | **Ingredion** | Process Engineer Intern | Salem, OR | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Salem-OR/Process-Engineer-Intern_Req-40362-1)** |
@@ -508,7 +510,5 @@ Page 7 of 9 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Micron Technology** | Intern – AMHS Equipment Engineer ID1 | Boise, ID - Main Site | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---AMHS-Equipment-Engineer-ID1_JR115126)** |
 | **Micron Technology** | Intern – Procurement Cost Analyst | Boise, ID - North Office | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---North-Office/Intern---Procurement-Cost-Analyst_JR112690)** |
 | **Micron Technology** | Intern- YE Physical Failure Analysis Engineer | Boise, ID - ID1 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern--YE-Physical-Failure-Analysis-Engineer_JR114537)** |
-| **Micron Technology** | Process Engineer Intern - VMEC | Manassas, VA - Fab 6 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718)** |
-| **Micron Technology** | Process Engineer Intern - VMEC | Manassas, VA - Fab 6 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116720)** |
 
 Page 7 of 9 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) [9](page-9.md) · [Older →](page-8.md)

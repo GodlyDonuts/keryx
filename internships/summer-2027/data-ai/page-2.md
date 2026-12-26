@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **965 open roles** · newest first
 
-[All](../../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,509 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 523 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,361 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 732
+[All](../../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,508 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 733
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Great American Insurance Company** | Data Application Engineer Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Application-Development-Intern---Summer-2027_R9796)** |
-| **Hive Financial Systems** | Analytics Intern | Atlanta, GA | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007)** |
+| **Hive Financial Systems** | Analytics Internship 2027 | Atlanta, Georgia | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007)** |
 | **Nissan** | AI Intern | Dallas, TX; Franklin, TN | Oct&nbsp;27 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/AI-Intern---Summer-2027---Dallas--TX-or-Franklin--TN_R00214219)** |
 | **Nissan Global** | Physical AI Manufacturing Intern | Smyrna, TN | Oct&nbsp;27 | **[Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526)** |
 | **Olsson** | Mechanical Engineering Internship - Data Center Facilities<br><sub>🎓 Expected May 2028 graduation (stated)</sub> | North Kansas City, MO | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5465496008)** |
@@ -167,7 +166,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Blue Cross Blue Shield of Michigan** | Data Analytics Intern - HEDIS<br><sub>🎓 Current students (required)</sub> | Detroit, MI | Sep&nbsp;28 | **[Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14838)** |
 | **Cencora** | AI Intern<br><sub>🛂 No visa sponsorship</sub> | Conshohocken, PA | Sep&nbsp;28 | **[Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/AI-Intern_R2613670)** |
 | **IAT Insurance Group** | Data Engineering & Visualization Intern | Raleigh, NC | Sep&nbsp;28 | **[Apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441)** |
-| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Graduate Student Intern - Summer 2027 | Livermore, CA | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015737586)** |
+| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Graduate Student Intern - Summer 2027 | Livermore, CA, United States (Hybrid) | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015737586)** |
 | **Lyft** | Applied Scientist Intern, PhD (Summer 2027)<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | Sep&nbsp;28 | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002)** |
 | **UL Solutions** | Data Science Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL; Chicago, IL | Sep&nbsp;28 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629)** |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;28 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997)** |
@@ -215,7 +214,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Gecko Robotics** | AI/Machine Learning Engineering Intern<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (required)</sub> | New York City | Sep&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8)** |
 | **GM financial** | Data Science Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Fort Worth, TX | Sep&nbsp;16 | **[Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839)** |
 | **Greystar Worldwide** | Analytics Engineering Intern | Texas; South Carolina +2 more | Sep&nbsp;16 | **[Apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258)** |
-| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Undergraduate Student Intern - Summer 2027 | Livermore, CA | Sep&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015289136)** |
+| **Lawrence Livermore National Laboratory (LLNL)** | Data Science Undergraduate Student Intern - Summer 2027 | Livermore, CA | Sep&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015289136)** |
 | **APEX Analytix** | Data Engineering Intern - Summer 2027 | Greensboro, NC | Sep&nbsp;15 | **[Apply](https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9)** |
 | **APEX Analytix** | Data Science Intern | Greensboro, NC | Sep&nbsp;15 | **[Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0cfde729-9d23-4186-91a7-464a4b87af53)** |
 | **AspenTech** | Data Science Intern | Bedford, MA | Sep&nbsp;15 | **[Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459)** |
@@ -294,6 +293,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Booz Allen** | University - 2027 Summer Games, Data Scientist Intern - Honolulu, HI<br><sub>🇺🇸 US citizens only</sub> | Honolulu, HI | Sep&nbsp;4 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games--Data-Scientist-Intern---Honolulu--HI_R0248406)** |
 | **Cigna Group** | Artificial Intelligence Innovation Development Program (AIIDP) Summer Internship | NC, Raleigh, 701 Corporate Center Dr STE 200 | Sep&nbsp;3 | **[Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/NC-Raleigh-701-Corporate-Center-Dr-STE-200/Ai-Innovation-Development-Program--AIIDP--Summer-internship_26010712)** |
 | **DriveTime** | Data Science Intern - Summer 2027 | Dallas, TX; Tempe, AZ | Sep&nbsp;3 | **[Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Science-Intern--Summer-2027-_R16301)** |
+| **Mapei** | Analytics Specialist, Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Deerfield Beach, FL | Sep&nbsp;3 | **[Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868)** |
 | **Momentive** | Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science | US NY Niskayuna | Sep&nbsp;3 | **[Apply](https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1)** |
 | **Shure** | Artificial Intelligence Engineer Intern | Niles, IL | Sep&nbsp;3 | **[Apply](https://careersus-shure.icims.com/jobs/4966/job?mobile=true&needsRedirect=false)** |
 | **Skydio** | Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027 | San Mateo, California | Sep&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9)** |
@@ -343,7 +343,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **TikTok** | AI Infrastructure Engineer Intern - Recommendation & LLM | San Jose, CA | Aug&nbsp;26 | **[Apply](https://lifeattiktok.com/search/7672671220798818613)** |
 | **DTCC** | Data Solutions Intern - Internship Program<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Boston, MA; Tampa, FL | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214478)** |
 | **Honeywell** | Artificial Intelligence/Machine Learning - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522)** |
-| **Honeywell** | Artificial Intelligence/Machine Learning Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155522)** |
+| **Honeywell** | Artificial Intelligence/Machine Learning - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155522)** |
 | **BNY** | 2027 BNY Summer Internship Program - Engineering (Data Science) - New York, NY<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | New York, NY | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240)** |
 | **BNY** | Data Science Intern - Engineering<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241)** |
 | **BNY** | Data Science Intern - Engineering<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81239)** |

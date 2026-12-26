@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **4,460 open roles** · newest first
+[← All listings](../../README.md) · **4,461 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 421 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,9 @@ Page 5 of 9 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Energy Vault** | Intern, Power Electronics Engineering – Power Systems | United States | Jun&nbsp;1 | **[Apply](https://jobs.lever.co/EnergyVault/cc3ec6ea-b462-448a-96a7-819a308c290c)** |
+| **NewsBreak** | Research Intern, Agent RL Training | Mountain View, California | May&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4684555006)** |
+| **Periodic Labs** | Research Intern, Thin Films<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | May&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/periodic-labs/2cfb099d-42f1-4dff-93f4-1862b13f914a)** |
 | **Base Power** | Hardware Engineering Intern | Austin, TX | May&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770)** |
 | **Base Power** | Manufacturing Controls Engineering Intern | Austin, TX | May&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d)** |
 | **Base Power** | Manufacturing Engineering Intern | Austin, TX | May&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/base-power/a92c9d93-eac0-4da5-b3f2-edf1eeef146b)** |
@@ -507,8 +510,5 @@ Page 5 of 9 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Lenexa) | Kansas City, KS | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Kansas-City-KS/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Lenexa-_R4918)** |
 | **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Mankato) | Mankato, MN | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Mankato-MN/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Mankato-_R4920)** |
 | **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Minot) | Minot, ND | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Minot-ND/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Minot-_R4921)** |
-| **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Rochester) | Rochester, MN | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Rochester-MN/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Rochester-_R4922)** |
-| **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Tyler) | Tyler, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Tyler-TX/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Tyler-_R4924)** |
-| **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Urbandale) | Des Moines, IA | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Des-Moines-IA/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Urbandale-_R4925)** |
 
 Page 5 of 9 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) · [Older →](page-6.md)

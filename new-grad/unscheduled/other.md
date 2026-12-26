@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research, business & other
 
-[← All listings](../../README.md) · **307 open roles** · newest first
+[← All listings](../../README.md) · **306 open roles** · newest first
 
-[All](../unscheduled.md) 2,968 &nbsp;·&nbsp; [💻 Software & IT](software.md) 805 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 744 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -137,7 +137,6 @@
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;22 | **[Apply](https://jobs.bytedance.com/en/position/7698902624003229957/detail)** |
 | **DriveTime** | Analyst – Performance Reporting | Tempe, AZ | Oct&nbsp;22 | **[Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst--Performance-Reporting_R16542)** |
 | **General Dynamics Mission Systems** | Operations Analyst | Pittsburgh, PA | Oct&nbsp;22 | **[Apply](https://careers-gdms.icims.com/jobs/75777/job?mobile=true&needsRedirect=false)** |
-| **Anduril** | Early Career Business Operations Analyst - Connected Warfare | Seattle, WA; Washington, DC +1 more | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271811007)** |
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;21 | **[Apply](https://jobs.bytedance.com/en/position/7698902624389482757/detail)** |
 | **AECOM** | Entry-Level Project Control Analyst - Hiring Event with AECOM - Boston, MA | Boston, MA | Oct&nbsp;20 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000156587420)** |
 | **Olsson** | Entry-Level Surveyor | Holdrege, NE; Kearney, NE | Oct&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5456726008)** |
