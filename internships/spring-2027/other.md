@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔬 Research, business & other
 
-[← All listings](../../README.md) · **48 open roles** · newest first
+[← All listings](../../README.md) · **46 open roles** · newest first
 
-[All](../spring-2027.md) 371 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 48 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 140 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../spring-2027.md) 329 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -54,5 +54,3 @@
 | **Rendezvous Robotics** | GNC Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Jul&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4332465009)** |
 | **AMEND Consulting** | Analyst - Co-op/Internship | Cincinnati, Ohio | Jun&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4005823009)** |
 | **Amentum** | Spring 2027 Intern - Thermal Protection Systems (TPS) | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Spring-2027-Intern---Thermal-Protection-Systems--TPS-_R0176159)** |
-| **Johnson & Johnson** | Spring 2027 Biomaterials Research Co-op | Warsaw, Indiana | — | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Warsaw-Indiana-United-States-of-America/Spring-2027-Biomaterials-Research-Co-op_R-097640)** |
-| **RTX** | Mission Systems Supplier Quality Intern (Spring 2027) | US-IA-REMOTE | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-REMOTE/Mission-Systems-Supplier-Quality-Intern--Spring-2027-_01884395)** |

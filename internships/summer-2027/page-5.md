@@ -1,12 +1,12 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,372 open roles** · newest first
+[← All listings](../../README.md) · **4,889 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-6.md)
+Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-6.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Software Engineering Co-op (Summer/Fall 2027) | US-IA-CEDAR RAPIDS-130 | Oct&nbsp;7 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Summer-Fall-2027-_01879738)** |
 | **Salesforce** | Tableau Research Intern | Palo Alto, CA; Seattle, WA | Oct&nbsp;7 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252)** |
 
-Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-6.md)
+Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-6.md)

@@ -1,12 +1,12 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,508 open roles** · newest first
+[← All listings](../../../README.md) · **1,486 open roles** · newest first
 
-[All](../../summer-2027.md) 5,372 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 733
+[All](../../summer-2027.md) 4,889 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) [4](page-4.md) · [Older →](page-3.md)
+Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) · [Older →](page-3.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Toyota** | TFS Data & Technology Intern | Plano, TX | Sep&nbsp;4 | **[Apply](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324)** |
 | **Adobe** | Software Engineer Intern | Seattle, WA; Austin, TX +3 more | Sep&nbsp;3 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666)** |
 
-Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) [4](page-4.md) · [Older →](page-3.md)
+Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) · [Older →](page-3.md)

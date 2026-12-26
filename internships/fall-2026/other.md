@@ -1,8 +1,8 @@
 # Fall 2026 internships: 🔬 Research, business & other
 
-[← All listings](../../README.md) · **24 open roles** · newest first
+[← All listings](../../README.md) · **23 open roles** · newest first
 
-[All](../fall-2026.md) 230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 40 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 36 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -31,4 +31,3 @@
 | **Block** | Applied Research Intern PhD / Graduate Co-op | Oakland, CA | Jun&nbsp;9 | **[Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008)** |
 | **ByteDance** | Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Prog… | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7629159746370406661/detail)** |
 | **Prophet** | Talent Acquisition Intern<br><sub>🎓 Graduating Winter 2026–Summer 2027 (stated)</sub> | New York | Jun&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/prophet/jobs/4702324005)** |
-| **Johnson & Johnson** | Research & Development Leadership Development Program (RDLDP)- Fall 2026 Co-Op | Santa Clara, California | — | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Research---Development-Leadership-Development-Program--RDLDP---Fall-2026-Co-Op_R-100894)** |

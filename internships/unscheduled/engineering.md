@@ -1,12 +1,12 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **1,814 open roles** · newest first
+[← All listings](../../README.md) · **1,412 open roles** · newest first
 
-[All](../unscheduled.md) 4,461 &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+[All](../unscheduled.md) 3,809 &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 1 of 4 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) [4](engineering/page-4.md) · [Older →](engineering/page-2.md)
+Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 1 of 4 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) [4](e
 | **Ateme** | Lab Engineer Intern | Englewood, CO | Sep&nbsp;23 | **[Apply](https://careers.ateme.com/en-GB/jobs/8445632-lab-engineer-intern)** |
 | **Enpro Inc.** | Engineering Intern | Harwood Heights, IL | Sep&nbsp;23 | **[Apply](https://careers.enpro.com/jobs/engineering-intern-harwood-heights-illinois-united-states)** |
 
-Page 1 of 4 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) [4](engineering/page-4.md) · [Older →](engineering/page-2.md)
+Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)

@@ -1,12 +1,12 @@
 # Summer 2027 internships
 
-[← All listings](../README.md) · **5,372 open roles** · newest first
+[← All listings](../README.md) · **4,889 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](summer-2027/other.md) 733
+**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](summer-2027/other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 1 of 11 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) [11](summer-2027/page-11.md) · [Older →](summer-2027/page-2.md)
+Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) · [Older →](summer-2027/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 1 of 11 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Rubrik** | Software Engineer Intern - Summer 2027 | Palo Alto, CA | Dec&nbsp;18 | **[Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334)** |
 | **Santander** | Data & Analytics Intern | Boston, MA | Dec&nbsp;18 | **[Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833)** |
 
-Page 1 of 11 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) [11](summer-2027/page-11.md) · [Older →](summer-2027/page-2.md)
+Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) · [Older →](summer-2027/page-2.md)

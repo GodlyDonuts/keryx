@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,963 open roles** · newest first
+[← All listings](../../README.md) · **2,834 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 549 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 446 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 647 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 69 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 292
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

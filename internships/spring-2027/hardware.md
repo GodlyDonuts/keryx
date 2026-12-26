@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **48 open roles** · newest first
+[← All listings](../../README.md) · **44 open roles** · newest first
 
-[All](../spring-2027.md) 371 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 140 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 48
+[All](../spring-2027.md) 329 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 46
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -50,9 +50,5 @@
 | **Midmark** | Firmware Engineering Co-op (Spring 2027) | Versailles, OH | Jun&nbsp;22 | **[Apply](https://hcor.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4333)** |
 | **Blue Origin** | Avionics Software Intern (Spring 2027) 🇺🇸 | Seattle, WA (multiple US) | Jun&nbsp;10 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027-Avionics-Software-Internship---Undergraduate_R66213)** |
 | **Draper** | Sensor Electrical Engineering Co-op (Spring 2027) | Cambridge, MA | — | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Sensor-Electrical-Engineering-Co-op--Spring-2027-_JR002885)** |
-| **Johnson & Johnson** | Electrical Engineering Co-Op, Spring 2027 | Cincinnati, Ohio | — | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Electrical-Engineer-Co-Op--Spring-2027_R-095700)** |
-| **Northrop Grumman** | 2027 Spring Electrical Engineer Co-op Intern - Cincinnati OH | United States-Ohio-Cincinnati | — | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Cincinnati/XMLNAME-2027-Spring-Electrical-Engineer-Co-op-Intern---Cincinnati-OH_R10260245-1)** |
-| **RTX** | Electrical Engineering Co-op (Winter/Spring 2027) | US-IA-CEDAR RAPIDS-193 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Electrical-Engineering-Co-op--Winter-Spring-2027-_01890700)** |
 | **RTX** | Electrical Engineering Co-op (Winter/Spring 2027) | US-ND-JAMESTOWN-P1 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-ND-JAMESTOWN-P1--2604-Highway-20-N--PLANT-1/Electrical-Engineering-Co-op--Winter-Spring-2027-_01872208)** |
-| **RTX** | Embedded Controls Hardware Co-Op (Winter/Spring 2027) | US-IL-ROCKFORD-P6 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IL-ROCKFORD-P6--4747-Harrison-Ave--4747-HARRISON-AVE-P6/Embedded-Controls-Hardware-Co-Op--Winter-Spring-2027-_01871814)** |
 | **Specter Aerospace** | Electrical Engineering Co-Op - Spring 2027 | Boston, Massachusetts | — | **[Apply](https://specteraerospace.bamboohr.com/careers/115/)** |

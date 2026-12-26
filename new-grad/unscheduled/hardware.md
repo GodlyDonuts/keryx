@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **456 open roles** · newest first
+[← All listings](../../README.md) · **446 open roles** · newest first
 
-[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
+[All](../unscheduled.md) 2,834 &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 549 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 647 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 69 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 292
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -452,15 +452,5 @@
 | **IMEG** | Electrical Engineering New Graduate / Melbourne, FL | Melbourne, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Melbourne-FL/Electrical-Engineering-New-Graduate---Melbourne--FL_R-16883)** |
 | **IMEG** | Electrical Engineering New Graduate / Rock Island, IL | Rock Island, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Rock-Island-IL/Electrical-Engineering-New-Graduate---Rock-Island--IL_R-16373)** |
 | **Intuitive Research and Technology** | Entry-level Electrical Engineer | Huntsville, AL | — | **[Apply](https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-level-Electrical-Engineer_2627-162)** |
-| **Micron Technology** | New College Grad - ENGINEER, ELECTRICAL DESIGN | Boise, ID - SIG Building | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/New-College-Grad---ENGINEER--ELECTRICAL-DESIGN_JR109491)** |
-| **Micron Technology** | New College Grad - Facilities Electrical Engineer | Manassas, VA - Fab 6 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Facilities-Electrical-Engineer_JR114527)** |
-| **Micron Technology** | New College Grad - Module Hardware Engineer | Boise, ID - Main Site | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Module-Hardware-Engineer_JR113177)** |
 | **Micron Technology** | New College Grad - Semiconductor Process Engineer | Boise, ID - ID1 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Semiconductor-Process-Engineer_JR116031)** |
 | **Micron Technology** | New College Grad - Semiconductor Process Engineer | Boise, ID - Main Site | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Process-Engineer_JR116163)** |
-| **Micron Technology** | New College Grad - Semiconductor Quality Assurance Engineer | Manassas, VA - Fab 6 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Semiconductor-Quality-Assurance-Engineer_JR85074)** |
-| **The Boeing Company** | Electrical Design Engineer (Entry-level/Associate) - Millennium Space Systems | USA - El Segundo, CA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Electrical-Design-Engineer--Entry-level-Associate----Millennium-Space-Systems_JR2026522544)** |
-| **The Boeing Company** | Electronic and Electrical Systems Design and Test Engineer (Entry-Level or Associate) | USA - Berkeley, MO | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Electronic-and-Electrical-Systems-Design-and-Test-Engineer--Entry-Level-or-Associate-_JR2026525206)** |
-| **The Boeing Company** | Entry Level Electrical Design Engineer | USA - Hazelwood, MO | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Hazelwood-MO/Entry-Level-Electrical-Design-Engineer_JR2026521869)** |
-| **The Boeing Company** | Entry-Level Electrical / Wire Harness Assembly Technician | USA - Mesa, AZ | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Mesa-AZ/Entry-Level-Electrical---Wire-Harness-Assembly-Technician_JR2026506013-2)** |
-| **The Boeing Company** | Entry-Level Electrical / Wire Harness Assembly Technician | USA - Mesa, AZ | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Mesa-AZ/Entry-Level-Electrical---Wire-Harness-Assembly-Technician_JR2026525353-1)** |
-| **The Boeing Company** | F-15 Avionics Lab Design and Analysis Engineer (Entry-Level or Associate) | USA - Eglin AFB, FL | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Eglin-AFB-FL/F-15-Avionics-Lab-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026504300-1)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🧭 Product & program
 
-[← All listings](../../README.md) · **185 open roles** · newest first
+[← All listings](../../README.md) · **184 open roles** · newest first
 
-[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,508 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
+[All](../summer-2027.md) 4,889 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -192,4 +192,3 @@
 | **Salesforce** | Associate Product Manager Intern (APM) | San Francisco, CA | Jul&nbsp;14 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Associate-Product-Manager--APM-_JR348039-1)** |
 | **Dedalus Labs** | Systems Engineer / Product Manager Intern (Summer 2027) | San Francisco, CA | Jun&nbsp;28 | **[Apply](https://www.ycombinator.com/companies/dedalus-labs/jobs/YtbvXM8-systems-engineer-summer-2027-intern)** |
 | **Danaher** | Product Management & Marketing Intern (Summer 2027 Intern) | Logan, Utah | — | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692)** |
-| **Sierra Space** | 2027 Summer Internship - Program Management (Power & Precision Systems) | Durham, NC | — | **[Apply](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Durham-NC/XMLNAME-2027-Summer-Internship---Program-Management--Power---Precision-Systems-_R26631-1)** |

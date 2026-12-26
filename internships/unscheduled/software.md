@@ -1,8 +1,8 @@
 # Internships with no season listed: 💻 Software & IT
 
-[← All listings](../../README.md) · **835 open roles** · newest first
+[← All listings](../../README.md) · **783 open roles** · newest first
 
-[All](../unscheduled.md) 4,461 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+[All](../unscheduled.md) 3,809 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -397,8 +397,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Amazon** | Software Engineering Intern | San Francisco, CA | — | **[Apply](https://www.amazon.jobs/jobs/10622148/apply)** |
 | **Amazon** | Software Engineering Intern | San Francisco, CA | — | **[Apply](https://www.amazon.jobs/jobs/10622152/apply)** |
 | **Amentum** | DoD SkillBridge Internship - Cybersecurity Software and Systems Engineer | Houston, TX | — | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1)** |
-| **Amentum** | IT Specialist Internship - NISSC - COS | US-CO-Colorado Springs | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Colorado-Springs/IT-Specialist-Internship---NISSC---COS_R0167464)** |
-| **Amentum** | Network Engineer Internship IRES - SSFB | US-CO-Colorado Springs | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Colorado-Springs/Network-Engineer-Internship-IRES---SSFB_R0167863)** |
 | **Amentum** | Software Engineering Intern | Cocoa Beach, FL | — | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-FL-Cocoa-Beach/Software-Engineering-Intern_R0169322)** |
 | **Amentum** | Software Programmer Intern | Tullahoma, TN | — | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0169775)** |
 | **Amentum** | Software Programmer Intern | Detroit, MI | — | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Software-Programmer-Intern_R0169773)** |
@@ -443,14 +441,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op - St. Cloud | Saint Cloud, MN | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/en-US/brauninterteccareers/job/St-Cloud-MN/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--St-Cloud-_R4923)** |
 | **Brown & Brown Insurance** | Technology Solutions Intern | Daytona Beach, FL | — | **[Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Daytona-Beach-FL-USA/Technology-Solutions-Intern_R26_0000003183)** |
 | **Brunswick** | Mercury Marine: Software Controls Engineering Intern | Fond du Lac, WI | — | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Software-Controls-Engineering-Intern_JR-051436)** |
-| **CAI** | Azure Cloud Security & Monitoring Intern | PA-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Azure-Cloud-Security---Monitoring-Intern_R8642)** |
-| **CAI** | Cloud Security Analyst Intern | FL-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/FL-CLIENT-STATE/Cloud-Security-Analyst-Intern_R8668)** |
-| **CAI** | Cybersecurity Analyst Intern | VA-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/VA-CLIENT-STATE/Cybersecurity-Analyst-Intern_R8892)** |
-| **CAI** | Cybersecurity Analyst Intern | FL-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/FL-CLIENT-STATE/Cybersecurity-Analyst-Intern_R9021)** |
-| **CAI** | Cybersecurity Analyst Intern | TX-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/TX-CLIENT-STATE/Cybersecurity-Analyst-Intern_R8893)** |
-| **CAI** | Cybersecurity Analyst Intern | PA-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Cybersecurity-Analyst-Intern_R8655)** |
-| **CAI** | Cybersecurity Analyst Intern | VA-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/VA-CLIENT-STATE/Internet-Storm-Center-Intern_R8704)** |
-| **CAI** | Cybersecurity Analyst Intern | TX-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/TX-CLIENT-STATE/Cybersecurity-Analyst-Intern_R8748)** |
 | **CAI** | GIS Software Developer Intern | IL-CLIENT-STATE | — | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/IL-CLIENT-STATE/Software-Developer-Intern_R8554)** |
 | **Cambridge Investment Research** | IT Operations Intern - Service Desk, Infrastructure, Prod Support | Fairfield, IA | — | **[Apply](https://cir.wd108.myworkdayjobs.com/cir_external_career_site/job/Fairfield-IA/IT-Operations-Intern---Service-Desk--Infrastructure--Prod-Support_R-2025-235)** |
 | **Cambridge Investment Research** | Salesforce Developer Intern | Phoenix, AZ +1 | — | **[Apply](https://cir.wd108.myworkdayjobs.com/en-US/cir_external_career_site/job/Phoenix-AZ/Salesforce-Developer-Intern_R-2025-220)** |
@@ -460,11 +450,9 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Cboe Global Markets** | Software Engineer Intern | Chicago, IL +2 | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Software-Engineer-Intern_R-4654)** |
 | **Cboe Global Markets** | Software Engineer Intern - C++ | Kansas City, MO | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Kansas-City-MO/Software-Engineer-Intern--C---_R-4726)** |
 | **CEC Entertainment** | Information Technology Internship | Support Center; 1707 Market Place Blvd. +3 more | — | **[Apply](https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/Support-Center-1707-Market-Place-Blvd-Suite-200-Irving-TX/Information-Technology-Internship_R95289)** |
-| **Centene** | 2027 Software Engineer Intern (Undergraduate) | Remote-MO | — | **[Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1)** |
 | **Charles Schwab** | 2027 Model Risk Software Engineering Intern - Southlake Only | Southlake, TX | — | **[Apply](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job)** |
 | **Charter Manufacturing** | IT Support Technician Intern (Year-Round) | Charter Dura-Bar - Woodstock, IL | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/IT-Support-Technician-Intern--Year-Round-_R07769)** |
 | **Cirrus Logic** | 2027 Internship - Software Engineer - AI/ML | Austin, TX | — | **[Apply](https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61)** |
-| **Cisco** | AI Cybersecurity Engineer I (Intern) – United States | RTP, North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/AI-Cybersecurity-Engineer-I--Intern----United-States_2030295)** |
 | **Cisco** | Security Engineer I (Intern) - United States | RTP, North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885)** |
 | **Cisco** | Site Reliability Engineer I - Intern - United States | North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867)** |
 | **Cisco** | Software Consulting Engineer I (Intern) United States | USA-RESEARCH TRIANGLE PARK | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180)** |
@@ -485,7 +473,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116)** |
 | **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR111532)** |
 | **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR107937)** |
-| **Cox** | Tax Technology Intern | Atlanta GA | — | **[Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Tax-Technology-Intern_R202682421)** |
 | **Crane Co** | Software Engineer Intern | Saddle Brook, NJ | — | **[Apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045)** |
 | **CymSTAR** | Software Engineer Intern - Tulsa | Cayman Islands +1 | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d1bbed86-b8f3-4234-bd7b-d96e7853d0dc&jobId=597848)** |
 | **Daikin Applied** | Digital (IT) Intern | Plymouth, MN 55441 | — | **[Apply](https://daikinapplied.wd1.myworkdayjobs.com/Daikin-Careers/job/Plymouth-MN-55441/Digital--IT--Intern_R004185)** |
@@ -510,5 +497,18 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549)** |
 | **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547)** |
 | **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547-2)** |
+| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559-1)** |
+| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559)** |
+| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1)** |
+| **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550)** |
+| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
+| **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Quality** | INTERN OR CO-OP - Information Technology | US SC Anderson | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403)** |
+| **Foot Locker** | Technology - IOS Mobile Engineering - Intern | New York City, NY | — | **[Apply](https://us-corp-footlocker.icims.com/jobs/75798/job)** |
+| **Fresenius Medical Care North America** | Software Engineering Co-op | Lawrence, MA | — | **[Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309)** |
+| **Game Plan Tech** | Software Engineering Intern | Reston, VA | — | **[Apply](https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea)** |
+| **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

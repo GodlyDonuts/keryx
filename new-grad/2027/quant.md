@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 📈 Quant & trading
 
-[← All listings](../../README.md) · **21 open roles** · newest first
+[← All listings](../../README.md) · **19 open roles** · newest first
 
-[All](../2027.md) 1,207 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 55
+[All](../2027.md) 1,196 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -25,7 +25,5 @@
 | **Old Mission** | Quantitative Researcher (Ph.D.) - 2027 Graduate Program - (August Start) | Chicago, IL | Jul&nbsp;30 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/e307627e-98e6-47ac-924e-b0dbef1984c8)** |
 | **Aquatic Capital** | Quantitative Researcher, Early Career<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Chicago; New York | Apr&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002)** |
 | **Barclays** | 2027 Quantitative Analytics Analyst Graduate Program New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/XMLNAME-2027-Quantitative-Analytics-Analyst-Graduate-Program-New-York_JR-0000131452)** |
-| **Barclays** | Electronic Trading Associate Graduate Program 2027 New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Electronic-Trading-Associate-Graduate-Program-2027-New-York_JR-0000122953-1)** |
-| **Barclays** | S&T- Delta One Trading Analyst Graduate Program 2027 New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/S-T--Delta-One-Trading-Analyst-Graduate-Program-2027-New-York_JR-0000118428)** |
 | **Gelber Group** | Associate Software Engineer / Software Engineer - Trading Integrations Team | Chicago, IL | — | **[Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006)** |
 | **Robinhood** | Android Engineer - Crypto Core Trading | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674)** |

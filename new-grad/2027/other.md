@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔬 Research, business & other
 
-[← All listings](../../README.md) · **55 open roles** · newest first
+[← All listings](../../README.md) · **50 open roles** · newest first
 
-[All](../2027.md) 1,207 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 24 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../2027.md) 1,196 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -56,10 +56,5 @@
 | **Veeva Systems** | Associate Technical Consultant - Entry-Level Consulting<br><sub>🎓 Expected Apr 2027 graduation (stated)</sub> | New York - New York City | Mar&nbsp;24 | **[Apply](https://jobs.lever.co/veeva/2f1ed4cd-5999-47a0-8c06-38898fed4711)** |
 | **Veeva Systems** | Associate Technical Consultant - Entry-Level Consulting<br><sub>🎓 Expected Apr 2027 graduation (stated)</sub> | Wisconsin - Madison | Mar&nbsp;24 | **[Apply](https://jobs.lever.co/veeva/7accd619-65f9-45c2-9ee3-e258081e1ee9)** |
 | **Kairos Power** | Early Career Professionals - Graduating 2027<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Alameda, CA; Albuquerque, NM +1 more | Sep&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/kairospower/jobs/5644550004)** |
-| **Barclays** | 2027 Finance Analyst Graduate Program New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/XMLNAME-2027-Finance-Analyst-Graduate-Program-New-York_JR-0000131451)** |
-| **Barclays** | Banking Analyst (Capital Markets) Graduate Program 2027 New York City | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Banking-Analyst--Capital-Markets--Graduate-Program-2027-New-York-City_JR-0000123468-1)** |
 | **Barclays** | Banking Analyst (Coverage M&A) Graduate Program 2027 New York City | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Banking-Analyst--Coverage-M-A--Graduate-Program-2027-New-York-City_JR-0000123420-1)** |
-| **Barclays** | International Corporate Banking Analyst Graduate Program 2027 New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/International-Corporate-Banking-Analyst-Graduate-Program-2027-New-York_JR-0000123450-1)** |
-| **Barclays** | S&T - Prime Sales Analyst Graduate Program 2027 New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/S-T---Securitized-Products-Origination-Analyst-Graduate-Program-2027-New-York_JR-0000122967)** |
-| **GlobalFoundries** | Global Supply Chain Analyst (2027 New College Graduate) | USA - Texas - Austin | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Supply-Chain-Analyst--2027-New-College-Graduate-_JR-2604463)** |
 | **GlobalFoundries** | Revenue Operations Analyst (2027 New College Graduate) | USA - Texas - Austin | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Revenue-Operations-Analyst--2027-New-College-Graduate-_JR-2604454)** |

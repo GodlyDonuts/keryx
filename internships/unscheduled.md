@@ -1,12 +1,12 @@
 # Internships with no season listed
 
-[← All listings](../README.md) · **4,461 open roles** · newest first
+[← All listings](../README.md) · **3,809 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) [7](unscheduled/page-7.md) [8](unscheduled/page-8.md) [9](unscheduled/page-9.md) · [Older →](unscheduled/page-2.md)
+Page 1 of 8 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) [7](unscheduled/page-7.md) [8](unscheduled/page-8.md) · [Older →](unscheduled/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **AbbVie** | 2027 Health Economics and Outcomes Research (HEOR) Intern (PhD) | Mettawa, IL | Dec&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017329316)** |
 | **AbbVie** | 2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD) | South San Francisco, CA | Dec&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017347686)** |
 
-Page 1 of 9 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) [7](unscheduled/page-7.md) [8](unscheduled/page-8.md) [9](unscheduled/page-9.md) · [Older →](unscheduled/page-2.md)
+Page 1 of 8 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) [7](unscheduled/page-7.md) [8](unscheduled/page-8.md) · [Older →](unscheduled/page-2.md)

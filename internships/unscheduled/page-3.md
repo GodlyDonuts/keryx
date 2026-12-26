@@ -1,12 +1,12 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **4,461 open roles** · newest first
+[← All listings](../../README.md) · **3,809 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 835 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 422 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 399 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,814 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 81 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 879
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 3 of 9 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) · [Older →](page-4.md)
+Page 3 of 8 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-4.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 3 of 9 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Wabtec** | Mechanical Engineer Intern - New Product Development | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802516)** |
 | **Wabtec** | Mechanical Engineer Intern - Production Operations | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802856)** |
 
-Page 3 of 9 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) · [Older →](page-4.md)
+Page 3 of 8 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-4.md)

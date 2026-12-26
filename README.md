@@ -7,33 +7,33 @@
 Pick your field and term. Every number opens a list, newest first.
 
 <!-- COUNTS:START -->
-**10,599 internships · 4,754 new-grad roles** · Updated Dec 26, 2026, 19:16 UTC
+**9,342 internships · 4,614 new-grad roles** · Updated Dec 26, 2026, 19:16 UTC
 
 ### 🎓 Internships and co-ops
 
 | Field | Summer&nbsp;2027 | Spring&nbsp;2027 | Winter&nbsp;2027 | Fall&nbsp;2026 | Not&nbsp;listed |
 |---|---:|---:|---:|---:|---:|
-| 💻 Software & IT | [1,508](internships/summer-2027/software.md) | [62](internships/spring-2027/software.md) | [26](internships/winter-2027/software.md) | [67](internships/fall-2026/software.md) | [835](internships/unscheduled/software.md) |
-| 🤖 Data & AI | [965](internships/summer-2027/data-ai.md) | [57](internships/spring-2027/data-ai.md) | [41](internships/winter-2027/data-ai.md) | [60](internships/fall-2026/data-ai.md) | [422](internships/unscheduled/data-ai.md) |
-| 🔌 Hardware & embedded | [525](internships/summer-2027/hardware.md) | [48](internships/spring-2027/hardware.md) | [17](internships/winter-2027/hardware.md) | [35](internships/fall-2026/hardware.md) | [399](internships/unscheduled/hardware.md) |
-| ⚙️ Other engineering | [1,360](internships/summer-2027/engineering.md) | [140](internships/spring-2027/engineering.md) | [54](internships/winter-2027/engineering.md) | [40](internships/fall-2026/engineering.md) | [1,814](internships/unscheduled/engineering.md) |
-| 📈 Quant & trading | [96](internships/summer-2027/quant.md) | [2](internships/spring-2027/quant.md) | [1](internships/winter-2027/quant.md) | [2](internships/fall-2026/quant.md) | [31](internships/unscheduled/quant.md) |
-| 🧭 Product & program | [185](internships/summer-2027/product.md) | [14](internships/spring-2027/product.md) | [6](internships/winter-2027/product.md) | [2](internships/fall-2026/product.md) | [81](internships/unscheduled/product.md) |
-| 🔬 Research, business & other | [733](internships/summer-2027/other.md) | [48](internships/spring-2027/other.md) | [20](internships/winter-2027/other.md) | [24](internships/fall-2026/other.md) | [879](internships/unscheduled/other.md) |
-| **Everything** | **[5,372](internships/summer-2027.md)** | **[371](internships/spring-2027.md)** | **[165](internships/winter-2027.md)** | **[230](internships/fall-2026.md)** | **[4,461](internships/unscheduled.md)** |
+| 💻 Software & IT | [1,486](internships/summer-2027/software.md) | [61](internships/spring-2027/software.md) | [17](internships/winter-2027/software.md) | [67](internships/fall-2026/software.md) | [783](internships/unscheduled/software.md) |
+| 🤖 Data & AI | [959](internships/summer-2027/data-ai.md) | [57](internships/spring-2027/data-ai.md) | [33](internships/winter-2027/data-ai.md) | [60](internships/fall-2026/data-ai.md) | [392](internships/unscheduled/data-ai.md) |
+| 🔌 Hardware & embedded | [452](internships/summer-2027/hardware.md) | [44](internships/spring-2027/hardware.md) | [15](internships/winter-2027/hardware.md) | [35](internships/fall-2026/hardware.md) | [325](internships/unscheduled/hardware.md) |
+| ⚙️ Other engineering | [1,008](internships/summer-2027/engineering.md) | [105](internships/spring-2027/engineering.md) | [16](internships/winter-2027/engineering.md) | [36](internships/fall-2026/engineering.md) | [1,412](internships/unscheduled/engineering.md) |
+| 📈 Quant & trading | [96](internships/summer-2027/quant.md) | [2](internships/spring-2027/quant.md) | [1](internships/winter-2027/quant.md) | [2](internships/fall-2026/quant.md) | [27](internships/unscheduled/quant.md) |
+| 🧭 Product & program | [184](internships/summer-2027/product.md) | [14](internships/spring-2027/product.md) | [3](internships/winter-2027/product.md) | [2](internships/fall-2026/product.md) | [73](internships/unscheduled/product.md) |
+| 🔬 Research, business & other | [704](internships/summer-2027/other.md) | [46](internships/spring-2027/other.md) | [5](internships/winter-2027/other.md) | [23](internships/fall-2026/other.md) | [797](internships/unscheduled/other.md) |
+| **Everything** | **[4,889](internships/summer-2027.md)** | **[329](internships/spring-2027.md)** | **[90](internships/winter-2027.md)** | **[225](internships/fall-2026.md)** | **[3,809](internships/unscheduled.md)** |
 
 ### 🚀 New-grad and entry-level jobs
 
 | Field | 2027 | 2026 | Not&nbsp;listed |
 |---|---:|---:|---:|
-| 💻 Software & IT | [878](new-grad/2027/software.md) | [219](new-grad/2026/software.md) | [804](new-grad/unscheduled/software.md) |
-| 🤖 Data & AI | [24](new-grad/2027/data-ai.md) | [102](new-grad/2026/data-ai.md) | [550](new-grad/unscheduled/data-ai.md) |
-| 🔌 Hardware & embedded | [89](new-grad/2027/hardware.md) | [29](new-grad/2026/hardware.md) | [456](new-grad/unscheduled/hardware.md) |
-| ⚙️ Other engineering | [110](new-grad/2027/engineering.md) | [51](new-grad/2026/engineering.md) | [743](new-grad/unscheduled/engineering.md) |
-| 📈 Quant & trading | [21](new-grad/2027/quant.md) | [13](new-grad/2026/quant.md) | [33](new-grad/unscheduled/quant.md) |
-| 🧭 Product & program | [30](new-grad/2027/product.md) | [31](new-grad/2026/product.md) | [71](new-grad/unscheduled/product.md) |
-| 🔬 Research, business & other | [55](new-grad/2027/other.md) | [139](new-grad/2026/other.md) | [306](new-grad/unscheduled/other.md) |
-| **Everything** | **[1,207](new-grad/2027.md)** | **[584](new-grad/2026.md)** | **[2,963](new-grad/unscheduled.md)** |
+| 💻 Software & IT | [878](new-grad/2027/software.md) | [219](new-grad/2026/software.md) | [798](new-grad/unscheduled/software.md) |
+| 🤖 Data & AI | [23](new-grad/2027/data-ai.md) | [102](new-grad/2026/data-ai.md) | [549](new-grad/unscheduled/data-ai.md) |
+| 🔌 Hardware & embedded | [89](new-grad/2027/hardware.md) | [29](new-grad/2026/hardware.md) | [446](new-grad/unscheduled/hardware.md) |
+| ⚙️ Other engineering | [107](new-grad/2027/engineering.md) | [51](new-grad/2026/engineering.md) | [647](new-grad/unscheduled/engineering.md) |
+| 📈 Quant & trading | [19](new-grad/2027/quant.md) | [13](new-grad/2026/quant.md) | [33](new-grad/unscheduled/quant.md) |
+| 🧭 Product & program | [30](new-grad/2027/product.md) | [31](new-grad/2026/product.md) | [69](new-grad/unscheduled/product.md) |
+| 🔬 Research, business & other | [50](new-grad/2027/other.md) | [139](new-grad/2026/other.md) | [292](new-grad/unscheduled/other.md) |
+| **Everything** | **[1,196](new-grad/2027.md)** | **[584](new-grad/2026.md)** | **[2,834](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Just posted

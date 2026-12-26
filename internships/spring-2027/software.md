@@ -1,8 +1,8 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **62 open roles** · newest first
+[← All listings](../../README.md) · **61 open roles** · newest first
 
-[All](../spring-2027.md) 371 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 48 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 140 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 48
+[All](../spring-2027.md) 329 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 46
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -63,7 +63,6 @@
 | **Rivian** | Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op | Plymouth, MI | — | **[Apply](https://us-careers-rivian.icims.com/jobs/33804/job)** |
 | **Rivian** | Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op | Palo Alto, CA | — | **[Apply](https://us-careers-rivian.icims.com/jobs/33801/job)** |
 | **Rivian** | Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op | Palo Alto, CA | — | **[Apply](https://us-careers-rivian.icims.com/jobs/33746/job)** |
-| **RTX** | Internship Spring 2027 - Mechanical Engineering Technology, CNC, or Precision Machining Student | CA-NS-HALIFAX-PLANT 41 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/CA-NS-HALIFAX-PLANT-41--189-Pratt--Whitney-Dr--PLANT-41/Internship-Spring-2027---Mechanical-Engineering-Technology--CNC--or-Precision-Machining-Student_01879551-1)** |
 | **Shaw Industries** | Information Technology Internship/Co-op Spring 2027 | Shaw Plant 7C; 2208 S Hamilton Street +2 more | — | **[Apply](https://shawinc.wd1.myworkdayjobs.com/External/job/Shaw-Plant-7C-2208-S-Hamilton-Street-Dalton-GA-30721-USA/Information-Technology-Internship-Co-op-Spring-2027_R-156326)** |
 | **SWBC** | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917-1)** |
 | **SWBC** | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/InformationTechnology/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917)** |

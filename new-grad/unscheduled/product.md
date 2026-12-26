@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **71 open roles** · newest first
+[← All listings](../../README.md) · **69 open roles** · newest first
 
-[All](../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 550 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 306
+[All](../unscheduled.md) 2,834 &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 549 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 446 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 647 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 292
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -76,6 +76,4 @@
 | **Globus Medical** | Associate Product Manager | Audubon, PA | Jun&nbsp;13 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Product-Manager_JR105815)** |
 | **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;20 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **Uncountable** | Product Manager (New Grad) | New York; London +2 more | Jun&nbsp;2025 | **[Apply](https://jobs.ashbyhq.com/uncountable/1f8425be-cd39-4397-a9c1-6511ecfc39fc)** |
-| **GE Vernova** | Entry Level Power Engineer - Associate Project Management | Bellevue WA US | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue-WA-US/Entry-Level-Power-Engineer---Associate-Project-Management_R5047882-2)** |
-| **GE Vernova** | Entry Level Power Engineer - Associate Project Management | Bellevue WA US | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue-WA-US/Entry-Level-Power-Engineer---Associate-Project-Management_R5047882-1)** |
 | **Voya Financial** | IM Entry Level Analyst Program - Product Management Analyst | New York, NY | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/IM-Entry-Level-Analyst-Program---Product-Management-Analyst_JR0033438)** |

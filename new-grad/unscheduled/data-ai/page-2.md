@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **550 open roles** · newest first
+[← All listings](../../../README.md) · **549 open roles** · newest first
 
-[All](../../unscheduled.md) 2,963 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 804 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 743 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 306
+[All](../../unscheduled.md) 2,834 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 798 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 446 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 647 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 69 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 292
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -58,7 +58,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Marcus & Millichap** | Entry Level Salesforce Administrator & Data Researcher | Oakbrook, Illinois | — | **[Apply](https://marcusmillichap.wd108.myworkdayjobs.com/MarcusMillichap/job/Oakbrook-Illinois-United-States-of-America/Salesforce-Administrator---Data-Specialist_R-101131)** |
 | **Safelite** | Business Strategy and Analytics Global Early Career Professional | COLUMBUS, OH | — | **[Apply](https://belron.wd3.myworkdayjobs.com/Safelite_Careers/job/COLUMBUS-OH/Customer-Segment-Global-Early-Career-Professional_JR74288)** |
 | **The Boeing Company** | CH-47 Entry Level Engineering Data Specialist | USA - Ridley Park, PA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Ridley-Park-PA/CH-47-Entry-Level-Engineering-Data-Specialist_JR2026530210)** |
-| **Thermo Fisher Scientific** | Assistant Scientist - Entry Level - Vaccines - Dry Lab/Data Review | Richmond, Virginia | — | **[Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Assistant-Scientist---Entry-Level---Vaccines---Dry-Lab-Data-Review_R-01364255)** |
 | **USAA** | Audit Data Analyst - Staff Auditor II (Entry Level) | Charlotte, NC - CENTS | — | **[Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Charlotte-NC---CENTS/Audit-Data-Analyst---Staff-Auditor-II--Entry-Level-_R0119714)** |
 
 Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**

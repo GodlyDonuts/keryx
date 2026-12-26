@@ -1,8 +1,8 @@
 # Fall 2026 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **40 open roles** · newest first
+[← All listings](../../README.md) · **36 open roles** · newest first
 
-[All](../fall-2026.md) 230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 24
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 23
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -42,9 +42,5 @@
 | **Cadence Design Systems** | Product Engineering Intern - Simulation and Verification | Burlington, MA | Jun&nbsp;25 | **[Apply](https://cadence.wd1.myworkdayjobs.com/University_Talent/job/Burlington-MA/Product-Engineering-Internship--Simulation-and-Verification--Fall-2026-_R53475)** |
 | **Hearst** | WMUR Engineering and Production Intern | Manchester, NH | Mar&nbsp;30 | **[Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2026430)** |
 | **Mill** | Product Design Engineering Intern, Fall/Winter 2026 | San Bruno, California | Mar&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4674154005)** |
-| **Amentum** | Engineering Intern Fall Semester 2026 | US-ID-Scoville | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-ID-Scoville/Engineering-Intern-Fall-Semester-2026_R0168401)** |
-| **Amentum** | Fall 2026 Intern - Parachute Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Fall-2026-Intern---Parachute-Engineer_R0169622)** |
 | **Bracco** | R&D Engineering Co-op (Fall 2026) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op_JR100320)** |
 | **Menasha** | Application Engineer Intern (Fall/Winter 2026) | Troy, Michigan | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Troy-Michigan/Application-Engineer-Intern--Summer-2026-_R13999)** |
-| **Northrop Grumman** | 2026 Fall Co-op Manufacturing Engineering - Baltimore MD | United States-Maryland-Linthicum | — | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2026-Fall-Co-op-Manufacturing-Engineering---Baltimore-MD_R10243390-1)** |
-| **RTX** | Industrial Engineering Intern (Fall 2026) (Remote) | US-KS-LENEXA-885 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-KS-LENEXA-885--15701-W-95Th-St--KIN01-W-95TH-885/Industrial-Engineering-Intern--Fall-2026---Remote-_01881164)** |

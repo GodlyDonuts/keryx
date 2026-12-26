@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🤖 Data & AI
 
-[← All listings](../../README.md) · **24 open roles** · newest first
+[← All listings](../../README.md) · **23 open roles** · newest first
 
-[All](../2027.md) 1,207 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 21 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 55
+[All](../2027.md) 1,196 &nbsp;·&nbsp; [💻 Software & IT](software.md) 878 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -31,4 +31,3 @@
 | **TikTok** | Research Scientist - Tiktok Recommendation, Nextgen LLM, Global Frontier Tech Recruitment Program, 2027 Start… | San Jose, CA | Jun&nbsp;15 | **[Apply](https://lifeattiktok.com/search/7633605978976520453)** |
 | **ByteDance** | Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global F… | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629845140207061253/detail)** |
 | **ByteDance** | Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global F… | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629847495073597749/detail)** |
-| **Visa** | Associate Analyst, Visa Consulting Analytics, New College Grad - 2027 | US - Atlanta, GA | — | **[Apply](https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Atlanta-GA/Associate-Analyst--Visa-Consulting-Analytics--New-College-Grad---2027_REF087310W)** |

@@ -1,8 +1,8 @@
 # Winter 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **17 open roles** · newest first
+[← All listings](../../README.md) · **15 open roles** · newest first
 
-[All](../winter-2027.md) 165 &nbsp;·&nbsp; [💻 Software & IT](software.md) 26 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 41 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 6 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 20
+[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 17 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 33 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 5
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -23,5 +23,3 @@
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Aug&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014629016)** |
 | **Figure** | Firmware Engineering Intern \[Winter 2027\] | San Jose, CA | Sep&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4601309006)** |
 | **Astranis Space Technologies** | Embedded Software Developer - Network/Payload Intern - Winter 2027 | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006)** |
-| **RTX** | Stage - Hiver 2027 - Robotique et Automatisation dans le secteur manufacturier de aéronautique / Internship… | CA-QC-LONGUEUIL-J01 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Hiver-2027---Robotique-et-Automatisation-dans-le-secteur-manufacturier-de-aronautique---Internship---Winter-2027---Robotics-and-Automation-in-the-Aeronautics-Manufacturing-Sector_01866622)** |
-| **RTX** | Stage - Hiver 2027- Soutien aux équipes HEP (hydro-électrique propulsion) Soutien au design, validation et an… | CA-QC-LONGUEUIL-J01 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Hiver-2027---Soutien-aux-quipes-HEP--hydro-lectrique-propulsion--Soutien-au-design--validation-et-analyse-du-systme-de-propulsion-electrique---Internship---Winter-2027---HEP--Hybrid-Electric-propulsion---Support-to-Electrical-Propulsion-System-Design--Test---Analysis_01865622)** |

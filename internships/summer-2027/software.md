@@ -1,12 +1,12 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **1,508 open roles** · newest first
+[← All listings](../../README.md) · **1,486 open roles** · newest first
 
-[All](../summer-2027.md) 5,372 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 525 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,360 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 733
+[All](../summer-2027.md) 4,889 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](software/page-4.md) · [Older →](software/page-2.md)
+Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older →](software/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
@@ -511,4 +511,4 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Overland Park, Kansas | Oct&nbsp;28 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380441)** |
 | **CACI** | Software Engineer Intern - Summer 2027 | Sarasota, FL | Oct&nbsp;27 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618)** |
 
-Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](software/page-4.md) · [Older →](software/page-2.md)
+Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older →](software/page-2.md)
