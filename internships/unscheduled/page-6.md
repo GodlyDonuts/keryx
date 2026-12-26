@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,809 open roles** · newest first
+[← All listings](../../README.md) · **3,810 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Cisco** | Firmware Engineer II - Co-op - United States | Maynard, MA | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Maynard-Massachusetts-US/Firmware-Engineer-II--Co-op----United-States_2026913)** |
-| **Cisco** | Security Engineer I (Intern) - United States | RTP, North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885)** |
-| **Cisco** | Site Reliability Engineer I - Intern - United States | North Carolina | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867)** |
-| **Cisco** | Software Consulting Engineer I (Intern) United States | USA-RESEARCH TRIANGLE PARK | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180)** |
-| **Cisco** | Software Engineer Data & AI I - Intern - United States | Fulton, MD | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704)** |
-| **Cisco** | Systems Quality Engineer II (Co-op) - United States | Maynard, Massachusetts | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-II--Co-op----United-States_2026915)** |
 | **Cisive** | Intern- Software Developer | Remote - Maryland | — | **[Apply](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Intern--Software-Developer_JR100211)** |
 | **Cisive** | Software Development Intern | Remote - Maryland | — | **[Apply](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290)** |
 | **City Utilities** | IT Database Admin Intern | Springfield, MO | — | **[Apply](https://cityutilities.wd5.myworkdayjobs.com/careers/job/Springfield-MO/IT-Database-Admin-Intern_R26_480)** |
@@ -137,6 +131,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Entrust** | Mechanical Engineering Co-Op | United States - Shakopee, MN (GHQ) | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415)** |
 | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081)** |
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
+| **Eulerity** | Backend Developer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Everest** | 2027 Everest Design Engineering Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Everest-Design-Engineering-Internship-Program_R7401)** |
 | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896)** |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906)** |
@@ -340,6 +335,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Health Care Service** | Early Careers - Security Program Management Senior Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515)** |
 | **Health Care Service** | Early Careers – Technology Delivery Analyst Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Technology-Delivery-Analyst-Intern_R0059494)** |
 | **Healthpeak Properties** | Forward Deployed Software Engineer Internship | New York City, NY | — | **[Apply](https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship)** |
+| **Hearst** | Software Engineering Intern | Carmel, IN | — | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466334009)** |
 | **Heidelberg Materials** | Electrical Engineer Intern | Mitchell, IN | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mitchell-IN/Electrical-Engineer-Intern_JR10018450)** |
 | **Heidelberg Materials** | IT Intern | Irving, TX | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Irving-TX/IT-Intern_JR10019234)** |
 | **Heidelberg Materials** | Mining Engineer Intern | Mccook, IL | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mccook-IL/Mining-Engineer-Intern_JR10018751)** |
@@ -510,5 +506,9 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **KLA** | Marketing Analyst Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982)** |
 | **KLA** | Mechanical Design Engineer Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechanical-Design-Engineer-Intern_2643835-1)** |
 | **KLA** | Mechanical Engineering Intern | USA-CA-Milpitas-KLA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790)** |
+| **KLA** | Mechanical Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486)** |
+| **KLA** | Mechatronics Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518)** |
+| **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
+| **KLA** | NPI Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/NPI-Engineering-Intern_2642012)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

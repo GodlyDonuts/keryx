@@ -1,6 +1,6 @@
 # Recently closed roles
 
-[← All listings](../README.md) · **9,790 closed roles**
+[← All listings](../README.md) · **9,797 closed roles**
 
 Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/jobs.json) and the monthly files in [closed](closed).
 

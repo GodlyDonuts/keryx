@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **4,889 open roles** · newest first
+[← All listings](../../README.md) · **4,888 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **HNTB** | Intern Engineer - Summer 2027 | Chicago, IL | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Chicago-IL/Intern-Engineer---Summer-2027_R-31344)** |
-| **HNTB** | Intern Engineer - Summer 2027 | Minneapolis, MN | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Minneapolis-MN/Intern-Engineer---Summer-2027_R-31319-1)** |
 | **HNTB** | Intern Engineer - Summer 2027 | Nashville, TN (City Center) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Nashville-TN-City-Center/Intern-Engineer---Summer-2027_R-31410-1)** |
 | **HNTB** | Intern Engineer - Summer 2027 | Nashville, TN (City Center) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Nashville-TN-City-Center/Intern-Engineer---Summer-2027_R-31410)** |
 | **HNTB** | Intern Engineer - Summer 2027 | Indianapolis, IN | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Indianapolis-IN/Intern-Engineer---Summer-2027_R-31386-1)** |
@@ -51,6 +49,7 @@ Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/419/)** |
 | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/420/)** |
 | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/399/)** |
+| **Lyft** | PhD Machine Learning Software Engineer Intern - Summer 2027<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002)** |
 | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | — | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-High-School-Technology-Internship-Program_R92856)** |
 | **Marathon Petroleum** | Intern/Co-op - Midstream Logistics and Storage Engineering (L&SE) Project Controls (Summer 2027) | Findlay, Ohio | — | **[Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Intern-Co-op---Logistics-and-Storage-Engineering--L-SE--Project-Controls--Summer-2027-_00024212)** |
 | **Marmon Holdings** | Mechanical Engineer Co-op (Summer 2027) | Mt. Juliet, TN | — | **[Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210)** |

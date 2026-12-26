@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,809 open roles** · newest first
+[← All listings](../../README.md) · **3,810 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -54,7 +54,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **RAVE Aerospace** | Intern - Product Support Engineering | Brea | Dec&nbsp;8 | **[Apply](https://apply.workable.com/raveaerospace/j/567199A75F/)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL | Dec&nbsp;8 | **[Apply](https://jobs.renesas.com/job/intern-process-engineer-in-palm-bay-florida-united-states-jid-7748)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, Florida | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959)** |
-| **Samsung** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scra… | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
+| **Samsung Semiconductor** | Intern - Generative AI Software Engineer | San Diego, CA +1 | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
 | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | Dec&nbsp;8 | **[Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd)** |
 | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017276176)** |
 | **AbbVie** | 2027 Drug Product Design and Development Intern (PhD) | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017282886)** |
@@ -290,7 +290,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **AECOM** | Highway Design Engineering Intern | Mechanicsburg, PA | Nov&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000163324070)** |
 | **Blueprint** | Product Engineering Internship | Chicago, United States (Remote) | Nov&nbsp;23 | **[Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/)** |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007)** |
-| **Capital Technology Group** | Summer Internship - Software Development | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
+| **Capital Technology Group** | Summer Internship - Software Development | Silver Spring, MD | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
 | **Castelion** | Intern, Electrical Integration<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4483188009)** |
 | **Contoro** | Robotics Software Engineer Intern, Autonomy \[Automation\] | Austin, TX | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434)** |
 | **GHD** | Engineering Intern (Water)<br><sub>🎓 Current students (required)</sub> | HARRISBURG, PA | Nov&nbsp;23 | **[Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28188)** |
@@ -304,6 +304,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Legrand** | IT/IS Intern | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921)** |
 | **Legrand** | Mechanical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1983)** |
 | **Lincoln Industries** | Integration Engineering Intern | Lincoln, NE | Nov&nbsp;23 | **[Apply](https://jobs.jobvite.com/lincolnindustries/job/oBD8AfwG)** |
+| **Oscar** | Software Engineering Intern<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York City, NY | Nov&nbsp;23 | **[Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472)** |
 | **REGENT** | Supply Chain Intern | North Kingstown, Rhode Island | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1)** |
 | **Sundt** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;23 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11948)** |
 | **Sundt Construction** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;23 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11948)** |
@@ -361,7 +362,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Samsung** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)** |
 | **Samsung** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)** |
 | **Samsung** | Intern, HBM Memory Architecture<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)** |
-| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11911)** |
 | **Toyota Research Institute** | Robotics Intern, Program Management and Operations<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;18 | **[Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8)** |
@@ -444,7 +445,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Ramp** | Risk Strategy Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY (HQ) | Nov&nbsp;13 | **[Apply](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109)** |
 | **Samsung** | Intern, Compiler Engineer | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003)** |
 | **Samsung** | Intern, ML Compiler (Kernel Auto-Tuning)<br><sub>🎓 Current students (stated)</sub> | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003)** |
-| **Samsung** | Intern, SSD Firmware Development | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
+| **Samsung Semiconductor** | Intern - SSD Firmware Development | San Jose, CA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
 | **Schonfeld** | 2027 Compensation Accounting Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Nov&nbsp;13 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11884)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Nov&nbsp;13 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11884)** |
@@ -509,6 +510,5 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Samsung** | Intern, AI System Architecture Research Scientist<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003)** |
 | **Toyota Research Institute** | Automated Driving Advanced Development Intern, Machine Learning Research<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;11 | **[Apply](https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495)** |
 | **Toyota Research Institute** | Future Product Innovation Research Intern, Human Computer Interaction<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;11 | **[Apply](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7)** |
-| **Toyota Research Institute** | Future Product Innovation Research Intern, Human-AI Computational Design<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;11 | **[Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2)** |
 
 Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-3.md)

@@ -1,8 +1,8 @@
 # Fall 2026 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **36 open roles** · newest first
+[← All listings](../../README.md) · **35 open roles** · newest first
 
-[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 23
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 23
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@
 |---|---|---|---:|---|
 | **ASML** | Optical Engineer Co-op Intern | Wilton, CT | Oct&nbsp;28 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Co-op---Optical-Engineer--Internship-_J-00354451)** |
 | **Hearst** | WMUR Engineering and Production Intern | Manchester, NH | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466180009)** |
-| **Crystal Dynamics** | Gameplay Engineer Intern \[Spring 2027\]<br><sub>🎓 Expected 2026 graduation (stated)</sub> | Remote/Flexible - United States | Oct&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005)** |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - Fall 2026 Civil & Environmental Engineering Career Fair | Virginia Beach, VA | Oct&nbsp;5 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153615959)** |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - The NC State Engineering Career Fair – Fall 2026 | Raleigh, NC | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152723356)** |
 | **Burgess & Niple** | Traffic Civil Engineer Co-Op<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Sep&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4415224009)** |

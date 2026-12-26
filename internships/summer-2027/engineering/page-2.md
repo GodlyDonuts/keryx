@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,008 open roles** · newest first
+[← All listings](../../../README.md) · **1,007 open roles** · newest first
 
-[All](../../summer-2027.md) 4,889 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 704
+[All](../../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 450 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Moog** | Intern, Test Engineering | Buffalo, NY | Sep&nbsp;22 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Test-Engineering_R-26-20243-1)** |
 | **RTX** | Methods Engineering Intern - Aftermarket & Sustainment Engineering | East Hartford, CT | Sep&nbsp;22 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Aftermarket---Sustainment-Engineering-Methods-Engineering-Intern--Summer-2027--Onsite-_01874535)** |
 | **RTX** | Secure System Engineering Intern (Summer 2027) | US-IA-CEDAR RAPIDS-107 | Sep&nbsp;22 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Secure-System-Engineering-Intern--Summer-2027-_01869964)** |
 | **Stantec** | Civil Engineering Intern - Water (Summer 2027) | Nashville, TN | Sep&nbsp;22 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007942)** |
@@ -94,7 +93,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Sep&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402526009)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027 (Bridge, Roadway, Drainage)<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;11 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309882)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027 (Bridge, Roadway, Drainage)<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;11 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/309882)** |
-| **Veeam Software** | Policy Engineering Intern- Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101)** |
+| **Veeam Software** | Policy Engineering Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101)** |
 | **Western Digital** | Channel Integration Engineer Co-op | Rochester, MN | Sep&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000149106240)** |
 | **WSP** | Geological Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Lakewood, CO | Sep&nbsp;11 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95132)** |
 | **WSP** | Structural Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2028 or later (required) · 🎓 Current students (stated)</sub> | Lawrenceville, NJ | Sep&nbsp;11 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95114)** |
@@ -200,9 +199,9 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Hoffman Construction** | Intern Project Engineer Summer 2027, Idaho | Boise, ID | Aug&nbsp;26 | **[Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1444)** |
 | **Hoffman Construction** | Intern Project Engineer Summer 2027, Washington | Seattle, WA | Aug&nbsp;26 | **[Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1442)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Aug&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382459009)** |
-| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | IL-Bloomington; WI-SunPrairie | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
-| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | WI-Sun Prairie; IL-Bloomington | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
-| **Esri** | GIS Engineering Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
+| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
+| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
+| **Esri** | GIS Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155524)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern (US Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155526)** |
@@ -510,5 +509,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Watts Water** | Engineering Intern, Summer 2027 | Woodland, CA | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Woodland-CA/Engineering-Intern--Summer-2027_10018043)** |
 | **Watts Water** | Heat Pump Product Engineering Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Heat-Pump-Product-Support-Summer-Intern-2027_10017704)** |
 | **Watts Water** | Manufacturing Engineer Intern Summer 2027 | St Pauls, NC | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/St-Pauls-NC/Manufacturing-Engineer-Intern-Summer-2027_10017388)** |
+| **Watts Water** | NPD Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/NPD-Engineer-Intern--Summer-2027_10017809-1)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

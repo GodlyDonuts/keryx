@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **704 open roles** · newest first
 
-[All](../summer-2027.md) 4,889 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -60,7 +60,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Hearst** | Local News Intern | Westbrook, ME | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4559880009)** |
 | **Henry Ford Health** | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436)** |
 | **Microsoft** | Research Intern - Algorithms for Inference Acceleration | United States | Dec&nbsp;21 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557141678)** |
-| **SharkNinja** | Summer 2027: Product Development Intern, Ninja (May to August)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006)** |
+| **SharkNinja** | Product Development Intern<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006)** |
 | **Tapestry** | 2027 MBA Intern, Strategic Partnerships & Commercial Launch<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Mountain View, CA (HQ) | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995732002)** |
 | **PADNOS** | Business Analyst Intern | Livonia, MI | Dec&nbsp;20 | **[Apply](https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692)** |
 | **Revolution Medicines** | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Dec&nbsp;19 | **[Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003)** |
@@ -103,9 +103,9 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **National Life** | Insurance Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009)** |
 | **Olsson** | Quality Assurance/Commissioning Student Internship | Pampa, TX | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5512567008)** |
 | **Planet** | Intern, Communications | San Francisco, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370)** |
-| **Samsung Research America** | 2027 Summer Intern, Speech Research (ASR Interpretability)<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002)** |
-| **Samsung Research America** | 2027 Summer Intern, Speech Research (Voice Isolation)<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002)** |
 | **Samsung Research America** | 2027 Summer Intern, Tech Incubation & Acceleration<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002)** |
+| **Samsung Research America** | Speech Research Intern - ASR Interpretability<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002)** |
+| **Samsung Research America** | Summer Intern - Speech Research - Voice Isolation<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002)** |
 | **Takeda** | Quality Systems Improvement Intern | Lexington, MA | Dec&nbsp;16 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710)** |
 | **Takeda** | Quality Systems Intern | Lexington, MA | Dec&nbsp;16 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999)** |
 | **Winklevoss Capital** | Content Production Intern | New York City | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/winklevosscapital/fc79339f-9acb-4412-9cd2-b835da0260da)** |
@@ -198,7 +198,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | Dec&nbsp;1 | **[Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1)** |
 | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | Dec&nbsp;1 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516)** |
 | **Microsoft** | Research Intern - Mind Gliders | Cambridge, MA; Redmond, WA | Dec&nbsp;1 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557109739)** |
-| **Podium** | Product Intern<br><sub>🎓 Expected Dec 2027 graduation (stated)</sub> | Lehi, Utah | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930)** |
+| **Podium** | Product Intern<br><sub>🎓 Expected Dec 2027 graduation (stated)</sub> | Lehi, UT | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930)** |
 | **Ralliant** | Marketing Analyst Intern<br><sub>🎓 Current students (stated)</sub> | Beaverton, OR | Dec&nbsp;1 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306)** |
 | **Robinhood** | Capital Markets Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | New York, NY | Dec&nbsp;1 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892)** |
 | **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Washington, DC | Dec&nbsp;1 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840)** |
@@ -358,7 +358,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Vizient** | Product Operations Intern | Irving, TX | Nov&nbsp;5 | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R)** |
 | **Vizient** | Product Operations Internship - Metrics & Reporting | Irving, TX | Nov&nbsp;5 | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1)** |
 | **GoFundMe** | MBA Business Operations Intern, Summer 2027 | San Francisco, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8350137)** |
-| **IMC Trading** | Research Analyst Intern - Summer 2027<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated)</sub> | Chicago | Nov&nbsp;4 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101)** |
+| **IMC Trading** | Research Analyst Intern<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated)</sub> | Chicago, IL | Nov&nbsp;4 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101)** |
 | **Commonwealth Fusion Systems** | Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027<br><sub>🎓 Current students (stated)</sub> | Somerville, MA | Nov&nbsp;3 | **[Apply](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568)** |
 | **Hive Financial Systems** | HFA Internship 2027 | Atlanta, Georgia | Nov&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Nashville, TN | Nov&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463370009)** |
@@ -386,6 +386,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Hive Financial Systems** | Product Internship-2027 | Atlanta, Georgia | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007)** |
 | **Scout Clean Energy** | Renewable Energy Analyst Intern | Boulder, CO | Oct&nbsp;26 | **[Apply](https://apply.workable.com/scout-clean-energy/j/30CCB1602D/apply)** |
 | **The Allen Institute for AI** | Research Internship, Open Ecosystem<br><sub>🎓 Current students (stated)</sub> | Seattle, WA | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350)** |
+| **DoorDash** | Operations Research Intern<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | Sunnyvale, CA | Oct&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965)** |
 | **Legrand** | Product Marketing Intern (Summer 2027) | West Hartford, CT | Oct&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1640)** |
 | **Stratolaunch** | Supply Chain Intern- Summer 2027<br><sub>🎓 Current students (stated)</sub> | Mojave, California | Oct&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008)** |
 | **DoorDash** | Drone Operations, Intern - Labs (Summer 2027)<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | San Francisco, CA | Oct&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381)** |
@@ -401,7 +402,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **RTX** | 2027 Summer/Fall Co-op - Secure Systems (Onsite) | US-IA-CEDAR RAPIDS-137 | Oct&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/XMLNAME-2027-Summer-Fall-Co-op---Secure-Systems--Onsite-_01877633)** |
 | **RTX** | Turbine Aero-Thermal Systems Intern (Summer 2027) (Onsite) | US-CT-EAST HARTFORD-ETC | Oct&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Turbine-Aero-Thermal-Systems-Intern--Summer-2027---Onsite-_01882307)** |
 | **Astronics** | Supply Chain Internship - Summer 2027 | Redmond, Washington | Oct&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009)** |
-| **DoorDash** | Operations Research Intern (PhD), Summer 2027<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | Sunnyvale, CA | Oct&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965)** |
 | **Waymo** | 2027 Summer Intern, PhD, Research Scientist, Visual Reasoning<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Oct&nbsp;19 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8292367)** |
 | **Waymo** | 2027 Summer Intern, PhD, Research, Behavior Post-training<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA; San Francisco, CA | Oct&nbsp;19 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8289816)** |
 | **Waymo** | 2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Oct&nbsp;19 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8301854)** |
@@ -488,7 +488,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Tampa, Florida | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408765009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Pittsburgh, PA | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403254009)** |
 | **Point72** | 2027 Summer Internship - Investment Services<br><sub>🎓 Current students (stated)</sub> | New York; Stamford +1 more | Sep&nbsp;18 | **[Apply](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002)** |
-| **The Brattle Group** | Energy Analyst Intern (Economics) - Summer 2027 | Boston, Massachusetts | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005)** |
+| **The Brattle Group** | Energy Analyst Intern - Economics | Boston, MA | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005)** |
 | **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005)** |
 | **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005)** |
 | **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005)** |

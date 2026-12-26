@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **61 open roles** · newest first
 
-[All](../spring-2027.md) 329 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 46
+[All](../spring-2027.md) 329 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 46
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,7 +11,7 @@
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
 | **NVIDIA** | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a5620135524ca72b0ee?utm_campaign=1079&utm_source=git) |
 | **First Solar** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
-| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | Dec&nbsp;24 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
+| **Honeywell Technologies** | Spring 2027 Software Engineering Co-op | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad6402854bbabbab06f5c6d?utm_campaign=1079&utm_source=git) |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;14 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
 | **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
 | **Veradigm** | Software Development Intern | Raleigh, NC | Dec&nbsp;11 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267)** |
@@ -24,7 +24,6 @@
 | **Illumio** | Engineering Intern, SRE<br><sub>🎓 Expected Winter 2026 graduation (stated) · 🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Sunnyvale, California - HQ | Nov&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e)** |
 | **CACI** | Software Engineering Co-op | King of Prussia, PA | Nov&nbsp;6 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Spring-2027_334665)** |
 | **Bose** | Software/DSP Research Engineer Co-op | Framingham, MA | Nov&nbsp;3 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369)** |
-| **Vestmark** | Cloud Engineer Co-op | Wakefield, MA (Hybrid) | Oct&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712)** |
 | **Wabtec** | Software Engineering Co-op | Schenectady, NY | Oct&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016452226)** |
 | **Johnson & Johnson** | Technology IM R&D Co-op | Raritan, NJ | Oct&nbsp;15 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Technology-Off-Cycle-Co-Op_R-099204)** |
 | **Rivian** | Software Engineer Intern Co-op - Machine Learning Research - Perception | Palo Alto, CA | Oct&nbsp;15 | **[Apply](https://careers.rivian.com/jobs/33801?icims=1)** |
@@ -53,6 +52,7 @@
 | **Blue Origin** | Software Developer Intern (Spring 2027) 🇺🇸 | Seattle, WA (multiple US) | Jun&nbsp;10 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027--Software-Developer-Internship---Undergraduate_R66216)** |
 | **GE Appliances** | Digital Technology Intern (Spring 2027) | Louisville, KY | Jun&nbsp;1 | **[Apply](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Digital-Technology-Spring-2027-Intern_REQ-25831)** |
 | **ASM** | Software Engineering Intern (Spring 2027) | United States | Apr&nbsp;23 | **[Apply](https://www.asm.com/open-vacancies/software-engineering-intern-spring-2027-4830113101?gh_jid=4830113101)** |
+| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | — | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
 | **Johnson & Johnson** | Software Engineering Co-Op - Spring 2027 | Cincinnati, OH | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741)** |
 | **Medpace** | Software Development Co-Op - Spring 2027 | Cincinnati, OH | — | **[Apply](https://uscareers-medpace.icims.com/jobs/12922/job)** |
 | **Medpace** | Software QA Test Engineer Intern - Spring 2027 | Cincinnati, OH | — | **[Apply](https://uscareers-medpace.icims.com/jobs/12923/job)** |

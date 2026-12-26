@@ -1,8 +1,8 @@
 # Internships with no season listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **392 open roles** · newest first
+[← All listings](../../README.md) · **391 open roles** · newest first
 
-[All](../unscheduled.md) 3,809 &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
+[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -55,7 +55,6 @@
 | **NYS Department of Environmental Conservation** | Data Management Intern (University at Buffalo Students ONLY) | Buffalo, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c759ac59bb841665fdf7f?utm_campaign=1066&utm_source=git) |
 | **South Jersey Industries** | Data Analytics Intern | Folsom, NJ | Dec&nbsp;23 | **[Apply](https://sjindustries.wd1.myworkdayjobs.com/SJI/job/Folsom-NJ/Engineering-Design-Intern_R4369)** |
 | **Tencent** | Data Science Intern | US-California-Palo Alto | Dec&nbsp;23 | **[Apply](https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213)** |
-| **The Campbell's Company** | Business Analyst (Co-op), DA&AI | United States | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a2c15cdc260bb1b8ae146ef?utm_campaign=1067&utm_source=git) |
 | **The Campbell's Company** | Business Analyst (Co-op), DA&AI | USA - Remote | Dec&nbsp;23 | **[Apply](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914)** |
 | **TikTok** | AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b12417ccb4e76ecee63ec68?utm_campaign=1047&utm_source=git) |
 | **TikTok** | Data Science Intern (TikTok Product) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27cb686b78cb638370c359?utm_campaign=1047&utm_source=git) |

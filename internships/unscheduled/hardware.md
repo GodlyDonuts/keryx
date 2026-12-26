@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **325 open roles** · newest first
 
-[All](../unscheduled.md) 3,809 &nbsp;·&nbsp; [💻 Software & IT](software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
+[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -55,7 +55,7 @@
 | **Texas Instruments** | Systems Engineering Intern (Robotics and AI) at Kilby Labs<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;19 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336)** |
 | **Texas Instruments** | Systems Engineering Intern (Robotics and AI) at Kilby Labs<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;19 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336)** |
 | **Cummins** | ECJV - Electronic Systems Internship | Galesburg, MI | Nov&nbsp;18 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440079)** |
-| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Basis Research Institute** | Electronics & Sensing Engineer (Intern or Contractor) | New York, NY | Nov&nbsp;17 | **[Apply](https://www.basis.ai/roles/electronics-sensing-engineer/)** |
 | **Shield AI** | June 2027 Co-Op - Electrical Engineering Inter | Dallas, TX | Nov&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0)** |
 | **Texas Instruments** | Analog IC Design (AI/ML) Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;17 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020319)** |
@@ -66,7 +66,7 @@
 | **Toyota Research Institute** | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | Nov&nbsp;16 | **[Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3)** |
 | **Moog** | Intern, Electrical Engineering | Buffalo, NY | Nov&nbsp;14 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-20268)** |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Nov&nbsp;13 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356548)** |
-| **Samsung** | Intern, SSD Firmware Development | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
+| **Samsung Semiconductor** | Intern - SSD Firmware Development | San Jose, CA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
 | **Toyota Research Institute** | Robotics Intern, Continual Adaptation for Robotics<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;13 | **[Apply](https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac)** |
 | **Toyota Research Institute** | Robotics Intern, Prototyping and Research Operations | Cambridge, MA | Nov&nbsp;12 | **[Apply](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628)** |
 | **RTX** | Electrical Engineering Intern - Test Solutions | US-MA-TEWKSBURY-TB2 | Nov&nbsp;11 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Electrical-Engineering-Intern---Test-Solutions_01887669)** |
@@ -85,7 +85,6 @@
 | **Toyota Research Institute** | Robotics Intern, Human-Machine Interaction Research<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Oct&nbsp;29 | **[Apply](https://jobs.lever.co/tri/dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8)** |
 | **Micron Technology** | Intern - Embedded Software Engineer | Boise, ID - SIG Building | Oct&nbsp;28 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/Embedded-Software-Engineering-Intern_JR115959)** |
 | **Lila Sciences** | Co-op, Mechatronics Engineer<br><sub>🎓 Current students (required)</sub> | Cambridge, MA USA | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009)** |
-| **Parallel** | Software Engineering Intern (Embedded, Backend, Fullstack)<br><sub>🎓 Current students (stated)</sub> | Los Angeles, CA | Oct&nbsp;26 | **[Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007)** |
 | **Toyota Research Institute** | Robotics Intern, Post-Training and Continual Learning<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Oct&nbsp;26 | **[Apply](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43)** |
 | **Toyota Research Institute** | Robotics Intern, Human Aware Interactions and Learning<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Oct&nbsp;22 | **[Apply](https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7)** |
 | **Northrop Grumman** | 2027 Electrical Engineering Intern - Vandenberg CA | United States-California-Vandenberg AFB | Oct&nbsp;21 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Vandenberg-AFB/XMLNAME-2027-Electrical-Engineering-Intern-----Vandenberg-CA_R10256590)** |
@@ -296,6 +295,7 @@
 | **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439)** |
 | **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439-1)** |
 | **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426)** |
+| **Parallel** | Software Engineering Intern - Embedded - Backend - Fullstack<br><sub>🎓 Current students (stated)</sub> | Los Angeles, CA | — | **[Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007)** |
 | **ProMach** | Electrical Engineer Summer Intern | US NY Bay Shore | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-NY-Bay-Shore/Electrical-Engineer-Summer-Intern_JR101966)** |
 | **Raytheon** | Embedded System Engineering Intern | Windsor Locks, CT | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Embedded-System-Engineering-Intern_01890950)** |
 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e)** |

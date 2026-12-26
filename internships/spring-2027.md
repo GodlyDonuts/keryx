@@ -2,7 +2,7 @@
 
 [← All listings](../README.md) · **329 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](spring-2027/other.md) 46
+**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research, business & other](spring-2027/other.md) 46
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -27,19 +27,19 @@
 | **Siemens** | Research Intern - Scientific Machine Learning for Physics and Simulation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)** |
 | **SMS group** | Engineering Intern | East Pittsburgh, PA | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184)** |
 | **Flex** | Quality Engineering Co-Op - Spring 2027 | USA, SC, Orangeburg | Dec&nbsp;24 | **[Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-SC-Orangeburg/Quality-Engineering-Co-Op---Fall-2026_WD226046)** |
-| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | Dec&nbsp;24 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
+| **Honeywell Technologies** | Spring 2027 Software Engineering Co-op | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad6402854bbabbab06f5c6d?utm_campaign=1079&utm_source=git) |
 | **CTP** | Analytics Intern | United States | Dec&nbsp;23 | **[Apply](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern)** |
 | **Moss & Associates** | Data Analytics Intern | Fort Lauderdale, FL | Dec&nbsp;23 | **[Apply](https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305)** |
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Dec&nbsp;23 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009457)** |
 | **Howmet Aerospace** | Co-Op - Design Engineering (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Cleveland, OH | Dec&nbsp;22 | **[Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895)** |
 | **Exowatt** | Physical Systems & AI Spring Intern (Austin)<br><sub>🎓 Expected Spring 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Austin, TX | Dec&nbsp;19 | **[Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e)** |
 | **Teknor Apex Company** | Analytics Engineer Co-op | Pawtucket, RI | Dec&nbsp;18 | **[Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17)** |
+| **Amperesand** | Reliability Engineering Intern | Reno, NV | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Arlington Heights, IL | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4558802009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Minneapolis, MN | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4559259009)** |
 | **FORTÉ** | Project Management Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Boston, MA | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4558747009)** |
 | **SharkNinja** | Spring 2027: Social Content Studio Co-op (January to June)<br><sub>🎓 Current students (stated)</sub> | CA - Irvine | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733336006)** |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027)<br><sub>🎓 Current students (stated)</sub> | United States | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044)** |
-| **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **WSP** | Electrical Engineering Intern - Winter / Spring 2027<br><sub>🎓 Graduating Apr 2027 or later (required) · 🎓 Current students (stated)</sub> | Oradell, NJ | Dec&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97688)** |
 | **WSP** | Mechanical Engineering Intern - Spring 2027<br><sub>🎓 Graduating May 2027 or later (required) · 🎓 Current students (stated)</sub> | Gainesville, FL | Dec&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101315)** |
 | **WSP** | Civil Engineering Intern- Spring 2027<br><sub>🎓 Graduating May 2028 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Dec&nbsp;15 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101219)** |
@@ -66,8 +66,8 @@
 | **Bosch** | Quality Engineering Intern / Co-op - Spring 2027 | Florence, KY | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165979369)** |
 | **Howmet Aerospace** | Co-Op - Manufacturing Engineering (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Barberton, OH | Dec&nbsp;8 | **[Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120857)** |
 | **MongoDB** | 2027 - Tax Intern, New York City<br><sub>🎓 Graduating Fall 2027–Spring 2028 (stated)</sub> | New York City | Dec&nbsp;8 | **[Apply](https://www.mongodb.com/careers/job/?gh_jid=8462947)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Ninja (January to June)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January to June)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006)** |
+| **SharkNinja** | Product Development Co-op<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006)** |
+| **SharkNinja** | Product Development Co-op<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006)** |
 | **Uhaul** | Software Development Intern | Phoenix, AZ | Dec&nbsp;8 | **[Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023)** |
 | **Varda Space** | Structures Engineering Internship - Spring 2027<br><sub>🎓 Current students (required)</sub> | El Segundo, California | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003)** |
 | **WSP** | Structural Engineering Co-op - Spring 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Dec&nbsp;8 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100138)** |
@@ -76,7 +76,7 @@
 | **Rescale** | Intern - Agentic AI Solutions<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)** |
 | **Rescale** | Intern - HPC Engineer, Services<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a)** |
 | **Analysis Group** | Senior Data Science Intern | Boston, MA | Dec&nbsp;3 | **[Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)** |
-| **Mill** | Data Infrastructure Intern, Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, California | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
+| **Mill** | Data Infrastructure Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, CA | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
 | **Power Digital** | B2B Copywriting Intern, Spring 2027<br><sub>🎓 Current students (required)</sub> | Remote - United States | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007)** |
 | **SK hynix** | ECC Design Engineering Intern | San Jose, CA | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009)** |
 | **Advanced Energy** | Firmware Engineer Intern | Eden Prairie, MN | Dec&nbsp;2 | **[Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors)** |
@@ -121,7 +121,7 @@
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006)** |
 | **DwyerOmega** | Applied AI Intern | Remote in USA | Nov&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822)** |
 | **NVIDIA** | Performance Engineering Intern - Platform Performance and Power | Canada, Santa Clara, CA | Nov&nbsp;10 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541)** |
-| **SharkNinja** | Spring 2027: Product Test Engineering Co-op (January through June) | Needham, MA | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006)** |
+| **SharkNinja** | Product Test Engineering Co-op | Needham, MA | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006)** |
 | **Illumio** | Engineering Intern, SRE<br><sub>🎓 Expected Winter 2026 graduation (stated) · 🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Sunnyvale, California - HQ | Nov&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e)** |
 | **RTX** | Digital Hardware Design Engineer Co-op | Cedar Rapids, IA | Nov&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Digital-Hardware-Design-Engineer-Co-op--Winter-Spring--Onsite-_01871518)** |
 | **CACI** | AI/ML Engineering Co-op | King of Prussia, PA | Nov&nbsp;6 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineering-Co-op---Spring-2027_334662-1)** |
@@ -131,10 +131,10 @@
 | **Hearst** | WGAL News Intern - 2027 Spring<br><sub>🎓 Current students (required)</sub> | Lancaster, PA | Nov&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4472833009)** |
 | **RTX** | Systems Engineering Co-op | Richardson, TX | Nov&nbsp;5 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216)** |
 | **Center for Strategic and International Studies** | Spring Intern, Americas Program | Washington, D.C | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009)** |
-| **Samsung Research America** | 2027 Spring Intern, Robotics Lab<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
+| **Samsung Research America** | Robotics Lab Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
+| **SharkNinja** | Product Development Co-op | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
 | **SharkNinja** | Spring 2027: CMF Industrial Design Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006)** |
 | **SharkNinja** | Spring 2027: Design & Engineering Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726759006)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
 | **SharkNinja** | Spring 2027: Product Integrity Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006)** |
 | **Tesla** | Product Management Intern - Product Management - Megapack Services 3 | Palo Alto, CA | Nov&nbsp;4 | **[Apply](https://www.tesla.com/careers/search/job/288805)** |
 | **Bose** | Software/DSP Research Engineer Co-op | Framingham, MA | Nov&nbsp;3 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369)** |
@@ -149,7 +149,6 @@
 | **Noblis** | Applied Research Intern | United States | Oct&nbsp;29 | **[Apply](https://careers.noblis.org/jobs/28089?icims=1&lang=en-us)** |
 | **Rocket Lab** | Quality Engineering Intern Spring 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Oct&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003)** |
 | **Signify** | Product Management Intern | Peachtree City, GA | Oct&nbsp;29 | **[Apply](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Peachtree-City/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366870)** |
-| **Vestmark** | Cloud Engineer Co-op | Wakefield, MA (Hybrid) | Oct&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712)** |
 | **First Solar** | Treasury Analyst Intern (Spring 2027) | Phoenix, AZ | Oct&nbsp;28 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026435)** |
 | **RTX** | Hardware Electrical Engineering Co-op | Cambridge, MA | Oct&nbsp;28 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598)** |
 | **SharkNinja** | Spring 2027: Mechanical Engineering Co-op, Ninja (January to June) | Needham, MA | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720340006)** |
@@ -163,6 +162,7 @@
 | **First Solar** | Development Engineering Intern (Spring 2027) | Santa Clara, CA | Oct&nbsp;26 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026419)** |
 | **Hearst** | Intern | Winter Park, FL | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466478009)** |
 | **Path Robotics** | Manufacturing Design Engineering Internship - Spring 2027 | Columbus, Ohio | Oct&nbsp;23 | **[Apply](https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002)** |
+| **Crystal Dynamics** | Gameplay Engineer Intern<br><sub>🎓 Expected 2026 graduation (stated)</sub> | Remote in USA | Oct&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005)** |
 | **International Rescue Committee** | Development Data and Research Intern | Silver Spring, MD | Oct&nbsp;22 | **[Apply](https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Silver-Spring-MD-USA/Development-Data-and-Research-Intern----Spring2027-_JR00005497)** |
 | **Symbotic** | Machine Learning Ops Co-op | Wilmington, MA | Oct&nbsp;22 | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op--Machine-Learning-Ops_R8327)** |
 | **Tesla** | Internship - Product Management - Megapack Services - Winter/Spring 2027 | Fremont, CA | Oct&nbsp;22 | **[Apply](https://www.tesla.com/careers/search/job/287443)** |
@@ -173,11 +173,11 @@
 | **Johnson & Johnson** | Data Operations & Analytics Spring Co-op | Somerset County, NJ; Hopewell Township, NJ | Oct&nbsp;15 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Somerset-New-Jersey-United-States-of-America/Data-Operations---Analytics-Spring-Co-op_R-104450)** |
 | **Johnson & Johnson** | Technology IM R&D Co-op | Raritan, NJ | Oct&nbsp;15 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Technology-Off-Cycle-Co-Op_R-099204)** |
 | **Rivian** | Software Engineer Intern Co-op - Machine Learning Research - Perception | Palo Alto, CA | Oct&nbsp;15 | **[Apply](https://careers.rivian.com/jobs/33801?icims=1)** |
+| **Groma** | Finance Systems Co-op | Boston, MA | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
 | **Nissan Global** | Machine Learning Research Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Mapping-Intern---Spring-2027---Santa-Clara--CA_R00214261)** |
 | **Nissan Global** | Machine Learning Research Perception Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00215332)** |
 | **Nissan Global** | Machine Learning Research Perception Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00214260)** |
 | **SharkNinja** | Spring 2027: Product Design Engineering Co-op, Shark (January to June) | Needham, MA | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720273006)** |
-| **Groma** | Spring 2027 Finance Systems Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
 | **Groma** | Spring 2027 Property Operations Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743488005)** |
 | **Rivian** | Electronics Design Engineering Intern - Low Voltage Electronics | Champaign, IL | Oct&nbsp;13 | **[Apply](https://careers.rivian.com/jobs/34370?icims=1)** |
 | **Carlisle Companies** | Product Management Intern | Carlisle, PA | Oct&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/Carlisle/3743990016055226)** |
@@ -261,8 +261,8 @@
 | **The Exploration Company** | Software Intern - Software<br><sub>🎓 Current students (stated)</sub> | LA | Sep&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe/application?embed=true)** |
 | **Hermeus** | Structures/Mechanical Engineering Intern - Spring/Fall 2027<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761)** |
 | **CACI** | Embedded Software Engineer Co-op | Danbury, CT | Sep&nbsp;1 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368)** |
+| **Freeform** | Electrical Engineer Intern<br><sub>🎓 Current students (required)</sub> | LA | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7982398003)** |
 | **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Aug&nbsp;31 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884)** |
-| **Freeform** | Electrical Engineering Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7982398003)** |
 | **Integra FEC** | (SPRING) Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406093008)** |
 | **Thea Energy** | Test Engineering Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Kearny, NJ | Aug&nbsp;27 | **[Apply](https://jobs.lever.co/thea.energy/5912ba14-1003-4f4f-84f2-74f7155e49ad)** |
 | **Johnson & Johnson** | Data Science Co-op - Spring 2027 | Cincinnati, OH | Aug&nbsp;26 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Data-Science-Co-Op--Spring-2027_R-095743)** |
@@ -292,7 +292,6 @@
 | **GE Aerospace** | Engines Engineering Co-op, Computer/Software Engineering (Spring 2027, Returning Students) 🛂 🇺🇸 | Cincinnati, OH / Lynn, MA | Jun&nbsp;14 | **[Apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5030073EXTERNALENGLOBAL/Engines-Engineering-Co-op-Computer-or-Software-Engineering-US-Spring-2027-Returning-Students)** |
 | **Blue Origin** | Avionics Software Intern (Spring 2027) 🇺🇸 | Seattle, WA (multiple US) | Jun&nbsp;10 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027-Avionics-Software-Internship---Undergraduate_R66213)** |
 | **Blue Origin** | Software Developer Intern (Spring 2027) 🇺🇸 | Seattle, WA (multiple US) | Jun&nbsp;10 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027--Software-Developer-Internship---Undergraduate_R66216)** |
-| **TransMarket Group** | Quantitative Trader Intern<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, Illinois | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007)** |
 | **GE Appliances** | Digital Technology Intern (Spring 2027) | Louisville, KY | Jun&nbsp;1 | **[Apply](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Digital-Technology-Spring-2027-Intern_REQ-25831)** |
 | **ASM** | Software Engineering Intern (Spring 2027) | United States | Apr&nbsp;23 | **[Apply](https://www.asm.com/open-vacancies/software-engineering-intern-spring-2027-4830113101?gh_jid=4830113101)** |
 | **AMEND Consulting** | Analyst - Co-op/Internship | Cincinnati, Ohio | Jun&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4005823009)** |
@@ -307,6 +306,7 @@
 | **GE Vernova** | GE Vernova Steam Service Engineering Co-op - Spring 2027 | Richmond USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-1)** |
 | **GE Vernova** | GE Vernova Steam Service Engineering Co-op - Spring 2027 | Richmond USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061867-3)** |
 | **Greif** | 2027 Spring Engineering Co-Op | Taylors-SC 873 Alexander Dr | — | **[Apply](https://greif.wd5.myworkdayjobs.com/Greif/job/Taylors-SC-873-Alexander-Dr/XMLNAME-2027-Chemical-Engineering-Co-Op_035547)** |
+| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | USA | — | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957)** |
 | **IKO North America** | Reliability Engineering Internship - Spring 2027 | Sumas, WA | — | **[Apply](https://iko.wd3.myworkdayjobs.com/IKO_Careers/job/Sumas-WA/Reliability-Engineering-Internship---Spring-2027_REQ-14290)** |
 | **Johnson & Johnson** | Quality Engineering Co-op– Spring 2027 | Cincinnati, Ohio | — | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Engineering-Co-op--Spring-2027_R-095789)** |
 | **Johnson & Johnson** | Software Engineering Co-Op - Spring 2027 | Cincinnati, OH | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741)** |

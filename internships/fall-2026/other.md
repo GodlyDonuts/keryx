@@ -2,13 +2,13 @@
 
 [← All listings](../../README.md) · **23 open roles** · newest first
 
-[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 36 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **OneEthos** | R&D Intern (Fall 2026/Spring-Summer 2027) | United States - Remote | Oct&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459193009)** |
+| **OneEthos** | Research and Development Intern | Remote in USA | Oct&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459193009)** |
 | **Valmont** | Product Analyst Intern | Nebraska, Valley, NE | Oct&nbsp;12 | **[Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Product-Analyst-Intern--Part-Time-_R29081)** |
 | **Center for Strategic and International Studies** | Intern--Global Health Policy Center (Fall 2026) | Washington, D.C | Sep&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4406652009)** |
 | **Stantec** | Roadway Design Co-op Student - Infrastructure (Fall 2026/Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Raleigh, NC | Sep&nbsp;2 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007497)** |
@@ -26,7 +26,7 @@
 | **Architect Labs** | Member of Technical Staff Research Intern | Palo Alto, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/architect/1999377b-b23b-461f-b79a-d4edce0d46b1/application?embed=true)** |
 | **Dexmate** | Research Intern | Fremont, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/dexmate/9361af41-d1e4-4b27-be37-683685bf48dc/application?embed=true)** |
 | **LightGuide, Inc** | Product Innovation Co-op | Wixom, MI | Jul&nbsp;21 | **[Apply](https://ats.rippling.com/lightguide/jobs/1675cecb-fa30-4ea6-9946-7f8a4ac83408)** |
-| **Center for Strategic and International Studies** | Research Intern - Economics Program (Fall 2026) | Washington, D.C | Jul&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009)** |
+| **Center for Strategic and International Studies** | Research Intern - Economics Program | Washington, DC | Jul&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009)** |
 | **Nationwide Children's Hospital** | Research Intern | Columbus, OH | Jul&nbsp;4 | **[Apply](https://nationwidechildrens.wd5.myworkdayjobs.com/en-US/NCHCareers/job/Main-Campus-Columbus-OH/Research-Intern_R-25571)** |
 | **Block** | Applied Research Intern PhD / Graduate Co-op | Oakland, CA | Jun&nbsp;9 | **[Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008)** |
 | **ByteDance** | Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Prog… | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7629159746370406661/detail)** |

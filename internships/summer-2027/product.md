@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **184 open roles** · newest first
 
-[All](../summer-2027.md) 4,889 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
+[All](../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -66,7 +66,7 @@
 | **Planet** | Intern, Engineering Program Management | San Francisco, CA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771)** |
 | **Midwest BankCentre** | Digital Product Management Intern | St. Louis, MO | Dec&nbsp;7 | **[Apply](https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465)** |
 | **NVIDIA** | Product Management MBA Intern | Canada, Santa Clara, CA | Dec&nbsp;7 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440)** |
-| **Tanium** | Product Management Intern – Summer 2027<br><sub>🎓 Graduating Spring 2028–Fall 2027 (stated) · 🎓 Current students (stated)</sub> | Addison, TX (Hybrid); Bellevue, WA (Hybrid) +2 more | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019)** |
+| **Tanium** | Product Management Intern<br><sub>🎓 Graduating Spring 2028–Fall 2027 (stated) · 🎓 Current students (stated)</sub> | Durham, NC; Walnut Creek, CA +2 more | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019)** |
 | **Panduit** | Product Management Intern | Tinley Park, IL | Dec&nbsp;3 | **[Apply](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438)** |
 | **TE Connectivity** | Product Management Intern | Middletown, PA | Dec&nbsp;3 | **[Apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)** |
 | **WoodmenLife** | Product Owner Intern | Omaha, NE | Dec&nbsp;3 | **[Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009)** |
@@ -119,7 +119,7 @@
 | **TikTok** | Creative Product Manager Intern - Multiple Teams | San Jose, CA | Oct&nbsp;9 | **[Apply](https://lifeattiktok.com/search/7693732178706974981)** |
 | **Vertiv** | Energy Storage Product Management Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;9 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
 | **Mohawk** | Product Management Intern | Calhoun, GA | Oct&nbsp;5 | **[Apply](https://careers.mohawkind.com/mohawk/job/Calhoun-Product-Management-Intern-Summer-2027-Geor-30701/1436568500/?ats=successfactors)** |
-| **C3.ai** | AI Product Manager - MBA Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002)** |
+| **C3.ai** | AI Product Manager Intern<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002)** |
 | **C3.ai** | AI Product Manager Intern - Summer 2027 | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://c3.ai/job-description/8860563002?gh_jid=8860563002)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82784)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/82784)** |

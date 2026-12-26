@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **798 open roles** · newest first
+[← All listings](../../../README.md) · **811 open roles** · newest first
 
-[All](../../unscheduled.md) 2,834 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 549 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 446 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 647 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 69 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 292
+[All](../../unscheduled.md) 2,861 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 70 &nbsp;·&nbsp; [🔬 Research, business & other](../other.md) 294
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Canonical** | Software Engineer - Secure Container Images | Remote in Christmas Island; Remote in Mali +251 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/canonical/jobs/8130859)** |
+| **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
+| **Fidelity Investments** | Software Engineer - Leap Program | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870)** |
+| **ITA International** | Junior Power Platform Developer | Remote in USA | Aug&nbsp;14 | **[Apply](https://careers-ita-intl.icims.com/jobs/4470/job?mobile=true&needsRedirect=false)** |
+| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002)** |
+| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696097002)** |
+| **TikTok** | Backend Software Engineer Graduate - Creation Platform | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673669198965278981)** |
+| **TikTok** | Software Engineer Graduate - Ads Infra | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673409179353139461)** |
+| **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673674252889246005)** |
 | **TikTok** | Software Engineer Graduate - Media Engine | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673667938889009461)** |
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
 | **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;14 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
@@ -54,6 +63,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Flexcompute** | Software Engineer - Infrastructure | Watertown, MA | Aug&nbsp;8 | **[Apply](https://apply.workable.com/flexcompute/j/143ECD1848/apply)** |
 | **ByteDance** | LLM Backend Engineer Graduate - Applied Machine Learning | San Jose, CA | Aug&nbsp;7 | **[Apply](https://jobs.bytedance.com/en/position/7667730992538585349/detail)** |
 | **ByteDance** | Software Development Engineer Graduate - Intent-Based Networking | San Jose, CA | Aug&nbsp;7 | **[Apply](https://jobs.bytedance.com/en/position/7671145911004842245/detail)** |
+| **Freeform** | Software Engineer New Grad | LA | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **InterImage** | Full Stack Developer - Entry/Associate Level | Columbia, MD | Aug&nbsp;7 | **[Apply](https://apply.workable.com/interimage/j/8DBD237A8E/apply)** |
 | **K2 Space** | Ground Software Engineer | Seattle, WA | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008)** |
 | **TikTok** | Backend Software Engineer Graduate - Data Lifecycle Management | San Jose, CA | Aug&nbsp;7 | **[Apply](https://lifeattiktok.com/search/7670391173613160757)** |
@@ -69,9 +79,10 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Veeva Systems** | Associate Software Engineer - Engineering Development Program | Boston, MA | Aug&nbsp;6 | **[Apply](https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd/apply)** |
 | **Edgewater IT** | Application Developer 1 | Loveland, CO; Lakewood, CO +3 more | Aug&nbsp;5 | **[Apply](https://careers-edgewaterit.icims.com/jobs/4760/job?mobile=true&needsRedirect=false)** |
 | **Medpace** | Shiny App Developer | Irving, TX | Aug&nbsp;5 | **[Apply](https://careers.medpace.com/jobs/12908?icims=1&lang=en-us)** |
-| **Muon Space** | Software Engineer, Entry-Level | San Jose, CA | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
+| **Muon Space** | Software Engineer - Entry-Level | San Jose, CA | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
 | **Qualcomm** | AI Software Core Software Engineer - AI Software Platform - Machine Learning Engineering | San Diego, CA | Aug&nbsp;5 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718120116)** |
 | **Qualcomm** | Entry Level & Senior Software Engineer - Core AI Software - Machine Learning Engineering | San Diego, CA | Aug&nbsp;5 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718018413)** |
+| **Roblox** | Software Engineer - Early Career | San Mateo, CA | Aug&nbsp;5 | **[Apply](https://careers.roblox.com/jobs/8072244?gh_jid=8072244)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Aug&nbsp;4 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322)** |
 | **ByteDance** | 3D Graphics Innovation Engineer - PICO Foundation-Developer Technology | San Jose, CA | Aug&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7667926830305528117/detail)** |
 | **TikTok** | Backend Software Engineer Graduate - Digital Content Center | San Jose, CA | Aug&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7668843238309824773)** |
@@ -151,6 +162,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Notion** | Software Engineer, Early Career (AI) | San Francisco, California | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28)** |
 | **Notion** | Software Engineer, Growth (Early Career) | San Francisco, California | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f)** |
 | **Pennsylvania State University** | Software Engineer | State College, PA | Jul&nbsp;6 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2)** |
+| **Headlands Tech Holdings** | Research Developer New Grad | London, UK; Chicago, IL | Jul&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |
 | **Ascensus** | Associate Software Engineer | Philadelphia, PA; Upper Dublin Township, PA | Jul&nbsp;4 | **[Apply](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Dresher-PA/Associate-Software-Engineer_R0021231)** |
 | **Northrop Grumman** | Principal Software Engineer/ Software Engineer | Oklahoma City, OK | Jul&nbsp;4 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Oklahoma-Oklahoma-City/SkillBridge-Principal-Software-Engineer--Software-Engineer_R10235154)** |
 | **Onto Innovation** | Senior Software Engineer | Burlington, MA | Jul&nbsp;4 | **[Apply](https://onto.wd1.myworkdayjobs.com/onto_careers/job/Wilmington-MA-Upton/Senior-Software-Engineer_R-4963)** |
@@ -207,9 +219,10 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;15 | **[Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382)** |
 | **TikTok** | Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;15 | **[Apply](https://lifeattiktok.com/search/7631061681279797509)** |
 | **AeroVironment** | Computer Network Operations Developer | Jessup, MD | Jun&nbsp;13 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/CNO-Developer_6358)** |
+| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;11 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
-| **Quantiq** | Software Developer- New Graduate | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
+| **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
 | **Super Micro Computer** | Software Engineer | San Jose, CA | Jun&nbsp;9 | **[Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors)** |
 | **Markon** | Software Engineer 0 | Fort Meade, MD | Jun&nbsp;8 | **[Apply](https://markonsolutions.jibeapply.com/jobs/8403?icims=1&lang=en-us)** |
 | **Markon** | Software Engineer Level 0 | Odenton, MD | Jun&nbsp;8 | **[Apply](https://careers-markon.icims.com/jobs/8403/job?mobile=true&needsRedirect=false)** |

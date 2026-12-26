@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **46 open roles** · newest first
 
-[All](../spring-2027.md) 329 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../spring-2027.md) 329 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research, business & other**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,8 +14,8 @@
 | **SharkNinja** | Social /Shark Social Studio Co-op Spring 2027 (January to June 2027)<br><sub>🎓 Current students (stated)</sub> | CA - Irvine | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4735290006)** |
 | **Rivian** | ADAS HW Systems Validation Intern | Champaign, IL | Dec&nbsp;9 | **[Apply](https://careers.rivian.com/jobs/39947?icims=1&lang=en-us)** |
 | **MongoDB** | 2027 - Tax Intern, New York City<br><sub>🎓 Graduating Fall 2027–Spring 2028 (stated)</sub> | New York City | Dec&nbsp;8 | **[Apply](https://www.mongodb.com/careers/job/?gh_jid=8462947)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Ninja (January to June)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January to June)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006)** |
+| **SharkNinja** | Product Development Co-op<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006)** |
+| **SharkNinja** | Product Development Co-op<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006)** |
 | **Power Digital** | B2B Copywriting Intern, Spring 2027<br><sub>🎓 Current students (required)</sub> | Remote - United States | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007)** |
 | **Formlabsinternships** | Build Team Intern (Winter/Spring 2027) | Somerville, MA | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911)** |
 | **Rivet Industries** | Intern, XR Team (Winter/Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Bellevue, WA | Nov&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf)** |
@@ -29,7 +29,7 @@
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006)** |
 | **Hearst** | WGAL News Intern - 2027 Spring<br><sub>🎓 Current students (required)</sub> | Lancaster, PA | Nov&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4472833009)** |
 | **Center for Strategic and International Studies** | Spring Intern, Americas Program | Washington, D.C | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
+| **SharkNinja** | Product Development Co-op | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
 | **SharkNinja** | Spring 2027: Product Integrity Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006)** |
 | **FGS Global** | Intern, Social Media & Digital Strategy | Washington, District of Columbia | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/fgsglobal/jobs/5281319007)** |
 | **SharkNinja** | Spring 2027: HW UX/UI Design Co-op (January through June) | Needham, MA | Oct&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006)** |
@@ -38,7 +38,7 @@
 | **Center for Strategic and International Studies** | Intern, Communications (Spring 2027) | Washington, D.C | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009)** |
 | **Hearst** | Intern | Winter Park, FL | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466478009)** |
 | **Illumio** | Security Research, Intern<br><sub>🎓 Expected Winter 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Sunnyvale, California - HQ | Oct&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260)** |
-| **Groma** | Spring 2027 Finance Systems Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
+| **Groma** | Finance Systems Co-op | Boston, MA | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
 | **Groma** | Spring 2027 Property Operations Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743488005)** |
 | **Rocket Lab** | Export Compliance Intern Spring 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003)** |
 | **Databricks** | Product Design Intern (2027 Start)<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated)</sub> | San Francisco, California; Seattle, Washington | Oct&nbsp;9 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002)** |

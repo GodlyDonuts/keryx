@@ -1,14 +1,13 @@
 # Fall 2026 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **60 open roles** · newest first
+[← All listings](../../README.md) · **59 open roles** · newest first
 
-[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 36 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 23
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 23
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Tanium** | AI Data Scientist Intern - Summer 2027<br><sub>🎓 Graduating Spring 2027–Fall 2026 (stated) · 🎓 Current students (preferred) · 🇺🇸 US citizens only</sub> | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472)** |
 | **Apache Industrial** | AI Implementation Intern | Houston, TX | Nov&nbsp;9 | **[Apply](https://apacheip.wd1.myworkdayjobs.com/apache_careers/job/Houston-Headquarters/AI-Implementation-Intern_R115510)** |
 | **Mass General Brigham** | Postdoctoral Fellow in Artificial Intelligence/Machine Learning for Maternal and Perioperative Care | Boston, MA | Oct&nbsp;9 | **[Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Fellow-in-AI-ML-for-Maternal-and-Perioperative-Care_RQ4082480)** |
 | **Biogen** | Co-op, Machine Learning Engineering | Remote | Oct&nbsp;6 | **[Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Machine-Learning-Engineering_REQ24310)** |
@@ -51,9 +50,10 @@
 | **Red Bull** | 2026 Internship, Fall - Data Science | Morristown, NJ | Jul&nbsp;22 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000139168339)** |
 | **Constellation Space** | Graduate Researcher Intern - Machine Learning | Seattle, WA | Jul&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/constellationspace/b763d4ba-7b77-479b-89a0-f632d9d02f4a/application?embed=true)** |
 | **onsemi** | Fall 2026 - AI & Data Analytics Intern<br><sub>🎓 Current students (stated)</sub> | Scottsdale, AZ | Jul&nbsp;15 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878)** |
+| **Argmax** | On-device AI Frameworks Engineer Intern | Palo Alto, CA; Union City, NJ | Jul&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/argmax/jobs/4067268009)** |
 | **Amcor** | AI Innovation Engineer Intern | Atlanta, GA | Jul&nbsp;13 | **[Apply](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/ASC-Atlanta-HQ-GA/AI-Innovation-Engineer_REQ_93190)** |
 | **1X** | AI Residency Intern | San Carlos, CA | Jul&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application)** |
-| **Bot Auto** | Intern, Deep Learning Engineer | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
+| **Bot Auto** | Deep Learning Engineer Intern | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
 | **NVIDIA** | Applied Research Intern, NLP - Fall 2026 | US, CA, Santa Clara | Jul&nbsp;1 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488)** |
 | **Tesla** | Machine Learning Intern - AI Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275331)** |
 | **Tesla** | RL Engineer Intern - RL Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275494)** |
@@ -66,5 +66,4 @@
 | **TMEIC** | Intern - Applications, AI and Machine Learning<br><sub>🛂 No visa sponsorship</sub> | Roanoke, VA | May&nbsp;1 | **[Apply](https://apply.workable.com/tmeic-corporation-americas/j/FD4C9770FF/)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;21 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22741)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;21 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22741)** |
-| **Argmax** | On-device AI Frameworks Engineer (Intern) | Palo Alto, CA | Nov&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/argmax/jobs/4067268009)** |
 | **Clinical Ink** | Data Management Intern | Horsham, PA | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/ClinicalInk/89163444)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../README.md) · **3,809 open roles** · newest first
+[← All listings](../README.md) · **3,810 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 783 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 797
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 73 &nbsp;·&nbsp; [🔬 Research, business & other](unscheduled/other.md) 797
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -113,6 +113,7 @@ Page 1 of 8 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **SK hynix memory solutions America Inc.** | Embedded Software Engineer Intern | San Jose, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af50eca3a9a26aee70a2c84?utm_campaign=1079&utm_source=git) |
 | **Solar Turbines** | 2027 Business Analyst Intern | San Diego, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a8fa9f90bd89e205d247619?utm_campaign=1067&utm_source=git) |
 | **WhiteOptics LLC** | Finance AI Product Management Intern - Onsite | Atlanta, GA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b015e2edf73191d2e6b1137?utm_campaign=1047&utm_source=git) |
+| **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | Dec&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |
 | **Aptiv** | AI Product Analyst Intern | San Diego, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad7f1b1e4b94611ab84ab0d?utm_campaign=1047&utm_source=git) |
 | **Arkansas Blue Cross and Blue Shield** | Enterprise System Team Developer Intern | Little Rock, AR | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1095e7a32d5866a7ba8377?utm_campaign=1079&utm_source=git) |
 | **Concordia Plan Services** | Product Solutions Intern | St. Louis, MO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6aba9c4ad2914e9273eec400?utm_campaign=1047&utm_source=git) |
@@ -189,7 +190,6 @@ Page 1 of 8 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **REGENT** | Hydrodynamics Engineering Intern | North Kingstown, Rhode Island | Dec&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130)** |
 | **South Jersey Industries** | Data Analytics Intern | Folsom, NJ | Dec&nbsp;23 | **[Apply](https://sjindustries.wd1.myworkdayjobs.com/SJI/job/Folsom-NJ/Engineering-Design-Intern_R4369)** |
 | **Tencent** | Data Science Intern | US-California-Palo Alto | Dec&nbsp;23 | **[Apply](https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213)** |
-| **The Campbell's Company** | Business Analyst (Co-op), DA&AI | United States | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a2c15cdc260bb1b8ae146ef?utm_campaign=1067&utm_source=git) |
 | **The Campbell's Company** | Business Analyst (Co-op), DA&AI | USA - Remote | Dec&nbsp;23 | **[Apply](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914)** |
 | **TikTok** | AI Product Manager Intern (TikTok-Product-OpenPlatform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27cb568adab3bec5610487?utm_campaign=1047&utm_source=git) |
 | **TikTok** | AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b12417ccb4e76ecee63ec68?utm_campaign=1047&utm_source=git) |

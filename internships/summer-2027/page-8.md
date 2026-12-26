@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **4,889 open roles** · newest first
+[← All listings](../../README.md) · **4,888 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,486 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 959 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,008 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research, business & other](other.md) 704
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Hormel Foods** | Maintenance Engineering Intern - Summer 2027 - Campus Recruiting (Multiple Locations)<br><sub>🎓 Graduating Dec 2026–May 2028 (required)</sub> | Austin, MN | Sep&nbsp;4 | **[Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/35729)** |
-| **Hunt Oil Company** | Drilling & Completions Engineer Intern - Summer 2027 | Dallas, TX | Sep&nbsp;4 | **[Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1057)** |
-| **Hy-Vee** | Cyber Security Intern- Summer 2027 | Corporate Office; Westown Pkwy. +2 more | Sep&nbsp;4 | **[Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Cyber-Security-Intern--Summer-2027_R250153)** |
 | **Hy-Vee** | Digital Software Engineering Intern - Summer 2027 | Corporate Office; Westown Pkwy. +2 more | Sep&nbsp;4 | **[Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Digital-Software-Engineering-Intern---Summer-2027_R250133)** |
 | **Marvell** | Firmware Engineer Intern | Santa Clara, CA; Westlake Village, CA | Sep&nbsp;4 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461)** |
 | **Marvell** | Firmware Engineer Intern | Santa Clara, CA | Sep&nbsp;4 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513)** |
@@ -182,7 +179,7 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **ByteDance** | Cloud Acceleration Research Intern - DPU & AI Infra | Seattle, WA | Aug&nbsp;31 | **[Apply](https://jobs.bytedance.com/en/position/7679562740656933125/detail)** |
 | **ByteDance** | Cloud Acceleration Research Intern - DPU & AI Infra | San Jose, CA | Aug&nbsp;31 | **[Apply](https://jobs.bytedance.com/en/position/7679552807864879365/detail)** |
 | **C3.ai** | Data Scientist Intern - Summer 2027 | Redwood City, CA | Aug&nbsp;31 | **[Apply](https://c3.ai/job-description/8738918002?gh_jid=8738918002)** |
-| **C3.ai** | Software Engineer - Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002)** |
+| **C3.ai** | Software Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002)** |
 | **C3.ai** | Software Engineer Intern | Redwood City, CA | Aug&nbsp;31 | **[Apply](https://c3.ai/job-description/8739037002?gh_jid=8739037002)** |
 | **CACI** | Software Engineering Co-op - Spring & Summer 2027 | Danbury, CT | Aug&nbsp;31 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Software-Engineering-Co-op---Spring---Summer-2027_331356-1)** |
 | **CACI** | Software Engineering Co-op - Summer & Fall 2027 | Danbury, CT | Aug&nbsp;31 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Software-Engineering-Co-op---Summer---Fall-2027_331354)** |
@@ -310,14 +307,14 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Pittsburgh, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381639009)** |
 | **Brunswick** | G3 Software Engineer Intern | Oshkosh, WI | Aug&nbsp;25 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160)** |
 | **Brunswick** | Product Management Intern - Oils & Lubricants | Fond du Lac, WI | Aug&nbsp;25 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213)** |
-| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | IL-Bloomington; WI-SunPrairie | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
-| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | WI-Sun Prairie; IL-Bloomington | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
+| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
+| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
 | **DTCC** | Application Developer Intern<br><sub>🎓 Expected May 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Tampa, FL; Dallas, TX +1 more | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214459)** |
 | **DTCC** | Data Solutions Intern - Internship Program<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Boston, MA; Tampa, FL | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214478)** |
 | **DTCC** | Product Management Intern - 2027 Internship Program<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Tampa, FL; Jersey City, NJ | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410)** |
 | **DV Trading** | Futures & Options Trading Analyst Intern - Summer 2027<br><sub>🎓 Current students (required)</sub> | New York | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4722749005)** |
-| **Esri** | GIS Engineering Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
-| **Esri** | Software Development Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007)** |
+| **Esri** | GIS Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
+| **Esri** | Software Development Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007)** |
 | **Honeywell** | Artificial Intelligence/Machine Learning - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522)** |
 | **Honeywell** | Artificial Intelligence/Machine Learning - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155522)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524)** |
@@ -358,11 +355,11 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Software Engineering Co-op (Summer/Fall 2027) (Onsite)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-131 | Aug&nbsp;25 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer-Fall-2027---Onsite-_01869518)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-AZ-TUCSON-M10 | Aug&nbsp;25 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Software-Engineering-Intern--Summer-2027-_01869473)** |
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Dallas<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Irving, Texas | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5405219008)** |
-| **Verkada** | Backend Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
-| **Verkada** | Embedded Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
-| **Verkada** | Frontend Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
-| **Verkada** | Mobile Software Engineering Intern 2027<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
-| **Verkada** | Security Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
+| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
+| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
+| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
+| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
+| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
 | **Vertiv** | DC Power Product Management MBA Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;25 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Ft. Lauderdale, FL | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380264009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Memphis, TN | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380953009)** |
@@ -403,7 +400,7 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **TikTok** | AI Product Manager Intern - Product Social | San Jose, CA | Aug&nbsp;22 | **[Apply](https://lifeattiktok.com/search/7675616554318596357)** |
 | **TikTok** | Product Manager Intern - Content and Service Ads | San Jose, CA | Aug&nbsp;22 | **[Apply](https://lifeattiktok.com/search/7676283436713593093)** |
 | **TikTok** | Software Engineer Intern | San Jose, CA | Aug&nbsp;22 | **[Apply](https://lifeattiktok.com/search/7676276048527214901)** |
-| **C3.ai** | Data Science - Intern (Summer 2027) | Redwood City, CA | Aug&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002)** |
+| **C3.ai** | Data Scientist Intern | Redwood City, CA | Aug&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002)** |
 | **GE Vernova** | Project Engineer Intern - Summer 2027 | Bellevue, WA | Aug&nbsp;21 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-1)** |
 | **GE Vernova** | Project Engineer Intern - Summer 2027 | Bellevue, WA | Aug&nbsp;21 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2)** |
 | **HP Inc** | Software Intern | Austin, TX; Spring, TX +1 more | Aug&nbsp;21 | **[Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)** |
@@ -490,7 +487,7 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Intern - CDN Platform | San Jose, CA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673636205233490181/detail)** |
 | **ByteDance** | Self-Built Engineer Intern - CDN Platform | San Jose, CA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673617571165620533/detail)** |
 | **ByteDance** | Self-Built Engineer Intern - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673608499872827701/detail)** |
-| **Freeform** | Software Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003)** |
+| **Freeform** | Software Engineer Intern - Summer 2027<br><sub>🎓 Current students (required)</sub> | LA | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003)** |
 | **Motorola** | Android Platform Software Engineering Intern - Summer 2027<br><sub>🇺🇸 US citizens only</sub> | Plantation, FL, More | Aug&nbsp;14 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R67362-1)** |
 | **Notion** | Software Engineer Intern (Summer 2027)<br><sub>🎓 Graduating By Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, California | Aug&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c)** |
 | **RTX** | Electrical Computer-Aided Design Engineer Intern | Tucson, AZ | Aug&nbsp;14 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/EAP-Engineering-ECAD-Intern--Summer-2027-_01866716-1)** |
@@ -510,5 +507,8 @@ Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **The Nuclear Company** | Summer 2027 AI Applied Research Intern<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Washington, DC | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391923008)** |
 | **TikTok** | Product Manager Intern - Content and Services | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673337777708550405)** |
 | **TikTok** | Product Manager Intern - Scaled Growth | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673559305519794437)** |
+| **TikTok** | Product Solutions and Operations Intern - Commerce Ads | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673340525029673221)** |
+| **ByteDance** | Self-Built Engineer Intern - CDN Platform | San Jose, CA | Aug&nbsp;13 | **[Apply](https://jobs.bytedance.com/en/position/7670364362450733317/detail)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Salt Lake City, UT | Aug&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361721009)** |
 
 Page 8 of 10 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) **8** [9](page-9.md) [10](page-10.md) · [Older →](page-9.md)
