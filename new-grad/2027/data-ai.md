@@ -1,13 +1,14 @@
 # 2027 new-grad roles: 🤖 Data & AI
 
-[← All listings](../../README.md) · **17 open roles** · newest first
+[← All listings](../../README.md) · **18 open roles** · newest first
 
-[All](../2027.md) 1,164 &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+[All](../2027.md) 1,165 &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Regeneron** | 2027 Co-op Data Analytics & Digital Tools (IOPS) | Rensselaer, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6adca2f3389e06bb41ad6e91?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start | San Jose, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York City, New York; San Francisco, California | Dec&nbsp;23 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)** |
 | **TikTok** | Data Analyst Graduate (Supply Chain and Logistics- Fulfillment Centers Operations) - 2027 Start | Fontana, California | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a84f9b058ded76ad8fea2ce?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -15,7 +16,7 @@
 | **TikTok** | Data Scientist Graduate (Multimedia) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Atlassian** | Data Scientist, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b074aa520135524ca72b98f?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Atlassian** | Data Scientist, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | Nov&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed)** |
 | **Atlassian** | Machine Learning Engineer - 2027 Graduate | Seattle, WA | Sep&nbsp;24 | **[Apply](https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job)** |
 | **TikTok** | Machine Learning Engineer Graduate - Commerce Ads - 2027 Start | San Jose, CA | Aug&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7669711968024430853)** |

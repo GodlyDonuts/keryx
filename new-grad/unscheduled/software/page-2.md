@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **811 open roles** · newest first
 
-[All](../../unscheduled.md) 2,861 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 294
+[All](../../unscheduled.md) 2,863 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Canonical** | Software Engineer - Secure Container Images | Remote in Christmas Island; Remote in Mali +251 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/canonical/jobs/8130859)** |
-| **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
 | **Fidelity Investments** | Software Engineer - Leap Program | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870)** |
 | **ITA International** | Junior Power Platform Developer | Remote in USA | Aug&nbsp;14 | **[Apply](https://careers-ita-intl.icims.com/jobs/4470/job?mobile=true&needsRedirect=false)** |
 | **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002)** |
@@ -23,6 +21,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
 | **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;14 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
 | **zaimler** | Software Engineer - Query Engine | San Mateo, CA | Aug&nbsp;14 | **[Apply](https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply)** |
+| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Accenture** | Software Engineering Associate | Arlington County, Arlington, VA | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961)** |
 | **CACI** | IT Data Specialist | Washington, DC | Aug&nbsp;13 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/IT-Data-Specialist---Entry-Level_330605)** |
 | **Dunn Solutions Group** | Java Developer | Minneapolis, MN | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88657218)** |
@@ -33,13 +32,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Sigla** | Software Engineer | St. Louis, MO | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/SiglaLLC/743999662580203)** |
 | **TikTok** | Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7672530785573980421)** |
 | **TikTok** | Software Engineer Graduate - Recommendation Infrastructure | San Jose, CA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7673284715407886597)** |
-| **9to9 Software Solutions** | Entry Level .NET Developer | Louisville, CO | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047805)** |
-| **9to9 Software Solutions** | Entry Level Java Developer | Silver Creek, NY | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047363)** |
-| **9to9 Software Solutions** | Entry Level Java Developer | Elk Grove, CA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209089)** |
-| **9to9 Software Solutions** | Entry Level Software Developer | Randolph AFB, TX | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935)** |
-| **9to9 Software Solutions** | Entry Level Software Developer | Copperhill, TN | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473)** |
-| **9to9 Software Solutions** | Java Developer | Portland, OR | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047567)** |
-| **9to9 Software Solutions** | Software Developer | Pittsburgh, PA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209227)** |
 | **ByteDance** | AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD | Seattle, WA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7668855566150732037/detail)** |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7670355647603984693/detail)** |
 | **ByteDance** | Video/Image AI/ML Software Engineer Graduate - Multimedia | San Diego, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7670354624860703029/detail)** |
@@ -162,7 +154,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Notion** | Software Engineer, Early Career (AI) | San Francisco, California | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28)** |
 | **Notion** | Software Engineer, Growth (Early Career) | San Francisco, California | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f)** |
 | **Pennsylvania State University** | Software Engineer | State College, PA | Jul&nbsp;6 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2)** |
-| **Headlands Tech Holdings** | Research Developer New Grad | London, UK; Chicago, IL | Jul&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |
 | **Ascensus** | Associate Software Engineer | Philadelphia, PA; Upper Dublin Township, PA | Jul&nbsp;4 | **[Apply](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Dresher-PA/Associate-Software-Engineer_R0021231)** |
 | **Northrop Grumman** | Principal Software Engineer/ Software Engineer | Oklahoma City, OK | Jul&nbsp;4 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Oklahoma-Oklahoma-City/SkillBridge-Principal-Software-Engineer--Software-Engineer_R10235154)** |
 | **Onto Innovation** | Senior Software Engineer | Burlington, MA | Jul&nbsp;4 | **[Apply](https://onto.wd1.myworkdayjobs.com/onto_careers/job/Wilmington-MA-Upton/Senior-Software-Engineer_R-4963)** |
@@ -222,7 +213,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;11 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
-| **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
+| **Quantiq** | Software Developer- New Graduate | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
 | **Super Micro Computer** | Software Engineer | San Jose, CA | Jun&nbsp;9 | **[Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors)** |
 | **Markon** | Software Engineer 0 | Fort Meade, MD | Jun&nbsp;8 | **[Apply](https://markonsolutions.jibeapply.com/jobs/8403?icims=1&lang=en-us)** |
 | **Markon** | Software Engineer Level 0 | Odenton, MD | Jun&nbsp;8 | **[Apply](https://careers-markon.icims.com/jobs/8403/job?mobile=true&needsRedirect=false)** |
@@ -257,6 +248,13 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government | New York, NY | Jun&nbsp;2022 | **[Apply](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca)** |
 | **Palantir** | Software Engineer, New Grad | New York, NY | Jul&nbsp;2021 | **[Apply](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92)** |
 | **Palantir** | Software Engineer, New Grad | Denver, CO | Oct&nbsp;2020 | **[Apply](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Elk Grove, CA | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209089)** |
+| **9to9 Software Solutions** | Entry level software Developer | Copperhill, TN | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473)** |
+| **9to9 Software Solutions** | Entry level software Developer | Pittsburgh, PA | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209227)** |
+| **9to9 Software Solutions** | Entry Level .Net Developer | Louisville, CO | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047805)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Silver Creek, NY | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047363)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Portland, OR | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047567)** |
+| **9to9 Software Solutions** | Entry level software Developer | Randolph Air Force Base, TX | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Arizona City, AZ | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659664711)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Flower Mound, TX | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659489800)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | San Francisco, CA | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659380716)** |
@@ -282,6 +280,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **AG Technologies** | Hiring Entry Level Software Engineer | Chesterfield, MO | Apr&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/112718194)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Dallas, TX | Apr&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/112610151)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Dallas, TX | Feb&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/108734797)** |
+| **CACI** | Entry Level Software Engineer for DC Top Workplace 2014-2016! | Annapolis Junction, MD | Jan&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **DellFor Technologies** | Entry Level .Net Developer | Ohio, NY | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102104391)** |
 | **DellFor Technologies** | Entry Level .Net Developer | New Hampshire, OH | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102104086)** |
 | **DellFor Technologies** | Entry Level .Net Developer | Texas charter Township, MI | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102105123)** |
@@ -313,7 +312,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Beta Soft Systems** | Entry level QA/ Software tester | Fremont, CA | Jul&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/84234135)** |
 | **Beta Soft Systems** | Entry level Quality Assurance/ Software tester | California City, CA | Jul&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83880173)** |
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
+| **Marlabs** | Entry Level Programmer Analyst | Piscataway Township, NJ | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/83216249)** |
+| **Marlabs** | Entry Level Programmer / Developer | Piscataway Township, NJ | Apr&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/82334887)** |
 | **Boeing** | Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems) | USA - El Segundo, CA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Entry-Level-Command-and-Data-Handling-Network-Engineer--Autonomous-Navigation-Systems-_JR2026530181)** |
 | **CACI** | Early Career NASA Space Reactor – 1 Freedom Flight Software Development Engineer | Houston, TX | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Space-Reactor---1-Freedom-Flight-Software-Development-Engineer_330677)** |
 | **Cox** | Entry Level Software Engineer (Burlington, VT) | Burlington VT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Burlington-VT/Entry-Level-Software-Engineer--Burlington--VT-_R202679034)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../README.md) · **4,888 open roles** · newest first
+[← All listings](../README.md) · **4,898 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 184 &nbsp;·&nbsp; [🔬 Research & business](summer-2027/other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](summer-2027/other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Air Transport Services Group** | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | Dec&nbsp;26 | **[Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)** |
 | **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine… | Seattle, WA | Dec&nbsp;26 | **[Apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)** |
 | **Americo Financial Life and Annuity** | Software Development Intern | Kansas City, MO | Dec&nbsp;26 | **[Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)** |
 | **Applied Materials** | 2027 Summer Mechanical Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | Dec&nbsp;26 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2630657)** |
@@ -162,6 +163,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Lockheed Martin** | Software Engineer Intern - Space | Littleton, CO | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477854794)** |
 | **Lockheed Martin** | Software Engineer Intern - Technical, Space | Herndon, VA | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556)** |
 | **Los Angeles Capital** | Global Trading Intern | LA | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30)** |
+| **Mapei** | Analytics Specialist Intern<br><sub>🎓 Current students (stated)</sub> | Deerfield Beach, FL | Dec&nbsp;25 | **[Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868)** |
 | **Mars** | Summer 2027 Mars Food Engineering Internship – Greenville, Mississippi | USA-Mississippi-Greenville | Dec&nbsp;25 | **[Apply](https://mars.wd3.myworkdayjobs.com/external/job/USA-Mississippi-Greenville/Summer-2027-Mars-Food-Engineering-Internship---Greenville--Mississippi_R166741)** |
 | **Motorola Solutions** | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11f1bfcb4e76ecee63cdc8?utm_campaign=1066&utm_source=git) |
 | **New York Life Insurance Company** | IBM i Developer Intern | Tampa, FL | Dec&nbsp;25 | **[Apply](https://newyorklife.eightfold.ai/careers/job/45406361)** |
@@ -198,6 +200,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Stellantis** | Planning Student Program Intern - Data Analytics | Auburn Hills, MI, Remote in USA | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300)** |
 | **Susquehanna International Group** | Quantitative Systematic Trading Internship – Master's: Summer 2027 | Bala Cynwyd, Pennsylvania | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af4316b9aac15a56d824ee6?utm_campaign=1066&utm_source=git) |
 | **TDW** | Engineering Intern - Summer 2027 | Tulsa, OK | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afc8ad47df9c4ceafebaf0d?utm_campaign=1079&utm_source=git) |
+| **Tenet Healthcare** | Data Engineer Intern | Dallas, TX | Dec&nbsp;25 | **[Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)** |
 | **TowneBank** | Customer Information Systems Intern - Multiple Teams | Suffolk, VA | Dec&nbsp;25 | **[Apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc)** |
 | **Two Sigma** | Software Engineering Internship (Summer 2027) | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa06a0b3b5aa83237b08ec8?utm_campaign=1079&utm_source=git) |
 | **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Seattle, WA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d983e236dc79e96def3dd?utm_campaign=1047&utm_source=git) |
@@ -398,18 +401,18 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Sargent & Lundy** | AI & Automation Intern | Wilmington, DE | Dec&nbsp;21 | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857)** |
 | **Sargent & Lundy** | AI & Automation Intern | Chicago, IL | Dec&nbsp;21 | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986)** |
 | **Sargent & Lundy** | Software Engineer Intern - Summer 2027 | Chicago, IL | Dec&nbsp;21 | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889)** |
-| **SharkNinja** | Product Development Intern<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006)** |
+| **SharkNinja** | Summer 2027: Product Development Intern, Ninja (May to August)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006)** |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Denver, CO | Dec&nbsp;21 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460)** |
 | **Stantec** | Process Engineering Intern - Buildings (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Boise, ID | Dec&nbsp;21 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463)** |
 | **State Street** | Software Engineer/AI Engineering Technology Intern | Boston, MA; Quincy, MA | Dec&nbsp;21 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460)** |
 | **T-Mobile** | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, Washington | Dec&nbsp;21 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137)** |
 | **Tapestry** | 2027 MBA Intern, Strategic Partnerships & Commercial Launch<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Mountain View, CA (HQ) | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995732002)** |
 | **Tesla** | Embedded Software Engineer Intern | Palo Alto, CA | Dec&nbsp;21 | **[Apply](https://www.tesla.com/careers/search/job/293546)** |
-| **The Wonderful Company** | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA, LA | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968)** |
+| **The Wonderful Company** | Wonderful CSR Internship, Health and Wellness Data and Analytics | Los Angeles, CA | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968)** |
 | **Twenty-Six Defense** | Embedded Software Engineer Intern | Roanoke, VA | Dec&nbsp;21 | **[Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780)** |
 | **US Conec** | Engineering Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Fort Worth, Texas | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/usconec/jobs/4561943009)** |
 | **Verkada** | Hardware Engineer Co-op<br><sub>🎓 Expected 2028 graduation (stated)</sub> | San Mateo, CA | Dec&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007)** |
-| **AbbVie** | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Dec&nbsp;20 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)** |
+| **AbbVie** | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL | Dec&nbsp;20 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)** |
 | **DwyerOmega** | Applied AI Intern | Remote in USA | Dec&nbsp;20 | **[Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030)** |
 | **DwyerOmega** | Electrical Engineer Intern | Westerville, OH | Dec&nbsp;20 | **[Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1079)** |
 | **DwyerOmega** | Electrical Engineer Intern | Westerville, OH | Dec&nbsp;20 | **[Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1080)** |
@@ -429,7 +432,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington, VA; Herndon, VA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program)** |
 | **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA; Bellevue, WA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program)** |
 | **Amazon** | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program)** |
-| **Ambiq** | MCU Software Security Summer Intern<br><sub>🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Austin, Texas | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009)** |
+| **Ambiq** | MCU Software Security Intern<br><sub>🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Austin, TX | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009)** |
 | **American Family Insurance Group** | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | Dec&nbsp;18 | **[Apply](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1)** |
 | **American Family Insurance Group** | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | Dec&nbsp;18 | **[Apply](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1)** |
 | **Antares Nuclear** | Communications Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | DC | Dec&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da)** |
@@ -484,7 +487,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Infleqtion** | Software Engineer Intern | Boulder, CO | Dec&nbsp;18 | **[Apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply)** |
 | **Invesco** | Early Career Engineering Intern | Atlanta, GA | Dec&nbsp;18 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1)** |
 | **Invesco** | Early Career Intern - Engineering | Atlanta, GA | Dec&nbsp;18 | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341)** |
-| **Investure** | Software Engineer Intern | Charlottesville, VA | Dec&nbsp;18 | **[Apply](https://investure.bamboohr.com/careers/87/)** |
+| **Investure** | Software Engineer Intern Summer 2027 | Charlottesville, Virginia | Dec&nbsp;18 | **[Apply](https://investure.bamboohr.com/careers/87/)** |
 | **Kira** | AI Research Engineering Intern (Summer '27)<br><sub>🎓 Current students (stated)</sub> | New York | Dec&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e)** |
 | **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Dec&nbsp;18 | **[Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006)** |
 | **Learfield Amplify** | Marketing Data & Analyst Intern | Irvine, CA | Dec&nbsp;18 | **[Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1)** |
@@ -505,10 +508,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Pacific Fusion** | Summer 2027 Pulsed Power Engineering Internship<br><sub>🎓 Current students (stated)</sub> | Los Lunas, NM | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009)** |
 | **Planet** | Intern, RF Engineer | San Francisco, CA | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458221)** |
 | **Proofpoint** | Software Engineer Intern | Sunnyvale, CA | Dec&nbsp;18 | **[Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1)** |
+| **Publishers Circulation Fulfillment** | IT Intern - Software Development | Remote in USA | Dec&nbsp;18 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470)** |
 | **Rubrik** | Product Management Intern - Identity Resilience | Palo Alto, CA | Dec&nbsp;18 | **[Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140)** |
-| **Rubrik** | Product Management Intern - MBA | Palo Alto, CA | Dec&nbsp;18 | **[Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434)** |
-| **Rubrik** | Product Management Intern - MBA | Palo Alto, CA | Dec&nbsp;18 | **[Apply](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451)** |
-| **Rubrik** | Software Engineer Intern - Summer 2027 | Palo Alto, CA | Dec&nbsp;18 | **[Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334)** |
-| **Santander** | Data & Analytics Intern | Boston, MA | Dec&nbsp;18 | **[Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833)** |
 
 Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) · [Older →](summer-2027/page-2.md)

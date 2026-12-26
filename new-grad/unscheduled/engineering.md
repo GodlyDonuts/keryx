@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **648 open roles** · newest first
 
-[All](../unscheduled.md) 2,861 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 294
+[All](../unscheduled.md) 2,863 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -230,7 +230,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Bask Health** | Junior Product Engineer - Interactive Experiences | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply)** |
 | **Bask Health** | Product Engineer New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply)** |
 | **Liquid AI** | Member of Technical Staff - Research Engineer - Omni | Boston, MA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true)** |
-| **SharkNinja** | Forward Deployed Engineer - Entry Level - THE FIN | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
+| **SharkNinja** | Forward Deployed Engineer - Entry Level | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
 | **Johns Hopkins Applied Physics Laboratory** | Algorithm Development Engineer | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/60916?icims=1&lang=en-us)** |
 | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst New Grad - ISRT and BMC2 Applications | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us)** |
 | **UL Solutions** | Engineer – Electric Meters | Durham, NC; Melville, NY | Nov&nbsp;10 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11244)** |

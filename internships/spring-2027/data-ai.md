@@ -1,15 +1,14 @@
 # Spring 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **57 open roles** · newest first
+[← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../spring-2027.md) 329 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 46
+[All](../spring-2027.md) 326 &nbsp;·&nbsp; [💻 Software & IT](software.md) 59 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
-| **First Solar** | Data Science Intern - Device Characterization<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
 | **Siemens** | Research Intern - Machine Learning for Power Systems | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)** |
 | **Siemens** | Research Intern - Scientific Machine Learning for Physics and Simulation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)** |
@@ -33,7 +32,6 @@
 | **Eulerity** | Digital Marketing Intern - Technical AI & Automation | New York, NY | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4732314006)** |
 | **Tombras** | Data Science Intern | Knoxville, TN | Nov&nbsp;25 | **[Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9)** |
 | **Red Bull** | Data Science Intern | Morristown, NJ | Nov&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000163139699)** |
-| **MongoDB** | 2027 - AI and People Transformation Intern, NYC<br><sub>🎓 Graduating Fall 2027–Spring 2028 (stated)</sub> | New York City | Nov&nbsp;19 | **[Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940)** |
 | **Applied Materials** | System Data Scientist / Analyst Co-op | Gloucester, MA | Nov&nbsp;18 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-System-Data-Scientist--Analyst-Co-op--MS-or-Phd---Gloucester--MA_R2632175)** |
 | **DwyerOmega** | Applied AI Intern | Remote in USA | Nov&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822)** |
 | **CACI** | AI/ML Engineering Co-op | King of Prussia, PA | Nov&nbsp;6 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineering-Co-op---Spring-2027_334662-1)** |
@@ -47,21 +45,21 @@
 | **Nissan Global** | Machine Learning Research Perception Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00215332)** |
 | **Nissan Global** | Machine Learning Research Perception Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00214260)** |
 | **Tesla** | Data Analyst Intern - People Products | Palo Alto, CA; Austin, TX | Oct&nbsp;8 | **[Apply](https://www.tesla.com/careers/search/job/286085)** |
+| **Astera Labs** | Packaging Automation & Data Engineering Intern | San Jose, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005)** |
 | **American Enterprise Institute** | Spring Data Analyst and Education Policy Intern | Washington, DC | Oct&nbsp;5 | **[Apply](https://internships-aei.icims.com/jobs/2699/job?mobile=true&needsRedirect=false)** |
+| **First Solar** | Data Science Intern – Device Characterization (Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **Bose** | Data Science Co-op - NLP & GenAI | Framingham, MA; Atlanta, GA | Oct&nbsp;2 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251)** |
 | **FM Global** | Underwriting Systems & Analytics Intern | Johnston, RI | Oct&nbsp;1 | **[Apply](https://careers.fm.com/jobs/2143?icims=1&lang=en-us)** |
 | **Rivian** | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Oct&nbsp;1 | **[Apply](https://careers.rivian.com/jobs/33829?icims=1)** |
+| **Honeywell** | Artificial Intelligence/Machine Learning Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Sep&nbsp;29 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958)** |
 | **Honeywell** | Spring 2027 Artificial Intelligence/Machine Learning Co-Op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Sep&nbsp;29 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158958)** |
-| **Honeywell** | Spring 2027 Artificial Intelligence/Machine Learning Co-Op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Sep&nbsp;29 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958)** |
 | **onsemi** | AI & Data Engineering Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | San Jose, CA | Sep&nbsp;28 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506526)** |
-| **Astera Labs** | Packaging Automation & Data Engineering Intern (Spring 2027 - January Start) | San Jose, CA | Sep&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005)** |
 | **Chemours** | Data Visualization Analyst Intern | Remote in USA, Wilmington, DE | Sep&nbsp;14 | **[Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000)** |
-| **Integra FEC** | (SPRING) Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406093008)** |
+| **Integra FEC** | Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, TX | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406093008)** |
 | **Johnson & Johnson** | Data Science Co-op - Spring 2027 | Cincinnati, OH | Aug&nbsp;26 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Data-Science-Co-Op--Spring-2027_R-095743)** |
-| **The Nuclear Company** | Spring 2027 AI Applied Research Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391888008)** |
+| **The Nuclear Company** | AI Applied Research Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391888008)** |
 | **Medpace** | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Aug&nbsp;10 | **[Apply](https://careers.medpace.com/jobs/12921?icims=1)** |
 | **Omya** | Data Scientist Co-op | Cincinnati, OH | Aug&nbsp;10 | **[Apply](https://omya.wd3.myworkdayjobs.com/Omya/job/CincinnatiOH/Data-Scientist-Spring-Co-Op-2027_JR018275)** |
 | **The Nuclear Company** | Spring 2027 Data Science Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383218008)** |
 | **Delta Air Lines** | Reservations Co-op (Spring 2027, data analytics / process improvement) | Atlanta, GA | Jun&nbsp;23 | **[Apply](https://delta.avature.net/en_US/careers/JobDetail?jobId=32928)** |
-| **Databricks** | Data Science Intern (2027 Start)<br><sub>🎓 Graduating Fall 2027–Spring 2028 (stated)</sub> | Mountain View, California; San Francisco, California | Aug&nbsp;2023 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002)** |
 | **Vertex Pharmaceuticals** | Spring Co-Op 2027, Supply Chain Master Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1)** |

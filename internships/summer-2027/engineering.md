@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **1,007 open roles** · newest first
 
-[All](../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 184 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -100,13 +100,13 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Xcimer Energy** | Summer 2027 Internship - Systems Engineering<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;14 | **[Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84)** |
 | **Tesla** | Product Engineer Intern - Applications Engineering | Fremont, CA | Dec&nbsp;12 | **[Apply](https://www.tesla.com/careers/search/job/292724)** |
 | **MetOx International** | Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)<br><sub>🎓 Current students (required)</sub> | Houston, TX | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008)** |
-| **Ralliant** | Quantum Sensing Engineer Intern - Summer 2027<br><sub>🎓 Current students (required)</sub> | Beaverton, OR; Boulder, CO | Dec&nbsp;11 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316)** |
 | **Stantec** | Structural Engineering Intern - Mining (Summer 2027) | Chandler, AZ | Dec&nbsp;11 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | South Jordan, UT | Dec&nbsp;11 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101051)** |
 | **Adobe** | Design Engineer Intern | SF, San Jose, CA | Dec&nbsp;10 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616)** |
+| **Ralliant** | Quantum Sensing Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Boulder, CO | Dec&nbsp;10 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316)** |
 | **RTX** | Networking Research Engineer Intern | Cambridge, MA | Dec&nbsp;10 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546)** |
 | **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009)** |
-| **Acquired Data Solutions** | Intern: Test Integration Engineer | Rockville, Maryland | Dec&nbsp;9 | **[Apply](https://acquiredata.bamboohr.com/careers/26/)** |
+| **Acquired Data Solutions** | Test Integration Engineer Intern | Rockville, MD | Dec&nbsp;9 | **[Apply](https://acquiredata.bamboohr.com/careers/26/)** |
 | **Crane Co** | Test Engineer Intern | Lynnwood, WA | Dec&nbsp;9 | **[Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024)** |
 | **Forward Networks** | Productivity Engineering Intern | Santa Clara, CA | Dec&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003)** |
 | **KLA** | Systems Engineering Intern | Milpitas, CA | Dec&nbsp;9 | **[Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1)** |
@@ -152,6 +152,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Starfish Space** | Mechanical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Tukwila, Washington | Dec&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d)** |
 | **Starfish Space** | Satellite Systems Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Tukwila, Washington | Dec&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d)** |
 | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA | Dec&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165094193)** |
+| **City of Saint Paul** | GIS Engineering Intern | St Paul, MN | Dec&nbsp;2 | **[Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0)** |
 | **Michael Baker International** | Bridge Engineering Intern, Summer 2027 | Baltimore, MD | Dec&nbsp;2 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/310254)** |
 | **Michael Baker International** | Bridge Engineering Intern, Summer 2027 | Baltimore, MD | Dec&nbsp;2 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254)** |
 | **Stantec** | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI | Dec&nbsp;2 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068)** |
@@ -206,7 +207,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Aurora Innovation** | Safety & Systems Engineering Intern<br><sub>🎓 Current students (required)</sub> | Mountain View, CA | Nov&nbsp;19 | **[Apply](https://jobs.ashbyhq.com/aurora-operations-inc/058e3b3a-dd13-4736-84a8-b19d5de2c9f5)** |
 | **Lucid Motors** | Intern, Simulation & Virtualization Engineer, Summer 2027<br><sub>🎓 Current students (preferred)</sub> | Newark, CA | Nov&nbsp;19 | **[Apply](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007)** |
 | **Pivotal Software** | Internship, GNC Engineering (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Palo Alto, CA | Nov&nbsp;19 | **[Apply](https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d)** |
-| **Ralliant** | System Level Verification Engineer Intern | United States | Nov&nbsp;19 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168)** |
+| **Ralliant** | System Level Verification Engineer Intern (Summer 2027) | United States | Nov&nbsp;19 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168)** |
 | **Renesas Electronics** | Digital Design Engineer Intern | Duluth, GA | Nov&nbsp;19 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162544079)** |
 | **RTX** | Mechanical Engineering Intern (Summer 2027) | US-TX-MCKINNEY-513WD | Nov&nbsp;19 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Mechanical-Engineering-Intern--Summer-2027-_01888326)** |
 | **Scout Space** | GNC and Astrodynamics Engineering Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Reston, VA - Remote | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489233008)** |
@@ -296,7 +297,6 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **CRB** | Process Engineer Intern (Summer 2027) | Irvine, CA | Nov&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/CRB/744000159484249)** |
 | **Millennial Software Solutions** | Engineering Intern - Crucible Synthetic NEI | Chantilly, VA | Nov&nbsp;3 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634167)** |
 | **Millennial Software Solutions** | Engineering Intern - Forge Automated Code Assessment | Chantilly, VA | Nov&nbsp;3 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634228)** |
-| **Nex** | Summer 2027 / Game Engineer Intern (Sports & Fitness)<br><sub>🎓 Current students (required)</sub> | San Jose, California (Hybrid) | Nov&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/nex/jobs/5421056008)** |
 | **WSP** | Geotechnical Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Lakewood, CO | Nov&nbsp;3 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98596)** |
 | **Northrop Grumman** | Engineering Intern - Multiple Teams<br><sub>🇺🇸 US citizens only</sub> | Chandler, AZ | Nov&nbsp;2 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Engineering-Intern--Software-Mission-Assurance-Quality----Chandler-AZ_R10258848)** |
 | **Rocket Lab** | Ground Systems Engineering Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Middle River, MD | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003)** |
@@ -410,7 +410,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **RTX** | Systems Engineer Intern | Marlborough, MA | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Systems-Engineering-Intern--Summer-2027-_01881158)** |
 | **Rugged Robotics** | Mechanical Engineering Intern/Co-op (Spring or Summer 2027) | Houston, TX | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005)** |
 | **SharkNinja** | Summer 2027: Mechanical Engineering Intern, Shark (May to August) | Needham, MA | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718812006)** |
-| **Stantec** | Civil/Transportation Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC | Oct&nbsp;8 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008210)** |
+| **Stantec** | Civil/Transportation Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC; Columbia, SC | Oct&nbsp;8 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008210)** |
 | **WSP** | MEP Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Dallas, TX | Oct&nbsp;8 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94561)** |
 | **Nissan Global** | Systems Engineer Intern - Summer 2027 | Canton, MS | Oct&nbsp;7 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882)** |
 | **Northrop Grumman** | Test Engineer Intern | Sunnyvale, CA | Oct&nbsp;7 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Test-Engineer-Intern---Sunnyvale-CA_R10255018-1)** |

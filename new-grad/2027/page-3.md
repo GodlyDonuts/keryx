@@ -1,8 +1,8 @@
 # 2027 new-grad roles
 
-[← All listings](../../README.md) · **1,164 open roles** · newest first
+[← All listings](../../README.md) · **1,165 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -59,6 +59,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **SBT Global** | Cloud Administrator - Bilingual - Korean | Irvine, CA | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017468966-cloud-administrator-bilingual-korean-?oga=true)** |
 | **SBT Global** | Jr. AI Developer - Korean Bilingual MUST | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016165776-jr-ai-developer-korean-bilingual-must?oga=true)** |
 | **SBT Global** | Junior Full Stack Developer - Bilingual in Korean | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016892096-junior-full-stack-developer-bilingual-in-korean?oga=true)** |
+| **Scale AI** | Software Engineer - New Grad<br><sub>🎓 Graduating Fall 2026–Spring 2027 (stated)</sub> | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005)** |
 | **SeatGeek** | Software Engineer - New Grad | New York City, NY | — | **[Apply](https://seatgeek.com/jobs/8227548?gh_jid=8227548)** |
 | **Sentinel Group** | Junior Fullstack Software Engineer | Wakefield, MA | — | **[Apply](https://sentinelgroup.applytojob.com/apply/Vjwkld3rI6/Junior-Fullstack-Software-Engineer)** |
 | **SharkNinja** | Associate Product Developer - Indoor Heated | Needham, MA | — | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4734116006)** |

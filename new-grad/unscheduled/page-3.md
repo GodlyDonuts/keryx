@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,861 open roles** · newest first
+[← All listings](../../README.md) · **2,863 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 294
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,11 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Lasting Change** | AI Applications Developer | Fort Wayne, IN | Nov&nbsp;9 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554)** |
 | **Markon** | Software Engineer Level 0 | Annapolis Junction, MD | Nov&nbsp;9 | **[Apply](https://markonsolutions.jibeapply.com/jobs/8806?icims=1&lang=en-us)** |
 | **National Laboratory of the Rockies** | Postdoctoral Researcher in Scientific Machine Learning and Cross-scale Predictive Modeling | Golden, CO | Nov&nbsp;9 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher-in-Scientific-Machine-Learning-and-Cross-scale-Predictive-Modeling_R14604)** |
 | **Planview** | Software Engineer 1 | Austin, TX | Nov&nbsp;9 | **[Apply](https://careers.planview.com/jobs/5149?icims=1&lang=en-us)** |
-| **Space Kinetic** | Electrical Design Engineer (Entry Level) | El Segundo, California | Nov&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008)** |
+| **Space Kinetic** | Electrical Design Engineer | Albuquerque, NM | Nov&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008)** |
 | **TTM Technologies** | Electrical Design Engineer 1 | Farmingdale, NY | Nov&nbsp;9 | **[Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517)** |
 | **Wolverine Trading** | C++ Software Engineer New Grad | Chicago, IL | Nov&nbsp;9 | **[Apply](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq)** |
 | **WSP** | Environmental Data Analytics Specialist | Seattle, WA; Redmond, WA +1 more | Nov&nbsp;9 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98898)** |
@@ -324,7 +325,6 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Nimble Robotics** | Forward Deployed Robotics Engineer | Cypress, TX | Oct&nbsp;15 | **[Apply](https://nimble.ai/careers?gh_jid=4453394009)** |
 | **PlusAI** | Senior Machine Learning Engineer - Perception | Santa Clara, CA | Oct&nbsp;15 | **[Apply](https://jobs.lever.co/plus-2/49900d1b-1074-4372-82b0-a5f33c038a8c/apply)** |
 | **Qualcomm** | DSP Micro-Architect RTL Engineer - ASIC Engineering | Austin, TX | Oct&nbsp;15 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721591743)** |
-| **SirenOpt** | Software Engineer - Early Career - C++ & Systems | San Leandro, CA | Oct&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **Walker Consultants** | Entry-Level Structural Engineer - Restoration | Ann Arbor, MI | Oct&nbsp;15 | **[Apply](https://jobs.lever.co/walkerconsultants/336688de-ea08-44cc-ad29-2997889a0526)** |
 | **ZS** | Decision Analytics Associate | Bethesda, MD | Oct&nbsp;15 | **[Apply](https://jobs.zs.com/jobs/63654?icims=1)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Oct&nbsp;14 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1)** |
@@ -339,6 +339,7 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **i360technologies** | Oracle Analytics FDI Developer | Washington, DC | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009)** |
 | **Keysight Technologies** | R&D Software Engineer - Electronic Measurement Systems | Colorado Springs, CO | Oct&nbsp;14 | **[Apply](https://jobs.keysight.com/jobs/55077?icims=1)** |
 | **SAIC** | Data Collector - TSA | California; Washington +7 more | Oct&nbsp;14 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2617897)** |
+| **SirenOpt** | Software Engineer (Early Career) – C++ & Systems | San Leandro, California | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **Texas Instruments** | Packaging Engineer - PhD | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017110)** |
 | **The Toro Company** | Electrical Design Engineer | Perry, OK | Oct&nbsp;14 | **[Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Electrical-Design-Engineer---Ditch-Witch_JR17643)** |
 | **TikTok** | Research Engineer New Grad - Realtime Codec Optimizations-Video Codec | San Diego, CA | Oct&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7670335888371927349)** |
@@ -509,6 +510,5 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Frontier Technology** | Associate Software Developer | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7097/job?mobile=true&needsRedirect=false)** |
 | **Frontier Technology** | Associate Software Developer | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7096/job?mobile=true&needsRedirect=false)** |
 | **Frontier Technology** | Early Career Associate Data Scientist | Norfolk, VA | Sep&nbsp;30 | **[Apply](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false)** |
-| **iManage** | Applied AI Engineer New Grad | Chicago, IL | Sep&nbsp;30 | **[Apply](https://imanagecom.applytojob.com/apply/2sEdqwy08T/Applied-AI-Engineer-New-Or-Recent-Grad)** |
 
 Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-4.md)

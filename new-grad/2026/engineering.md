@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **51 open roles** · newest first
 
-[All](../2026.md) 582 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
+[All](../2026.md) 586 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -23,7 +23,7 @@
 | **L3Harris Technologies** | Associate, Integration / Test Engineer 1 | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Artos AI** | Forward Deployed Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **RA Capital Management** | Quality Assurance Engineer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b103d560e58d1ef57a40046?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0bcfc59bb841665fae5e?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Technical Sourcer - Engineering - San Jose (Third-Party Associate) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4f24149469c0662034d7f6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Winthrop & Weinstine, P.A.** | Application Engineer | Minneapolis, MN | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bfc7c3e6a59afa76ca987?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **AUMOVIO** | Test Engineer | New Braunfels, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2a7f1e82ee6486b0b5121a?utm_campaign=Software%20Engineering&utm_source=1103) |

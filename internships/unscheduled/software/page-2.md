@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Generac** | Intern IT - Desk Support | Waukesha, WI - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287)** |
 | **General Dynamics Mission Systems** | Enterprise Software Asset Management Data Quality - Intern | Scottsdale, AZ +3 | — | **[Apply](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job)** |
 | **General Dynamics Mission Systems** | Network Developer Intern | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job)** |
 | **General Dynamics Mission Systems** | Software Intern Engineer | Dedham, MA | — | **[Apply](https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job)** |
@@ -53,7 +54,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **IDEMIA** | Software Engineering Internship - Enrollment and Credentialing Services | Brentwood, TN | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8642/software-engineering-internship---enrollment-and-credentialing-services/job)** |
 | **iHerb** | Software Development Intern | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/iherb/jobs/7776154003)** |
 | **IMEG** | Technology Design Intern - St. Louis, MO | St. Louis, MO | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/St-Louis-MO/Technology-Design-Intern---St-Louis--MO_R-16440)** |
-| **Impact Advisors** | Cloud ERP Implementation Intern | US Remote | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
+| **Impact Advisors** | Cloud ERP Implementation Intern | Remote - USA | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
 | **Innovative Defense Technologies** | AI Software Engineer Intern | Mount Laurel, NJ | — | **[Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960)** |
 | **Insmed Incorporated** | Summer Intern – Cloud/Application Security | NJ Corporate Headquarters | — | **[Apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cloud-Application-Security_R3879)** |
 | **Insmed Incorporated** | Summer Intern – Cybersecurity Operations & AI Automation | NJ Corporate Headquarters | — | **[Apply](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cybersecurity-Operations---AI-Automation_R3894)** |
@@ -188,6 +189,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Priceline** | Software Engineering - Web/Javascript - Northeastern Co-op | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818)** |
 | **Prologis** | IT Customer Experience Technologies Intern | Denver, Colorado | — | **[Apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829)** |
 | **Proofpoint** | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | — | **[Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092)** |
+| **Protagonist** | Software Engineering Intern<br><sub>🎓 Current students (required)</sub> | Washington, DC | — | **[Apply](https://job-boards.greenhouse.io/protagonist/jobs/6236620004)** |
 | **PURIS** | Software Engineering Intern | Minneapolis, MN | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029)** |
 | **QinetiQ** | Software Engineer Intern | Fort Belvoir, VA | — | **[Apply](https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job)** |
 | **RaceTrac** | IT Operations Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3… | — | **[Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/IT-Operations-Intern_R10021037)** |
@@ -213,7 +215,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **SambaNova Systems** | Cloud Platform Engineer Intern - San Jose | San Jose, CA | — | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004)** |
 | **Samsung** | Software Development Engineer - Intern | Mountain View, CA | — | **[Apply](https://sec.wd3.myworkdayjobs.com/en-US/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018)** |
 | **Schweitzer Engineering Laboratories** | IT Technician Intern | Indiana - West Lafayette | — | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/IT-Technician-Intern_2026-25247)** |
-| **SecurityMetrics** | Intern - Software Engineer | Orem, UT | — | **[Apply](https://securitymetrics.bamboohr.com/careers/215)** |
+| **SecurityMetrics** | Intern - Software Engineer | Orem, Utah | — | **[Apply](https://securitymetrics.bamboohr.com/careers/215/)** |
 | **Sedaro** | DevOps Intern | Arlington, Virginia | — | **[Apply](https://sedarotech.bamboohr.com/careers/96/)** |
 | **Sedaro** | Software Engineer Intern | Arlington, Virginia | — | **[Apply](https://sedarotech.bamboohr.com/careers/97/)** |
 | **SEL** | Software Engineer Intern | Boise, ID | — | **[Apply](https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Idaho---Boise/Software-Engineer-Intern_2026-22958)** |
@@ -251,7 +253,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Tencent** | IT Operations Intern | US-California-Palo Alto | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2)** |
 | **Tencent** | IT Operations Intern | US-California-Palo Alto | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-1)** |
 | **Tencent** | Site Reliability Engineer - SRE Intern — AI Infrastructure | Palo Alto, CA | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1)** |
-| **Texas Instruments** | Web Marketing Intern - Front-end Developer<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | — | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018753)** |
 | **The Aerospace Corporation** | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436)** |
 | **The Aerospace Corporation** | 2027 Defensive Cyber Operations Grad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106)** |
 | **The Aerospace Corporation** | 2027 Defensive Cyber Operations Undergrad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011)** |
@@ -264,7 +265,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **TruStage** | Information Technology - Quality Engineering Intern (Hybrid) | Madison, WI | — | **[Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Quality-Engineering-Intern--Hybrid-_R-012330)** |
 | **TruStage** | Information Technology - Technology Compliance Internship (Hybrid - Madison WI) | Madison, WI | — | **[Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375)** |
 | **Twenty-Six Defense** | Intern - Software Engineering | Roanoke, VA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/esacareersite/jobs/10780)** |
-| **Two Six Technologies** | Systems Software Engineering Intern<br><sub>🎓 Current students (required)</sub> | Arlington, VA | — | **[Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)** |
 | **Uber** | Software Engineering Intern - PhD | San Francisco, CA +2 | — | **[Apply](https://www.uber.com/global/en/careers/list/306243)** |
 | **UMB** | IT Quantum Intern | Kansas City MO | — | **[Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840)** |
 | **University of Maryland - College Park** | Intern, Office of Career Services - Technology Team | University of Maryland College Park | — | **[Apply](https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/Intern--Office-of-Career-Services---Technology-Team_JR104246-1)** |

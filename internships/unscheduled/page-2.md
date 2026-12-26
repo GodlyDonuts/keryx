@@ -54,7 +54,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **RAVE Aerospace** | Intern - Product Support Engineering | Brea | Dec&nbsp;8 | **[Apply](https://apply.workable.com/raveaerospace/j/567199A75F/)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL | Dec&nbsp;8 | **[Apply](https://jobs.renesas.com/job/intern-process-engineer-in-palm-bay-florida-united-states-jid-7748)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, Florida | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959)** |
-| **Samsung Semiconductor** | Intern - Generative AI Software Engineer | San Diego, CA +1 | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
+| **Samsung** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scra… | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
 | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | Dec&nbsp;8 | **[Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd)** |
 | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017276176)** |
 | **AbbVie** | 2027 Drug Product Design and Development Intern (PhD) | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017282886)** |
@@ -171,7 +171,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Lucid Motors** | Sales Operations Intern<br><sub>🎓 Current students (stated)</sub> | Amsterdam, NH | Dec&nbsp;2 | **[Apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007)** |
 | **Mayo Clinic** | Intern- Computational Pathology and AI<br><sub>🛂 No visa sponsorship</sub> | Rochester, MN | Dec&nbsp;2 | **[Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828)** |
 | **Minitab** | Accounting (Accounts Receivables) Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200386003)** |
-| **Minitab** | DevOps Software Engineering Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
+| **Minitab** | DevOps Software Engineering Intern | State College, PA | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
 | **Quest Diagnostics** | Summer Intern - Biomedical Engineering | Lenexa, KS | Dec&nbsp;2 | **[Apply](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75263)** |
 | **Sundt** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12026)** |
 | **Sundt Construction** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/12026)** |
@@ -362,7 +362,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Samsung** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)** |
 | **Samsung** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)** |
 | **Samsung** | Intern, HBM Memory Architecture<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11911)** |
 | **Toyota Research Institute** | Robotics Intern, Program Management and Operations<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;18 | **[Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8)** |
@@ -408,7 +408,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Intuitive Surgical** | Clinical Research Engineering Intern | Sunnyvale, CA | Nov&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161861679)** |
 | **Intuitive Surgical** | Mechanical Engineering Intern | Blacksburg, VA | Nov&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161896235)** |
 | **Lunar Energy** | Power Electronics Test Intern<br><sub>🎓 Current students (preferred)</sub> | Mountain View, CA | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004)** |
-| **Minitab** | Software Engineering Intern | State College, Pennsylvania | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003)** |
+| **Minitab** | Software Engineering Intern | State College, PA | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003)** |
 | **Nokia** | New Product Introduction (NPI) Specialist Co-Op | United States | Nov&nbsp;16 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41935)** |
 | **Nokia** | New Product Introduction (NPI) Specialist Intern | United States | Nov&nbsp;16 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41999)** |
 | **Rockland Trust** | Part Time IMG Research Summer Intern<br><sub>🎓 Current students (stated)</sub> | Rockland, MA | Nov&nbsp;16 | **[Apply](https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/3069)** |
@@ -445,7 +445,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Ramp** | Risk Strategy Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY (HQ) | Nov&nbsp;13 | **[Apply](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109)** |
 | **Samsung** | Intern, Compiler Engineer | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003)** |
 | **Samsung** | Intern, ML Compiler (Kernel Auto-Tuning)<br><sub>🎓 Current students (stated)</sub> | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Development | San Jose, CA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
+| **Samsung** | Intern, SSD Firmware Development | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
 | **Schonfeld** | 2027 Compensation Accounting Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Nov&nbsp;13 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11884)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Nov&nbsp;13 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11884)** |
@@ -498,7 +498,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Leland** | AI Education Intern<br><sub>🎓 Current students (stated)</sub> | Leland HQ - Lehi, UT | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/leland/94347c0b-273b-4c17-9987-563912629633)** |
 | **Loram Maintenance of Way, Inc.** | Mechanical Engineering Intern | Hamel, MN | Nov&nbsp;11 | **[Apply](https://jobs.loram.com/job/23818192/mechanical-engineering-intern-hamel-mn/)** |
 | **Merck** | 2027 Future Talent Program – Engineering – Co-op | USA - Kansas - De Soto | Nov&nbsp;11 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Kansas---De-Soto/XMLNAME-2027-Future-Talent-Program---Engineering---Co-op_R412906)** |
-| **Minitab** | Software Quality Engineer Intern | State College, Pennsylvania | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003)** |
+| **Minitab** | Software Quality Engineer Intern | State College, PA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003)** |
 | **Northrop Grumman** | 2027 Manufacturing Engineer Intern - Commerce CA | United States-California-Commerce | Nov&nbsp;11 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Manufacturing-Engineer-Intern---Commerce-CA_R10255136)** |
 | **REGENT** | Composite Structures Engineering Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/REGENT/1197920e-95f8-42e9-b4a6-1c40ec7137bd)** |
 | **REGENT** | Cybersecurity & IT Operations Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/REGENT/dfdbb28f-f289-45b9-a2e5-158d81b93524)** |

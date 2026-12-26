@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **1,007 open roles** · newest first
 
-[All](../../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 450 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 184 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
+[All](../../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -123,7 +123,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Bellevue, WA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382581009)** |
 | **Michael Baker International** | Mechanical Engineering Intern, Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Sep&nbsp;9 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309855)** |
 | **Michael Baker International** | Mechanical Engineering Intern, Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Sep&nbsp;9 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/309855)** |
-| **Navy Federal** | Security Workflow Engineer Intern<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382)** |
+| **Navy Federal** | Summer Associate Internship (Security Workflow Engineer)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382)** |
 | **Rocket Lab** | Additive Manufacturing Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003)** |
 | **Saronic** | Manufacturing Engineer Intern (Summer 2027) | Franklin, LA | Sep&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97)** |
 | **Saronic** | Mechanical Engineer Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Sep&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088)** |

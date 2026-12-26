@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,861 open roles** · newest first
+[← All listings](../README.md) · **2,863 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 294
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -233,6 +233,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Elliott Davis** | Associate Data Engineer | Nashville, TN; Raleigh, NC +5 more | Dec&nbsp;21 | **[Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)** |
 | **Eversource Energy** | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | Dec&nbsp;21 | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010)** |
 | **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | Dec&nbsp;21 | **[Apply](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator)** |
+| **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0)** |
 | **GlobalFoundries** | New Product Development Test Engineer New Grad | Richardson, TX | Dec&nbsp;21 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140)** |
 | **GlobalFoundries** | New Product Development Test Engineer New Grad | Richardson, TX | Dec&nbsp;21 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141)** |
 | **Greenwood Village South** | Data Engineering Associate | Des Moines, IA | Dec&nbsp;21 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985)** |
@@ -479,8 +480,8 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Amazon** | Systems Development Engineer | Seattle, WA; Arlington, VA | Dec&nbsp;11 | **[Apply](https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us)** |
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Dec&nbsp;11 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1)** |
 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://jobs.apple.com/en-us/details/200698930)** |
-| **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
-| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
 | **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
 | **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980510002)** |
@@ -509,6 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Zotec Partners** | Software Engineer 1 | Carmel, IN | Dec&nbsp;11 | **[Apply](https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I)** |
 | **Aero Simulation** | Computer Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176)** |
 | **Aero Simulation** | Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001)** |
-| **Amazon** | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA; North Reading, MA +1 more | Dec&nbsp;10 | **[Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

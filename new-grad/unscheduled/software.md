@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **811 open roles** · newest first
 
-[All](../unscheduled.md) 2,861 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 294
+[All](../unscheduled.md) 2,863 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 70 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -358,12 +358,12 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Apple** | Graphics Software Content Engineer | Orlando, FL | Oct&nbsp;15 | **[Apply](https://jobs.apple.com/en-us/details/200689345)** |
 | **Arcfield** | Software Engineer 1 | Rome, NY | Oct&nbsp;15 | **[Apply](https://careers.arcfield.com/jobs/8780?icims=1)** |
 | **Micron Technology** | Computer Engineer New Grad - Central Engineering | Boise, ID | Oct&nbsp;15 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1)** |
-| **SirenOpt** | Software Engineer - Early Career - C++ & Systems | San Leandro, CA | Oct&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Oct&nbsp;14 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1)** |
 | **Boeing** | Entry Level Software Engineer-Developer - Development | Tinker Air Force Base, Oklahoma City, OK | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Developer--Development-_JR2026522764)** |
 | **Boeing** | Entry Level Software Engineer-Developer - Development | Oklahoma City, OK | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Developer--Development-_JR2026522577)** |
 | **Boeing** | Entry-Level Flight Simulation Software Engineer | Berkeley, MO | Oct&nbsp;14 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Entry-Level-Flight-Simulation-Software-Engineer_JR2026523155)** |
 | **i360technologies** | Oracle Analytics FDI Developer | Washington, DC | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009)** |
+| **SirenOpt** | Software Engineer (Early Career) – C++ & Systems | San Leandro, California | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009)** |
 | **Apple** | OS Software Engineer - Evaluation | Cupertino, CA | Oct&nbsp;13 | **[Apply](https://jobs.apple.com/en-us/details/200688625)** |
 | **Boeing** | Entry-Level Software Engineer Developer | Richardson, TX | Oct&nbsp;13 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382)** |
 | **CWILL** | Pop-Up & Email Marketing R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | Cary, NC | Oct&nbsp;13 | **[Apply](https://apply.workable.com/cwill-us/j/7DB1CEF480/apply)** |
@@ -440,6 +440,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Gravitate** | Software Engineer Entry Level | Dallas, TX | Sep&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069)** |
 | **Pennsylvania State University** | Software Engineer - Multiple Teams | Reston, VA | Sep&nbsp;10 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/R-D-Engineer--Software-Engineer_REQ_0000081569-2)** |
 | **Pennsylvania State University** | Software Engineer - Strategic Systems Operation Division | State College, PA | Sep&nbsp;10 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer--Software-Engineer_REQ_0000081602-2)** |
+| **Perpay** | Software Engineer New Grad<br><sub>🎓 Expected 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Philadelphia, PA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/perpay/jobs/4034578007)** |
 | **Virtual Technologies Group** | Web Developer - Front End | Washington, DC | Sep&nbsp;10 | **[Apply](https://virtualtechnologygroupllc.applytojob.com/apply/7eGy8jc0JK/Web-Developer)** |
 | **Axos Bank** | Developer | San Diego, CA | Sep&nbsp;9 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA---Data-Analyst_JR4770)** |
 | **General Dynamics Mission Systems** | Software Engineer | Dedham, MA | Sep&nbsp;9 | **[Apply](https://careers-gdms.icims.com/jobs/74819/job?mobile=true&needsRedirect=false)** |
@@ -481,7 +482,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Micron Technology** | System Software Engineer New Grad | Boise, ID | Aug&nbsp;25 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/New-College-Grad---System-Software-Engineer_JR109291)** |
 | **TrellisWare Technologies** | Software Engineer - Applications - Real-Time | San Diego, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trelliswaretechnologies-newgrads/jobs/4381984009)** |
 | **True Anomaly** | Flight Software Engineer 1 New Grad | Long Beach, CA; Denver, CO | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007)** |
-| **True Anomaly** | Software Engineer 1 New Grad - Spacecraft Simulation | Long Beach, CA; Denver, CO | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007)** |
+| **True Anomaly** | Software Engineer I, Spacecraft Simulation (New Grad) | Denver, CO; Long Beach, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007)** |
 | **Google** | Software Engineer - AI/Machine Learning - PhD | Madison, WI; Seattle, WA +7 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/123087196289671878)** |
 | **Google** | Software Engineer Early Career - Multiple Teams | Madison, WI; Seattle, WA +8 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/84680705375642310)** |
 | **Procter & Gamble** | IT Engineering New Grad - Software, Platform, & Network | Cincinnati, OH | Aug&nbsp;24 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering--Software--Platform----Network----2027-Grads-_R000157918)** |
@@ -494,11 +495,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;19 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
 | **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
 | **SpaceX** | Software Engineer New Grad - Software - Application Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002)** |
-| **CACI** | Entry Level Software Engineer | Annapolis Junction, MD | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **Diesel Laptops** | Software Engineer | Dallas, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833)** |
 | **Goldman Sachs** | Data Platform Engineering | Dallas, TX | Aug&nbsp;18 | **[Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/181810)** |
-| **Marlabs** | Entry Level Programmer / Developer | Piscataway, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/82334887)** |
-| **Marlabs** | Entry Level Programmer Analyst | Piscataway, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/83216249)** |
 | **Relativity Space** | AI Software Engineer - Terrestrial Software - AI, Data and Platform Engineering | Long Beach, CA | Aug&nbsp;18 | **[Apply](https://boards.greenhouse.io/relativity/jobs/8726261002)** |
 | **Zoro** | Full Stack Software Developer | Chicago, IL; Buffalo Grove, IL | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/Zoro/87619425)** |
 | **CACI** | C# Software Engineer - Engineering | Everett, WA | Aug&nbsp;17 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Everett-WA-US/C--Software-Engineer_330694)** |
@@ -510,5 +508,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673630747427719429/detail)** |
 | **ByteDance** | Multi-Cloud CDN Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7670355132899526965/detail)** |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673626856724023557/detail)** |
+| **Canonical** | Software Engineer - Secure Container Images | Remote in Christmas Island; Remote in Mali +251 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/canonical/jobs/8130859)** |
+| **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;14 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

@@ -16692,8 +16692,8 @@
       "boards": [],
       "company": "Yaskawa America, Inc. - Drives & Motion Division",
       "key": "418b708e3e018ac9ab6a6395",
-      "last_scanned": "2026-11-20",
-      "resolved_roles": 1,
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
       "url": "https://www.yaskawa.com/"
     },
     {
@@ -63688,7 +63688,7 @@
       "company": "Regeneron",
       "error": "public request failed for https://www.regeneron.com/: HTTP Error 403: Forbidden",
       "key": "f5248115915ebc763ecaea81",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.regeneron.com/"
     },

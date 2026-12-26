@@ -10,6 +10,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AECOM** | Internship and Entry-Level Graduate Opportunities - ASU - SSEBE Civil & Environmental Engineering Career Fair | Arizona City, AZ | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152547609)** |
 | **Cisco** | Associate Applications Engineer I (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Associate-Applications-Engineer-I--Co-op----United-States_2026910)** |
 | **Cisco** | Optics Engineer II (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Optics-Engineer-II--Co-op----United-States_2026914)** |
 | **Cisco** | Physical Design Engineer I (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Physical-Design-Engineer-I--Co-op----United-States_2026763)** |
@@ -262,7 +263,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Crest Industries** | Developer Intern | Pineville, Louisiana | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd)** |
 | **Crest Industries** | Enterprise Technology Operations Intern | Ruston, Louisiana | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/crestoperations/79751f7f-fd05-4b5a-8154-f8f2819cf900)** |
 | **Domino Data Lab** | Forward Deployed Engineer, Intern - Campus Recruiting 2027<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York City, New York | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/dominodatalab/jobs/7992534)** |
-| **Domino Data Lab** | Software Engineer, Intern - Campus Recruiting 2027<br><sub>🎓 Graduating Spring 2028 or later (stated) · 🎓 Current students (stated)</sub> | New York City, New York | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560)** |
 | **FIRST** | IT Data Operations Intern (Hybrid - NY office) | New York | Sep&nbsp;9 | **[Apply](https://firstagency.com/position/?job=5234202007)** |
 | **Navy Federal** | Summer Associate Internship (Business Intelligence Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32262)** |
 | **Navy Federal** | Summer Associate Internship (Emerging Trends & Technology)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32077)** |
@@ -390,6 +390,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
 | **digest.pro** | Intern .NET+Angular Developer | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-netangular-developer/)** |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-front-end-developer-angular/)** |
+| **Eulerity** | Backend Developer Intern | New York, New York | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Hermeus** | Environmental, Health, and Safety (EHS) Intern - 2027 | Los Angeles, CA | Sep&nbsp;1 | **[Apply](https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652)** |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op<br><sub>🎓 Current students (required)</sub> | United States | Sep&nbsp;1 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769634)** |
@@ -509,6 +510,5 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Base Power** | Manufacturing Controls Engineering Intern | Austin, TX | May&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d)** |
 | **Base Power** | Manufacturing Engineering Intern | Austin, TX | May&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/base-power/a92c9d93-eac0-4da5-b3f2-edf1eeef146b)** |
 | **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG | Washington, D.C | Apr&nbsp;23 | **[Apply](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019)** |
-| **Latent Defense** | Software Engineer Intern | New York City | Apr&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/Latent%20Defense/54841e7d-d80a-4c2f-8c44-d492fe8eb487)** |
 
 Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-5.md)

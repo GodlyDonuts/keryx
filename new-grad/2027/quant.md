@@ -2,14 +2,14 @@
 
 [← All listings](../../README.md) · **19 open roles** · newest first
 
-[All](../2027.md) 1,164 &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+[All](../2027.md) 1,165 &nbsp;·&nbsp; [💻 Software & IT](software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Tower Research Capital** | Quantitative Trader/Researcher - 2027 | New York | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a509ca82e2ceb72963b34f6?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ade5a2346a8cabdc1ffb78b?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a42c124ff87fd527f9856fb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ION Group** | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)** |
 | **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | New York, NY | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6ad20f6625289a0b3bf53e02?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Susquehanna International Group** | Quantitative Researcher – Master's: 2027 | New York, NY | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6aeeee1a9f8e479a8bcfaeb2?utm_campaign=Data%20Analysis&utm_source=1103) |

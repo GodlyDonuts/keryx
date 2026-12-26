@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **31 open roles** · newest first
+[← All listings](../../README.md) · **32 open roles** · newest first
 
-[All](../2026.md) 582 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
+[All](../2026.md) 586 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 139
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@
 |---|---|---|---:|---|
 | **Kiss Beauty Group** | Assistant Product Manager | Port Washington, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3580054650a5e7ba6b?utm_campaign=Product%20Management&utm_source=1103) |
 | **Live Nation Entertainment** | Product Management - Festiverse, College Associate | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b13695f05340fd786c5048f?utm_campaign=Product%20Management&utm_source=1103) |
+| **SAP** | Product Management Specialist | Palo Alto, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b27e635b389ac6326ac8591?utm_campaign=Product%20Management&utm_source=1103) |
+| **Yaskawa America, Inc. - Drives & Motion Division** | Product Manager | Waukegan, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b3006c84eb7c84abddaa772?utm_campaign=Product%20Management&utm_source=1103) |
 | **Altice USA** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Nail | Port Washington, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Alarm.com** | Product Manager | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df?utm_campaign=Product%20Management&utm_source=1103) |
@@ -28,7 +30,6 @@
 | **Hearst Television** | Associate Product Manager - Digital Mobile & Streaming | New York, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29fa26095adb9185295562?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Fashion/Hair Accessory Category | USA, NY; Port Washington, HQ | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6a563fedf7517b519ad545dc?utm_campaign=Product%20Management&utm_source=1103) |
 | **Optimum** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4ad5241a73c892d42e1b?utm_campaign=Product%20Management&utm_source=1103) |
-| **SAP** | Product Management Specialist | Palo Alto, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b27e635b389ac6326ac8591?utm_campaign=Product%20Management&utm_source=1103) |
 | **Spencer's** | Assistant Product Manager | Egg Harbor Township, NJ | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd?utm_campaign=Product%20Management&utm_source=1103) |
 | **Hearst Magazines** | Associate Product Manager - Digital Mobile & Streaming | New York, NY | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6b297fff095adb9185292122?utm_campaign=Product%20Management&utm_source=1103) |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |

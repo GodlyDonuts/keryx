@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **704 open roles** · newest first
+[← All listings](../../../README.md) · **702 open roles** · newest first
 
-[All](../../summer-2027.md) 4,888 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,485 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 961 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 184 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 4,898 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,491 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 964 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,007 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 | **RTX** | Advanced Measurements Research and Development Intern (Summer 2027) (Onsite) | US-CT-MIDDLETOWN-220A | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurements-Research-and-Development-Intern--Summer-2027---Onsite-_01864777)** |
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Sep&nbsp;14 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049)** |
 | **Dow Jones** | Research Analyst Intern - Summer Internship Program | Houston, TX | Sep&nbsp;14 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55298)** |
@@ -43,9 +41,9 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | San Francisco, California; San Jose, California | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386122009)** |
 | **Macy's** | Macy's 2027 Summer Internship - Merchandising - Product Development<br><sub>🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;9 | **[Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91739)** |
 | **Macy's** | Macy's 2027 Summer Internship - Merchandising - Product Development<br><sub>🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;9 | **[Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91739)** |
-| **Navy Federal** | Credit Risk Analyst Intern<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32396)** |
-| **Navy Federal** | Product Strategist Intern - Student Loans<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361)** |
+| **Navy Federal** | Summer Associate Internship (Credit Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32396)** |
 | **Navy Federal** | Summer Associate Internship (Experience Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32357)** |
+| **Navy Federal** | Summer Associate Internship (Product Strategist - Student Loans)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361)** |
 | **Pilot Company** | Program Intern, Infrastructure Support | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148577368)** |
 | **Rocket Lab** | Fluid Component Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003)** |
 | **Rocket Lab** | Turbomachinery Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003)** |
