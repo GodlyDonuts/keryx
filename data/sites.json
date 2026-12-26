@@ -643,7 +643,7 @@
       "boards": [],
       "company": "Midrex Technologies, Inc.",
       "key": "029e51cedd2441afd54d4612",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.midrex.com/"
     },
@@ -3008,7 +3008,7 @@
       "boards": [],
       "company": "Garda Capital Partners",
       "key": "0c67c27b3b3fd03cfa343df4",
-      "last_scanned": "2026-10-29",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 1,
       "url": "https://www.gardacp.com/"
     },
@@ -3321,7 +3321,7 @@
       ],
       "company": "SWIVEL",
       "key": "0da9142b37fce450a75bdc4e",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.getswivel.io/"
     },
@@ -9726,7 +9726,7 @@
       ],
       "company": "Teza Technologies",
       "key": "272cb78ae7eeae8146e54cfe",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.teza.com/"
     },
@@ -20661,7 +20661,7 @@
       ],
       "company": "Braun Intertec Corporation",
       "key": "50019d78adb43355dec704fe",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://braunintertec.com/"
     },
@@ -21061,7 +21061,7 @@
       ],
       "company": "Flexential",
       "key": "51a1465b2a774d4382ff0a2d",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.flexential.com/"
     },
@@ -21567,7 +21567,7 @@
       "boards": [],
       "company": "Rokt",
       "key": "53b77c90b283017b569adab4",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.rokt.com/"
     },
@@ -22605,7 +22605,7 @@
       "boards": [],
       "company": "Rhoback",
       "key": "5752c7f23b54fa05d24258f8",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.rhoback.com/"
     },
@@ -25962,7 +25962,7 @@
       "boards": [],
       "company": "Partly",
       "key": "64d5e10cffbaf912730eaacb",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.partly.com/"
     },
@@ -30394,7 +30394,7 @@
       ],
       "company": "Stack AV",
       "key": "76200a4645b5b9867feb64f4",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.stackav.com/"
     },
@@ -31102,7 +31102,7 @@
       ],
       "company": "Tactile Medical",
       "key": "78945df740c02e5e50a7ff1d",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 4,
       "url": "https://tactilemedical.com/"
     },
@@ -33379,6 +33379,16 @@
       "last_scanned": "2026-10-22",
       "resolved_roles": 1,
       "url": "https://www.webmd.com/"
+    },
+    {
+      "boards": [
+        "workday:nortekinc.wd503.myworkdayjobs.com:nortekinc:nortekdcc"
+      ],
+      "company": "Nortek Data Center Cooling",
+      "key": "80e525e44c17362f681874a6",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://www.nortekdatacenter.com/"
     },
     {
       "boards": [],
@@ -36268,7 +36278,7 @@
       "boards": [],
       "company": "DISH TV",
       "key": "8c6be0bd6b90261548ff220d",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.dish.com/"
     },
@@ -49749,7 +49759,7 @@
       "company": "First Financial Bank",
       "error": "public request failed for https://www.bankatfirst.com/: HTTP Error 403: Forbidden",
       "key": "c0f72794c17ebd34681c4db4",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-26",
       "url": "https://www.bankatfirst.com/"
     },
     {
@@ -53901,6 +53911,13 @@
       "url": "https://blacksmith.sh/"
     },
     {
+      "company": "Horizon3.ai",
+      "error": "public request failed for https://www.horizon3.ai/: HTTP Error 403: Forbidden",
+      "key": "d056616e4002f08f22f1a25a",
+      "last_scanned": "2026-12-26",
+      "url": "https://www.horizon3.ai/"
+    },
+    {
       "boards": [],
       "company": "Henning Companies",
       "key": "d057502ed912b1a02f952391",
@@ -56324,7 +56341,7 @@
       ],
       "company": "Vishay Intertechnology, Inc.",
       "key": "d899154181580109b94e60e3",
-      "last_scanned": "2026-11-12",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.vishay.com/"
     },
@@ -58971,6 +58988,14 @@
       "last_scanned": "2026-12-05",
       "resolved_roles": 0,
       "url": "https://www.idemia.com/"
+    },
+    {
+      "boards": [],
+      "company": "Overaa Construction",
+      "key": "e3b2daac3e331b331dfef4c9",
+      "last_scanned": "2026-12-26",
+      "resolved_roles": 0,
+      "url": "https://overaa.com/"
     },
     {
       "boards": [
@@ -62048,7 +62073,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-26",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -65012,7 +65037,7 @@
       "boards": [],
       "company": "Koch Engineered Solutions",
       "key": "fadab2248ec1eee86e97154f",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-26",
       "resolved_roles": 0,
       "url": "https://www.kochengineeredsolutions.com/"
     },

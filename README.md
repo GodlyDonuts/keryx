@@ -9,25 +9,25 @@
 ## Find your next role
 
 <!-- COUNTS:START -->
-**10,692 internships · 4,720 new-grad roles · 15,412 total openings**
+**10,694 internships · 4,771 new-grad roles · 15,465 total openings**
 
 ### 🎓 Internships
 
 | Recruiting term | Open roles | Browse |
 |---|---:|---|
-| ☀️ Summer 2027 | 5,379 | **[View openings →](internships/summer-2027.md)** |
+| ☀️ Summer 2027 | 5,394 | **[View openings →](internships/summer-2027.md)** |
 | 🍂 Fall 2026 | 230 | **[View openings →](internships/fall-2026.md)** |
-| 🌱 Spring 2027 | 361 | **[View openings →](internships/spring-2027.md)** |
+| 🌱 Spring 2027 | 370 | **[View openings →](internships/spring-2027.md)** |
 | ❄️ Winter 2027 | 166 | **[View openings →](internships/winter-2027.md)** |
-| 📅 Season not listed | 4,556 | **[View openings →](internships/unscheduled.md)** |
+| 📅 Season not listed | 4,534 | **[View openings →](internships/unscheduled.md)** |
 
 ### 🚀 New-graduate roles
 
 | Start year | Open roles | Browse |
 |---|---:|---|
-| 2027 | 1,185 | **[View openings →](new-grad/2027.md)** |
-| 2026 | 573 | **[View openings →](new-grad/2026.md)** |
-| Year not listed | 2,962 | **[View openings →](new-grad/unscheduled.md)** |
+| 2027 | 1,190 | **[View openings →](new-grad/2027.md)** |
+| 2026 | 589 | **[View openings →](new-grad/2026.md)** |
+| Year not listed | 2,992 | **[View openings →](new-grad/unscheduled.md)** |
 <!-- COUNTS:END -->
 
 ## Recent internships with direct links
@@ -37,18 +37,18 @@ Recent internship and co-op listings that open the employer's application page d
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Term | Eligibility | Posted | Apply |
 |---|---|---|---|---|---:|---|
-| Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | Not listed | not available | 2026-12-26 | **[Apply →](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177)**<br><sub>jobs.gusto.com</sub> |
+| Allen Institute | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)**<br><sub>alleninstitute.clearcompany.com</sub> |
+| Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)**<br><sub>americo.clearcompany.com</sub> |
+| Applied Materials | 2027 Summer Mechanical Engineer Intern - BS or MS (Gloucester, MA) | Gloucester,MA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2630657)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| Applied Materials | Summer 2027 Mechanical Engineer Intern- Bachelor's/Master's (Santa Clara, CA) | Santa Clara,CA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737)**<br><sub>amat.wd1.myworkdayjobs.com</sub> |
+| ASML | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT, USA | Not listed | not available | 2026-12-26 | **[Apply →](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Defectivity--Materials---Contamination-Analysis-_J-00357005)**<br><sub>asml.wd3.myworkdayjobs.com</sub> |
 | Badger Meter | Business Analyst & Self-Service Adoption Intern | US - WI - Milwaukee HQ | Not listed | not available | 2026-12-26 | **[Apply →](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analyst---Self-Service-Adoption-Intern_4643)**<br><sub>badgermeter.wd5.myworkdayjobs.com</sub> |
+| Barge Design Solutions | Digital Data and Analytics Intern | Nashville, TN | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)**<br><sub>barge.csod.com</sub> |
 | Berkshire Hathaway Specialty Insurance | Technology Intern | Stevens Point, WI | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1)**<br><sub>workforcenow.adp.com</sub> |
-| Chiesi | AI Analyst Intern | Cary, NC | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors)**<br><sub>careers.chiesi.com</sub> |
-| Chiesi | Compliance Analyst Intern | Cary, NC | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors)**<br><sub>careers.chiesi.com</sub> |
-| Chiesi | Data Governance Intern | Cary, NC | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors)**<br><sub>careers.chiesi.com</sub> |
-| Chiesi | Data Science & Analytics Intern | Boston, MA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors)**<br><sub>careers.chiesi.com</sub> |
-| CRH | Data Engineering Intern | Atlanta, GA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors)**<br><sub>jobs.crh.com</sub> |
-| Dallas Mavericks | Business Analytics Intern | Dallas, TX | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37)**<br><sub>recruitingbypaycor.com</sub> |
-| Entegris | Equipment Engineering Intern | Rockrimmon, Colorado Springs, CO | Not listed | not available | 2026-12-26 | **[Apply →](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882)**<br><sub>entegris.wd1.myworkdayjobs.com</sub> |
-| Entegris | Equipment Engineering Intern | Billerica, MA | Not listed | not available | 2026-12-26 | **[Apply →](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883)**<br><sub>entegris.wd1.myworkdayjobs.com</sub> |
-| EssilorLuxottica | Business Transformation & Analytics Intern | Mason, OH | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors)**<br><sub>careers.essilorluxottica.com</sub> |
+| Bloom Energy | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | Not listed | not available | 2026-12-26 | **[Apply →](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614)**<br><sub>bloomenergy.wd1.myworkdayjobs.com</sub> |
+| Bloom Energy | Electrical Engineering Intern, Microgrids | Fremont, California | Not listed | not available | 2026-12-26 | **[Apply →](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723)**<br><sub>bloomenergy.wd1.myworkdayjobs.com</sub> |
+| Braun Intertec | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Bismarck) | Bismarck, ND | Not listed | not available | 2026-12-26 | **[Apply →](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Bismarck-ND/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Bismarck-_R4904)**<br><sub>braunintertec.wd5.myworkdayjobs.com</sub> |
+| Chartway Credit Union | Core Developer Intern - Core Developer | Virginia Beach, VA | Summer 2027 | not available | 2026-12-26 | **[Apply →](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway)**<br><sub>chartway.csod.com</sub> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ## Recent new-graduate roles with direct links
@@ -68,8 +68,8 @@ Recent full-time opportunities that open the employer's application page directl
 | Huntington Ingalls Industries | Early Career Software Engineer | Annapolis Junction, MD | Not listed | not available | 2026-12-26 | **[Apply →](https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors)**<br><sub>jobs.hii-tsd.com</sub> |
 | Huntington Ingalls Industries | Software Engineer | Pocasset, Bourne, MA | Not listed | not available | 2026-12-26 | **[Apply →](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors)**<br><sub>jobs.hii-tsd.com</sub> |
 | Huntington Ingalls Industries | Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | Not listed | not available | 2026-12-26 | **[Apply →](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors)**<br><sub>jobs.hii-tsd.com</sub> |
-| Lam Research | Engineering Technician 4 | Tualatin, OR | Not listed | not available | 2026-12-26 | **[Apply →](https://opportunities.lamresearch.com/job/Tualatin-Engineering-Technician-4-OR-97062/1453273200/?ats=successfactors)**<br><sub>opportunities.lamresearch.com</sub> |
-| Lam Research | Process Engineer 2 | Tualatin, OR | Not listed | not available | 2026-12-26 | **[Apply →](https://opportunities.lamresearch.com/job/Tualatin-Process-Engineer-2-OR-97062/1430408000/?ats=successfactors)**<br><sub>opportunities.lamresearch.com</sub> |
+| Identity Digital | Associate Product Manager | Denver, CO | Not listed | not available | 2026-12-26 | **[Apply →](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply)**<br><sub>identitydigital.clearcompany.com</sub> |
+| Identity Digital | Software Engineer 1 | Bellevue, WA | Not listed | not available | 2026-12-26 | **[Apply →](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply)**<br><sub>identitydigital.clearcompany.com</sub> |
 <!-- LATEST-NEW-GRAD:END -->
 
 ## Read the eligibility column
