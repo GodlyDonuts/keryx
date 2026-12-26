@@ -7213,12 +7213,6 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Pathward",
-      "key": "greenhouse:pathward%22%7d%7d",
-      "slug": "pathward%22%7D%7D"
-    },
-    {
-      "ats": "greenhouse",
       "company": "PatientPoint",
       "key": "greenhouse:patientpointinviteonly",
       "slug": "patientpointinviteonly"
@@ -8914,12 +8908,6 @@
       "company": "Belvedere Trading",
       "key": "lever:belvederetrading",
       "slug": "belvederetrading"
-    },
-    {
-      "ats": "lever",
-      "company": "Belvedere Trading, LLC",
-      "key": "lever:belvederetrading%22",
-      "slug": "belvederetrading%22"
     },
     {
       "ats": "lever",
@@ -11285,14 +11273,6 @@
       "host": "epyz.fa.us2.oraclecloud.com",
       "key": "oracle:epyz.fa.us2.oraclecloud.com:cx_1",
       "site": "CX_1",
-      "slug": "epyz"
-    },
-    {
-      "ats": "oracle",
-      "company": "Nemours Children's Health",
-      "host": "epyz.fa.us2.oraclecloud.com",
-      "key": "oracle:epyz.fa.us2.oraclecloud.com:cx_1%22%7d%7d",
-      "site": "CX_1%22%7D%7D",
       "slug": "epyz"
     },
     {
@@ -14778,15 +14758,6 @@
     },
     {
       "ats": "workday",
-      "company": "Accelleron",
-      "host": "accelleron.wd3.myworkdayjobs.com",
-      "key": "workday:accelleron.wd3.myworkdayjobs.com:accelleron:accelleron%22%7d%7d",
-      "site": "Accelleron%22%7D%7D",
-      "slug": "accelleron",
-      "wd": "wd3"
-    },
-    {
-      "ats": "workday",
       "company": "Accelya",
       "host": "accelya.wd103.myworkdayjobs.com",
       "key": "workday:accelya.wd103.myworkdayjobs.com:accelya:careers",
@@ -15077,26 +15048,8 @@
       "ats": "workday",
       "company": "AIG",
       "host": "aig.wd1.myworkdayjobs.com",
-      "key": "workday:aig.wd1.myworkdayjobs.com:aig:aig%22%7d%7d",
-      "site": "aig%22%7D%7D",
-      "slug": "aig",
-      "wd": "wd1"
-    },
-    {
-      "ats": "workday",
-      "company": "AIG",
-      "host": "aig.wd1.myworkdayjobs.com",
       "key": "workday:aig.wd1.myworkdayjobs.com:aig:early_careers",
       "site": "early_careers",
-      "slug": "aig",
-      "wd": "wd1"
-    },
-    {
-      "ats": "workday",
-      "company": "AIG",
-      "host": "aig.wd1.myworkdayjobs.com",
-      "key": "workday:aig.wd1.myworkdayjobs.com:aig:early_careers%22%7d%7d",
-      "site": "early_careers%22%7D%7D",
       "slug": "aig",
       "wd": "wd1"
     },
@@ -17921,15 +17874,6 @@
       "ats": "workday",
       "company": "Corebridge Financial",
       "host": "corebridgefinancial.wd1.myworkdayjobs.com",
-      "key": "workday:corebridgefinancial.wd1.myworkdayjobs.com:corebridgefinancial:corebridgefinancial%22%7d%7d",
-      "site": "CorebridgeFinancial%22%7D%7D",
-      "slug": "corebridgefinancial",
-      "wd": "wd1"
-    },
-    {
-      "ats": "workday",
-      "company": "Corebridge Financial",
-      "host": "corebridgefinancial.wd1.myworkdayjobs.com",
       "key": "workday:corebridgefinancial.wd1.myworkdayjobs.com:corebridgefinancial:early_careers",
       "site": "early_careers",
       "slug": "corebridgefinancial",
@@ -19908,15 +19852,6 @@
     },
     {
       "ats": "workday",
-      "company": "Genpact",
-      "host": "genpact.wd108.myworkdayjobs.com",
-      "key": "workday:genpact.wd108.myworkdayjobs.com:genpact:external_careers%22%7d%7d",
-      "site": "External_Careers%22%7D%7D",
-      "slug": "genpact",
-      "wd": "wd108"
-    },
-    {
-      "ats": "workday",
       "company": "Genuine Parts Company",
       "host": "genpt.wd1.myworkdayjobs.com",
       "key": "workday:genpt.wd1.myworkdayjobs.com:genpt:careers",
@@ -21285,15 +21220,6 @@
     },
     {
       "ats": "workday",
-      "company": "iRhythm Technologies, Inc.",
-      "host": "irhythmtech.wd5.myworkdayjobs.com",
-      "key": "workday:irhythmtech.wd5.myworkdayjobs.com:irhythmtech:irhythm%22%7d%7d",
-      "site": "irhythm%22%7D%7D",
-      "slug": "irhythmtech",
-      "wd": "wd5"
-    },
-    {
-      "ats": "workday",
       "company": "Iron Mountain",
       "host": "ironmountain.wd5.myworkdayjobs.com",
       "key": "workday:ironmountain.wd5.myworkdayjobs.com:ironmountain:iron-mountain-jobs",
@@ -22392,15 +22318,6 @@
     },
     {
       "ats": "workday",
-      "company": "Mass General Brigham",
-      "host": "massgeneralbrigham.wd1.myworkdayjobs.com",
-      "key": "workday:massgeneralbrigham.wd1.myworkdayjobs.com:massgeneralbrigham:mgbexternal%22%7d%7d",
-      "site": "MGBExternal%22%7D%7D",
-      "slug": "massgeneralbrigham",
-      "wd": "wd1"
-    },
-    {
-      "ats": "workday",
       "company": "MassMutual Ascend",
       "host": "massmutual.wd1.myworkdayjobs.com",
       "key": "workday:massmutual.wd1.myworkdayjobs.com:massmutual:mmascendcareers",
@@ -22810,15 +22727,6 @@
       "host": "momentive.wd1.myworkdayjobs.com",
       "key": "workday:momentive.wd1.myworkdayjobs.com:momentive:mc",
       "site": "MC",
-      "slug": "momentive",
-      "wd": "wd1"
-    },
-    {
-      "ats": "workday",
-      "company": "Momentive",
-      "host": "momentive.wd1.myworkdayjobs.com",
-      "key": "workday:momentive.wd1.myworkdayjobs.com:momentive:mc%22%7d%7d",
-      "site": "MC%22%7D%7D",
       "slug": "momentive",
       "wd": "wd1"
     },
@@ -28793,15 +28701,6 @@
       "host": "wellington.wd5.myworkdayjobs.com",
       "key": "workday:wellington.wd5.myworkdayjobs.com:wellington:external",
       "site": "external",
-      "slug": "wellington",
-      "wd": "wd5"
-    },
-    {
-      "ats": "workday",
-      "company": "Wellington Management",
-      "host": "wellington.wd5.myworkdayjobs.com",
-      "key": "workday:wellington.wd5.myworkdayjobs.com:wellington:external%22%7d%7d",
-      "site": "External%22%7D%7D",
       "slug": "wellington",
       "wd": "wd5"
     },
