@@ -1,8 +1,8 @@
-# 2026 new-grad roles: 🔬 Research, business & other
+# 2026 new-grad roles: 🔬 Research & business
 
 [← All listings](../../README.md) · **139 open roles** · newest first
 
-[All](../2026.md) 582 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../2026.md) 582 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

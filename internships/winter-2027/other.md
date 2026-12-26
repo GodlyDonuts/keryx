@@ -1,8 +1,8 @@
-# Winter 2027 internships: 🔬 Research, business & other
+# Winter 2027 internships: 🔬 Research & business
 
 [← All listings](../../README.md) · **4 open roles** · newest first
 
-[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 32 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 32 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

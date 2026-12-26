@@ -1,8 +1,8 @@
-# Internships with no season listed: 🔬 Research, business & other
+# Internships with no season listed: 🔬 Research & business
 
 [← All listings](../../README.md) · **797 open roles** · newest first
 
-[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../unscheduled.md) 3,810 &nbsp;·&nbsp; [💻 Software & IT](software.md) 785 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 325 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,412 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

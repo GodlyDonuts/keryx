@@ -1,8 +1,8 @@
-# Fall 2026 internships: 🔬 Research, business & other
+# Fall 2026 internships: 🔬 Research & business
 
 [← All listings](../../README.md) · **23 open roles** · newest first
 
-[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research, business & other**
+[All](../fall-2026.md) 225 &nbsp;·&nbsp; [💻 Software & IT](software.md) 67 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

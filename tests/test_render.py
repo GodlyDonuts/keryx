@@ -9,8 +9,14 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 from unittest.mock import patch
+from xml.etree import ElementTree
 
 from scripts.render import _latest_table, _write_database, render_repository
+
+README = "# Keryx\n\n" + "".join(
+    f"<!-- {name}:START -->\nold\n<!-- {name}:END -->\n"
+    for name in ("HERO", "FIELDS", "COUNTS", "LATEST-INTERNSHIPS", "LATEST-NEW-GRAD")
+)
 
 
 class PaginationTests(unittest.TestCase):
@@ -119,9 +125,7 @@ class RenderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "README.md").write_text(
-                "# Keryx\n\n<!-- COUNTS:START -->\nold\n<!-- COUNTS:END -->\n"
-                "<!-- LATEST-INTERNSHIPS:START -->\nold\n<!-- LATEST-INTERNSHIPS:END -->\n"
-                "<!-- LATEST-NEW-GRAD:START -->\nold\n<!-- LATEST-NEW-GRAD:END -->\n",
+                README,
                 encoding="utf-8",
             )
             render_repository(root, payload, [])
@@ -138,11 +142,14 @@ class RenderTests(unittest.TestCase):
             archive = (root / "archive/closed.md").read_text(encoding="utf-8")
             self.assertIn("**0 closed roles**", archive)
             readme = (root / "README.md").read_text(encoding="utf-8")
-            self.assertIn("**1 internships · 0 new-grad roles**", readme)
+            self.assertIn("1 open internships and 0 new-grad roles", readme)
+            self.assertIn('<a href="internships/summer-2027/software.md">', readme)
+            for name in re.findall(r"assets/[a-z-]+\.svg", readme):
+                ElementTree.parse(root / name)
             self.assertIn("| 💻 Software & IT | [1](internships/summer-2027/software.md) |", readme)
             self.assertIn("Software Engineer Intern", readme)
             self.assertIn("Summer 2027 · 🎓 Graduating Dec 2026–Jun 2027 (required)", readme)
-            self.assertIn("**[Apply](https://jobs.example.com/1)**", readme)
+            self.assertIn('<a href="https://jobs.example.com/1"><picture>', readme)
             self.assertNotIn("old", readme)
             stored = json.loads((root / "data/jobs.json").read_text(encoding="utf-8"))
             self.assertEqual(stored["country"], "United States")
@@ -176,9 +183,7 @@ class RenderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "README.md").write_text(
-                "<!-- COUNTS:START -->\nold\n<!-- COUNTS:END -->\n"
-                "<!-- LATEST-INTERNSHIPS:START -->\nold\n<!-- LATEST-INTERNSHIPS:END -->\n"
-                "<!-- LATEST-NEW-GRAD:START -->\nold\n<!-- LATEST-NEW-GRAD:END -->\n",
+                README,
                 encoding="utf-8",
             )
             render_repository(root, payload, [])
@@ -222,9 +227,7 @@ class RenderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "README.md").write_text(
-                "<!-- COUNTS:START -->\nold\n<!-- COUNTS:END -->\n"
-                "<!-- LATEST-INTERNSHIPS:START -->\nold\n<!-- LATEST-INTERNSHIPS:END -->\n"
-                "<!-- LATEST-NEW-GRAD:START -->\nold\n<!-- LATEST-NEW-GRAD:END -->\n",
+                README,
                 encoding="utf-8",
             )
             render_repository(root, payload, [])
@@ -266,17 +269,15 @@ class RenderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "README.md").write_text(
-                "<!-- COUNTS:START -->\nold\n<!-- COUNTS:END -->\n"
-                "<!-- LATEST-INTERNSHIPS:START -->\nold\n<!-- LATEST-INTERNSHIPS:END -->\n"
-                "<!-- LATEST-NEW-GRAD:START -->\nold\n<!-- LATEST-NEW-GRAD:END -->\n",
+                README,
                 encoding="utf-8",
             )
             render_repository(root, payload, [])
             readme = (root / "README.md").read_text(encoding="utf-8")
             summer = (root / "internships/summer-2027.md").read_text(encoding="utf-8")
 
-        self.assertIn("[View on Jobright]", readme)
-        self.assertNotIn("[Apply]", readme)
+        self.assertIn("View on Jobright: Example", readme)
+        self.assertNotIn("assets/apply", readme)
         self.assertIn("[View on Jobright]", summer)
         self.assertNotIn("[Apply]", summer)
 
@@ -310,9 +311,7 @@ class RenderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "README.md").write_text(
-                "<!-- COUNTS:START -->\nold\n<!-- COUNTS:END -->\n"
-                "<!-- LATEST-INTERNSHIPS:START -->\nold\n<!-- LATEST-INTERNSHIPS:END -->\n"
-                "<!-- LATEST-NEW-GRAD:START -->\nold\n<!-- LATEST-NEW-GRAD:END -->\n",
+                README,
                 encoding="utf-8",
             )
             render_repository(root, payload, [])

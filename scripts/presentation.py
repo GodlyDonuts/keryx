@@ -42,7 +42,7 @@ FIELDS = (
     _field("engineering", "⚙️ Other engineering", r"engineer(?:s|ing)?|mechanical|civil|structural|"
            r"manufacturing|aerospace|chemical|industrial|geotechnical|CAD"),
 )  # fmt: skip
-OTHER_FIELD = Field("other", "🔬 Research, business & other", re.compile(r"(?!)"))
+OTHER_FIELD = Field("other", "🔬 Research & business", re.compile(r"(?!)"))
 # Shown in the order students most often look for them.
 _DISPLAY_ORDER = ("software", "data-ai", "hardware", "engineering", "quant", "product", "other")
 ALL_FIELDS = tuple(
@@ -161,17 +161,23 @@ def eligibility_notes(job: dict[str, Any]) -> list[str]:
     return notes
 
 
+def destination(job: dict[str, Any]) -> str | None:
+    url = job.get("url")
+    return quote(url, safe=":/?#@!$&'*+,;=%~._-") if isinstance(url, str) and url else None
+
+
 def apply_link(job: dict[str, Any]) -> str:
-    raw_url = job.get("url")
-    if not isinstance(raw_url, str) or not raw_url:
+    url = destination(job)
+    if url is None:
         return f"link unavailable<br><sub>{cell(job.get('url_host') or 'external site')}</sub>"
-    destination = quote(raw_url, safe=":/?#@!$&'*+,;=%~._-")
     if job.get("url_host") == "jobright.ai":
-        return f"[View on Jobright]({destination})"
-    return f"**[Apply]({destination})**"
+        return f"[View on Jobright]({url})"
+    return f"**[Apply]({url})**"
 
 
-def job_row(job: dict[str, Any], *, today: date, term: str | None = None) -> str:
+def job_row(
+    job: dict[str, Any], *, today: date, term: str | None = None, link: str | None = None
+) -> str:
     notes = eligibility_notes(job)
     if term:
         notes.insert(0, term)
@@ -183,6 +189,6 @@ def job_row(job: dict[str, Any], *, today: date, term: str | None = None) -> str
         role,
         cell(short_location(job.get("location"))),
         short_date(job.get("posted_at"), today=today),
-        apply_link(job),
+        link or apply_link(job),
     )
     return f"| {' | '.join(columns)} |"

@@ -1,15 +1,30 @@
-# Keryx
+<!-- HERO:START -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Keryx: 9,342 open internships and 4,607 new-grad roles"></picture>
+<!-- HERO:END -->
 
-**US tech and engineering internships, co-ops, and new-grad jobs, gathered from company career pages and trusted lists.** Free, no sign-up.
+A *kēryx* was the herald of ancient Greece, the one who brought the news. This one brings US tech and engineering openings from company career pages and trusted lists, several times a day. It's free, with no sign-up.
 
-## Find your next role
+## Summer 2027 internships
 
-Pick your field and term. Every number opens a list, newest first.
+<!-- FIELDS:START -->
+<p align="center">
+<a href="internships/summer-2027/software.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-software-dark.svg"><img src="assets/field-software-light.svg" width="200" alt="Software &amp; IT: 1,485 roles"></picture></a>
+<a href="internships/summer-2027/data-ai.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-data-ai-dark.svg"><img src="assets/field-data-ai-light.svg" width="200" alt="Data &amp; AI: 961 roles"></picture></a>
+<a href="internships/summer-2027/hardware.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-hardware-dark.svg"><img src="assets/field-hardware-light.svg" width="200" alt="Hardware &amp; embedded: 450 roles"></picture></a>
+<a href="internships/summer-2027/engineering.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-engineering-dark.svg"><img src="assets/field-engineering-light.svg" width="200" alt="Other engineering: 1,007 roles"></picture></a>
+<a href="internships/summer-2027/quant.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-quant-dark.svg"><img src="assets/field-quant-light.svg" width="200" alt="Quant &amp; trading: 97 roles"></picture></a>
+<a href="internships/summer-2027/product.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-product-dark.svg"><img src="assets/field-product-light.svg" width="200" alt="Product &amp; program: 184 roles"></picture></a>
+<a href="internships/summer-2027/other.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-other-dark.svg"><img src="assets/field-other-light.svg" width="200" alt="Research &amp; business: 704 roles"></picture></a>
+<a href="internships/summer-2027.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-all-dark.svg"><img src="assets/field-all-light.svg" width="200" alt="Everything: 4,888 roles"></picture></a>
+</p>
+<!-- FIELDS:END -->
+
+## Every term
+
+Each number opens a list, newest first. Check *Not listed* too, since many employers leave the term out.
 
 <!-- COUNTS:START -->
-**9,342 internships · 4,607 new-grad roles** · Updated Dec 26, 2026, 19:24 UTC
-
-### 🎓 Internships and co-ops
+### Internships and co-ops
 
 | Field | Summer&nbsp;2027 | Spring&nbsp;2027 | Winter&nbsp;2027 | Fall&nbsp;2026 | Not&nbsp;listed |
 |---|---:|---:|---:|---:|---:|
@@ -19,10 +34,10 @@ Pick your field and term. Every number opens a list, newest first.
 | ⚙️ Other engineering | [1,007](internships/summer-2027/engineering.md) | [106](internships/spring-2027/engineering.md) | [16](internships/winter-2027/engineering.md) | [35](internships/fall-2026/engineering.md) | [1,412](internships/unscheduled/engineering.md) |
 | 📈 Quant & trading | [97](internships/summer-2027/quant.md) | [1](internships/spring-2027/quant.md) | [1](internships/winter-2027/quant.md) | [2](internships/fall-2026/quant.md) | [27](internships/unscheduled/quant.md) |
 | 🧭 Product & program | [184](internships/summer-2027/product.md) | [14](internships/spring-2027/product.md) | [3](internships/winter-2027/product.md) | [2](internships/fall-2026/product.md) | [73](internships/unscheduled/product.md) |
-| 🔬 Research, business & other | [704](internships/summer-2027/other.md) | [46](internships/spring-2027/other.md) | [4](internships/winter-2027/other.md) | [23](internships/fall-2026/other.md) | [797](internships/unscheduled/other.md) |
+| 🔬 Research & business | [704](internships/summer-2027/other.md) | [46](internships/spring-2027/other.md) | [4](internships/winter-2027/other.md) | [23](internships/fall-2026/other.md) | [797](internships/unscheduled/other.md) |
 | **Everything** | **[4,888](internships/summer-2027.md)** | **[329](internships/spring-2027.md)** | **[90](internships/winter-2027.md)** | **[225](internships/fall-2026.md)** | **[3,810](internships/unscheduled.md)** |
 
-### 🚀 New-grad and entry-level jobs
+### New-grad and entry-level
 
 | Field | 2027 | 2026 | Not&nbsp;listed |
 |---|---:|---:|---:|
@@ -32,64 +47,63 @@ Pick your field and term. Every number opens a list, newest first.
 | ⚙️ Other engineering | [106](new-grad/2027/engineering.md) | [51](new-grad/2026/engineering.md) | [648](new-grad/unscheduled/engineering.md) |
 | 📈 Quant & trading | [19](new-grad/2027/quant.md) | [13](new-grad/2026/quant.md) | [32](new-grad/unscheduled/quant.md) |
 | 🧭 Product & program | [29](new-grad/2027/product.md) | [31](new-grad/2026/product.md) | [70](new-grad/unscheduled/product.md) |
-| 🔬 Research, business & other | [48](new-grad/2027/other.md) | [139](new-grad/2026/other.md) | [294](new-grad/unscheduled/other.md) |
+| 🔬 Research & business | [48](new-grad/2027/other.md) | [139](new-grad/2026/other.md) | [294](new-grad/unscheduled/other.md) |
 | **Everything** | **[1,164](new-grad/2027.md)** | **[582](new-grad/2026.md)** | **[2,861](new-grad/unscheduled.md)** |
+
+<sub>Updated Dec 26, 2026, 19:24 UTC</sub>
+
 <!-- COUNTS:END -->
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
 ## Just posted
 
 ### Internships and co-ops
 
 <!-- LATEST-INTERNSHIPS:START -->
-| Company | Role | Location | Posted | Link |
+| Company | Role | Location | Posted | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---:|---|
-| **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine…<br><sub>Summer 2027</sub> | Seattle, WA | Dec&nbsp;26 | **[Apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)** |
-| **Americo Financial Life and Annuity** | Software Development Intern<br><sub>Summer 2027</sub> | Kansas City, MO | Dec&nbsp;26 | **[Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)** |
-| **Applied Materials** | 2027 Summer Mechanical Engineer Intern - BS or MS (Gloucester, MA)<br><sub>Summer 2027</sub> | Gloucester, MA | Dec&nbsp;26 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2630657)** |
-| **Applied Materials** | Summer 2027 Mechanical Engineer Intern- Bachelor's/Master's (Santa Clara, CA)<br><sub>Summer 2027</sub> | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737)** |
-| **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Dec&nbsp;26 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Defectivity--Materials---Contamination-Analysis-_J-00357005)** |
-| **Badger Meter** | Business Analyst & Self-Service Adoption Intern | US - WI - Milwaukee HQ | Dec&nbsp;26 | **[Apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analyst---Self-Service-Adoption-Intern_4643)** |
-| **Barge Design Solutions** | Digital Data and Analytics Intern<br><sub>Summer 2027</sub> | Nashville, TN | Dec&nbsp;26 | **[Apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)** |
-| **Berkshire Hathaway Specialty Insurance** | Technology Intern<br><sub>Summer 2027</sub> | Stevens Point, WI | Dec&nbsp;26 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1)** |
-| **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614)** |
-| **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723)** |
+| **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine…<br><sub>Summer 2027</sub> | Seattle, WA | Dec&nbsp;26 | <a href="https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Allen Institute"></picture></a> |
+| **Americo Financial Life and Annuity** | Software Development Intern<br><sub>Summer 2027</sub> | Kansas City, MO | Dec&nbsp;26 | <a href="https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Americo Financial Life and Annuity"></picture></a> |
+| **Applied Materials** | 2027 Summer Mechanical Engineer Intern - BS or MS (Gloucester, MA)<br><sub>Summer 2027</sub> | Gloucester, MA | Dec&nbsp;26 | <a href="https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2630657"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Applied Materials"></picture></a> |
+| **Applied Materials** | Summer 2027 Mechanical Engineer Intern- Bachelor's/Master's (Santa Clara, CA)<br><sub>Summer 2027</sub> | Santa Clara, CA | Dec&nbsp;26 | <a href="https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Applied Materials"></picture></a> |
+| **ASML** | Internship - Engineer (Defectivity, Materials & Contamination Analysis) | Wilton, CT | Dec&nbsp;26 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Defectivity--Materials---Contamination-Analysis-_J-00357005"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: ASML"></picture></a> |
+| **Badger Meter** | Business Analyst & Self-Service Adoption Intern | US - WI - Milwaukee HQ | Dec&nbsp;26 | <a href="https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analyst---Self-Service-Adoption-Intern_4643"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Badger Meter"></picture></a> |
+| **Barge Design Solutions** | Digital Data and Analytics Intern<br><sub>Summer 2027</sub> | Nashville, TN | Dec&nbsp;26 | <a href="https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Barge Design Solutions"></picture></a> |
+| **Berkshire Hathaway Specialty Insurance** | Technology Intern<br><sub>Summer 2027</sub> | Stevens Point, WI | Dec&nbsp;26 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&amp;jobId=9207151167384_1&amp;requisitionId=9207151167384_1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Berkshire Hathaway Specialty Insurance"></picture></a> |
+| **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | Dec&nbsp;26 | <a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Bloom Energy"></picture></a> |
+| **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | Dec&nbsp;26 | <a href="https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Bloom Energy"></picture></a> |
 <!-- LATEST-INTERNSHIPS:END -->
 
 ### New-grad and entry-level
 
 <!-- LATEST-NEW-GRAD:START -->
-| Company | Role | Location | Posted | Link |
+| Company | Role | Location | Posted | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---:|---|
-| **Colas** | Business Intelligence Developer | Morristown, NJ | Dec&nbsp;26 | **[Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors)** |
-| **Constellium** | Software Engineer Manufacturing Systems | Ravenswood, WV | Dec&nbsp;26 | **[Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors)** |
-| **dentsu** | Messaging Developer<br><sub>2027</sub> | Remote - Colorado | Dec&nbsp;26 | **[Apply](https://dentsuaegis.wd3.myworkdayjobs.com/en-US/dan_global/job/USA-Remote-Colorado/Messaging-Developer_R1136803)** |
-| **Fairwinds Technologies** | Entry Level Front End Software Engineer | Middletown, DE; Aberdeen Proving Ground, MD | Dec&nbsp;26 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1)** |
-| **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | **[Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors)** |
-| **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/?ats=successfactors)** |
-| **Huntington Ingalls Industries** | Data Engineer Intern | Augusta, GA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-%28Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors)** |
-| **Identity Digital** | Associate Product Manager | Denver, CO | Dec&nbsp;26 | **[Apply](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply)** |
-| **Identity Digital** | Software Engineer 1 | Bellevue, WA | Dec&nbsp;26 | **[Apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply)** |
-| **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Dec&nbsp;26 | **[Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec)** |
+| **Colas** | Business Intelligence Developer | Morristown, NJ | Dec&nbsp;26 | <a href="https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Colas"></picture></a> |
+| **Constellium** | Software Engineer Manufacturing Systems | Ravenswood, WV | Dec&nbsp;26 | <a href="https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Constellium"></picture></a> |
+| **dentsu** | Messaging Developer<br><sub>2027</sub> | Remote - Colorado | Dec&nbsp;26 | <a href="https://dentsuaegis.wd3.myworkdayjobs.com/en-US/dan_global/job/USA-Remote-Colorado/Messaging-Developer_R1136803"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: dentsu"></picture></a> |
+| **Fairwinds Technologies** | Entry Level Front End Software Engineer | Middletown, DE; Aberdeen Proving Ground, MD | Dec&nbsp;26 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&amp;jobId=9201569063758_1&amp;requisitionId=9201569063758_1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Fairwinds Technologies"></picture></a> |
+| **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | <a href="https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Guerbet"></picture></a> |
+| **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | Dec&nbsp;26 | <a href="https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Huntington Ingalls Industries"></picture></a> |
+| **Huntington Ingalls Industries** | Data Engineer Intern | Augusta, GA | Dec&nbsp;26 | <a href="https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-%28Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Huntington Ingalls Industries"></picture></a> |
+| **Identity Digital** | Associate Product Manager | Denver, CO | Dec&nbsp;26 | <a href="https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Identity Digital"></picture></a> |
+| **Identity Digital** | Software Engineer 1 | Bellevue, WA | Dec&nbsp;26 | <a href="https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Identity Digital"></picture></a> |
+| **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Dec&nbsp;26 | <a href="https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: imec"></picture></a> |
 <!-- LATEST-NEW-GRAD:END -->
 
-## Good to know
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-**What the notes under a role mean**
+## Reading the lists
 
-| Note | Meaning |
-|---|---|
-| 🎓 | A graduation date or student status is mentioned. **Required** is a condition, **preferred** is a plus, and **stated** means the posting doesn't say which. |
-| 🇺🇸 | Listed as open to US citizens only. |
-| 🛂 | What the listing says about visa sponsorship. |
-| No note | Keryx found nothing either way. Check the posting. |
+🎓 **Student or graduation condition.** *Required* is a condition, *preferred* is a plus, and *stated* means the posting doesn't say which.<br>
+🇺🇸 **US citizens only**, according to the listing.<br>
+🛂 **Visa sponsorship**, whatever the listing says about it.<br>
+**No note** means Keryx found nothing either way.
 
-**Links.** **Apply** opens the posting on the employer's site or hiring system. **View on Jobright** appears when no direct link has been found yet.
+**Apply** opens the posting on the employer's site or hiring system. **View** opens Jobright when no direct link has been found yet.
 
-**Tips**
+To find a company or city in a list, press <kbd>Ctrl</kbd> + <kbd>F</kbd>, or <kbd>⌘</kbd> + <kbd>F</kbd> on a Mac. Fields are sorted by job title, so look next door if yours crosses over.
 
-- Press <kbd>Ctrl</kbd> + <kbd>F</kbd> (<kbd>⌘</kbd> + <kbd>F</kbd> on Mac) on any list to search for a company or city.
-- Check the *Not listed* column too. Many employers leave the term out of the title.
-- Fields are sorted by job title, so look in neighboring fields if yours crosses over.
-- Star this repository to find it again. Listings refresh several times a day.
-
-Listings are collected automatically and can be wrong or out of date. Confirm the details on the employer's page before you apply, and never pay to apply for a job.
+> [!IMPORTANT]
+> Listings are collected automatically and can be wrong or out of date. Confirm the details on the employer's page, and never pay to apply for a job.

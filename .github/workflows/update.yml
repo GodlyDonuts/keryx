@@ -26,13 +26,13 @@ jobs:
       - run: uv run python scripts/update.py
       - name: Commit changed databases
         run: |
-          if [ -z "$(git status --porcelain -- README.md internships new-grad archive data)" ]; then
+          if [ -z "$(git status --porcelain -- README.md assets internships new-grad archive data)" ]; then
             echo "No opportunity changes."
             exit 0
           fi
           git config user.name "keryx-bot"
           git config user.email "keryx-bot@users.noreply.github.com"
-          git add README.md internships new-grad archive data
+          git add README.md assets internships new-grad archive data
           git commit -m "data: refresh US opportunities [skip ci]"
           # A merge to main during the refresh would otherwise discard the whole run.
           git push || { git pull --rebase origin main && git push; }

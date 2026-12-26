@@ -8,12 +8,23 @@ from collections import Counter
 from collections.abc import Callable
 from datetime import UTC, date, datetime
 from functools import partial
+from html import escape
 from pathlib import Path
 from typing import Any
 
+from .artwork import picture, write_artwork
 from .files import write_text
 from .normalize import reported_job_url
-from .presentation import ALL_FIELDS, LEGEND, TABLE_HEADER, Field, job_field, job_row
+from .presentation import (
+    ALL_FIELDS,
+    LEGEND,
+    TABLE_HEADER,
+    Field,
+    cell,
+    destination,
+    job_field,
+    job_row,
+)
 from .qualifications import ACADEMIC_EXTRACTOR_VERSION
 
 _DATABASES = (
@@ -40,6 +51,7 @@ _DATABASES = (
 _MAX_PAGE_BYTES = 200_000
 _MAX_PAGE_ROWS = 500
 _LATEST_PER_COMPANY = 2
+_FEATURED_CYCLE = "summer-2027"
 _LINK_STATUSES = frozenset(
     {"ats-verified", "cross-source", "platform-structured", "source-reported", "unverified"}
 )
@@ -207,26 +219,60 @@ def _browse_table(program: str, heading: str, counts: dict[tuple[str, str, str],
     return lines
 
 
+def _plain_label(field: Field) -> str:
+    return field.label.split(" ", 1)[1]
+
+
+def _hero_block(internships: int, new_grad: int) -> str:
+    alt = f"Keryx: {internships:,} open internships and {new_grad:,} new-grad roles"
+    return picture("hero", alt, width="100%")
+
+
+def _field_cards(cards: dict[str, tuple[str, int]]) -> str:
+    """Link one card per field to the featured term."""
+
+    database = next(path for _, cycle, path, _ in _DATABASES if cycle == _FEATURED_CYCLE)
+    lines = ['<p align="center">']
+    for slug, (label, count) in cards.items():
+        target = database if slug == "all" else database.with_suffix("") / f"{slug}.md"
+        image = picture(f"field-{slug}", f"{label}: {count:,} roles", width="200")
+        lines.append(f'<a href="{target.as_posix()}">{image}</a>')
+    lines.append("</p>")
+    return "\n".join(lines)
+
+
 def _count_table(counts: dict[tuple[str, str, str], int], updated_at: str | None = None) -> str:
-    totals = {
-        program: sum(count for (kind, _, _), count in counts.items() if kind == program)
-        for program in ("internship", "new-grad")
-    }
-    updated = f" · Updated {updated_at}" if updated_at else ""
+    updated = [f"<sub>Updated {updated_at}</sub>", ""] if updated_at else []
     return "\n".join(
         [
-            f"**{totals['internship']:,} internships · {totals['new-grad']:,} new-grad roles**"
-            f"{updated}",
-            "",
-            "### 🎓 Internships and co-ops",
+            "### Internships and co-ops",
             "",
             *_browse_table("internship", "Field", counts),
             "",
-            "### 🚀 New-grad and entry-level jobs",
+            "### New-grad and entry-level",
             "",
             *_browse_table("new-grad", "Field", counts),
+            "",
+            *updated,
         ]
     )
+
+
+def _button_link(job: dict[str, Any]) -> str | None:
+    url = destination(job)
+    if url is None:
+        return None
+    name, label = (
+        ("view", "View on Jobright")
+        if job.get("url_host") == "jobright.ai"
+        else (
+            "apply",
+            "Apply",
+        )
+    )
+    company = cell(job.get("company"))
+    image = picture(name, f"{label}: {company}", width="76")
+    return f'<a href="{escape(url)}">{image}</a>'
 
 
 def _latest_table(jobs: list[dict[str, Any]], program: str, *, today: date, limit: int = 10) -> str:
@@ -250,8 +296,11 @@ def _latest_table(jobs: list[dict[str, Any]], program: str, *, today: date, limi
     for job in latest:
         cycle = str(job.get("cycle"))
         term = None if cycle == "unscheduled" else _CYCLE_LABELS.get(cycle)
-        rows.append(job_row(job, today=today, term=term))
-    return "\n".join([*TABLE_HEADER, *rows])
+        rows.append(job_row(job, today=today, term=term, link=_button_link(job)))
+    # GitHub shrinks images to fit narrow columns, so pad the heading to the button's width.
+    padding = "&nbsp;" * 6
+    header = (TABLE_HEADER[0].replace(" Link ", f" {padding}Link{padding} "), TABLE_HEADER[1])
+    return "\n".join([*header, *rows])
 
 
 def _replace_generated_block(text: str, start: str, end: str, body: str) -> str:
@@ -424,8 +473,34 @@ def render_repository(
         + "\n",
     )
 
+    totals = {
+        program: sum(count for (kind, _, _), count in counts.items() if kind == program)
+        for program in ("internship", "new-grad")
+    }
+    cards = {
+        field.slug: (
+            _plain_label(field),
+            counts.get(("internship", _FEATURED_CYCLE, field.slug), 0),
+        )
+        for field in ALL_FIELDS
+    }
+    cards["all"] = ("Everything", sum(count for _, count in cards.values()))
+    write_artwork(
+        root / "assets",
+        internships=totals["internship"],
+        new_grad=totals["new-grad"],
+        cards=cards,
+    )
+
     readme_path = root / "README.md"
     readme = readme_path.read_text(encoding="utf-8")
+    for name, body in (
+        ("HERO", _hero_block(totals["internship"], totals["new-grad"])),
+        ("FIELDS", _field_cards(cards)),
+    ):
+        readme = _replace_generated_block(
+            readme, f"<!-- {name}:START -->", f"<!-- {name}:END -->", body
+        )
     readme = _replace_generated_block(
         readme,
         "<!-- COUNTS:START -->",
