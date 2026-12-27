@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **707 open roles** · newest first
+[← All listings](../../README.md) · **702 open roles** · newest first
 
-[All](../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../summer-2027.md) 4,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 453 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,041 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,10 +11,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Chiesi** | Compliance Analyst Intern | Cary, NC | Dec&nbsp;26 | **[Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors)** |
-| **Kiewit** | Safety Internship - Infrastructure East (Summer 2027) | Lenexa, KS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aeb6679f40efa43f4a16e89?utm_campaign=1048&utm_source=git) |
-| **Kiewit** | Safety Internship - Infrastructure East (Summer 2027) | Houston, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af7699dc7349029d70956bd?utm_campaign=1048&utm_source=git) |
 | **Kiewit** | Safety Internship - Infrastructure East (Summer 2027) | Seattle, WA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af723f8d0eefb7d11b89418?utm_campaign=1048&utm_source=git) |
-| **Kiewit** | Safety Internship - Infrastructure East (Summer 2027) | Boston, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af769a63ba46d7b6c1667b7?utm_campaign=1048&utm_source=git) |
 | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28January-August-2027%29-Group-02-24-MA-02420/1441842300/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op - Group | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28June-December-2027%29-Group-02-24-MA-02420/1448624200/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Research Program Intern - Multiple Teams | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-%28AIML%29-Group-04-47-MA-02420/1441840900/?ats=successfactors)** |
@@ -40,7 +37,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **TikTok** | Product Operations Intern (PGC) - 2027 Summer | Los Angeles | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a8ce2c7cde3717f9e9bf983?utm_campaign=1047&utm_source=git) |
 | **TikTok** | Product Operations Intern (PGC) - 2027 Summer | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a8ec0f0382b237ac80c2b7f?utm_campaign=1047&utm_source=git) |
 | **TikTok** | Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7d10d4a346cb6c8d5f18ab?utm_campaign=1047&utm_source=git) |
-| **TikTok** | Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA) | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a73f27132ebbc14ffb516e4?utm_campaign=1047&utm_source=git) |
+| **TikTok** | Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA) | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7284f8e2b7476e7b213b46?utm_campaign=1047&utm_source=git) |
 | **TikTok** | Product Solutions and Operations Intern (Commerce Ads) - 2027 Summer | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7ed2b8e51a1e18a240f201?utm_campaign=1047&utm_source=git) |
 | **TikTok** | Product Solutions and Operations Intern (Content and Services) - 2027 Summer | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7ed2e2179e4f7b7e8d8aff?utm_campaign=1047&utm_source=git) |
 | **Crane Co** | Operations Analyst Intern | Lynnwood, WA | Dec&nbsp;22 | **[Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198)** |
@@ -51,7 +48,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Phoenix Contact** | Creative Media Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Middletown, Pennsylvania | Dec&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003)** |
 | **Phoenix Contact** | MarCom Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Middletown, Pennsylvania | Dec&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241636003)** |
 | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | Dec&nbsp;22 | **[Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-%28Summer-2027%29-Sout/1464099533/?ats=successfactors)** |
-| **Ross Stores, Inc.** | Summer 2027 Product Sourcing & Services Intern - New York Buying Office | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2993796b78cb6383712cd5?utm_campaign=1047&utm_source=git) |
 | **Salesforce** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | Dec&nbsp;22 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2)** |
 | **Slack** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | Dec&nbsp;22 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631)** |
 | **Stantec** | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA | Dec&nbsp;22 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441)** |
@@ -510,5 +506,9 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Dallas, TX | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405896009)** |
 | **Rendezvous Robotics** | GNC Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408587009)** |
 | **Robinhood** | Security Risk Management Intern (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Spring 2028 (preferred) · 🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;16 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970)** |
+| **Rocket Lab** | Propulsion Analyst Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | New York, NY | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355695009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 
 Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)

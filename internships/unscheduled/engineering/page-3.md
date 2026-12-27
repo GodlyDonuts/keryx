@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,410 open roles** · newest first
+[← All listings](../../../README.md) · **1,417 open roles** · newest first
 
-[All](../../unscheduled.md) 3,844 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 329 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 811
+[All](../../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 332 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Greenheck Group** | Manufacturing Engineer Co-Op | Bushnell, FL | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Bushnell-FL/Manufacturing-Engineer-Co-Op_JR104710)** |
+| **Greenheck Group** | Product Application Engineer Co-op Opportunities | Schofield, WI | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141)** |
+| **Greenheck Group** | Product Development Engineer Co-Op | Marion, NC | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Marion-NC/Product-Development-Engineer-Co-Op_JR104708)** |
+| **Guardant Health** | Service Engineering Intern | Redwood City, CA | — | **[Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Service-Engineering-Intern_R-101674)** |
+| **Hargrove Engineers & Constructors** | Civil/Structural Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Civil-Structural-Engineering-Co-Op_2026-001363)** |
+| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Mechanical-Engineering-Co-Op_2026-000724)** |
+| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-Op_2026-001532)** |
+| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Mechanical-Engineering-Co-Op_2026-001364)** |
+| **Hargrove Engineers & Constructors** | Mechanical Engineering Intern | Baton Rouge, LA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Baton-Rouge-LA/Mechanical-Engineering-Intern_2026-001487)** |
+| **Hargrove Engineers & Constructors** | Piping Engineering Intern | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Pipe-Engineering-Co-Op_2026-001385)** |
+| **Hargrove Engineers & Constructors** | Process Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Process-Engineering-Co-Op_2026-000691)** |
 | **Hargrove Engineers & Constructors** | Process Engineering Co-op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Process-Engineering-Co-op_2026-001531)** |
 | **Hargrove Engineers & Constructors** | Structural Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Structural-Engineering-Co-Op_2026-000718)** |
 | **Heidelberg Materials** | Mining Engineer Intern | Mccook, IL | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mccook-IL/Mining-Engineer-Intern_JR10018751)** |
@@ -87,7 +98,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **KLA** | Packaging Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Packaging-Engineering-Intern_2642999)** |
 | **KLA** | Product Development Engineer Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineer-Intern_2641772-1)** |
 | **KLA** | Product Development Engineering intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797)** |
-| **KLA** | System Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445)** |
 | **KLA** | Systems Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1)** |
 | **LabCorp** | Intern - Quality Engineer - Oncology | Baltimore MD | — | **[Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Baltimore-MD/Intern---Quality-Engineer_2630918)** |
 | **Lamb Weston** | Global Engineering - Capital Projects Intern | Kennewick, WA, USA (Kennewick Office) | — | **[Apply](https://lambweston.wd1.myworkdayjobs.com/lamb_external/job/Kennewick-WA-USA-Kennewick-Office/Global-Engineering---Capital-Projects-Intern_Req-272295-2)** |
@@ -148,8 +158,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **McGough** | Internship/Co-Op, Field Engineer (DoD Skillbridge) | TX Dallas | — | **[Apply](https://mcgough.wd504.myworkdayjobs.com/McGoughGlobalCareers/job/TX-Dallas/Internship-Co-Op--Field-Engineer--DoD-Skillbridge-_R-997913)** |
 | **Menasha** | Custom Packaging Design Engineer Co-Op (Fall 2027) | Mentor, Ohio | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Mentor-Ohio/Custom-Packaging-Design-Engineer-Co-Op--Fall-2027-_R12879)** |
 | **Menasha** | Custom Packaging Design Engineer Co-Op (Fall 2027) | Troy, Michigan | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Troy-Michigan/Custom-Packaging-Design-Engineer-Co-Op--Fall-2027-_R12877)** |
-| **Menasha** | Engineering Intern | Alsip, Illinois | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631)** |
-| **Menasha** | Industrial Engineering Intern | Neenah, Wisconsin | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684)** |
 | **Merck** | 2026 Future Talent Program - Global Science, Engineering and Commercialization Co-Op | USA - Pennsylvania - West Point | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2026-Future-Talent-Program---Global-Science--Engineering-and-Commercialization-Co-Op_R395112)** |
 | **Merck** | 2027 Future Talent Program - Automation and Engineering - Co-Op | USA - Pennsylvania - West Point | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Automation-and-Engineering---Co-Op_R414074)** |
 | **Merck** | 2027 Future Talent Program - Chemical Engineering Research & Development Intern | USA - New Jersey - Rahway | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Chemical-Engineering-Research---Development-Intern_R413344)** |
@@ -248,7 +256,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **OATEY** | Mechanical Engineering Intern | Omaha, NE (Manufacturing) | — | **[Apply](https://wd5.myworkdaysite.com/Oatey_External_/job/Omaha-NE-Manufacturing/Mechanical-Engineering-Intern_R7306-1)** |
 | **OATEY** | Reliability Engineering Intern | Omaha, NE (Manufacturing) | — | **[Apply](https://wd5.myworkdaysite.com/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315)** |
 | **OCLC** | Systems Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Systems-Engineer-Intern_R0003990)** |
-| **OCLC** | Test Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980)** |
 | **ODL, Inc** | Quality Engineering Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Quality-Engineering-Intern_R004266)** |
 | **Orion Steel** | Mechanical Engineering Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Mechanical-Engineering-Intern_R8423)** |
 | **Oshkosh** | Autonomy Engineering Intern | Frederick, Maryland | — | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)** |

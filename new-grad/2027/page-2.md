@@ -1,8 +1,8 @@
 # 2027 new-grad roles
 
-[← All listings](../../README.md) · **1,166 open roles** · newest first
+[← All listings](../../README.md) · **1,169 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 865 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Accenture Federal Services** | Cloud DevOps Engineer | Los Angeles, CA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4715587006?gh_jid=4715587006)** |
+| **Accenture Federal Services** | Cloud Support Specialist | Suitland, MD | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006)** |
+| **Accenture Federal Services** | DevOps Engineer | Chantilly, VA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4722580006?gh_jid=4722580006)** |
+| **Accenture Federal Services** | Junior Cloud Administrator | Hill AFB, UT | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006)** |
 | **Accenture Federal Services** | Software Engineer | San Diego, CA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4714235006?gh_jid=4714235006)** |
 | **Ace IT Careers** | Junior Salesforce Developer | Dallas, TX +4 | — | **[Apply](https://apply.workable.com/ace-it-careers-1/j/6BD9358146/)** |
 | **ActioNet** | Cloud Architect - Req#4774 | Silver Spring, MD | — | **[Apply](https://jobs.jobvite.com/actionet-review/job/otv7Afwp)** |
@@ -184,7 +188,6 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Barclays** | Banking Analyst (Coverage M&A) Graduate Program 2027 New York City | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Banking-Analyst--Coverage-M-A--Graduate-Program-2027-New-York-City_JR-0000123420-1)** |
 | **Barrios** | Ground Software Engineer | Houston, TX | — | **[Apply](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job)** |
 | **Base Power Company** | Software Engineer - Backend | Austin, TX | — | **[Apply](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410)** |
-| **Bask** | Junior Full Stack Engineer - Merchant Tools | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/A48E0F40EA/)** |
 | **BBY App** | Founding Software Engineer | Lehi, UT | — | **[Apply](https://app.dover.io/apply/job/71c7c225-7f0a-4307-8258-17bc3b443267/)** |
 | **Belay Technologies** | Junior Software Engineer | Fort Meade, MD | — | **[Apply](https://belaytechnologies.applytojob.com/apply/NC0E2rb20Y/Junior-Software-Engineer)** |
 | **Belay Technologies** | Junior Software Engineer | Fort Meade, MD | — | **[Apply](https://belaytechnologies.applytojob.com/apply/4lkLJGBmX3/Junior-Software-Engineer)** |
@@ -507,8 +510,5 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Pittsburgh, PA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/475)** |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | — | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer)** |
 | **PlanetiQ** | Entry-Level Full-Stack Software Engineer | Golden, CO | — | **[Apply](https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer)** |
-| **PowerSchool** | Associate Software Engineer | Plano, TX | — | **[Apply](https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job)** |
-| **Priceline** | Associate Software Engineer | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline/job/New-York/Associate-Software-Engineer_R5911)** |
-| **Primefocus Health** | Software Engineer - Solutions | Remote - San Francisco, CA | — | **[Apply](https://jobs.gusto.com/postings/primefocus-health-inc-software-engineer-solutions-2c8a9f29-83b7-4be5-892d-86678e31b07e)** |
 
 Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) · [Older →](page-3.md)

@@ -1,13 +1,14 @@
 # Spring 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **44 open roles** · newest first
+[← All listings](../../README.md) · **45 open roles** · newest first
 
-[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 56 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251?utm_campaign=1079&utm_source=git) |
 | **Advanced Energy** | Intern - Firmware Engineer - Spring 2027 | Fort Collins, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b12f342593d8542eff528d3?utm_campaign=1079&utm_source=git) |
 | **STMicroelectronics** | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238)** |
 | **STMicroelectronics** | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239)** |

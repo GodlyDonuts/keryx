@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,489 open roles** · newest first
+[← All listings](../../../README.md) · **1,494 open roles** · newest first
 
-[All](../../summer-2027.md) 4,921 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 707
+[All](../../summer-2027.md) 4,945 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 453 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,041 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **RTX** | Software Engineer Co-op (January 2027) | US-MA-MARLBOROUGH-MA2 | Oct&nbsp;28 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Co-op--January-2027-_01885371)** |
+| **T-Mobile** | Summer 2027 Software Engineering Internship | Overland Park, Kansas | Oct&nbsp;28 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380441)** |
+| **CACI** | Software Engineer Intern - Summer 2027 | Sarasota, FL | Oct&nbsp;27 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618)** |
+| **Centene** | Applications Security Engineer Intern (Undergraduate Summer 2027) | Remote-MO | Oct&nbsp;27 | **[Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Applications-Security-Engineer-Intern--Undergraduate-Summer-2027-_1667746)** |
+| **Chatham Financial** | Software Engineer Intern | Denver, CO | Oct&nbsp;27 | **[Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349)** |
 | **Great American Insurance Company** | Claims Lab Developer Intern – Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803)** |
 | **Great American Insurance Company** | Cloud Data Platform Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795)** |
 | **Great American Insurance Company** | Emerging Technology Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801)** |
@@ -505,10 +510,5 @@ Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **CIBC** | 2027 Summer Intern - Software Engineering<br><sub>🛂 No visa sponsorship</sub> | Chicago, IL | Sep&nbsp;4 | **[Apply](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1)** |
 | **ENFOS** | Software Engineer Intern (Summer 2027) | Durham, North Carolina; Chicago, Illinois | Sep&nbsp;4 | **[Apply](https://apply.workable.com/enfos-inc/j/CA15908E0A/)** |
 | **Ernst & Young** | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX, NYC | Sep&nbsp;4 | **[Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
-| **Ernst & Young** | Data and Technology Intern - Multiple Teams | Miami, FL; Dallas, TX +1 more | Sep&nbsp;4 | **[Apply](https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
-| **Ernst & Young** | Tax Technology and Transformation Products Intern - Tax | Dallas, TX, NYC | Sep&nbsp;4 | **[Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
-| **Hy-Vee** | Cyber Security Intern- Summer 2027 | Corporate Office; Westown Pkwy. +2 more | Sep&nbsp;4 | **[Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Cyber-Security-Intern--Summer-2027_R250153)** |
-| **Hy-Vee** | Digital Software Engineering Intern - Summer 2027 | Corporate Office; Westown Pkwy. +2 more | Sep&nbsp;4 | **[Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Digital-Software-Engineering-Intern---Summer-2027_R250133)** |
-| **TJX** | IT Engineer Intern | Marlborough, MA | Sep&nbsp;4 | **[Apply](https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/IT-Engineer-Internship---Summer-2027_REQ153160)** |
 
 Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) · [Older →](page-3.md)

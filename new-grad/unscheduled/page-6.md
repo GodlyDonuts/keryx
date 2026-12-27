@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,876 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **ByteDance** | Research Scientist Generative AI Graduate - Intelligent Creation - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629855646167091509/detail)** |
+| **ByteDance** | Research Scientist Graduate - Multimedia Lab | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629136672475040053/detail)** |
 | **ByteDance** | Research Scientist Graduate - Multimedia Standards | San Diego, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629137778379557173/detail)** |
 | **ByteDance** | Software Development Engineer - AI/LLM Network - Global Frontier Tech Research Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629215845797218613/detail)** |
 | **ByteDance** | Software Development Engineer - AI/LLM Network, Global Frontier Tech Research Program | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7631372899367340293/detail)** |

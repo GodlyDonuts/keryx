@@ -1,13 +1,14 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **32 open roles** · newest first
+[← All listings](../../README.md) · **33 open roles** · newest first
 
-[All](../2026.md) 584 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 140
+[All](../2026.md) 575 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 50 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Capital One** | Sr Associate, Product Management - PULSE | McLean, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ab9dcf881e327c4bf2063ae?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager | Port Washington, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3580054650a5e7ba6b?utm_campaign=Product%20Management&utm_source=1103) |
 | **Live Nation Entertainment** | Product Management - Festiverse, College Associate | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b13695f05340fd786c5048f?utm_campaign=Product%20Management&utm_source=1103) |
 | **SAP** | Product Management Specialist | Palo Alto, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b27e635b389ac6326ac8591?utm_campaign=Product%20Management&utm_source=1103) |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **298 open roles** · newest first
+[← All listings](../../README.md) · **297 open roles** · newest first
 
-[All](../unscheduled.md) 2,876 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -26,7 +26,6 @@
 | **Marvell** | Accelerated Computing Solutions Analyst – Early Career | Santa Clara, CA | Dec&nbsp;22 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1)** |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Dec&nbsp;22 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635)** |
 | **Cogent Analytics** | General Assembly Technician - HVAC (Entry Level) | Baton Rouge, LA | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/cogentanalytics/dbb72cdc-ddac-409a-8963-cb9cbb232145)** |
-| **Eversource Energy** | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | Dec&nbsp;21 | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010)** |
 | **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0)** |
 | **Skysong Innovations** | Student Marketing Analyst | Scottsdale, AZ | Dec&nbsp;21 | **[Apply](https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615)** |
 | **SpaceX** | Starlink Production Technician - Entry Level | Redmond, WA | Dec&nbsp;21 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002)** |

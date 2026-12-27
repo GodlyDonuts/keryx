@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **648 open roles** · newest first
+[← All listings](../../README.md) · **649 open roles** · newest first
 
-[All](../unscheduled.md) 2,876 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1)** |
 | **Huntington Ingalls Industries** | Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors)** |
 | **Lam Research** | Engineering Technician 4 | Tualatin, OR | Dec&nbsp;26 | **[Apply](https://opportunities.lamresearch.com/job/Tualatin-Engineering-Technician-4-OR-97062/1453273200/?ats=successfactors)** |
 | **Lam Research** | Process Engineer 2 | Tualatin, OR | Dec&nbsp;26 | **[Apply](https://opportunities.lamresearch.com/job/Tualatin-Process-Engineer-2-OR-97062/1430408000/?ats=successfactors)** |
@@ -509,6 +510,5 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Milwaukee, WI | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Cleveland, OH | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Celina, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

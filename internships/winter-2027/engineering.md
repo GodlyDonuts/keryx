@@ -1,13 +1,14 @@
 # Winter 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **16 open roles** · newest first
+[← All listings](../../README.md) · **17 open roles** · newest first
 
-[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 17 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 33 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 93 &nbsp;·&nbsp; [💻 Software & IT](software.md) 17 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Astranis Space Technologies** | Automation & Controls Engineering Intern (Winter 2027) | San Francisco, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abd92850e027c0f3b3968c9?utm_campaign=1048&utm_source=git) |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **Nokia** | TRX Engineer Co-op | Dallas, TX | Dec&nbsp;15 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616)** |
 | **Figure** | Systems Integration Engineer Intern \[Winter 2027\]<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006)** |

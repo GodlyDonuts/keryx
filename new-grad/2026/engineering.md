@@ -1,16 +1,16 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **51 open roles** · newest first
+[← All listings](../../README.md) · **50 open roles** · newest first
 
-[All](../2026.md) 584 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 140
+[All](../2026.md) 575 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **American Electric Power** | Associate Infrastructure Engineer | New Albany, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Flexential** | Critical Infrastructure Engineer - Flexential Talent Community | Douglasville, GA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Marmon Foodservice Technologies** | Quality Assurance Engineer | Charlottesville, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af6686079862a378dcf3749?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Entry Level Engineer, VERGE Mentoring Program | Endicott, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b10a80f3cc7346fb0b28e14?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Esri** | Product Engineer I – ArcGIS Pro Sharing Team | Redlands, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa0945aea127c3794698051?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -23,7 +23,7 @@
 | **L3Harris Technologies** | Associate, Integration / Test Engineer 1 | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Artos AI** | Forward Deployed Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **RA Capital Management** | Quality Assurance Engineer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b103d560e58d1ef57a40046?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0bcfc59bb841665fae5e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Technical Sourcer - Engineering - San Jose (Third-Party Associate) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4f24149469c0662034d7f6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Winthrop & Weinstine, P.A.** | Application Engineer | Minneapolis, MN | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bfc7c3e6a59afa76ca987?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **AUMOVIO** | Test Engineer | New Braunfels, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2a7f1e82ee6486b0b5121a?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -35,7 +35,6 @@
 | **Supermicro** | Application Engineer | San Jose, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2a00a78adab3bec5619a97?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **AtkinsRéalis** | Water Infrastructure Engineer | Escanaba, MI | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6b29c14a14df4cb6e63d3f13?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **PFM** | Solutions Engineer - Financial Modeling | Philadelphia, PA | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6b1c3cc58765b02ed79b6627?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Junior Solutions Engineer - Partnerships, Ads | New York, NY | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6a54da3881744f383a313767?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Cowboy Space** | Tooling Design Engineer (Early Career I) | Kent, Washington | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)** |
 | **Cowboy Space** | Turbomachinery Engineer - Early Career | Kent, Washington | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48)** |
 | **Micron Technology** | New College Grad - Product Applications Engineer | Longmont-MAX- Office, CO | Dec&nbsp;11 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/New-College-Grad---Product-Applications-Engineer_JR115693-1)** |

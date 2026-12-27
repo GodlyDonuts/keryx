@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,876 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Shield AI** | Perception Engineer - Multimodal & Embodied AI | San Diego, CA | Nov&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true)** |
+| **State of Wyoming** | HCBS Data Analyst | Cheyenne, WY | Nov&nbsp;10 | **[Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0)** |
+| **Techstra Solutions** | AI Engineer | Pittsburgh, PA | Nov&nbsp;10 | **[Apply](https://techstrasolutions.applytojob.com/apply/h0W1v7gpzI/AI-Engineer)** |
+| **Texas Democratic Party** | GOTV Data Associate | Beaumont, TX; Midland, TX +24 more | Nov&nbsp;10 | **[Apply](https://ats.rippling.com/texas-democratic-party/jobs/24442774-3178-44e0-96d5-1610f63a330d)** |
+| **The Home Depot** | Analyst – Fulfillment | Atlanta, GA | Nov&nbsp;10 | **[Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Fulfillment_Req198786-1)** |
 | **UL Solutions** | Engineer – Electric Meters | Durham, NC; Melville, NY | Nov&nbsp;10 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11244)** |
 | **Advantage Solutions** | Category Insights Analyst | Dallas, TX; Chicago, IL +2 more | Nov&nbsp;9 | **[Apply](https://uscareers2-asm.icims.com/jobs/442816/job?mobile=true&needsRedirect=false)** |
 | **AECOM** | Entry Level Civil Engineer | Minneapolis, MN SUITE 1100 800 | Nov&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000160722789)** |
@@ -454,9 +459,6 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Phoenix, Arizona | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4425786009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Salt Lake City, UT | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4435675009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Kansas City , MO | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009)** |
-| **Mach Industries** | Flight Software Engineer | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4385531009)** |
-| **Mach Industries** | Software Engineer New Grad<br><sub>🎓 Graduating Dec 2026–Jan 2027 (required)</sub> | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009)** |
-| **Mach Industries** | Software Engineer New Grad - Software<br><sub>🎓 Graduating By Summer 2027 (required)</sub> | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401995009)** |
 | **Network Bio** | AI Scientist | Palo Alto, CA; Seattle, WA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008)** |
 | **NVIDIA** | High Speed Serdes Validation Engineer | Santa Clara, CA | Oct&nbsp;6 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/High-Speed-SerDes-Validation-Engineer---New-College-Grad-2026_JR2026800)** |
 | **Olsson** | Entry-Level Civil Engineer - Water Resources | Overland Park, KS | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5445167008)** |
@@ -508,7 +510,5 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Boston, MA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152726810)** |
 | **AECOM** | Entry-Level Environmental Engineer – Remediation - Networking Event with AECOM – Boston, MA | Rocky Hill, CT | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763439)** |
 | **AECOM** | Entry-Level Project Controls Analyst - Networking Event with AECOM – New York | New York, NY | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152662839)** |
-| **AMERICAN SYSTEMS** | Junior Operations Research Analyst | Arlington County, Arlington, VA | Sep&nbsp;30 | **[Apply](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false)** |
-| **Anduril** | Electrical Engineer - Weapon Systems | Costa Mesa, CA | Sep&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5253515007)** |
 
 Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-4.md)

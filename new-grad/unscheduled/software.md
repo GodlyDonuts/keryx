@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **816 open roles** · newest first
 
-[All](../unscheduled.md) 2,876 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **BOOST LLC** | Software Developer | Maryland | Dec&nbsp;27 | **[Apply](https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply)** |
+| **Lockheed Martin** | Software Engineer Early Career - Space | Sunnyvale, CA | Dec&nbsp;27 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006)** |
+| **Pioneering Evolution** | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1)** |
 | **Colas** | Business Intelligence Developer | Morristown, NJ | Dec&nbsp;26 | **[Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors)** |
 | **Constellium** | Software Engineer Manufacturing Systems | Ravenswood, WV | Dec&nbsp;26 | **[Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors)** |
 | **Fairwinds Technologies** | Entry Level Front End Software Engineer | Middletown, DE; Aberdeen Proving Ground, MD | Dec&nbsp;26 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1)** |
@@ -103,7 +105,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **EXL** | Junior Software Developer | Remote in USA | Dec&nbsp;17 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855)** |
 | **Honeywell Aerospace** | Software Engineer 1 | Clearwater, FL | Dec&nbsp;17 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499)** |
 | **Oddball** | Front End Accessibility Engineer | Remote in USA | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003)** |
-| **Sherwin-Williams** | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH | Dec&nbsp;17 | **[Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559)** |
 | **SMS InfoComm** | Technology Server Repair Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664616)** |
 | **SMS InfoComm** | Technology Server Repair Technician 1 - Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/676037)** |
 | **SpaceX** | Software Engineer | Washington, DC | Dec&nbsp;17 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8980338002)** |
@@ -275,6 +276,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **SpaceX** | Aerospace Software Engineer New Grad - Aerospace Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Nov&nbsp;12 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8939697002)** |
 | **Amazon** | Software Development Engineer Early Career - Amazon Dedicated Cloud | Seattle, WA; Jessup, MD +3 more | Nov&nbsp;11 | **[Apply](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc)** |
 | **Amazon** | Software Engineer 1 - Commerce | Seattle, WA, SF | Nov&nbsp;11 | **[Apply](https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce)** |
+| **Bask Health** | Junior Backend Engineer | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply)** |
+| **Bask Health** | Junior Backend Engineer - Platform | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply)** |
 | **Barnes & Thornburg** | Marketing Technology & Data Coordinator | Indianapolis, IN; Nashville, TN +3 more | Nov&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/barnes/74e67ad5-b2f1-4a2c-aba3-99b403c4aca9/application?embed=true)** |
 | **Goldman Sachs** | Software Engineer - Software Engineering | Dallas, TX | Nov&nbsp;10 | **[Apply](https://higher.gs.com/roles/188640)** |
 | **Promega** | Software Integration Engineer | Madison, WI | Nov&nbsp;10 | **[Apply](https://careers.promega.com/jobs/4373?icims=1&lang=en-us)** |
@@ -385,9 +388,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **CACI** | Web Application Developer – Early Career | Chantilly, VA; Reston, VA | Oct&nbsp;7 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Chantilly-VA-US/Web-Application-Developer---Early-Career_333158)** |
 | **Garmin** | Software Engineer 1 - Web Applications | Olathe, KS | Oct&nbsp;7 | **[Apply](https://careers.garmin.com/jobs/20219?icims=1)** |
 | **Astera Labs** | Platform Solutions Engineer - Computer Engineering | Cary, NC | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731637005)** |
-| **Mach Industries** | Flight Software Engineer | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4385531009)** |
-| **Mach Industries** | Software Engineer New Grad<br><sub>🎓 Graduating Dec 2026–Jan 2027 (required)</sub> | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009)** |
-| **Mach Industries** | Software Engineer New Grad - Software<br><sub>🎓 Graduating By Summer 2027 (required)</sub> | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401995009)** |
 | **RTX** | Software Test Engineer 2 | Tucson, AZ | Oct&nbsp;6 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Test-Engineer-II_01880024)** |
 | **Visa** | Software Engineer - Operations and Infrastructure | Austin, TX | Oct&nbsp;6 | **[Apply](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W-2)** |
 | **Auto-Owners Insurance** | COBOL Software Developer | Lansing, MI | Oct&nbsp;5 | **[Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/COBOL-Software-Developer_R_14568)** |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,876 open roles** · newest first
+[← All listings](../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,8 +12,12 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 |---|---|---|---:|---|
 | **BOOST LLC** | Software Developer | Maryland | Dec&nbsp;27 | **[Apply](https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply)** |
 | **Domino's** | Research Scientist - Experience Intelligence | Ann Arbor, MI | Dec&nbsp;27 | **[Apply](https://jobs.smartrecruiters.com/Dominos/744000169020283)** |
+| **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1)** |
+| **Lockheed Martin** | Software Engineer Early Career - Space | Sunnyvale, CA | Dec&nbsp;27 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006)** |
+| **Pioneering Evolution** | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1)** |
 | **Colas** | Business Intelligence Developer | Morristown, NJ | Dec&nbsp;26 | **[Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors)** |
 | **Constellium** | Software Engineer Manufacturing Systems | Ravenswood, WV | Dec&nbsp;26 | **[Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors)** |
+| **ENGIE** | Data Analyst 1 | Iowa City, IA | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors)** |
 | **Fairwinds Technologies** | Entry Level Front End Software Engineer | Middletown, DE; Aberdeen Proving Ground, MD | Dec&nbsp;26 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1)** |
 | **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | **[Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors)** |
 | **Huntington Ingalls Industries** | Associate Software Engineer | Columbia, MD | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/?ats=successfactors)** |
@@ -168,6 +172,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Decision Technologies** | Junior Software Engineer | Washington, DC | Dec&nbsp;24 | **[Apply](https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca)** |
 | **Derex Technologies** | Hyland OnBase Developer | Erie, PA | Dec&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502)** |
 | **Emerson Electric** | Software Developer - C#/.NET | Round Rock, TX | Dec&nbsp;24 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844)** |
+| **FedWriters** | Data Engineer | Arlington County, Arlington, VA | Dec&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009)** |
 | **Gainwell Technologies** | Associate Professional Programmer Analyst | Texas | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors)** |
 | **Gainwell Technologies** | Associate Software Developer | Remote in USA | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors)** |
 | **Gainwell Technologies** | Early Career Business Analyst | Remote in USA | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors)** |
@@ -236,7 +241,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Cogent Analytics** | General Assembly Technician - HVAC (Entry Level) | Baton Rouge, LA | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/cogentanalytics/dbb72cdc-ddac-409a-8963-cb9cbb232145)** |
 | **Donald Danforth Plant Science Center** | Data Scientist 1 - Research Software Developer | St. Louis, MO | Dec&nbsp;21 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996)** |
 | **Elliott Davis** | Associate Data Engineer | Nashville, TN; Raleigh, NC +5 more | Dec&nbsp;21 | **[Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)** |
-| **Eversource Energy** | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | Dec&nbsp;21 | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010)** |
 | **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | Dec&nbsp;21 | **[Apply](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator)** |
 | **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0)** |
 | **GlobalFoundries** | New Product Development Test Engineer New Grad | Richardson, TX | Dec&nbsp;21 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140)** |
@@ -354,7 +358,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **RBC Bearings** | Business Intelligence Analyst | Tucson, AZ | Dec&nbsp;17 | **[Apply](https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475)** |
 | **Saab** | Associate Integration & Test Engineer | East Syracuse, NY; Grayling, MI | Dec&nbsp;17 | **[Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/Grayling-MI/Associate-Integration---Test-Engineer_R-03529-1)** |
 | **SciPlay** | Associate Product Manager | Austin, TX | Dec&nbsp;17 | **[Apply](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871)** |
-| **Sherwin-Williams** | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH | Dec&nbsp;17 | **[Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559)** |
 | **Smiths Detection Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | Dec&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000167764269)** |
 | **SMS InfoComm** | Technology Server Repair Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664616)** |
 | **SMS InfoComm** | Technology Server Repair Technician 1 - Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/676037)** |
@@ -507,8 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Roblox** | Data Scientist PhD Early Career - Economy<br><sub>🎓 Current students (required)</sub> | San Mateo, CA | Dec&nbsp;11 | **[Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556)** |
 | **Schneider Electric** | Engineer 1 / Senior Technician 1 - Electronics Hardware Tools and Methods | Lake Forest, CA | Dec&nbsp;11 | **[Apply](https://se.jibeapply.com/jobs/159112?icims=1&lang=en-us)** |
 | **Snap** | Software Engineer 3 - Augmented Reality | SF, LA; Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1)** |
-| **Sonova** | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | Dec&nbsp;11 | **[Apply](https://jobs.sonova.com/job/Valencia-%28CA%29-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors)** |
-| **Spark the Journey** | Data Assistant - Youth Programs | Washington, DC | Dec&nbsp;11 | **[Apply](https://sparkthejourney.bamboohr.com/careers/76/)** |
-| **Stoke Space** | Hardware Integration Engineer | Kent, WA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

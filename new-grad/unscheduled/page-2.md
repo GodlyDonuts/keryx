@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,876 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,9 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Sonova** | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | Dec&nbsp;11 | **[Apply](https://jobs.sonova.com/job/Valencia-%28CA%29-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors)** |
+| **Spark the Journey** | Data Assistant - Youth Programs | Washington, DC | Dec&nbsp;11 | **[Apply](https://sparkthejourney.bamboohr.com/careers/76/)** |
+| **Stoke Space** | Hardware Integration Engineer | Kent, WA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004)** |
 | **Tesla** | Vision Engineering Technician - Energy | Brookshire, TX | Dec&nbsp;11 | **[Apply](https://www.tesla.com/careers/search/job/292288)** |
 | **University of Chicago** | Software Engineer | Chicago, IL | Dec&nbsp;11 | **[Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052)** |
 | **Zotec Partners** | Software Engineer 1 | Carmel, IN | Dec&nbsp;11 | **[Apply](https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I)** |
@@ -450,7 +453,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Figure** | Data Collection Quality Support - Pilot Support Team | San Jose, CA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4729425006)** |
 | **Fort Bend County** | Web Developer - Web Development - Information Technology | Richmond, TX | Nov&nbsp;13 | **[Apply](https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26)** |
 | **Micron Technology** | Design Engineer New Grad | San Jose, CA | Nov&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---Design-Engineer_JR117605)** |
-| **Plante Moran** | Financial Data and Analytics Consultant | Chicago, IL; Southfield, MI +1 more | Nov&nbsp;13 | **[Apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/Financial-Data-and-Analytics-Consultant_JR-03521)** |
 | **Rambus** | Signal Integrity Engineer | San Jose, CA | Nov&nbsp;13 | **[Apply](https://careers-rambus.icims.com/jobs/23136/job?mobile=true&needsRedirect=false)** |
 | **Re:Build Manufacturing** | Entry Level Composite Technician | Rock Hill, SC | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4753751005)** |
 | **Shield AI** | Engineer I, PCB - New Grad (R6065) | Seattle, WA | Nov&nbsp;13 | **[Apply](https://jobs.ashbyhq.com/shield/6ef12308-4d4e-4dc9-859b-0e1f0f2ba4a7)** |
@@ -478,8 +480,11 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Avante** | Product Engineer - Agent Experience | Seattle, WA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/avante/jobs/4502314009)** |
 | **Bask Health** | Associate Product Manager | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E3BA07B52A/apply)** |
 | **Bask Health** | Associate Product Manager New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/10419258C9/apply)** |
+| **Bask Health** | Junior Backend Engineer | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply)** |
+| **Bask Health** | Junior Backend Engineer - Platform | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply)** |
 | **Bask Health** | Junior Product Engineer - Interactive Experiences | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply)** |
 | **Bask Health** | Junior Product Manager - Intakes & Conversion | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/EB2C2D9268/apply)** |
+| **Bask Health** | Junior Product Manager - Patient Experience | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/B2F5B4A286/apply)** |
 | **Bask Health** | Product Builder, Early Career | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/apply)** |
 | **Bask Health** | Product Engineer New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply)** |
 | **Bask Health** | Product Manager Apprentice | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/641A955226/apply)** |
@@ -505,10 +510,5 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **SAIC** | Electronics Test Engineer | Middletown, RI | Nov&nbsp;10 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619012)** |
 | **Salesforce** | AI Labs Rotational Fellow | Seattle; WA +2 more | Nov&nbsp;10 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643)** |
 | **Salesforce** | AI Labs Rotational Fellow | Seattle; WA +2 more | Nov&nbsp;10 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1)** |
-| **Shield AI** | Perception Engineer - Multimodal & Embodied AI | San Diego, CA | Nov&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true)** |
-| **State of Wyoming** | HCBS Data Analyst | Cheyenne, WY | Nov&nbsp;10 | **[Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0)** |
-| **Techstra Solutions** | AI Engineer | Pittsburgh, PA | Nov&nbsp;10 | **[Apply](https://techstrasolutions.applytojob.com/apply/h0W1v7gpzI/AI-Engineer)** |
-| **Texas Democratic Party** | GOTV Data Associate | Beaumont, TX; Midland, TX +24 more | Nov&nbsp;10 | **[Apply](https://ats.rippling.com/texas-democratic-party/jobs/24442774-3178-44e0-96d5-1610f63a330d)** |
-| **The Home Depot** | Analyst – Fulfillment | Atlanta, GA | Nov&nbsp;10 | **[Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Fulfillment_Req198786-1)** |
 
 Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-3.md)

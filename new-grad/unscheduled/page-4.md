@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,876 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AMERICAN SYSTEMS** | Junior Operations Research Analyst | Arlington County, Arlington, VA | Sep&nbsp;30 | **[Apply](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false)** |
+| **Anduril** | Electrical Engineer - Weapon Systems | Costa Mesa, CA | Sep&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5253515007)** |
 | **Atlassian** | Data Scientist Graduate | Seattle, WA | Sep&nbsp;30 | **[Apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job)** |
 | **Danaher** | Desktop Software Engineer | Irvine, CA | Sep&nbsp;30 | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349)** |
 | **Emerson Electric** | Hardware Digital Engineer | Austin, TX | Sep&nbsp;30 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011627)** |
@@ -508,7 +510,5 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672882500030138629)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation | Seattle, WA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672880386574338309)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD | Seattle, WA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672877778696407301)** |
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672879948538284341)** |
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Mall | Seattle, WA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672911151560296709)** |
 
 Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) · [Older →](page-5.md)

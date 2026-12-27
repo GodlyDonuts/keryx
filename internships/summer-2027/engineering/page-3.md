@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,026 open roles** · newest first
+[← All listings](../../../README.md) · **1,041 open roles** · newest first
 
-[All](../../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 707
+[All](../../summer-2027.md) 4,945 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 453 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,21 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **STV** | Plumbing and Fire Protection Engineering Intern - Summer 2027 | Boston, Massachusetts | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Boston-Massachusetts/Plumbing-and-Fire-Protection-Engineering-Intern---Summer-2027_JR6659)** |
+| **STV** | Roadway Engineering Intern - Summer 2027 | Oklahoma City, Oklahoma | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Oklahoma-City-Oklahoma/Transportation-Engineering-Intern---Summer-2027_JR6296)** |
+| **STV** | Structural Engineering Intern - Summer 2027 | Frisco, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Frisco-Texas/Structural-Engineering-Intern---Summer-2027_JR6490)** |
+| **STV** | Structural Engineering Intern - Summer 2027 | Oklahoma City, Oklahoma | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Oklahoma-City-Oklahoma/Structural-Engineering-Intern---Summer-2027_JR6315)** |
+| **STV** | Transit/Rail Engineering Intern - Summer 2027 | Empire State Building, New York, New York | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Transit-Rail-Engineering-Intern---Summer-2027_JR6573)** |
+| **STV** | Transportation Engineering Intern - Summer 2027 | Rancho Cucamonga, California | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Rancho-Cucamonga-California/Transportation-Engineering-Intern---Summer-2027_JR6656-1)** |
+| **Takeda** | 2027 Summer Internship Program: Engineering Services Intern | USA - IL - Round Lake - Drug Delivery | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Engineering-Services-Intern_R0194263)** |
+| **Takeda** | 2027 Summer Internship Program: Process Engineer Intern | Brooklyn Park, MN | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Process-Engineer-Intern_R0194143)** |
+| **Takeda** | 2027 Summer Internship Program: Reliability Engineering Intern | USA - IL - Round Lake - Drug Delivery | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Reliability-Engineering-Intern_R0193893)** |
+| **Takeda** | 2027 Summer Internship Program: Reliability Engineering Intern | USA - CA - Los Angeles | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---CA---Los-Angeles/XMLNAME-2027-Summer-Internship-Program--Reliability-Engineering-Intern_R0193644)** |
+| **Takeda** | 2027 Summer Internship Program: Utilities Engineering | USA - GA - Social Circle - Hwy 278 | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---GA---Social-Circle---Hwy-278/XMLNAME-2027-Summer-Internship-Program--Utilities-Engineering_R0194914)** |
+| **Tarrant Regional Water District** | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX | — | **[Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215)** |
+| **The Andersons** | Engineering Co-Op (Summer 2027) | Maumee, OH | — | **[Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Engineering-Co-Op--Summer-2027-_R12655)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Knoxville, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Knoxville-TN/Assistant-Project-Engineer-Intern---Summer-2027_R-100655)** |
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Memphis, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Memphis-TN/Assistant-Project-Engineer-Intern---Summer-2027_R-100656)** |
 | **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Oklahoma City, OK | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Oklahoma-City-OK/Assistant-Project-Engineer-Intern---Summer-2027_R-100647)** |
 | **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Sterling, VA | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Sterling-VA/Assistant-Project-Engineer-Intern---Summer-2027_R-100649)** |
 | **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Greensboro, NC | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Greensboro-NC/Assistant-Project-Engineer-Intern---Summer-2027_R-100652)** |

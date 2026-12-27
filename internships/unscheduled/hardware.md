@@ -1,13 +1,18 @@
 # Internships with no season listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **329 open roles** · newest first
+[← All listings](../../README.md) · **332 open roles** · newest first
 
-[All](../unscheduled.md) 3,844 &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,410 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
+[All](../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Celestica** | Student Intern, Software & Hardware Engineer | Austin, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afac817948d1faa554e0d40?utm_campaign=1048&utm_source=git) |
+| **Garver** | Electrical Engineering Intern | Harlingen, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a6915ce5d01972698ee6603?utm_campaign=1048&utm_source=git) |
+| **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
+| **Shield** | June 2027 Co-Op - Electrical Engineering Inter | Dallas, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63d85c0a9086f3616887?utm_campaign=1048&utm_source=git) |
+| **Tacit** | RF Hardware Intern | San Francisco, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a727ed6cb96192a3684e4eb?utm_campaign=1048&utm_source=git) |
 | **AAR** | Product Line Intern - Electronics | Chicago, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af5eb7880054650a5e7a130?utm_campaign=1047&utm_source=git) |
 | **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725)** |
 | **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723)** |
@@ -15,10 +20,8 @@
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Design for Test (DFT) | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a4afbcb892eea5e19cf?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Physical Design / VLSI | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a2cfbcb892eea5e19b6?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | PhD Research Intern, Robotic Perception and Learning - 2027 | Redmond, WA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b0763026c5083822fdc91e3?utm_campaign=1048&utm_source=git) |
-| **Smith Seckman Reid, Inc.** | Commissioning (Mechanical or Electrical) Intern | Tampa, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ab6bd9a634ec6aa7c0d4501?utm_campaign=1048&utm_source=git) |
 | **Toshiba America Electronic Components, Inc.** | 5058 Firmware Engineer Intern | San Jose, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b049c89b4933fb9f435f6cf?utm_campaign=1079&utm_source=git) |
 | **ASML** | Internship - Electrical Engineer | Wilton, CT | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00357000)** |
-| **ASML** | Internship-Firmware Engineer | San Jose, CA | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390)** |
 | **Astera Labs** | Product Applications Engineer Intern (Custom Silicon)<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)** |
 | **BorgWarner** | Advanced Inverter Electrical Engineering Intern | Kokomo Technical Center - Indiana - USA | Dec&nbsp;25 | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Advanced-Inverter-Electrical-Engineering-Intern_R2026-4197)** |
 | **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | Dec&nbsp;25 | **[Apply](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535)** |
@@ -196,6 +199,7 @@
 | **ASML** | Internship -Mechatronics Engineer | Wilton, CT | — | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535)** |
 | **ASML** | Internship – Mechatronics & Test Competency Engineer | Wilton, CT | — | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics---Test-Competency-Engineer_J-00358877)** |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | — | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356543)** |
+| **ASML** | Internship-Firmware Engineer | San Jose, CA | — | **[Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390)** |
 | **Avav** | Electrical Engineering Intern | San Luis Obispo, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/avav/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639)** |
 | **Avav** | Electrical Engineering Intern | Moorpark, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/avav/job/Moorpark-CA/Electrical-Engineering-Intern_9633)** |
 | **Avav** | Electrical Engineering Intern | San Diego, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143)** |
@@ -262,7 +266,6 @@
 | **KLA** | Engineering AI Analytics for Robotics Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387)** |
 | **KLA** | Firmware Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Firmware-Intern_2642154)** |
 | **KLA** | Mechatronics Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518)** |
-| **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
 | **KLA Corporation** | Electrical Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-1)** |
 | **Lanteris Space** | Intern, EGSE (Electrical Ground Support Equipment) Engineering | Palo Alto, CA | — | **[Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--EGSE--Electrical-Ground-Support-Equipment--Engineer_R24624)** |
 | **Lanteris Space** | Intern, Electrical Test Engineering | Palo Alto, CA | — | **[Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593)** |

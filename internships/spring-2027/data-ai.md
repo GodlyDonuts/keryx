@@ -1,14 +1,15 @@
 # Spring 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **56 open roles** · newest first
+[← All listings](../../README.md) · **57 open roles** · newest first
 
-[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **CLEAR** | Conversational AI & Member Experience Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507036)** |
+| **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)** |
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
 | **Siemens** | Research Intern - Machine Learning for Power Systems | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)** |

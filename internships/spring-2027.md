@@ -1,14 +1,17 @@
 # Spring 2027 internships
 
-[← All listings](../README.md) · **336 open roles** · newest first
+[← All listings](../README.md) · **340 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 56 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 54
+**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division | Frankfort, KY | Dec&nbsp;27 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet)** |
+| **Precision Castparts** | Engineering Co-Op - Spring 2027 | Mentor, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1a70845eb9f35750a95c01?utm_campaign=1048&utm_source=git) |
+| **Precision Castparts** | Spring 2027 Engineering Co-op | Wickliffe, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1b998933da2cbc90ec8afe?utm_campaign=1048&utm_source=git) |
+| **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251?utm_campaign=1079&utm_source=git) |
 | **Advanced Energy** | Intern - Firmware Engineer - Spring 2027 | Fort Collins, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b12f342593d8542eff528d3?utm_campaign=1079&utm_source=git) |
 | **CLEAR** | Channel Partnerships MBA Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507032)** |
 | **CLEAR** | Content & Creative Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8506272)** |
@@ -18,6 +21,7 @@
 | **CLEAR** | Revenue Enablement Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8506270)** |
 | **CLEAR** | Revenue Operations Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507392)** |
 | **CLEAR** | Strategic Operations Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8506278)** |
+| **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)** |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Dec&nbsp;26 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)** |
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
 | **NVIDIA** | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a5620135524ca72b0ee?utm_campaign=1079&utm_source=git) |

@@ -1,13 +1,14 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **27 open roles** · newest first
+[← All listings](../../README.md) · **28 open roles** · newest first
 
-[All](../2026.md) 584 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 140
+[All](../2026.md) 575 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 50 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Hach** | Firmware Engineer | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Apogee Research, LLC** | Embedded Software Engineer | Arlington, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126da716fb26a9adf310de?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **John Deere** | Part-Time Student - Software Engineer, Embedded OS - Cary, NC | Cary, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b128e25ceef8eadd2d753fe?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -20,7 +21,7 @@
 | **Amazon** | MLA Design Verification Engineer, Annapurna Labs | Cupertino, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b296b9b8c05d77f41271386?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Embedded Software Engineer - Advanced Signal Processing (Relocation Available) | Cedar Rapids, IA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b172bd4b9f85466568f3dec?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Software Engineer II – Low Level Embedded Software | Merrimack, NH | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b16cfa6a0ce988b34cf6bea?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Littelfuse** | Firmware Engineer | Highland | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29d5698c05d77f41274ba9?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Littelfuse** | Firmware Engineer | Highland | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29e92b095adb91852950cd?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **the LEGO Group** | Embedded Firmware Engineer | Boston, MA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b297e8814df4cb6e63d198a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |

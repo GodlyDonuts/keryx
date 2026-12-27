@@ -1,13 +1,15 @@
 # Summer 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **452 open roles** · newest first
+[← All listings](../../README.md) · **453 open roles** · newest first
 
-[All](../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 707
+[All](../summer-2027.md) 4,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 971 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,041 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Shield** | Summer 2027 - Electrical Engineering Intern | Dallas, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63da5c0a9086f361689f?utm_campaign=1048&utm_source=git) |
+| **Ulteig** | Summer 2027 Electrical Engineer Intern - Renewables | Fargo, ND | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa1dd7a500b01124c77f699?utm_campaign=1048&utm_source=git) |
 | **BAE Systems** | Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1042f92359c0f0a54e9488?utm_campaign=1079&utm_source=git) |
 | **MACOM** | Linear Photonics Software Engineer Intern | Hamilton Township, NJ | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech)** |
 | **MIT Lincoln Laboratory** | Rapid Prototyping Electrical Engineer Co-op - Group | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-%28SpringSummer%29-Group-07-77-MA-02420/1451381000/?ats=successfactors)** |
@@ -18,7 +20,6 @@
 | **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa7f915a77a53f5a1576942?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Arlington, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1?utm_campaign=1048&utm_source=git) |
 | **Yazaki** | Electric Engineer Intern - Electronic Hardware | Canton, MI | Dec&nbsp;26 | **[Apply](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors)** |
 | **Yazaki** | Electrical Engineer Intern - Electronic Hardware | Canton, MI | Dec&nbsp;26 | **[Apply](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors)** |
 | **Hidden Level** | Embedded Software Engineer Intern | Syracuse, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1)** |
@@ -386,7 +387,7 @@
 | **RTX** | Electrical Production Support Engineer Intern - Summer 2027 | Tucson, AZ | Aug&nbsp;31 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Electrical-Production-Support-Engineer-Intern--Summer-2027-_01871115)** |
 | **Honeywell Aerospace** | Electrical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;28 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119813)** |
 | **Honeywell Aerospace** | Electrical Engineering - Summer 2027 Intern (U.S. Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;28 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119690)** |
-| **Vertiv** | Firmware Engineer Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;26 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957)** |
+| **Vertiv** | Firmware Engineer Intern (Graduate Level) (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;26 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957)** |
 | **Honeywell** | Electrical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155540)** |
 | **Honeywell** | Electrical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155540)** |
 | **Honeywell** | Electrical Engineering - Summer 2027 Intern (US Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155537)** |
@@ -396,7 +397,7 @@
 | **Honeywell** | Embedded Engineer Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155562)** |
 | **Honeywell** | Embedded Engineer Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155561)** |
 | **Moog** | Hardware Engineer Intern | Mineral Wells, TX | Aug&nbsp;25 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Hardware-Engineering_R-26-19417)** |
-| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
+| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008)** |
 | **Freeform** | Electrical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003)** |
 | **NVIDIA** | Autonomous Vehicles and Robotics Intern | Santa Clara, CA | Aug&nbsp;19 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496)** |

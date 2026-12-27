@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **4,921 open roles** · newest first
+[← All listings](../../README.md) · **4,945 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 707
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 453 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,041 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,28 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Cloudflare** | Product Manager Intern | Austin, TX | Oct&nbsp;29 | **[Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790)** |
+| **Dow Jones** | Summer 2027 Internship Program – Product Strategy Intern | New York City | Oct&nbsp;29 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/New-York-City/Summer-2027-Internship-Program---Product-Strategy-Intern_Job_Req_55317)** |
+| **General Motors** | AI/ML Engineer Intern - Autonomous Vehicles | Seattle, WA; Sunnyvale, CA | Oct&nbsp;29 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439)** |
+| **Great American Insurance Company** | Content Publishing Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;29 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813)** |
+| **Great American Insurance Company** | DevOps Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;29 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826)** |
+| **Great American Insurance Company** | Extreme Programming Engineer Intern | Cincinnati, OH | Oct&nbsp;29 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Land Surveying (Summer 2027) | Princeton, NJ | Oct&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4459278009)** |
+| **Leidos** | Software Developer Intern<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Oct&nbsp;29 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00195829)** |
+| **Nintendo** | Software Engineer Intern - Connectivity | Redmond, WA | Oct&nbsp;29 | **[Apply](https://careers.nintendo.com/?gh_jid=4472147009)** |
+| **Northrop Grumman** | Systems Engineer Intern | Woodland Hills, LA | Oct&nbsp;29 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/XMLNAME-2027-Systems-Engineer-Intern---Woodland-Hills-CA_R10249319-1)** |
+| **NVIDIA** | Compiler Software Engineer Intern | Redmond, WA | Oct&nbsp;29 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607)** |
+| **NVIDIA** | VLSI CAD Timing Intern - Applied AI | Santa Clara, CA | Oct&nbsp;29 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799)** |
+| **Overland AI** | Software Engineering Intern | Seattle, WA | Oct&nbsp;29 | **[Apply](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e)** |
+| **PTC** | Arena Engineering Intern | San Mateo, CA | Oct&nbsp;29 | **[Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955)** |
+| **RTX** | Electrical Engineering Hardware Intern (Summer 2027)(Onsite) | US-IN-FT WAYNE-150A | Oct&nbsp;29 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Electrical-Engineering-Hardware-Intern--Summer-2027--Onsite-_01886126)** |
+| **RTX** | Sustainment Data and Analytics Intern (Summer 2027) | US-CT-EAST HARTFORD-ETC | Oct&nbsp;29 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Sustainment-Data-and-Analytics-Intern--Summer-2027-_01885110)** |
+| **Stantec** | Civil Engineering Intern - Water (Summer 2027) | Coral Gables, FL | Oct&nbsp;29 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008539)** |
+| **Stantec** | Coastal Engineering Intern - Water (Summer 2027) | Austin, TX | Oct&nbsp;29 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008550)** |
+| **Stratolaunch** | Security Intern- Summer 2027<br><sub>🎓 Current students (stated)</sub> | Mojave, California | Oct&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5466978008)** |
+| **T-Mobile** | Summer 2027 Assoc AI Engineer Internship | Overland Park, Kansas | Oct&nbsp;29 | **[Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380484)** |
+| **Toyota Research Institute** | Human Interactive Driving Research Intern, Perception for Driving at the Limits | Los Altos, CA | Oct&nbsp;29 | **[Apply](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8)** |
+| **Uline** | Sales Analyst Intern | Waukegan, IL; Milwaukee, WI +3 more | Oct&nbsp;29 | **[Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Sales-Analyst-Internship---Summer-2027_R268774)** |
 | **WSP** | Mechanical Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Arlington, VA | Oct&nbsp;29 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94952)** |
 | **Allen Control Systems** | Systems Engineering Intern, 2027<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Oct&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476)** |
 | **Applied Materials** | Summer 2027 Data Science Intern- Bachelor's/Master's (Santa Clara, CA) | Santa Clara, CA | Oct&nbsp;28 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Science-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627525)** |
@@ -19,7 +41,7 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Clean Harbors** | Software & Field Technology Intern IS / Summer 2027<br><sub>🎓 Current students (stated)</sub> | Deer Park, TX | Oct&nbsp;28 | **[Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672)** |
 | **Constellation Energy** | Geothermal Production Analytics Engineer Intern | Middletown, CA | Oct&nbsp;28 | **[Apply](https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us)** |
 | **Federal Home Loan Bank of Indianapolis** | MPP Data Analytics Intern | Indianapolis, IN | Oct&nbsp;28 | **[Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641)** |
-| **Garda Capital Partners** | Software Engineer Intern - C#<br><sub>🎓 Current students (preferred)</sub> | Wayzata, MN | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/gardacp/jobs/6238021004)** |
+| **Garda Capital Partners** | Software Engineer Intern (C#)<br><sub>🎓 Current students (preferred)</sub> | Wayzata, Minnesota | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/gardacp/jobs/6238021004)** |
 | **Infleqtion** | Summer 2027 Internship - Quantum Software (QSW) | Chicago, Illinois | Oct&nbsp;28 | **[Apply](https://apply.workable.com/coldquanta/j/EB77DE8198/)** |
 | **Intuitive Surgical** | Robotics Engineer Intern | Sunnyvale, CA | Oct&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000158313717)** |
 | **Nintendo** | Software Engineer Intern - Audio | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4470048009)** |
@@ -464,7 +486,7 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Stantec** | Mining Engineering Intern - Energy & Resources (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Oct&nbsp;9 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008018)** |
 | **TikTok** | Creative Product Manager Intern - Multiple Teams | San Jose, CA | Oct&nbsp;9 | **[Apply](https://lifeattiktok.com/search/7693732178706974981)** |
 | **TikTok** | Creative Product Operations Intern - Multiple Teams | San Jose, CA | Oct&nbsp;9 | **[Apply](https://lifeattiktok.com/search/7693727532178229509)** |
-| **Vertiv** | Energy Storage Product Management Intern<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;9 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
+| **Vertiv** | Energy Storage Product Management Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;9 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
 | **Vertiv** | Procurement Intern - Infrastructure Solutions (Summer 2027)<br><sub>🎓 Graduating 2027–May 2028 (stated)</sub> | Greenville, SC | Oct&nbsp;9 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203)** |
 | **Workday** | Cybersecurity Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | USA, CA, Pleasanton | Oct&nbsp;9 | **[Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Cybersecurity-Engineer-Intern_JR-0110809)** |
 | **Workday** | Machine Learning Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | USA, CA, Pleasanton | Oct&nbsp;9 | **[Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Machine-Learning-Engineer-Intern_JR-0110812)** |
@@ -488,27 +510,5 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Northrop Grumman** | Systems Engineer Intern | McClellan Park, CA | Oct&nbsp;8 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Systems-Engineer-Intern---McClellan-CA_R10255163)** |
 | **NVIDIA** | Research Intern - Spatial Intelligence | Santa Clara, CA | Oct&nbsp;8 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305)** |
 | **Peraton** | Electrical Engineer Intern | Topeka, KS | Oct&nbsp;8 | **[Apply](https://peraton.jibeapply.com/jobs/172055?icims=1)** |
-| **Peraton** | Software Developer Intern | Topeka, KS | Oct&nbsp;8 | **[Apply](https://peraton.jibeapply.com/jobs/172061?icims=1)** |
-| **Peraton** | Software Development Intern | Topeka, KS | Oct&nbsp;8 | **[Apply](https://careers-peraton.icims.com/jobs/172061/job?mobile=true&needsRedirect=false)** |
-| **Roblox** | Data Scientist PhD Intern<br><sub>🎓 Current students (stated)</sub> | San Mateo, CA | Oct&nbsp;8 | **[Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619)** |
-| **RTX** | Software Engineer Intern | St. Petersburg, FL | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Software-Engineering-Intern--Summer-2027-_01874928)** |
-| **RTX** | Software Engineer Intern | Fort Wayne, IN | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01881090)** |
-| **RTX** | Software Engineer Intern | Sterling, VA | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--Summer-2027-_01877890)** |
-| **RTX** | Software Engineering Co-op (Spring/Summer 2027) | US-IA-CEDAR RAPIDS-131 | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Spring-Summer-2027-_01878369)** |
-| **RTX** | Systems Engineer Intern | Marlborough, MA | Oct&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Systems-Engineering-Intern--Summer-2027-_01881158)** |
-| **Rugged Robotics** | Electrical Engineer Intern Co-op | Houston, TX | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4724214005)** |
-| **Rugged Robotics** | Mechanical Engineering Intern/Co-op (Spring or Summer 2027) | Houston, TX | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005)** |
-| **Rugged Robotics** | Robotics Software Intern Co-op | Houston, TX | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005)** |
-| **SharkNinja** | Summer 2027: Mechanical Engineering Intern, Shark (May to August) | Needham, MA | Oct&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718812006)** |
-| **Stantec** | Civil/Transportation Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC; Columbia, SC | Oct&nbsp;8 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008210)** |
-| **TikTok** | Machine Learning Engineer Intern | San Jose, CA | Oct&nbsp;8 | **[Apply](https://lifeattiktok.com/search/7694045969156426037)** |
-| **TikTok** | Machine Learning Engineer Intern | San Jose, CA | Oct&nbsp;8 | **[Apply](https://lifeattiktok.com/search/7694044547207268661)** |
-| **TikTok** | Machine Learning Engineer Intern | San Jose, CA | Oct&nbsp;8 | **[Apply](https://lifeattiktok.com/search/7694045967754889477)** |
-| **TikTok** | Machine Learning Engineer Intern - Monetization Technology - Ads Core Global | San Jose, CA | Oct&nbsp;8 | **[Apply](https://lifeattiktok.com/search/7687630614472149301)** |
-| **Waymo** | 2027 Summer Intern, PhD, Machine Learning, Planning/Prediction<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Oct&nbsp;8 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8262154)** |
-| **Waymo** | 2027 Summer Intern, PhD, Research, World Modeling Evaluation<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Oct&nbsp;8 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8265173)** |
-| **WSP** | MEP Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Dallas, TX | Oct&nbsp;8 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94561)** |
-| **Amazon** | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)<br><sub>🇺🇸 US citizens only</sub> | Redmond, Washington | Oct&nbsp;7 | **[Apply](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa)** |
-| **Amazon** | Software Engineer Intern - Embedded Systems | Redmond, WA; Northridge, LA | Oct&nbsp;7 | **[Apply](https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa)** |
 
 Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-6.md)

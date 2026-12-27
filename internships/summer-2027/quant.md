@@ -1,8 +1,8 @@
 # Summer 2027 internships: 📈 Quant & trading
 
-[← All listings](../../README.md) · **97 open roles** · newest first
+[← All listings](../../README.md) · **98 open roles** · newest first
 
-[All](../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,026 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 707
+[All](../summer-2027.md) 4,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 453 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,041 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 702
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -34,6 +34,7 @@
 | **Acadian Asset Management** | Quantitative Investment Intern | Boston, MA | Oct&nbsp;13 | **[Apply](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006)** |
 | **PDT Partners** | Summer 2027 Quantitative Research Intern - PhD/Postdoctoral | New York, NY | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031)** |
 | **Jain Global** | Quant Research Intern, Systematic Trading | New York, New York | Oct&nbsp;5 | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603-1)** |
+| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Five Rings** | Summer 2027 - Trading Operations Engineer Intern | New York | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008)** |
 | **Brevan Howard** | 2027 Summer Internship Program – AI & Quantitative Analyst, New York | New York | Sep&nbsp;14 | **[Apply](https://wd3.myworkdaysite.com/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---AI---Quantitative-Analyst--New-York_JR101602)** |
 | **Energy Transfer Partners** | Commodity Trading Analyst Intern | Overland Park, KS | Sep&nbsp;12 | **[Apply](https://energytransfer.taleo.net/careersection/etp_ext/jobdetail.ftl?job=2610003520)** |
@@ -85,8 +86,8 @@
 | **Two Sigma** | Quantitative Researcher Intern | New York, NY | Jun&nbsp;28 | **[Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945)** |
 | **Virtu Financial** | Quantitative Researcher Intern (2027, Undergrad) | New York, NY | Jun&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/8142539002)** |
 | **JPMorganChase** | Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 | New York, NY (multiple US) | Jun&nbsp;21 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690325)** |
-| **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
 | **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
+| **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
 | **D. E. Shaw** | Quantitative Analyst Intern | New York, NY | Apr&nbsp;29 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-intern-new-york-summer-2027-5890)** |
 | **D. E. Shaw** | Quantitative Analyst Intern (PhD) | New York, NY | Apr&nbsp;29 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-ph-d-intern-new-york-summer-2027-5891)** |
 | **Aquatic Capital** | Quantitative Researcher Intern (Summer 2027) | Chicago, IL | Apr&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002)** |

@@ -3544,7 +3544,7 @@
       "boards": [],
       "company": "Ulteig",
       "key": "0e7b072d404ff70c4a2f672a",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://ulteig.com/"
     },
@@ -3650,7 +3650,7 @@
       "boards": [],
       "company": "Ryzoe",
       "key": "0eee6d6d58879a6c113e1d76",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://ryzoe.com/"
     },
@@ -4928,7 +4928,7 @@
       "boards": [],
       "company": "Tensor Auto",
       "key": "13f10b49cb4beb3bd872bffd",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.tensor.ai/"
     },
@@ -5274,7 +5274,7 @@
       "company": "Tekmerion Capital Management, LP",
       "error": "Invalid IPv6 URL",
       "key": "156511b12e356428947eff82",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-27",
       "url": "https://tekmerioncapital.com/"
     },
     {
@@ -5536,7 +5536,7 @@
       ],
       "company": "Mondel\u0113z International",
       "key": "1694acb9ed75819fc0db5e81",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.mondelezinternational.com/"
     },
@@ -7479,7 +7479,7 @@
       "boards": [],
       "company": "Toshiba America Electronic Components, Inc.",
       "key": "1e63d70ee901bf483f1b114b",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://toshiba.semicon-storage.com/eu/company/tee.html"
     },
@@ -8551,7 +8551,7 @@
       "boards": [],
       "company": "Jewelers Mutual Group",
       "key": "21d7f285dd91da693bfb378e",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.jewelersmutual.com/"
     },
@@ -9031,7 +9031,7 @@
       "boards": [],
       "company": "Everest",
       "key": "23d9f9a994cbafd8898f1163",
-      "last_scanned": "2026-10-29",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.everestglobal.com/"
     },
@@ -15407,7 +15407,7 @@
       "boards": [],
       "company": "Toyota Research Institute",
       "key": "3c688eb13e76c33de2db4cc8",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.tri.global/"
     },
@@ -17764,7 +17764,7 @@
       "boards": [],
       "company": "OCLC",
       "key": "4579cc7aa2c5e158acf036c1",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.oclc.org/"
     },
@@ -18059,7 +18059,7 @@
       ],
       "company": "Menasha Corporation",
       "key": "46cb27b514727d8fefedaa56",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.menashacorporation.com/"
     },
@@ -18099,7 +18099,7 @@
       "company": "Watts Water Technologies",
       "error": "public request failed for https://www.suntouch.com/: HTTP Error 403: Forbidden",
       "key": "46f48c5dbefd17ab4ab7387c",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.suntouch.com/"
     },
     {
@@ -19032,7 +19032,7 @@
       "company": "Serco",
       "error": "public request failed for https://www.serco.com/: HTTP Error 403: Forbidden",
       "key": "4a471fe2a3be82abf04cf615",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-27",
       "url": "https://www.serco.com/"
     },
     {
@@ -23486,7 +23486,7 @@
       "company": "Stanley Black & Decker, Inc.",
       "error": "public request failed for https://www.stanleyblackanddecker.com/: HTTP Error 403: Forbidden",
       "key": "5acc625a815c258fc2f37a7e",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-27",
       "url": "https://www.stanleyblackanddecker.com/"
     },
     {
@@ -25388,7 +25388,7 @@
       ],
       "company": "Sundt Construction",
       "key": "6275644e0fd184678cf7b5c6",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.sundt.com/foundation"
     },
@@ -29935,6 +29935,16 @@
       "url": "https://trackmangolf.com/"
     },
     {
+      "boards": [
+        "workday:ucar.wd5.myworkdayjobs.com:ucar:ucar_careers"
+      ],
+      "company": "UCAR - The University Corporation for Atmospheric Research",
+      "key": "742e27319c62ca70b8fd3cfa",
+      "last_scanned": "2026-12-27",
+      "resolved_roles": 0,
+      "url": "https://www.ucar.edu/"
+    },
+    {
       "boards": [],
       "company": "Philips",
       "key": "743e9511cd30cd52986e2607",
@@ -30430,7 +30440,7 @@
       "company": "SHI International Corp.",
       "error": "public request failed for https://www.shi.com/: HTTP Error 403: Forbidden",
       "key": "763dda756f6c1f249e753551",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-27",
       "url": "https://www.shi.com/"
     },
     {
@@ -31660,8 +31670,9 @@
     {
       "boards": [],
       "company": "Elveo",
+      "error": "public request failed for https://www.elveo.com/: HTTP Error 403: Forbidden",
       "key": "7a81b4a504eb84839e03d5b6",
-      "last_scanned": "2026-09-12",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 1,
       "url": "https://www.elveo.com/"
     },
@@ -32357,7 +32368,7 @@
       "company": "Thornton Tomasetti",
       "error": "public request failed for https://www.thorntontomasetti.com/: HTTP Error 403: Forbidden",
       "key": "7cca0a83d06dbff30ab9278a",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-27",
       "url": "https://www.thorntontomasetti.com/"
     },
     {
@@ -34267,7 +34278,7 @@
       "boards": [],
       "company": "Tacit",
       "key": "84fdfca265764bca34dc72e5",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://tacit.ai/"
     },
@@ -36036,7 +36047,7 @@
       "company": "Marathon Petroleum Corporation",
       "error": "public request failed for https://www.marathonpetroleum.com/: HTTP Error 403: Forbidden",
       "key": "8b96c5fecf4a8c25a350411f",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-27",
       "url": "https://www.marathonpetroleum.com/"
     },
     {
@@ -40164,7 +40175,7 @@
       "boards": [],
       "company": "Garver",
       "key": "9c3b964d670bab2d2a7764f6",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://garverusa.com/"
     },
@@ -44194,8 +44205,9 @@
     {
       "boards": [],
       "company": "Aon",
+      "error": "public redirect lacked a destination: https://www.aon.com/",
       "key": "aa9668652232c8e21ee7ff27",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.aon.com/"
     },
@@ -47713,10 +47725,12 @@
       "url": "https://betanxt.com/"
     },
     {
-      "boards": [],
+      "boards": [
+        "workday:postman.wd108.myworkdayjobs.com:postman:careers"
+      ],
       "company": "Postman",
       "key": "b8c9ebd233da8c4b70f4bc88",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.postman.com/"
     },
@@ -51469,9 +51483,9 @@
     },
     {
       "company": "Molex",
-      "error": "public request failed for https://www.molex.com/: The read operation timed out",
+      "error": "public request failed for https://www.molex.com/en-us/home: The read operation timed out",
       "key": "c7886cc4c4d4c31dab9d7608",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-27",
       "url": "https://www.molex.com/"
     },
     {
@@ -52594,7 +52608,7 @@
       "boards": [],
       "company": "Rivian",
       "key": "cb5fccd694c211ec722179f6",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.rivian.com/"
     },
@@ -55890,7 +55904,7 @@
       "company": "ABB",
       "error": "public request failed for https://www.abb.com/global/en: The read operation timed out",
       "key": "d6f42a2109607bc74736215f",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-27",
       "url": "https://global.abb/group/en"
     },
     {
@@ -59694,7 +59708,7 @@
       "boards": [],
       "company": "ATI",
       "key": "e61961de4a783a7ed5f5d0ae",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.atimaterials.com/"
     },
@@ -60487,7 +60501,7 @@
       "company": "Knowesis Inc.",
       "error": "Invalid IPv6 URL",
       "key": "e93b7d34f5e5c97c54372bad",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-27",
       "url": "https://www.knowesis-inc.com/"
     },
     {
@@ -61527,7 +61541,7 @@
       ],
       "company": "TruStage",
       "key": "ed0ab8a75b519d21f47ddec7",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.trustage.com/ventures"
     },
@@ -64405,7 +64419,7 @@
       "boards": [],
       "company": "Kalmar",
       "key": "f7e7882c654066318061257d",
-      "last_scanned": "2026-11-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.kalmarglobal.com/"
     },
@@ -64766,7 +64780,7 @@
       "company": "ICAP",
       "error": "public request failed for https://www.icap.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icap.com'. (_ssl.c:1081)>",
       "key": "f9b8f723a520b25eb2094568",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-27",
       "url": "https://www.icap.com/"
     },
     {

@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **584 open roles** · newest first
+[← All listings](../../README.md) · **575 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 140
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 50 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,15 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Concept Solutions, LLC** | Associates Software Engineer – Go (Golang) | Washington, DC | Oct&nbsp;12 | **[Apply](https://www.concept-solutions.com/careers/jobs/associates-software-engineer-go-golang-4579798/)** |
-| **TriNet** | Software Engineer | Remote in USA, Atlanta, GA | Oct&nbsp;12 | **[Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087)** |
-| **Harbor Freight Tools** | Application Analyst (Retail Software)- Remote | Agoura Hills, California | Oct&nbsp;10 | **[Apply](https://harbor-freight-tools.careerarc.com/job-listings/harbor-freight-tools-jobs-application-analyst-retail-software-remote-52953839?campaign_id=44948&career_site_id=44948&src=106)** |
-| **GL Solutions- GL Suite Software & Services** | Business Analyst | Kalispell, MT | Oct&nbsp;9 | **[Apply](https://glsolutions.com/jobs/business-analyst/)** |
-| **University of Southern California** | Postdoctoral Scholar - Research Associate | Los Angeles, CA - Health Sciences Campus | Oct&nbsp;9 | **[Apply](https://usccareers.usc.edu/job/los-angeles/postdoctoral-scholar-research-associate/1209/101712037888)** |
-| **Canoe Intelligence** | Data Analyst, Private Markets | New York, NY | Oct&nbsp;7 | **[Apply](https://careers.canoeintelligence.com/jobs/715896-data-analyst-private-markets)** |
-| **ARCO a Family of Construction Companies** | Project Manager (New Grad 2026) | Fort Myers, FL | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4434892009)** |
-| **Avum Inc.** | Java Developer | Malibu, CA | Oct&nbsp;6 | **[Apply](https://www.avum.com/careers/4562092)** |
-| **Longevity Holdings, Inc.** | Research Associate | Fort Washington, PA | Oct&nbsp;5 | **[Apply](https://ats.rippling.com/longevity-holdings/jobs/2e72a310-e14e-4654-b055-af023fc160e1)** |
 | **Canon Medical Research USA, Inc. (CMRU)** | Embedded Software Engineer | Vernon Hills, IL | Oct&nbsp;2 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=941f165b-9d12-4257-bdfb-e4241f494540&ccId=19000101_000001&source=CC2&lang=en_US&selectedMenuKey=CareerCenter&jobId=543206)** |
 | **AECOM** | Entry-Level Digital Solutions Business Analyst | Germantown, MD | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153030379)** |
 | **Federal Reserve Bank of St. Louis** | Research Associate | St. Louis, MO | Oct&nbsp;1 | **[Apply](https://www.stlouisfed.org/careers/yourcareer/opportunities/research-associates)** |

@@ -2,14 +2,14 @@
 
 [← All listings](../../README.md) · **12 open roles** · newest first
 
-[All](../2026.md) 584 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 140
+[All](../2026.md) 575 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 50 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Arrowstreet Capital, Limited Partnership** | Quantitative Researcher | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4fc963f57ed168c3416b4c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel** | Quantitative Research Engineer – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6affac6f1126e09fee091ec9?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Citadel** | Quantitative Research Engineer – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6affac97865dbcc3f26fe39f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Citadel** | Quantitative Research Engineer – PhD Graduate (US) | New York | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ada8b1e54bbabbab071768e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Citadel** | Quantitative Researcher – PhD Graduate (US) | New York | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ada8b633a69033df225a535?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Citadel Securities** | Quantitative Research Engineer – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeb430f76006e96e0dcd5?utm_campaign=Data%20Analysis&utm_source=1103) |

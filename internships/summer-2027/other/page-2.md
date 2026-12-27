@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **707 open roles** · newest first
+[← All listings](../../../README.md) · **702 open roles** · newest first
 
-[All](../../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 4,945 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 453 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,041 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Rocket Lab** | Propulsion Analyst Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | New York, NY | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355695009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 | **RTX** | Advanced Measurements Research and Development Intern (Summer 2027) (Onsite) | US-CT-MIDDLETOWN-220A | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurements-Research-and-Development-Intern--Summer-2027---Onsite-_01864777)** |
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Sep&nbsp;14 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049)** |
 | **Dow Jones** | Research Analyst Intern - Summer Internship Program | Houston, TX | Sep&nbsp;14 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55298)** |
@@ -101,7 +97,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Greenville, SC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380557009)** |
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Charleston, SC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380734009)** |
 | **Google** | Research Intern - PhD | Palo Alto, CA; Cambridge, MA +23 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/86701057991680710)** |
-| **Vertiv** | Product Marketing Intern | Delaware, OH | Aug&nbsp;21 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046)** |
 | **TikTok** | Product Solutions and Operations Intern - Commerce Ads | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673340525029673221)** |
 | **TikTok** | Product Operations Intern - TikTok Shop Apps and API | Seattle, WA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7669705525866383621)** |
 | **Capital One** | Analyst Early Internship Program - Summer 2027 | McLean, VA | Aug&nbsp;12 | **[Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Analyst-Early-Internship-Program---Summer-2027_R244231)** |
