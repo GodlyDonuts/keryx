@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **814 open roles** · newest first
+[← All listings](../../../README.md) · **811 open roles** · newest first
 
-[All](../../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 332 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
-| **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;15 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
 | **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
 | **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
@@ -299,7 +297,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-3)** |
 | **Swivel** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |
-| **Tapestry** | Summer Global Supply Chain and Product Development Operations Internship | New York, New York, USA (Corporate Headquarters) | — | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963)** |
 | **Tencent** | Game Research & Development Intern, Engine Research | US-California-Los Angeles | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1)** |
 | **Tencent** | Game Research & Development Intern, Engine Research | US-Washington-Bellevue | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1)** |
 | **The Aerospace Corporation** | 2027 Explosives Systems Graduate Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303)** |

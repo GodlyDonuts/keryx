@@ -1,13 +1,15 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **50 open roles** · newest first
+[← All listings](../../README.md) · **52 open roles** · newest first
 
-[All](../2026.md) 575 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 103 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 135
+[All](../2026.md) 578 &nbsp;·&nbsp; [💻 Software & IT](software.md) 217 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 134
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78af1d0eefb7d11b8d97a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **American Electric Power** | Associate Infrastructure Engineer | New Albany, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Flexential** | Critical Infrastructure Engineer - Flexential Talent Community | Douglasville, GA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103) |

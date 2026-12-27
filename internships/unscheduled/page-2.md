@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,870 open roles** · newest first
+[← All listings](../../README.md) · **3,884 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 332 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **YETI** | Technology Business Analyst Intern | Austin, Texas | Dec&nbsp;14 | **[Apply](https://yeticoolers.wd5.myworkdayjobs.com/YETI/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563)** |
+| **Gentherm** | Engineering Intern | Racine, WI | Dec&nbsp;13 | **[Apply](https://careers.gentherm.com/job/Racine-Engineering-Intern-WI-53403/606889017/)** |
 | **Micron Technology** | Intern - Data Science, SMAI | Boise, ID - Main Site | Dec&nbsp;12 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444)** |
 | **Symbotic** | Intern- Software Engineer, Front-End | Austin, TX | Dec&nbsp;12 | **[Apply](https://www.symbotic.com/careers/jobs/R8567/)** |
 | **AECOM** | Civil Engineering Intern | Grand Rapids, MI | Dec&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000166733920)** |
@@ -124,7 +126,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **RAVE Aerospace** | Intern - Product Support Engineering | Brea | Dec&nbsp;8 | **[Apply](https://apply.workable.com/raveaerospace/j/567199A75F/)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL | Dec&nbsp;8 | **[Apply](https://jobs.renesas.com/job/intern-process-engineer-in-palm-bay-florida-united-states-jid-7748)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, Florida | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959)** |
-| **Samsung** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scra… | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
+| **Samsung Semiconductor** | Intern - Generative AI Software Engineer | San Diego, CA +1 | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
 | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | Dec&nbsp;8 | **[Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd)** |
 | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017276176)** |
 | **AbbVie** | 2027 Drug Product Design and Development Intern (PhD) | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017282886)** |
@@ -360,7 +362,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **AECOM** | Highway Design Engineering Intern | Mechanicsburg, PA | Nov&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000163324070)** |
 | **Blueprint** | Product Engineering Internship | Chicago, United States (Remote) | Nov&nbsp;23 | **[Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/)** |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007)** |
-| **Capital Technology Group** | Summer Internship - Software Development | Silver Spring, MD | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
+| **Capital Technology Group** | Summer Internship - Software Development | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
 | **Castelion** | Intern, Electrical Integration<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4483188009)** |
 | **Contoro** | Robotics Software Engineer Intern, Autonomy \[Automation\] | Austin, TX | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434)** |
 | **GHD** | Engineering Intern (Water)<br><sub>🎓 Current students (required)</sub> | HARRISBURG, PA | Nov&nbsp;23 | **[Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28188)** |
@@ -374,6 +376,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Legrand** | IT/IS Intern | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921)** |
 | **Legrand** | Mechanical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1983)** |
 | **Lincoln Industries** | Integration Engineering Intern | Lincoln, NE | Nov&nbsp;23 | **[Apply](https://jobs.jobvite.com/lincolnindustries/job/oBD8AfwG)** |
+| **Marriott International** | IT Intern - Excelsior Hotel Gallia | Milano, MI, Italy | Nov&nbsp;23 | **[Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26153168)** |
 | **Oscar** | Software Engineering Intern<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York City, NY | Nov&nbsp;23 | **[Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472)** |
 | **REGENT** | Supply Chain Intern | North Kingstown, Rhode Island | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1)** |
 | **Sundt** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;23 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11948)** |
@@ -432,7 +435,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Samsung** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)** |
 | **Samsung** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)** |
 | **Samsung** | Intern, HBM Memory Architecture<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)** |
-| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11911)** |
 | **Toyota Research Institute** | Robotics Intern, Program Management and Operations<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;18 | **[Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8)** |
@@ -507,8 +510,5 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **ICONIQ Capital** | 2027 Data Operations Intern<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New york, new york | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386621)** |
 | **ICONIQ Capital** | 2027 Fund Accounting Intern<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386627)** |
 | **ICONIQ Capital** | 2027 Fund Operations Intern<br><sub>🎓 Expected Spring 2028 graduation (stated)</sub> | New York, New York | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386640)** |
-| **ICONIQ Capital** | 2027 Trade Operations Intern<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386642)** |
-| **Intuitive Surgical** | Clinical Research Intern | Sunnyvale, CA | Nov&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161532709)** |
-| **Martin Marietta** | Intern, Data Scientist | Raleigh, NC | Nov&nbsp;13 | **[Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1)** |
 
 Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-3.md)

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,870 open roles** · newest first
+[← All listings](../../README.md) · **3,884 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 332 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Tenstorrent** | Silicon Intern - Physical Design & DFT (USA)<br><sub>🎓 Current students (stated)</sub> | Austin, Texas; Boston, Massachusetts +2 more | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256706007)** |
 | **Texas Instruments** | Analog Design Engineering Intern - ATD<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Oct&nbsp;7 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924)** |
 | **Texas Instruments** | Analog Design Engineering Intern - ATD<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Oct&nbsp;7 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015924)** |
 | **Center for Strategic and International Studies** | Intern - Korea Chair (Winter 2026) | Washington, D.C | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4433326009)** |
@@ -401,6 +402,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Syska Hennessy Group** | Mechanical Engineer Summer Intern | San Francisco, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177276)** |
 | **Syska Hennessy Group** | Mechanical Engineering Summer Intern | Los Angeles, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175600)** |
 | **Syska Hennessy Group** | Plumbing Engineering Summer Intern | Los Angeles, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175610)** |
+| **Syska Hennessy Group** | Software Developer (Innovation) Summer Intern | New York, NY | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938)** |
 | **Texas Instruments** | North Texas: Industrial Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;8 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017630)** |
 | **Texas Instruments** | North Texas: Industrial Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;8 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017630)** |
 | **Texas Instruments** | North Texas: Manufacturing Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;8 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017628)** |
@@ -455,7 +457,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
 | **digest.pro** | Intern .NET+Angular Developer | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-netangular-developer/)** |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-front-end-developer-angular/)** |
-| **Eulerity** | Backend Developer Intern | New York, New York | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Hermeus** | Environmental, Health, and Safety (EHS) Intern - 2027 | Los Angeles, CA | Sep&nbsp;1 | **[Apply](https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652)** |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op<br><sub>🎓 Current students (required)</sub> | United States | Sep&nbsp;1 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769634)** |
@@ -509,6 +510,5 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **VersaDesk** | Process Engineer Intern | Los Angeles, CA | Aug&nbsp;25 | **[Apply](https://versa.applytojob.com/apply/3SlDL2EnB2/Process-Engineer-Intern)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Co-Op (2027)<br><sub>🎓 Current students (stated)</sub> | Charleston, SC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380271009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-op (2027)<br><sub>🎓 Current students (stated)</sub> | Raleigh, NC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380777009)** |
-| **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (2027)<br><sub>🎓 Current students (stated)</sub> | Richmond, VA | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380798009)** |
 
 Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-5.md)

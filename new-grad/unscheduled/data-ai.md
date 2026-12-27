@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **558 open roles** · newest first
+[← All listings](../../README.md) · **557 open roles** · newest first
 
-[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+[All](../unscheduled.md) 2,866 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 449 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 655 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -173,7 +173,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Alchemy** | Data Analyst Supply Chain & Logistics | Bloomington, IN | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/ALC1004TELCO/JobBoard/e3a8eb11-96c0-4968-9120-a910524a61db/OpportunityDetail?opportunityId=deead4e5-f3c3-48ec-bacd-6d920b1967b9)** |
 | **Aquestive Therapeutics** | AI Data Analyst | Warren, NJ | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/AQU1000AQUE/JobBoard/8a380b89-3c6f-4511-8697-2fe5c64de6ac/OpportunityDetail?opportunityId=aa154c5d-996c-468e-964a-6559881157cc)** |
 | **Autura** | Data Operations Associate | Houston, TX; Cleveland, OH +3 more | Nov&nbsp;20 | **[Apply](https://autura.com/careers?gh_jid=5470341008)** |
-| **Further** | Entry-Level AI/Data Engineer | Cleveland, OH | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002)** |
 | **Milliman** | AI Product Engineer | Brookfield, WI, Remote in USA | Nov&nbsp;20 | **[Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e)** |
 | **Northern Trust** | Senior Associate - Identity & Access Management - Identity Data Warehouse | Tempe, AZ | Nov&nbsp;20 | **[Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Tempe-AZ/Senior-Associate--Identity---Access-Management---Identity-Data-Warehouse--IDW-_R162883)** |
 | **Sante** | AI Engineer | Austin, TX | Nov&nbsp;20 | **[Apply](https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1)** |
@@ -391,7 +390,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **ByteDance** | Research Scientist - DPU & AI Infrastructure | Seattle, WA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673946040656267573/detail)** |
 | **ByteDance** | Research Scientist Graduate - DPU & AI Infra - PhD | San Jose, CA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673941558289205509/detail)** |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932)** |
-| **QualityAI** | Entry Level Moderator - Data Collection | Redmond, WA | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Smarter Agent** | Junior Data Engineer - Multiple Teams | Collingswood, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/SmarterAgent/743999706496509)** |
 | **Dexis Consulting Group** | Computer Operator 1 - Testing and Data Collection | Aberdeen Proving Ground, MD | Aug&nbsp;17 | **[Apply](https://dexisonline.com/jobs/?gh_jid=4724778005)** |
 | **Numberly** | Forward Deployed Engineer - AI & Data Analyst | Paris; France +2 more | Aug&nbsp;17 | **[Apply](https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor)** |
@@ -510,5 +508,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Innodata** | Generative AI Associate | Kentucky | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307418009)** |
 | **Innodata** | Generative AI Associate | Remote in USA | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307430009)** |
 | **Innodata** | Generative AI Associate | Minnesota | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307425009)** |
+| **Innodata** | Generative AI Associate | Tennessee | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307421009)** |
+| **Revenue Analytics** | Data Scientist | Atlanta, GA | Jul&nbsp;7 | **[Apply](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

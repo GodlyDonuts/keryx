@@ -1,8 +1,8 @@
 # 2027 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **106 open roles** · newest first
+[← All listings](../../README.md) · **112 open roles** · newest first
 
-[All](../2027.md) 1,169 &nbsp;·&nbsp; [💻 Software & IT](software.md) 865 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+[All](../2027.md) 1,215 &nbsp;·&nbsp; [💻 Software & IT](software.md) 897 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 19 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,6 +14,7 @@
 | **TikTok** | Solutions Engineer Graduate (Advertisement Team) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83a8493eeac101cfaa1199?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Appian** | Associate Application Engineer (2027 Graduates) | McLean, VA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a626313846162391c93591e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
+| **Anduril** | 2027 New Grad Optical Engineer | Waltham, Massachusetts | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |
 | **Relativity Space** | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California | Nov&nbsp;24 | **[Apply](https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002)** |
@@ -107,6 +108,11 @@
 | **HNTB** | WED - 2027 New Grad Field Engineer I (For Current & Recent HNTB Interns Only) | Los Angeles, CA (Figueroa Street) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Los-Angeles-CA-Figueroa-Street/WED---2027-New-Grad-Field-Engineer-I--For-Current---Recent-HNTB-Interns-Only-_R-32557)** |
 | **HNTB** | WED - 2027 New Grad Field Engineer I (For Current & Recent HNTB Interns Only) | Los Angeles, CA (Figueroa Street) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Los-Angeles-CA-Figueroa-Street/WED---2027-New-Grad-Field-Engineer-I--For-Current---Recent-HNTB-Interns-Only-_R-32557-1)** |
 | **Samsung** | 2027 New Grad: Samsung Emerging Engineer Development Program | 1530 FM 973 Taylor, TX | — | **[Apply](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-New-Grad--SEED--Program_R119156-1)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Instrumentation---Controls-Engineer-1--Entry-Level----Energy---Industrial--Summer-2027-_JR-2026-26876-1)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Spring & Summer 2027) | Minneapolis, MN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Minneapolis-MN/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Spring---Summer-2027-_JR-2026-26644)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-29084)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-26772)** |
+| **Sargent & Lundy** | Mechanical Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-27197)** |
 | **Solar Turbines (Caterpillar)** | 2027 - Entry Level Field Service Engineer | San Diego, California | — | **[Apply](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027---Entry-Level-Field-Service-Engineer_R0000381530)** |
 | **Solar Turbines (Caterpillar)** | 2027 Entry Level Engineer Rotation Turbomachinery Operations | San Diego, California | — | **[Apply](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Entry-Level-Engineer-Rotation-Turbomachinery-Operations_R0000382939)** |
 | **Solar Turbines (Caterpillar)** | 2027 Entry Level Fleet Engineer | San Diego, California | — | **[Apply](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Entry-Level-Fleet-Engineer_R0000381628)** |

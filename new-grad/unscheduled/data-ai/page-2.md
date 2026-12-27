@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **558 open roles** · newest first
+[← All listings](../../../README.md) · **557 open roles** · newest first
 
-[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 297
+[All](../../unscheduled.md) 2,866 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 449 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 655 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Innodata** | Generative AI Associate | Tennessee | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307421009)** |
-| **Revenue Analytics** | Data Scientist | Atlanta, GA | Jul&nbsp;7 | **[Apply](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply)** |
 | **Genesis AI** | Data Collection Operator | San Carlos, CA | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/genesis/3804635c-b86b-430f-9314-c9c92c85e6df/application?embed=true)** |
 | **KSB** | Machine Learning Engineer | Grovetown, GA | Jul&nbsp;6 | **[Apply](https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Machine-Learning-Engineer_JR_30052-1)** |
 | **Tesla** | AI Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/275999)** |
@@ -61,6 +59,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Invisible Technologies** | AI Training Generalist - AI Trainer | Remote in USA | May&nbsp;12 | **[Apply](https://job-boards.eu.greenhouse.io/agency/jobs/4864006101)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
 | **Prosidian Consulting** | Entry Level Data Entry Clerk / Data Entry Clerk \[COC0014013\] | Charlotte, NC | Sep&nbsp;2025 | **[Apply](https://jobs.smartrecruiters.com/prosidianconsulting/744000081724376)** |
+| **QualityAI** | Entry Level Moderator / Coordinator (Data Collection) | Redmond, WA | Jul&nbsp;2022 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Insilico Logix** | Business Analyst/ Data Analyst - Entry Level | Herndon, VA | Jun&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/InsilicoLogix/743999653809331)** |
 | **Software Quality Experts** | Entry level Business Analyst/ Data Analyst | Sterling, VA | Jun&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/SQexpetsLLC/743999653805861)** |
 | **Beta Soft Systems** | “Urgent Opening “ 360 Hiring Entry Level, Mid Level and Sr. Level / QA Automation Testers, Business Analyst… | Fremont, CA | Apr&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/112324552)** |

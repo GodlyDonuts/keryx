@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **649 open roles** · newest first
+[← All listings](../../../README.md) · **655 open roles** · newest first
 
-[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 297
+[All](../../unscheduled.md) 2,866 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 449 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Houston, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Austin, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297660009)** |
@@ -153,6 +152,13 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Phoenix Technical Solutions** | Mechanical Engineer - Entry Level | Cleveland, Ohio | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/479/)** |
 | **Phoenix Technical Solutions** | Mechanical Engineer - Entry Level | Buffalo, New York | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/478/)** |
 | **ProMach** | Early Career - Automation Engineer – Motion, PLC and HMI Programming - Onsite Moorestown, NJ | Moorestown, NJ | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Moorestown-NJ-USA/Senior-Controls-Engineer---Motion---PLC-Programming_SENIO009543-1)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Richland, WA | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Richland-WA/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-28918)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-28294)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Charlotte, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-26502)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-26699)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Farmington Hills, MI | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Farmington-Hills-MI/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-28420)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-25851)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-25685)** |
 | **Specialized** | Early Career Mechanical Design Engineer | United States, CA, Morgan Hill (Office) | — | **[Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Mechanical-Design-Engineer_R0012115)** |
 | **Symbotic** | New Grad- Field Services Engineer | USA Remote & Travel | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762)** |
 | **Symbotic** | New Grad- Quality Engineer | USA Remote & Travel - MI | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Remote--Travel---MI/New-Grad--Quality-Engineer_R8418)** |

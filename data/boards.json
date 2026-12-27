@@ -3403,6 +3403,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "MVP One",
+      "host": "cdg.bamboohr.com",
+      "key": "bamboohr:cdg",
+      "slug": "cdg"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Colorfuel",
       "host": "colorfuel.bamboohr.com",
       "key": "bamboohr:colorfuel",
@@ -26893,6 +26900,15 @@
       "site": "taylormadegolf",
       "slug": "taylormadegolf",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Lyric",
+      "host": "tbc.wd12.myworkdayjobs.com",
+      "key": "workday:tbc.wd12.myworkdayjobs.com:tbc:c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab",
+      "site": "c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab",
+      "slug": "tbc",
+      "wd": "wd12"
     },
     {
       "ats": "workday",

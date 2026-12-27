@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **18 open roles** · newest first
 
-[All](../2027.md) 1,169 &nbsp;·&nbsp; [💻 Software & IT](software.md) 865 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+[All](../2027.md) 1,215 &nbsp;·&nbsp; [💻 Software & IT](software.md) 897 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 19 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 112 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,7 @@
 |---|---|---|---:|---|
 | **Five Rings** | Campus Full Time 2027 - Quantitative Trader | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a5677d710c4d945d8649c14?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Tower Research Capital** | Quantitative Trader/Researcher - 2027 | New York | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a509ca82e2ceb72963b34f6?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ade5a2346a8cabdc1ffb78b?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a42c124ff87fd527f9856fb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ION Group** | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)** |
 | **Gauntlet Networks** | Quant Developer (Early Career) | New York City / San Francisco / Los Angeles / R… | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344)** |
 | **Old Mission** | ETF Sales Trader - 2027 Graduate Program (August Start) | New York, NY | Dec&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d)** |

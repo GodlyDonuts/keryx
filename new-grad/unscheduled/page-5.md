@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,878 open roles** · newest first
+[← All listings](../../README.md) · **2,866 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 449 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 655 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation - PhD | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672879948538284341)** |
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Mall | Seattle, WA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672911151560296709)** |
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Mall | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672915427278457141)** |
-| **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Mall - PhD | Seattle, WA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672883737036654853)** |
-| **TikTok** | Machine Learning Engineer Graduate - TikTok Vertical Recommendation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672532275557583157)** |
-| **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670276769459456309)** |
-| **TikTok** | Software Engineer Graduate - Recommendation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672517471946000645)** |
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670282906426476853)** |
 | **Auburn University** | Student Developer & Data Analyst | Auburn, AL | Aug&nbsp;11 | **[Apply](https://jobs.auburn.edu/jobs/10020?icims=1&lang=en-us)** |
 | **Axos Bank** | Data Engineer | San Diego, CA | Aug&nbsp;11 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA--Data-Engineer_JR5192-1)** |
@@ -318,6 +311,7 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pennsylvania State University** | Software Engineer | State College, PA | Jul&nbsp;6 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2)** |
 | **Tesla** | AI Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/275999)** |
 | **Tesla** | Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/276000)** |
+| **Headlands Tech Holdings** | Research Developer New Grad | London, UK; Chicago, IL | Jul&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |
 | **Tower Research Capital** | Quantitative Trader | Chicago, IL, NYC | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142)** |
 | **Ascensus** | Associate Software Engineer | Philadelphia, PA; Upper Dublin Township, PA | Jul&nbsp;4 | **[Apply](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Dresher-PA/Associate-Software-Engineer_R0021231)** |
 | **GE Vernova** | Electrical Engineering Technician | Rochester, NY | Jul&nbsp;4 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Rochester/Electrical-Engineering-Technician_R5036809-2)** |
@@ -399,7 +393,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Palo Alto Networks** | Software Engineer | California | Jul&nbsp;1 | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011544)** |
 | **Palo Alto Networks** | Software Engineer | California | Jul&nbsp;1 | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-013397)** |
 | **Fortinet** | Software Development Engineer | Santa Clara, CA | Jun&nbsp;30 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23408)** |
-| **Ciena** | Software Engineer New Grad | Atlanta, GA | Jun&nbsp;29 | **[Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial<br><sub>🎓 Graduating Dec 2026–Spring 2027 (required)</sub> | Chicago, IL | Jun&nbsp;29 | **[Apply](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40)** |
 | **Saronic** | Perception and Autonomy Engineer | Austin, TX | Jun&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/saronic/36bc1c45-abbf-47dc-8fcb-11570da920bb/application)** |
 | **Sunday Robotics** | Memory Developer | Remote in USA | Jun&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/sunday/f92adbe3-da24-4edd-8599-4f60dec7bd5f/application?embed=true)** |
@@ -456,8 +449,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;13 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;13 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;13 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
-| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
-| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;11 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
@@ -478,8 +469,8 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Innodata** | Generative AI Associate | Wisconsin | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248754009)** |
 | **Innodata** | Generative AI Associate | Louisiana | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248703009)** |
 | **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
-| **Quantiq** | Hardware Developer- New Graduate | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
-| **Quantiq** | Software Developer- New Graduate | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
+| **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
+| **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
 | **Viridien** | Seismic Imaging Analyst | Houston, TX | Jun&nbsp;11 | **[Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Seismic-Imaging-Analyst_JR101333-2)** |
 | **AQR Capital Management** | Portfolio Implementation Analyst - Stock Selection | Greenwich, CT | Jun&nbsp;10 | **[Apply](https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183)** |
 | **Aspida** | Hedging Analyst | Durham, NC | Jun&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4045074)** |
@@ -510,5 +501,14 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **ByteDance** | Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629126645119650101/detail)** |
 | **ByteDance** | Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629125488116451637/detail)** |
 | **ByteDance** | Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629126608919382277/detail)** |
+| **ByteDance** | Research Scientist Generative AI Graduate - Intelligent Creation - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629855646167091509/detail)** |
+| **ByteDance** | Research Scientist Graduate - Multimedia Lab | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629136672475040053/detail)** |
+| **ByteDance** | Research Scientist Graduate - Multimedia Standards | San Diego, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629137778379557173/detail)** |
+| **ByteDance** | Software Development Engineer - AI/LLM Network - Global Frontier Tech Research Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629215845797218613/detail)** |
+| **ByteDance** | Software Development Engineer - AI/LLM Network, Global Frontier Tech Research Program | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7631372899367340293/detail)** |
+| **TransMarket Group** | Junior Quantitative Trader | Chicago, IL | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151574007?gh_jid=5151574007)** |
+| **Apple** | SoC Physical Design Methodology Engineer | Beaverton, OR | Jun&nbsp;1 | **[Apply](https://jobs.apple.com/en-us/details/200665555)** |
+| **Micron Technology** | New College Grad - DRAM Design Engineer | Boise, ID - Main Site | Jun&nbsp;1 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR103089)** |
+| **Peraton** | Junior Software Engineer | Annapolis Junction, MD | May&nbsp;29 | **[Apply](https://careers-peraton.icims.com/jobs/147065/job?mobile=true&needsRedirect=false)** |
 
 Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) · [Older →](page-6.md)

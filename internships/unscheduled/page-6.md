@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,870 open roles** · newest first
+[← All listings](../../README.md) · **3,884 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 332 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,10 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Austin) | Austin, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Austin-TX/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Austin-_R4903)** |
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Dickinson) | Dickinson, ND | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Dickinson-ND/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Dickinson-_R4912)** |
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Lubbock) | Lubbock, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Lubbock-TX/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Lubbock-_R4919)** |
 | **Braun Intertec** | 2027 Geotechnical Engineering Internship | Bloomington, MN | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Bloomington-MN/XMLNAME-2027-Geotechnical-Engineering--Internship_R4909)** |
-| **Braze** | Intern - Software Engineering | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/braze/jobs/8301086)** |
 | **Bristol Myers Squibb** | Agentic AI & Knowledge Graphs Intern | San Diego - CA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333)** |
 | **Bristol Myers Squibb** | Devens Fall Co-op Program (Engineering) | Devens - MA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Devens-Fall-Co-op-Program--STEM-_R1609601)** |
 | **Bristol Myers Squibb** | Oncology Research Co-op (Undergraduate or Graduate) | Cambridge Crossing - MA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Oncology-Research-Co-op--Undergraduate-or-Graduate-_R1608777)** |
@@ -94,6 +94,8 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12185)** |
 | **Clearwater Analytics** | Software Development Intern | Boise, ID | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12192)** |
 | **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187)** |
+| **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186)** |
+| **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12188)** |
 | **Cmu** | Learning Engineering Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/Learning-Engineering-Intern_2025286)** |
 | **CodeRabbit** | Software Engineer - Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a)** |
 | **Colorfuel** | Software Developer Intern | Minneapolis, Minnesota | — | **[Apply](https://colorfuel.bamboohr.com/careers/59/)** |
@@ -109,7 +111,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671)** |
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR111181-1)** |
 | **Copart** | Software Engineer Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335)** |
 | **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861)** |
 | **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593)** |
 | **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1)** |
@@ -166,6 +167,8 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Dover** | Intern, IT Leadership Development Program | Downers Grove, Illinois | — | **[Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548)** |
 | **Dow Chemical Company** | Local College Co-op: Research & Development | Freeport (TX, USA) | — | **[Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070433)** |
 | **Dow Chemical Company** | Local College Co-op: Research & Development | Freeport (TX, USA) | — | **[Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070347)** |
+| **Drive Medical** | Intern I - Firmware - On Site | Somerset, PA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962880)** |
+| **Drive Medical** | Intern I - Software | Somerset, PA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959)** |
 | **East Texas A&M University** | Student Worker: Honors College Internship- Research | Commerce, TX | — | **[Apply](https://tamus.wd1.myworkdayjobs.com/ETAMU_Student_Employment/job/Commerce-TX/Student-Worker--Honors-College-Internship_R-095370)** |
 | **Ecolab** | Downstream Engineering Technical Sales Intern | USA - Mississippi - Pascagoula | — | **[Apply](https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Mississippi---Pascagoula/Downstream-Engineering-Technical-Sales-Intern_R00312660-1)** |
 | **Ecolab** | Mining Engineering Technical Sales Intern | USA - Virginia - Blacksburg | — | **[Apply](https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Virginia---Blacksburg/Mining-Engineering-Technical-Sales-Intern_R00303116-1)** |
@@ -201,6 +204,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Entrust** | Mechanical Engineering Co-Op | United States - Shakopee, MN (GHQ) | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415)** |
 | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081)** |
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
+| **Eulerity** | Backend Developer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Everest** | 2027 Everest Design Engineering Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Everest-Design-Engineering-Internship-Program_R7401)** |
 | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896)** |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906)** |
@@ -285,6 +289,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **General Dynamics Mission Systems** | Enterprise Software Asset Management Data Quality - Intern | Scottsdale, AZ +3 | — | **[Apply](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job)** |
 | **General Dynamics Mission Systems** | Network Developer Intern | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job)** |
 | **General Dynamics Mission Systems** | Software Intern Engineer | Dedham, MA | — | **[Apply](https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job)** |
+| **General Dynamics Mission Systems** | Software Test Engineering Intern | Dedham, MA | — | **[Apply](https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job)** |
 | **General Mills** | Internship - Digital & Technology Associate | Minneapolis, MN | — | **[Apply](https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Minneapolis-MN/Internship---Digital---Technology-Associate_10128716)** |
 | **General Motors** | 2027 Co-Op Student – Manufacturing Quality Engineer | Rochester, New York | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309)** |
 | **General Motors** | 2027 Co-Op – Manufacturing Controls Engineer | Buffalo, New York | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863)** |
@@ -339,6 +344,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2342-1)** |
 | **GPC** | Cloud Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133)** |
 | **GPC** | Cloud SRE Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134)** |
+| **GPC** | Software Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140)** |
 | **GPC** | Software Engineer - QA Analyst Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029236)** |
 | **GPC** | Software Engineer - QA Analyst Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235)** |
 | **GPC** | Web Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238)** |
@@ -504,11 +510,5 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Impact Advisors** | Cloud ERP Implementation Intern | Remote - USA | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
 | **Ingredion** | Functional Fiber Research Intern | Bridgewater, NJ | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Functional-Fiber-Research-Intern_Req-40204-1)** |
 | **Ingredion** | Process Engineer Co-op 2027 (May-Dec) | North Kansas City, MO | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/North-Kansas-City-MO/Process-Engineer-Co-op-2027--May-Dec-_Req-40188-1)** |
-| **Ingredion** | Process Engineer Intern | Salem, OR | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Salem-OR/Process-Engineer-Intern_Req-40362-1)** |
-| **Ingredion** | Process Engineering Co-Op (Controls) | Bedford Park, IL | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bedford-Park-IL/Process-Engineering-Co-Op--Controls-_Req-41002-1)** |
-| **Ingredion** | Procurement Tools & Systems Intern | Westchester, IL | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/Procurement-Tools---Systems-Intern_Req-40135-1)** |
-| **Ingredion** | Reliability Engineering Co-op (May-Dec) - Indianapolis, IN | Indianapolis, IN | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Indianapolis-IN/Reliability-Engineering-Co-op----Indianapolis--IN_Req-40019-1)** |
-| **Ingredion** | Reliability Engineering Intern | Winston-Salem, NC | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Winston-Salem-NC/Reliability-Engineering-Intern_Req-40355-1)** |
-| **Innovative Defense Technologies** | AI Software Engineer Intern | Mount Laurel, NJ | — | **[Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

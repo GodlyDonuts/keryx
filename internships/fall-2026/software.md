@@ -1,8 +1,8 @@
 # Fall 2026 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **67 open roles** · newest first
+[← All listings](../../README.md) · **66 open roles** · newest first
 
-[All](../fall-2026.md) 225 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 36 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 23
+[All](../fall-2026.md) 223 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 23
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -37,13 +37,12 @@
 | **Moog** | Intern, IT Computer Science | Buffalo, NY | Aug&nbsp;19 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378)** |
 | **NVIDIA** | Systems Software Engineering Intern | Santa Clara, CA | Aug&nbsp;19 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492)** |
 | **RTX** | Software Engineer Intern | San Diego, CA | Aug&nbsp;19 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Software-Engineering-Intern--Onsite-_01867845)** |
+| **Encephalo Investments** | Software Developer Intern | Woodbury, MN | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/EncephaloInvestments/743999734497349)** |
+| **RegDesk** | Front End Developer Intern | Philadelphia, PA | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/RegDeskInc/92145731)** |
 | **RTX** | Digital Technology Intern | East Hartford, CT | Aug&nbsp;18 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Digital-Technology-Intern----Hybrid-_01867766)** |
 | **University of St. Thomas** | Digital Innovation & Learning Technology Intern | St Paul, MN | Aug&nbsp;18 | **[Apply](https://studentemployment-stthomas.icims.com/jobs/9527/job?mobile=true&needsRedirect=false)** |
 | **Crowe** | Data Analytics Developer Intern - Consulting Practice | Chicago, IL | Aug&nbsp;14 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041)** |
 | **Inbulks** | Junior Front End Developer Intern | Long Island City, Queens, NY | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753)** |
-| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
-| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
-| **Felix Magazine** | Web Developer/Programmer Intern | LA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |
 | **ByteDance** | Data Platform Engineer Intern - Global Engineering CDN | San Jose, CA | Aug&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7538139519473092882/detail)** |
 | **Johnson & Johnson** | Software Engineer Coop<br><sub>🛂 No visa sponsorship</sub> | Cincinnati, Ohio | Aug&nbsp;7 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineer-Coop_R-092820)** |
 | **ByteDance** | GPU/AI Application Platform Engineer Intern - Server Platform | San Jose, CA | Aug&nbsp;6 | **[Apply](https://jobs.bytedance.com/en/position/7668475133954197765/detail)** |
@@ -71,7 +70,7 @@
 | **Muru** | Mobile Software Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | New York, NY | Jun&nbsp;23 | **[Apply](https://www.murumed.com/job-listings/software-engineer-intern)** |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | May&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true)** |
 | **Skydio** | Software Engineer Intern (Fall 2026 / Winter 2027) | San Mateo, CA | May&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee)** |
-| **Atomic Semi** | Infrastructure Software Engineering Intern<br><sub>🇺🇸 US citizens only</sub> | San Francisco, CA; Austin, TX | May&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e)** |
 | **TikTok** | Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Apr&nbsp;16 | **[Apply](https://lifeattiktok.com/search/7629248119245261061)** |
-| **Encephalo Investments** | Software Development Intern | Woodbury, MN | Feb&nbsp;2021 | **[Apply](https://jobs.smartrecruiters.com/EncephaloInvestments/743999734497349)** |
-| **RegDesk** | Front End Developer Internship | Philadelphia, PA | May&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/RegDeskInc/92145731)** |
+| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
+| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
+| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Los Angeles, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |

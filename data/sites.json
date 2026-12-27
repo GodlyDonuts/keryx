@@ -2279,7 +2279,7 @@
       ],
       "company": "The Manitowoc Company",
       "key": "0918293095abd98ff6a2d29d",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.manitowoc.com/"
     },
@@ -2455,7 +2455,7 @@
       "company": "U.S. News & World Report",
       "error": "public request failed for https://www.usnews.com/: The read operation timed out",
       "key": "0a106375d17473c11e596e38",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-27",
       "url": "https://www.usnews.com/"
     },
     {
@@ -5745,6 +5745,14 @@
       "last_scanned": "2026-12-22",
       "resolved_roles": 0,
       "url": "https://gmppu.com/"
+    },
+    {
+      "boards": [],
+      "company": "TechMore",
+      "key": "175939fae77f0f37eefa9f00",
+      "last_scanned": "2026-12-27",
+      "resolved_roles": 0,
+      "url": "https://www.linkedin.com/company/79056088"
     },
     {
       "company": "Coach",
@@ -23669,7 +23677,7 @@
       ],
       "company": "SWBC",
       "key": "5b527b946b3094d6c78c572a",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.swbc.com/"
     },
@@ -24407,7 +24415,7 @@
       "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
       "error": "public request failed for https://www.ae2s.com/: HTTP Error 403: Forbidden",
       "key": "5e309f5a9106891cfcc8d051",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 1,
       "url": "https://ae2s.com/"
     },
@@ -27333,7 +27341,7 @@
       "boards": [],
       "company": "Diversified Energy Company",
       "key": "69a7b90fd71c909d80339e3d",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.div.energy/"
     },
@@ -28537,7 +28545,7 @@
       "company": "DV Trading LLC",
       "error": "public request failed for https://www.dvtrading.co/: HTTP Error 526: <none>",
       "key": "6e1dbefdee0f362023608d2e",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-27",
       "url": "https://www.dvtrading.co/"
     },
     {
@@ -34692,7 +34700,7 @@
       "company": "Voloridge Investment Management, LLC",
       "error": "public request failed for https://www.voloridge.com/index.aspx: HTTP Error 404: Not Found",
       "key": "86952ee27c8c121b726d7b69",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.voloridge.com/index.aspx"
     },
@@ -35183,7 +35191,7 @@
       "boards": [],
       "company": "Infineon Technologies",
       "key": "886663a480c269e2dcbfe0ce",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.infineon.com/"
     },
@@ -39716,7 +39724,7 @@
       "boards": [],
       "company": "Tractian",
       "key": "9a5a989a66ac79bc024564a1",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://tractian.com/"
     },
@@ -39951,7 +39959,7 @@
       "company": "Ciena",
       "error": "public request failed for https://www.ciena.com/: HTTP Error 403: Forbidden",
       "key": "9b6fd47fc36cc7b41207ace7",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-27",
       "url": "https://www.ciena.com/"
     },
     {
@@ -44434,7 +44442,7 @@
       "boards": [],
       "company": "Kaleidoscope Innovation",
       "key": "ababe1faa4a4d11be091d0f0",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://kascope.com/"
     },
@@ -50026,7 +50034,7 @@
       "boards": [],
       "company": "Mercedes-Benz Group AG",
       "key": "c1a145049df78b61085fc116",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.mercedes-benz.com/"
     },
@@ -53049,7 +53057,7 @@
       "boards": [],
       "company": "Vast",
       "key": "cd2365c1b9cb50e3ec24173d",
-      "last_scanned": "2026-12-06",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.vastspace.com/"
     },
@@ -62100,7 +62108,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.burnsmcd.com/"
     },
     {

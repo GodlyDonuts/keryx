@@ -1,16 +1,16 @@
 # Spring 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **57 open roles** · newest first
+[← All listings](../../README.md) · **56 open roles** · newest first
 
-[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **CLEAR** | Conversational AI & Member Experience Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507036)** |
 | **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)** |
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
+| **First Solar** | Data Science Intern - Device Characterization<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
 | **Siemens** | Research Intern - Machine Learning for Power Systems | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)** |
 | **Siemens** | Research Intern - Scientific Machine Learning for Physics and Simulation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)** |
@@ -49,7 +49,6 @@
 | **Tesla** | Data Analyst Intern - People Products | Palo Alto, CA; Austin, TX | Oct&nbsp;8 | **[Apply](https://www.tesla.com/careers/search/job/286085)** |
 | **Astera Labs** | Packaging Automation & Data Engineering Intern | San Jose, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005)** |
 | **American Enterprise Institute** | Spring Data Analyst and Education Policy Intern | Washington, DC | Oct&nbsp;5 | **[Apply](https://internships-aei.icims.com/jobs/2699/job?mobile=true&needsRedirect=false)** |
-| **First Solar** | Data Science Intern – Device Characterization (Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **Bose** | Data Science Co-op - NLP & GenAI | Framingham, MA; Atlanta, GA | Oct&nbsp;2 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251)** |
 | **FM Global** | Underwriting Systems & Analytics Intern | Johnston, RI | Oct&nbsp;1 | **[Apply](https://careers.fm.com/jobs/2143?icims=1&lang=en-us)** |
 | **Rivian** | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Oct&nbsp;1 | **[Apply](https://careers.rivian.com/jobs/33829?icims=1)** |

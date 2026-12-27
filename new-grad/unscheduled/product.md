@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **72 open roles** · newest first
+[← All listings](../../README.md) · **71 open roles** · newest first
 
-[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+[All](../unscheduled.md) 2,866 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 449 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 655 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -19,7 +19,6 @@
 | **Fifth Third Bank** | Digital Product Owner Associate | Cincinnati, OH | Dec&nbsp;18 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087)** |
 | **FieldPulse** | Associate Product Manager | Dallas, TX | Dec&nbsp;17 | **[Apply](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42)** |
 | **SciPlay** | Associate Product Manager | Austin, TX | Dec&nbsp;17 | **[Apply](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871)** |
-| **Anduril** | Product Manager New Grad | Washington, DC; Costa Mesa, CA | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007)** |
 | **Cheiron** | Associate Product Manager - Technical | Los Altos, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true)** |
 | **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | Dec&nbsp;16 | **[Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2)** |
 | **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | Dec&nbsp;16 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043)** |

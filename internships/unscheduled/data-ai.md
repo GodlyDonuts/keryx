@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **400 open roles** · newest first
 
-[All](../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 332 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+[All](../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,6 +12,7 @@
 | **Duolingo** | Data Scientist, Intern (PhD) | Pittsburgh, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad13241256e49282e6535a7?utm_campaign=1066&utm_source=git) |
 | **ICAP** | Liquidnet Business Management & Analytics Summer Internship | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af761f33ba46d7b6c1662c5?utm_campaign=1066&utm_source=git) |
 | **KLA** | Machine Learning Engineer Intern | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562)** |
+| **Marvell Technology** | Ph.D. Intern - AI/ML & Design Automation | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa37ba683233ca167c8ae56?utm_campaign=1048&utm_source=git) |
 | **Menasha** | Supply Chain Analytics Intern | Neenah, Wisconsin | Dec&nbsp;27 | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1)** |
 | **Meta** | Research Scientist Intern, AI Alignment | Bellevue, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ada50633a69033df2257b3b?utm_campaign=1048&utm_source=git) |
 | **Meta** | Research Scientist Intern, AI Core Machine Learning (PhD) | Sunnyvale, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adbbe0346a8cabdc1ff47d2?utm_campaign=1048&utm_source=git) |
@@ -19,18 +20,17 @@
 | **Meta** | Research Scientist Intern, Central Applied Science (PhD) | Menlo Park, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ada18234c3adc437cec9520?utm_campaign=1066&utm_source=git) |
 | **Meta** | Research Scientist Intern, FAIR - Physical Engineering AI (PhD) | Seattle, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ada506c54bbabbab0714c41?utm_campaign=1048&utm_source=git) |
 | **Meta** | Research Scientist Intern, Smart Glasses in Wearables AI (PhD) | Redmond, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad6942752aa6152bb696d9f?utm_campaign=1048&utm_source=git) |
+| **Microsoft** | Research Intern - AI Coding Agents | Redmond, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af7877fe3d8d612bf42469b?utm_campaign=1048&utm_source=git) |
 | **Postman** | AI Engineer, Intern | San Francisco, CA | Dec&nbsp;27 | **[Apply](https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055)** |
 | **Qualcomm** | Multiple roles in Machine Learning & Deep Learning NeurIPS 2026 | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af620ef80054650a5e7c45e?utm_campaign=1048&utm_source=git) |
 | **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614)** |
 | **Ededge Learning** | Data Analyst Intern | United States | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2ffa78241a73c892d4523e?utm_campaign=1066&utm_source=git) |
 | **First Financial Bank** | Intern, Advanced Analytics & Product Delivery | Cincinnati, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b219b9f3e9ec7da8310c56d?utm_campaign=1066&utm_source=git) |
 | **Intel** | Research PhD Intern - AI Systems | US, Oregon, Hillsboro | Dec&nbsp;26 | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305)** |
-| **Navy Federal Credit Union** | Summer Associate (Business Intelligence & Data Analytics) | Pensacola, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1632eef23570cae2439e1?utm_campaign=1066&utm_source=git) |
-| **Navy Federal Credit Union** | Summer Associate Internship (Associate Business Intelligence Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abb2f053db4ca81fc7c7138?utm_campaign=1066&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate (Business Intelligence & Data Analytics) | Pensacola, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa16840ef23570cae243ab8?utm_campaign=1066&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Associate Business Intelligence Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa16828500b01124c77c787?utm_campaign=1066&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Data Scientist) | Pensacola, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ada68e24c3adc437cecc7e1?utm_campaign=1066&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Data Scientist) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ada51f503d2da7528913ebc?utm_campaign=1066&utm_source=git) |
-| **Navy Federal Credit Union** | Summer Associate Internship (Payments AI Engineer) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168692f936e4a53dab860?utm_campaign=1048&utm_source=git) |
-| **NVIDIA** | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ae56a79d7424a2a828ed2eb?utm_campaign=1048&utm_source=git) |
 | **Southern Farm Bureau Life Insurance Company** | Business Intelligence/Data Insights Intern | Jackson, MS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa054dfea127c37946966f3?utm_campaign=1066&utm_source=git) |
 | **City of New York** | Data Science Graduate Intern | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e671b76ff64cd1eb47c1e?utm_campaign=1066&utm_source=git) |
 | **ConnectPrep** | Data Analyst Internship<br><sub>🇺🇸 US citizens only</sub> | Washington, District of Columbia, United States… | Dec&nbsp;25 | **[Apply](https://apply.workable.com/connectprep/j/620BFD5091/)** |
@@ -42,7 +42,7 @@
 | **McGough** | Internship - Data Science Intern | NC Raleigh | Dec&nbsp;25 | **[Apply](https://mcgough.wd504.myworkdayjobs.com/McGoughGlobalCareers/job/NC-Raleigh/Intern_JR132)** |
 | **MedPro Group** | Intern - Claims - Data Analytics | Fort Wayne, IN | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad791ff52aa6152bb69cccf?utm_campaign=1066&utm_source=git) |
 | **Microsoft** | Data Science: PhD Internship Opportunities - Redmond | Redmond, WA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11a5242334ce8f253c0647?utm_campaign=1066&utm_source=git) |
-| **Navy Federal Credit Union** | Summer Associate Internship (Business Intelligence Analyst) | Vienna, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa1631fef23570cae2439ce?utm_campaign=1066&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Business Intelligence Analyst) | Vienna, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa16836dbc0e60e37e111c2?utm_campaign=1066&utm_source=git) |
 | **NYC Department of Finance** | Data Science Graduate Intern | Manhattan, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2eb4b0a1c613142a3b23a7?utm_campaign=1066&utm_source=git) |
 | **NYC Department of Health and Mental Hygiene** | Data Science Graduate Intern | Manhattan, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e62062b2cc6cccfe7402b?utm_campaign=1066&utm_source=git) |
 | **Aptiv** | AI Product Analyst Intern | San Diego, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad7f1b1e4b94611ab84ab0d?utm_campaign=1047&utm_source=git) |
@@ -50,6 +50,7 @@
 | **ENGIE North America Inc.** | Performance Analytics Intern | Houston, TX | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b10bd5c54b2ba99e32cc957?utm_campaign=1067&utm_source=git) |
 | **Intuitive Surgical** | AI Research Intern | Sunnyvale, CA | Dec&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019)** |
 | **Kaiser Permanente** | Data Analytics-Bachelors-Intern | Tustin, California | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d72fec470f06583e49190?utm_campaign=1066&utm_source=git) |
+| **Los Alamos National Laboratory** | Earth System Modeling and Data Analyst Intern | Los Alamos, NM | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b112f7254b2ba99e32ce935?utm_campaign=1066&utm_source=git) |
 | **National Laboratory of the Rockies** | (Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation | Golden, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad7cd0554bbabbab0702663?utm_campaign=1066&utm_source=git) |
 | **National Laboratory of the Rockies** | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | Golden, CO | Dec&nbsp;24 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656)** |
 | **Omnicom** | Intern, Analytics | Washington, DC | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af34e1ff6053e296fc7b3f2?utm_campaign=1066&utm_source=git) |
@@ -64,7 +65,6 @@
 | **National Heritage Academies** | Data Analytics Intern<br><sub>🎓 Current students (stated)</sub> | Grand Rapids, MI | Dec&nbsp;23 | **[Apply](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/classroomteacher/job/66357)** |
 | **National Heritage Academies** | Data Analytics Intern<br><sub>🎓 Current students (stated)</sub> | Grand Rapids, MI | Dec&nbsp;23 | **[Apply](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/specialeducation/job/66357)** |
 | **Neurocrine Biosciences** | Statistical Programming and Data Standards Intern | US CA San Diego | Dec&nbsp;23 | **[Apply](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568)** |
-| **NYS Department of Environmental Conservation** | Data Management Intern (University at Buffalo Students ONLY) | Buffalo, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c759ac59bb841665fdf7f?utm_campaign=1066&utm_source=git) |
 | **South Jersey Industries** | Data Analytics Intern | Folsom, NJ | Dec&nbsp;23 | **[Apply](https://sjindustries.wd1.myworkdayjobs.com/SJI/job/Folsom-NJ/Engineering-Design-Intern_R4369)** |
 | **Tencent** | Data Science Intern | US-California-Palo Alto | Dec&nbsp;23 | **[Apply](https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213)** |
 | **The Campbell's Company** | Business Analyst (Co-op), DA&AI | USA - Remote | Dec&nbsp;23 | **[Apply](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914)** |

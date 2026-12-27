@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **1,417 open roles** · newest first
 
-[All](../../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 332 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Wabtec** | Transducer Manufacturing Engineering Co-Op (January-June 2027) | Waltham, MA | Sep&nbsp;25 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015687756)** |
-| **WSP** | Civil Engineering Intern<br><sub>🎓 Current students (required)</sub> | Arlington, TX | Sep&nbsp;25 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26963)** |
 | **AECOM** | Engineering Intern - AECOM Hiring Event - Arlington, VA | Baltimore, MD | Sep&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000151671819)** |
 | **AECOM** | Engineering Intern - Rail/Transit - Hiring Event with AECOM - Philadelphia | Philadelphia, PA | Sep&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000151671649)** |
 | **Michael Baker International** | Mechanical Engineering Intern<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;24 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309936)** |
@@ -510,5 +508,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Greenheck Group** | Engineering Co-op Opportunities (WI) | Schofield, WI | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Engineering-Co-op-Opportuntities--WI-_JR104346)** |
 | **Greenheck Group** | Machine Design and Controls Engineering Co-op | Schofield, WI | — | **[Apply](https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Schofield-WI/Machine-Design-and-Controls-Engineering-Co-op_JR104723)** |
 | **Greenheck Group** | Manufacturing Engineer Co-op | Shelby, NC | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Shelby-NC/Manufacturing-Engineer-Co-op_JR104643)** |
+| **Greenheck Group** | Manufacturing Engineer Co-Op | Bushnell, FL | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Bushnell-FL/Manufacturing-Engineer-Co-Op_JR104710)** |
+| **Greenheck Group** | Product Application Engineer Co-op Opportunities | Schofield, WI | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

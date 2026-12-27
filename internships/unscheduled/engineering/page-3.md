@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **1,417 open roles** · newest first
 
-[All](../../unscheduled.md) 3,870 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 332 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Greenheck Group** | Manufacturing Engineer Co-Op | Bushnell, FL | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Bushnell-FL/Manufacturing-Engineer-Co-Op_JR104710)** |
-| **Greenheck Group** | Product Application Engineer Co-op Opportunities | Schofield, WI | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141)** |
 | **Greenheck Group** | Product Development Engineer Co-Op | Marion, NC | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Marion-NC/Product-Development-Engineer-Co-Op_JR104708)** |
 | **Guardant Health** | Service Engineering Intern | Redwood City, CA | — | **[Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Service-Engineering-Intern_R-101674)** |
 | **Hargrove Engineers & Constructors** | Civil/Structural Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Civil-Structural-Engineering-Co-Op_2026-001363)** |
@@ -158,6 +156,8 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **McGough** | Internship/Co-Op, Field Engineer (DoD Skillbridge) | TX Dallas | — | **[Apply](https://mcgough.wd504.myworkdayjobs.com/McGoughGlobalCareers/job/TX-Dallas/Internship-Co-Op--Field-Engineer--DoD-Skillbridge-_R-997913)** |
 | **Menasha** | Custom Packaging Design Engineer Co-Op (Fall 2027) | Mentor, Ohio | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Mentor-Ohio/Custom-Packaging-Design-Engineer-Co-Op--Fall-2027-_R12879)** |
 | **Menasha** | Custom Packaging Design Engineer Co-Op (Fall 2027) | Troy, Michigan | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Troy-Michigan/Custom-Packaging-Design-Engineer-Co-Op--Fall-2027-_R12877)** |
+| **Menasha** | Engineering Intern | Alsip, Illinois | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631)** |
+| **Menasha** | Industrial Engineering Intern | Neenah, Wisconsin | — | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684)** |
 | **Merck** | 2026 Future Talent Program - Global Science, Engineering and Commercialization Co-Op | USA - Pennsylvania - West Point | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2026-Future-Talent-Program---Global-Science--Engineering-and-Commercialization-Co-Op_R395112)** |
 | **Merck** | 2027 Future Talent Program - Automation and Engineering - Co-Op | USA - Pennsylvania - West Point | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Automation-and-Engineering---Co-Op_R414074)** |
 | **Merck** | 2027 Future Talent Program - Chemical Engineering Research & Development Intern | USA - New Jersey - Rahway | — | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Chemical-Engineering-Research---Development-Intern_R413344)** |
