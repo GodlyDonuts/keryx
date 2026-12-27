@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,868 open roles** · newest first
+[← All listings](../../README.md) · **2,864 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 815 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Aero Simulation** | Computer Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176)** |
 | **Aero Simulation** | Systems Engineer - Maritime | Orlando, FL | Dec&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001)** |
 | **Amazon** | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA; North Reading, MA +1 more | Dec&nbsp;10 | **[Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027)** |
 | **Amentum** | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL | Dec&nbsp;10 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863)** |
@@ -58,6 +59,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Bloom Ads** | Data Analytics Coordinator | Woodland Hills, LA | Dec&nbsp;8 | **[Apply](https://bloomadsglobalmedia.bamboohr.com/careers/142/)** |
 | **ByteDance** | Research Scientist New Grad - Multiple Teams | San Jose, CA | Dec&nbsp;8 | **[Apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail)** |
 | **Canal Barge** | Financial Management Analyst | New Orleans, LA | Dec&nbsp;8 | **[Apply](https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835)** |
+| **City of Columbia** | Digital Data Technician | Columbia, SC | Dec&nbsp;8 | **[Apply](https://www.governmentjobs.com/careers/columbiasc/jobs/5474941-0)** |
 | **Datalab USA** | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD | Dec&nbsp;8 | **[Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3)** |
 | **DaVita** | Business Analyst - Rops | Georgia | Dec&nbsp;8 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0489321)** |
 | **Eurofins** | Upstream Process Development Engineer (Entry Level) | West Point, PA | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/Eurofins/744000166001759)** |
@@ -430,7 +432,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Mercor** | Early Career & University Recruiter | New York City | Nov&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/mercor/a9e61c01-b8d3-454f-b0fc-1f5fa0f6ddce)** |
 | **Olsson** | Entry-Level Geotechnical Driller | La Vista, NE; Lincoln, NE | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5483154008)** |
 | **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Nov&nbsp;16 | **[Apply](https://www.psiquantum.com/apply?gh_jid=8205589003)** |
-| **Roblox** | Data Scientist – PhD Early Career - Safety<br><sub>🎓 Current students (stated)</sub> | San Mateo, CA | Nov&nbsp;16 | **[Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186)** |
 | **The Federal Reserve System** | Quantitative Fellow | Boston, MA; Washington, DC +7 more | Nov&nbsp;16 | **[Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088)** |
 | **Foley Entertainment Group** | Associate – Business Strategy and Analytics | Las Vegas, NV | Nov&nbsp;14 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666784)** |
 | **Integrated Biosciences** | Software Engineer - Robotics | Redwood City, CA | Nov&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009)** |
@@ -484,7 +485,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Intel** | Design Verification Engineer | Santa Clara, CA | Nov&nbsp;11 | **[Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288929-1)** |
 | **Liquid AI** | Member of Technical Staff - Research Engineer - Omni | Boston, MA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true)** |
 | **Micron Technology** | NAND Custom Test Circuit Design Engineer New Grad | San Jose, CA | Nov&nbsp;11 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243)** |
-| **SharkNinja** | Forward Deployed Engineer - Entry Level | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
+| **SharkNinja** | Forward Deployed Engineer - Entry Level - THE FIN | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
 | **Amentum** | Entry Level Electrical Engineer | Crane, IN | Nov&nbsp;10 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Entry-Level-Electrical-Engineer_R0175136)** |
 | **Barnes & Thornburg** | Marketing Technology & Data Coordinator | Indianapolis, IN; Nashville, TN +3 more | Nov&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/barnes/74e67ad5-b2f1-4a2c-aba3-99b403c4aca9/application?embed=true)** |
 | **Cummins** | Electronic Systems Product Engineer | Columbus, IN | Nov&nbsp;10 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435406)** |
@@ -509,6 +510,5 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Advantage Solutions** | Category Insights Analyst | Dallas, TX; Chicago, IL +2 more | Nov&nbsp;9 | **[Apply](https://uscareers2-asm.icims.com/jobs/442816/job?mobile=true&needsRedirect=false)** |
 | **AECOM** | Entry Level Civil Engineer | Minneapolis, MN SUITE 1100 800 | Nov&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000160722789)** |
 | **D.R. Horton** | Application Developer 1 | Arlington, TX | Nov&nbsp;9 | **[Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503)** |
-| **Generalist** | Research Assistant | San Mateo, CA | Nov&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/generalist/8641eb18-ca38-415c-81d2-fdfab61e0023/application?embed=true)** |
 
 Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-3.md)

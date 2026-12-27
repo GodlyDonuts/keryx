@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🔬 Research & business
 
-[← All listings](../../README.md) · **139 open roles** · newest first
+[← All listings](../../README.md) · **140 open roles** · newest first
 
-[All](../2026.md) 585 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2026.md) 587 &nbsp;·&nbsp; [💻 Software & IT](software.md) 221 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 51 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 13 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,6 +12,7 @@
 | **Live Nation Entertainment** | Fan & Partner Research, College Associate | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b13696eb9c61e97cf3cff73?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Northwestern University** | Empirical Research Fellows | Evanston, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **StepStone Group** | Junior Analyst - Client Services | Cleveland, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af77f77d0eefb7d11b8d380?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Brennan Center for Justice** | Research Associate, Research Department | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1c0253be37db81c2bc621a?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Gartner** | Product Demo (Portuguese Speaker) - Recent College Grads | Fort Myers, FL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e1e0e241a73c892d42a44?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kikoff** | Product Operations Specialist | San Francisco, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b07589b20135524ca72be89?utm_campaign=Product%20Management&utm_source=1103) |
@@ -44,17 +45,17 @@
 | **EliseAI** | Product Operations Associate, Finance Transformation - Future Platforms / Housing | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af35b7780020ca3a8974ccb?utm_campaign=Product%20Management&utm_source=1103) |
 | **Ipsos in US** | Research Analyst, Online Communities | Chicago, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af37c25769e9374033c6bda?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Macy's** | Product Development Assistant | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bf5b1c59bb841665fa3cd?utm_campaign=Product%20Management&utm_source=1103) |
-| **Monster Energy** | New Product Development Specialist | Corona, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c62503e6a59afa76cda6d?utm_campaign=Product%20Management&utm_source=1103) |
+| **Monster Energy** | New Product Development Specialist | Corona, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c62513e6a59afa76cda6e?utm_campaign=Product%20Management&utm_source=1103) |
 | **Mutual of Omaha** | Business Systems Analyst-Retail Solutions | Omaha, NE | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2d8ad71ed0bb0535071abb?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **NBCUniversal** | Product Specialist | Universal City, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Nemean Solutions, LLC** | Junior Analyst (C) - CNIC | United States | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1bc4b9c5ea21ace0b22f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Omnicom** | Research Associate | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c75cfb9c5ea21ace0d9df?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Peraton** | Geospatial Analyst | Washington, DC | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0f2539f9455b0083abece0?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **PRISM** | Reporting Analyst | Folsom, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2431d2426e365208324c99?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b04e0e52d88b678f117a5c1?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | US Ecosystem Analyst Graduate (TikTok LIVE) - 2026 Start | Los Angeles | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ab33b911e4847ddae918b0e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **United Airlines** | Analyst – Forecast Modeling | Chicago, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2b1c0d0f76006e96e0f0c8?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Amentum** | Junior GEOINT Analyst | Fort Bragg, NC | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b1b43db8a4d453428b0114a?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Amentum** | Junior GEOINT Analyst | Fort Bragg, NC | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a4c1d1a971cd25b06f99af7?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Analog Devices** | Product Applications | San Jose, CA | Dec&nbsp;22 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643)** |
 | **Baptist Health** | WCI Research Assistant, Protocol Support Laboratory, FT, 8:30A-5P | Miami, FL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2ab0542c400b47be4a2344?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **CACI International Inc** | Quality Assurance Analyst | Alexandria, VA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b11a8952334ce8f253c0edc?utm_campaign=Software%20Engineering&utm_source=1103) |

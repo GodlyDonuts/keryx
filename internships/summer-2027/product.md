@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **186 open roles** · newest first
 
-[All](../summer-2027.md) 4,936 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,495 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 967 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,030 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,490 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 963 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 448 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,025 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 706
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,6 +17,7 @@
 | **Randa Apparel & Accessories** | IT Product/Project Management Intern | Rosemont, IL | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1)** |
 | **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Seattle, WA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d983e236dc79e96def3dd?utm_campaign=1047&utm_source=git) |
 | **Consumers Credit Union** | Product Management Intern | Lake Forest, IL | Dec&nbsp;24 | **[Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)** |
+| **GoFundMe** | MBA Product Management Internship, Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8304644)** |
 | **Total Quality Logistics** | Product Management Intern – TRAX (Summer 2027) | Cincinnati, OH | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b07457c20135524ca72b5b3?utm_campaign=1047&utm_source=git) |
 | **WoodmenLife** | 2027 Summer Product Owner Intern | Omaha, NE | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b110cb654b2ba99e32ce126?utm_campaign=1047&utm_source=git) |
 | **Adobe** | GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;23 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510)** |
@@ -48,7 +49,7 @@
 | **3M** | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Dec&nbsp;17 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)** |
 | **WEG** | Product Management Intern | Duluth, GA | Dec&nbsp;17 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273)** |
 | **Trimble** | Software Product Manager Intern | Westminster, CO | Dec&nbsp;16 | **[Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286)** |
-| **Akamai Technologies** | Product Management Intern | Remote in USA | Dec&nbsp;15 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
+| **Akamai Technologies** | Intern - Product Management | United States | Dec&nbsp;15 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
 | **Anduril** | 2027 Program Manager Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Honolulu, Hawaii | Dec&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;15 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;15 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2)** |
@@ -111,7 +112,6 @@
 | **Intercontinental Exchange** | Product Management Intern | Atlanta, GA | Oct&nbsp;23 | **[Apply](https://ice.jibeapply.com/jobs/14065?icims=1)** |
 | **Intercontinental Exchange** | Product Management Intern | Atlanta, GA | Oct&nbsp;23 | **[Apply](https://careers-ice.icims.com/jobs/14065/job?mobile=true&needsRedirect=false)** |
 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada, Santa Clara, CA | Oct&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962)** |
-| **GoFundMe** | MBA Product Management Internship, Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Oct&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8304644)** |
 | **Anduril** | 2027 Technical Program Manager Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Honolulu, Hawaii +3 more | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007)** |
 | **NVIDIA** | Product Manager MBA Intern - Enterprise AI | Santa Clara, CA | Oct&nbsp;19 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707)** |
 | **Zurn Elkay Water Solutions** | Product Management Intern - Summer 2027 | Downers Grove, IL | Oct&nbsp;19 | **[Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065)** |
@@ -121,7 +121,7 @@
 | **TikTok** | Creative Product Manager Intern - Multiple Teams | San Jose, CA | Oct&nbsp;9 | **[Apply](https://lifeattiktok.com/search/7693732178706974981)** |
 | **Vertiv** | Energy Storage Product Management Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;9 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
 | **Mohawk** | Product Management Intern | Calhoun, GA | Oct&nbsp;5 | **[Apply](https://careers.mohawkind.com/mohawk/job/Calhoun-Product-Management-Intern-Summer-2027-Geor-30701/1436568500/?ats=successfactors)** |
-| **C3.ai** | AI Product Manager Intern<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002)** |
+| **C3.ai** | AI Product Manager - MBA Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002)** |
 | **C3.ai** | AI Product Manager Intern - Summer 2027 | Redwood City, CA | Oct&nbsp;2 | **[Apply](https://c3.ai/job-description/8860563002?gh_jid=8860563002)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82784)** |
 | **BNY** | 2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Oct&nbsp;1 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/82784)** |

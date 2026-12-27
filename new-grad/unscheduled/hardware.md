@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **451 open roles** · newest first
+[← All listings](../../README.md) · **450 open roles** · newest first
 
-[All](../unscheduled.md) 2,868 &nbsp;·&nbsp; [💻 Software & IT](software.md) 814 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 555 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,864 &nbsp;·&nbsp; [💻 Software & IT](software.md) 815 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@
 |---|---|---|---:|---|
 | **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | **[Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors)** |
 | **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Dec&nbsp;26 | **[Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec)** |
+| **Liquid Technology** | Level 1 Computer Hardware Technician | Brooklyn, NY | Dec&nbsp;26 | **[Apply](https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply)** |
 | **MACOM** | Electronic Design Engineer 1 | Northampton, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3895/application?c=macomtech)** |
 | **MACOM** | Product Engineer - RF/MMIC | Lowell, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech)** |
 | **MACOM** | Product Engineer 1 - RF/Microwave Module Products | Nashua, NH | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech)** |
@@ -245,7 +246,6 @@
 | **RTX** | Electrical Engineer 1 - RCP Hardware | Cedar Rapids, IA | Oct&nbsp;12 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Electrical-Engineer-1----RCP-Hardware--Onsite-_01881717-1)** |
 | **Star Catcher** | Electrical Engineer | Jacksonville, FL | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/star-catcher/jobs/4448765009)** |
 | **NVIDIA** | ASIC Clocks Verification Engineer New Grad | Santa Clara, CA | Oct&nbsp;9 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Clocks-Verification-Engineer---New-College-Grad-2026_JR2027579)** |
-| **Freeform** | FPGA Engineer New Grad | LA | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003)** |
 | **General Dynamics Mission Systems** | Embedded Software Engineer Entry Level | Bloomington, MN | Oct&nbsp;7 | **[Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false)** |
 | **Qualcomm** | Memory and Cache Controller Design Engineer - ASIC Engineering | San Diego, CA | Oct&nbsp;7 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721410827)** |
 | **Qualcomm** | Next-Gen System Cache ASIC Digital Design Engineer - ASICS Engineering | San Diego, CA | Oct&nbsp;7 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721413542)** |
@@ -361,7 +361,6 @@
 | **Micron Technology** | Electrical Engineer New Grad - DRAM Design Engineering | Boise, ID | Aug&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR107861)** |
 | **Qualcomm** | Design Verification Engineer - ASICS Engineering | San Diego, CA | Aug&nbsp;10 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446720352855)** |
 | **Apple** | SoC Physical Design Engineer - PnR | Austin, TX | Aug&nbsp;8 | **[Apply](https://jobs.apple.com/en-us/details/200676744)** |
-| **Freeform** | Electrical Engineer New Grad | LA | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Saalex** | Junior Data Integrity Engineer - Avionics Software & Data Analysis | Patuxent River, MD | Aug&nbsp;6 | **[Apply](https://apply.workable.com/saalex/j/2D1B9D4A3C/apply)** |
 | **Faraday Future** | Robotics Data Operator | El Segundo, CA | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828491003)** |
 | **Garmin** | Electrical Design Engineer 1 | Olathe, KS | Aug&nbsp;5 | **[Apply](https://careers.garmin.com/jobs/19537?icims=1)** |
@@ -398,7 +397,7 @@
 | **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;13 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
 | **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
-| **Quantiq** | Hardware Developer- New Graduate | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
+| **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
 | **Ensign-Bickford Aerospace & Defense Company** | Electronics Development Engineer | Simsbury, CT | Jun&nbsp;9 | **[Apply](https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Electrical-Development-Engineer_REQ107160)** |
 | **Tesla** | Electrical Hardware Validation Engineer - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/252030)** |
 | **Apple** | SoC Physical Design Methodology Engineer | Beaverton, OR | Jun&nbsp;1 | **[Apply](https://jobs.apple.com/en-us/details/200665555)** |

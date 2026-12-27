@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,855 open roles** · newest first
+[← All listings](../../README.md) · **3,830 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 804 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,418 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 27 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 795 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 328 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,31 +10,6 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1)** |
-| **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | — | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145)** |
-| **IPConfigure Inc** | Software Development Internship for Video Surveillance Software | Norfolk, Virginia | — | **[Apply](https://ipconfigure.bamboohr.com/careers/71/)** |
-| **IPConfigure Inc** | Software Technical Support Engineer Intern | Norfolk, Virginia | — | **[Apply](https://ipconfigure.bamboohr.com/careers/76/)** |
-| **iRhythm Technologies** | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA | — | **[Apply](https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785)** |
-| **Ixana** | Internship - Embedded Hardware Engineer FPGA Design - On-site. West Lafayette - USA | West Lafayette, IN | — | **[Apply](https://app.dover.io/apply/job/4a34a955-615f-4b8a-8fca-5707d23d9bb4/)** |
-| **IXL Learning** | Software Engineer - Intern | San Mateo, CA | — | **[Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002)** |
-| **Jain Global** | Quant Modelling Intern | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Modelling-Intern_JR100616)** |
-| **Jain Global** | Quant Research Intern, Systematic Trading | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603)** |
-| **Jain Global** | Quantitative Research Intern – Equity Arbitrage | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617-1)** |
-| **Jain Global** | Quantitative Research Intern – Equity Arbitrage | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617)** |
-| **Johns Manville** | Business Analytics & Strategy Intern | Denver CO WHQ | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Denver-CO-WHQ/Business-Analytics---Strategy-Intern_R26_2002)** |
-| **Johns Manville** | Sales Internship- Roofing Systems | Work From Home NC | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Work-From-Home-NC/Sales-Internship--Roofing-Systems_R26_1466)** |
-| **Johns Manville** | Sales Internship- Roofing Systems | Work From Home NV | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Work-From-Home-NV/Sales-Internship--Roofing-Systems_R26_1465)** |
-| **Johnson & Johnson** | Software Test Engineering Co-op - Beatbox | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--Beatbox-_R-098707)** |
-| **Johnson & Johnson** | Software Test Engineering Co-op - RLM | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--RLM-_R-098669)** |
-| **Johnson Controls** | Air Cooled Chiller Engineering Intern | New Freedom-Pennsylvania-United States of Ameri… | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314)** |
-| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1)** |
-| **Johnson Controls** | HVAC Controls Systems Intern | Glendale-Wisconsin-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/HVAC-Controls-Systems-Intern_WD30282521-1)** |
-| **Johnson Controls** | Software/Controls Engineering Grad Intern - Fall Intern | Salem, VA | — | **[Apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1)** |
-| **Keysight Technologies** | Embedded Software Engineer Intern | Cambridge, MA | — | **[Apply](https://careers-keysight.icims.com/jobs/55093/job)** |
-| **Keysight Technologies** | R&D Software Engineer - Intern | Colorado Springs, CO | — | **[Apply](https://careers-keysight.icims.com/jobs/56415/job)** |
-| **Keysight Technologies** | R&D Software Engineering - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/63801/job)** |
-| **Keysight Technologies** | Software Engineer - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/58488/job)** |
-| **Keysight Technologies** | Software Verification Engineering Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/61986/job)** |
 | **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161-1)** |
 | **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161)** |
 | **Kion Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356)** |
@@ -510,5 +485,30 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Raytheon** | Part-Time Software Engineer Co-op- Remote | Aurora, CO | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451)** |
 | **Raytheon** | Software Engineer Intern | Tucson, AZ | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-Intern_01874282)** |
 | **Raytheon** | Software Engineering Intern - E2D-IN-1 | Sterling, VA | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020)** |
+| **Raytheon** | Software Engineering Intern - ISET-IN-2 | Sterling, VA | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017)** |
+| **Raytheon** | Software Platform Intern - Onsite | Aurora, CO | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Software-Platform-Intern--Onsite-_01874067)** |
+| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri | — | **[Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650)** |
+| **Relling** | Robotics Software Engineering Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e)** |
+| **Research Foundation of The City University of New York** | Student Research Intern | New York, NY | — | **[Apply](https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/Student-Research-Intern_JR109)** |
+| **Revealed** | Software Engineering Intern | Americas +1 | — | **[Apply](https://app.dover.io/apply/job/6fe86bf8-84ea-4818-b389-cf07de4c8201/)** |
+| **Revelyst** | Operations AI Process Innovation Intern | Irvine, CA | — | **[Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Operations-AI-Process-Innovation-Intern_R0013664)** |
+| **Reworld Waste** | Intern, Operations/Engineering | USA, MA, West Wareham | — | **[Apply](https://reworld.wd5.myworkdayjobs.com/External/job/USA-MA-West-Wareham/Intern--Operations-Engineering_JR14285)** |
+| **RGA Reinsurance Company** | Summer Intern - Global Technology | United States; Creve Coeur +2 more | — | **[Apply](https://rgare.wd1.myworkdayjobs.com/Careers/job/United-States-Creve-Coeur-MO-CityPlace/Summer-Intern---Global-Technology_J28414-1)** |
+| **Rivet** | Full-Stack Engineering Intern | USA | — | **[Apply](https://app.dover.io/apply/job/a984ef07-3cd6-488b-9c66-ac95b6feb640/)** |
+| **Road Commission for Oakland County** | Civil Engineer Internship | Waterford, Michigan | — | **[Apply](https://rcoc.bamboohr.com/careers/316/)** |
+| **Rockwell Automation** | Intern - Firmware Engineering | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922-1)** |
+| **Rockwell Automation** | Intern - Firmware Engineering | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922)** |
+| **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1)** |
+| **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2)** |
+| **Rockwell Automation** | Intern, Customer Response Engineering | Mayfield Heights, Ohio | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Customer-Response-Engineering_R26-7270)** |
+| **Rockwell Automation** | Intern, Customer Response Engineering | Mayfield Heights, Ohio | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--Customer-Response-Engineering_R26-7270-1)** |
+| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341)** |
+| **Rockwell Automation** | Intern, Marketing Engineer | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Marketing-Engineer_R26-7211)** |
+| **Rockwell Automation** | Intern, Mechanical Design Engineer | East Setauket, New York | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1)** |
+| **Rockwell Automation** | Intern, Mechanical Design Engineer | East Setauket, New York | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671)** |
+| **Rockwell Automation** | Intern, Product Management (Digital) | Mequon, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261)** |
+| **Rockwell Automation** | Intern, Test Engineering (Milwaukee, WI) | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553-1)** |
+| **Rockwell Automation** | Intern, Test Engineering (Milwaukee, WI) | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553)** |
+| **ROCKWOOL Group** | Associate Product Mgmt. Intern - 1 year duration, full-time, in Chicago, IL | Chicago, Illinois | — | **[Apply](https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Chicago-Illinois/Associate-Product-Management-Intern_R0036805-2)** |
 
 Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) · [Older →](page-8.md)

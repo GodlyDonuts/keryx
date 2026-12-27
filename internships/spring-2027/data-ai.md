@@ -2,13 +2,14 @@
 
 [← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../spring-2027.md) 327 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
+[All](../spring-2027.md) 328 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
+| **First Solar** | Data Science Intern - Device Characterization<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
 | **Siemens** | Research Intern - Machine Learning for Power Systems | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)** |
 | **Siemens** | Research Intern - Scientific Machine Learning for Physics and Simulation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)** |
@@ -25,7 +26,7 @@
 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Dec&nbsp;9 | **[Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us)** |
 | **Rescale** | Intern - Agentic AI Solutions<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)** |
 | **Analysis Group** | Senior Data Science Intern | Boston, MA | Dec&nbsp;3 | **[Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)** |
-| **Mill** | Data Infrastructure Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, CA | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
+| **Mill** | Data Infrastructure Intern, Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, California | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
 | **Red Bull** | Data Analytics & CRM Intern | Harrison, NJ | Dec&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832)** |
 | **Veradigm** | Client Success Analytics Intern | Raleigh, NC | Dec&nbsp;2 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224)** |
 | **Live Nation Entertainment** | Strategy and Analytics Intern | Beverly Hills, CA | Nov&nbsp;30 | **[Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525)** |
@@ -47,7 +48,6 @@
 | **Tesla** | Data Analyst Intern - People Products | Palo Alto, CA; Austin, TX | Oct&nbsp;8 | **[Apply](https://www.tesla.com/careers/search/job/286085)** |
 | **Astera Labs** | Packaging Automation & Data Engineering Intern | San Jose, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005)** |
 | **American Enterprise Institute** | Spring Data Analyst and Education Policy Intern | Washington, DC | Oct&nbsp;5 | **[Apply](https://internships-aei.icims.com/jobs/2699/job?mobile=true&needsRedirect=false)** |
-| **First Solar** | Data Science Intern – Device Characterization (Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)** |
 | **Bose** | Data Science Co-op - NLP & GenAI | Framingham, MA; Atlanta, GA | Oct&nbsp;2 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251)** |
 | **FM Global** | Underwriting Systems & Analytics Intern | Johnston, RI | Oct&nbsp;1 | **[Apply](https://careers.fm.com/jobs/2143?icims=1&lang=en-us)** |
 | **Rivian** | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Oct&nbsp;1 | **[Apply](https://careers.rivian.com/jobs/33829?icims=1)** |
