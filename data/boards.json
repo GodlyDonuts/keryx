@@ -2440,7 +2440,7 @@
       "ats": "ashby",
       "company": "REGENT",
       "key": "ashby:regent",
-      "slug": "REGENT"
+      "slug": "regent"
     },
     {
       "ats": "ashby",
@@ -27793,7 +27793,7 @@
       "company": "Unisys",
       "host": "unisys.wd5.myworkdayjobs.com",
       "key": "workday:unisys.wd5.myworkdayjobs.com:unisys:external",
-      "site": "External",
+      "site": "external",
       "slug": "unisys",
       "wd": "wd5"
     },

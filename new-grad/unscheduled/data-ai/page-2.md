@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **551 open roles** · newest first
+[← All listings](../../../README.md) · **557 open roles** · newest first
 
-[All](../../unscheduled.md) 2,864 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 815 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 297
+[All](../../unscheduled.md) 2,876 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,12 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Revenue Analytics** | Data Scientist | Atlanta, GA | Jul&nbsp;7 | **[Apply](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply)** |
+| **Genesis AI** | Data Collection Operator | San Carlos, CA | Jul&nbsp;6 | **[Apply](https://jobs.ashbyhq.com/genesis/3804635c-b86b-430f-9314-c9c92c85e6df/application?embed=true)** |
+| **KSB** | Machine Learning Engineer | Grovetown, GA | Jul&nbsp;6 | **[Apply](https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Machine-Learning-Engineer_JR_30052-1)** |
+| **Tesla** | AI Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/275999)** |
+| **Preference Model** | Member of Technical Staff New Grad - Machine Learning Capabilities | Seattle, WA; Toronto, ON +1 more | Jul&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application)** |
+| **IMC Trading** | Graduate Machine Learning Researcher | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907416101)** |
 | **Olsson** | Entry-Level Civil Engineer - Data Center | Des Moines, IA; Lincoln, NE +2 more | Jun&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5275707008)** |
 | **Pennsylvania State University** | Data Extraction Programming | State College, PA | Jun&nbsp;20 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Data-Extraction-Programming_REQ_0000075672-1)** |
 | **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | Jun&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698)** |

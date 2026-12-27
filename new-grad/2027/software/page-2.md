@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **862 open roles** · newest first
+[← All listings](../../../README.md) · **861 open roles** · newest first
 
-[All](../../2027.md) 1,174 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 86 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 20 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 48
+[All](../../2027.md) 1,166 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **City of Philadelphia** | Junior Cloud Engineer | Philadelphia, PA | — | **[Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759-junior-cloud-engineer?oga=true)** |
-| **Cla-Val** | Junior Software Developer | Costa Mesa, CA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/gih/candidateportal/jobs/6464)** |
-| **Clear Street** | DevOps Production Engineer | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/clearstreet/jobs/8304159)** |
-| **Client First Technologies** | Full Stack Developer - Junior | USA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743071)** |
-| **CloudFit** | Software Development Engineer I | Lynchburg, VA | — | **[Apply](https://cloudfitsoftware.applytojob.com/apply/bXvFUzTcGv/Software-Development-Engineer-I)** |
 | **Co-Intelligence Labs** | Junior Full Stack Engineer | Austin, TX | — | **[Apply](https://app.dover.io/apply/job/4ef34030-cd76-4c84-9a34-dbfa58993e6f/)** |
 | **Cognition** | Developer Field Marketer | Americas +1 | — | **[Apply](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd)** |
 | **Coinbase** | Software Engineer | Remote - USA | — | **[Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792)** |
@@ -144,6 +139,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Kimley-Horn** | Software Developer | Phoenix, AZ | — | **[Apply](https://careers-kimley-horn.icims.com/jobs/34001/job)** |
 | **KLA** | High Performance Compute - HPC Software Engineer - HPC SW Systems | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/annarbor/job/Ann-Arbor-MI/High-Performance-Compute--HPC--Software-Engineer---HPC-SW-Systems_2636307-2)** |
 | **KLA** | High Performance Compute - HPC Software Engineer - HPC SW Systems | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/High-Performance-Compute--HPC--Software-Engineer---HPC-SW-Systems_2636307-3)** |
+| **KLA** | Software Engineer - Metrology Systems | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Engineer--Metrology-Systems-_2641468)** |
 | **Kobalt Labs** | Software Engineer - Full Stack | New York City, NY | — | **[Apply](https://jobs.ashbyhq.com/Kobalt%20Labs/0c96afd7-4469-4121-9232-847e8f8f4502)** |
 | **Kranze Technology Solutions** | Android Engineer | Des Plaines, IL | — | **[Apply](https://kranzetechnologysolutions.applytojob.com/apply/narYNKlRdz/Android-Engineer)** |
 | **Laminar** | Junior Software Engineer - Edge Platform | Boston, MA | — | **[Apply](https://jobs.lever.co/runlaminar/1112d528-3de4-4be2-b889-faa7f80381b6)** |
@@ -235,6 +231,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **PwC** | Forward Deployed Software Engineer-Palantir Foundry-Experienced Associate | Amancio, Cuba +3 | — | **[Apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Forward-Deployed-Software-Engineer-Palantir-Foundry-Experienced-Associate_763755WD)** |
 | **Qualcomm** | #Engineer - Full-Stack Platform Development | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722333246)** |
 | **Qualcomm** | #Linux Device Driver Software Engineer | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722445757)** |
+| **Qualcomm** | #Software Engineer | Santa Clara, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722449905)** |
 | **Qualcomm** | #Software Engineer - Modem | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722548751)** |
 | **Qualcomm** | CAD Software Engineer | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722648303)** |
 | **Quevera** | Splunk Software Engineer | Odenton, MD | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=668511)** |
@@ -253,6 +250,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
 | **Robinhood** | Software Engineer | Bellevue, WA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242)** |
+| **Roblox** | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693)** |
 | **Roblox** | Software Engineer - Account Authentication | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704)** |
 | **Roblox** | Software Engineer - Communication Safety | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8386848?gh_jid=8386848)** |
 | **Roblox** | Software Engineer - Continuous Integration | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356)** |
@@ -303,6 +301,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
+| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Symbotic** | New Grad- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Software-Engineer_R6770)** |
 | **Synectic Solutions** | Software Developer II | Norco, CA | — | **[Apply](https://synecsolu.applytojob.com/apply/iEkrgj9sWZ/Software-Developer-II)** |

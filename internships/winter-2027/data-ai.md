@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **33 open roles** · newest first
 
-[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 90 &nbsp;·&nbsp; [💻 Software & IT](software.md) 17 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,7 +11,7 @@
 | **IBM** | AI Native Systems Research Scientist Intern | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
 | **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;18 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
-| **Vertiv** | AI Intern (January 2027) | Huntsville, AL | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
+| **Vertiv** | AI Intern | Westerville, OH; Fort Lauderdale, FL +1 more | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
 | **Airbus** | Data Analyst Intern - Support & Services | Grand Prairie, TX | Dec&nbsp;16 | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376)** |
 | **Angi** | Data Engineering Intern | Remote - United States | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531)** |
 | **Zurich Insurance** | Senior AI Project Intern | Chicago, IL; Schaumburg, IL | Dec&nbsp;14 | **[Apply](https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors)** |
@@ -21,9 +21,9 @@
 | **KLA** | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Dec&nbsp;5 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)** |
 | **Bloom Nutrition** | Influencer Marketing Data Analyst Intern | Austin, TX | Dec&nbsp;4 | **[Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429)** |
 | **Analysis Group** | Data Science Intern | Boston, MA | Dec&nbsp;3 | **[Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false)** |
+| **Trackman** | Baseball Data Operations Intern | Stamford, CT | Dec&nbsp;2 | **[Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1)** |
 | **TikTok** | AI Agent Research Engineer Intern | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474642816764213)** |
 | **TikTok** | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474541516687621)** |
-| **QuEra Computing** | Internship – Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;19 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;18 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;17 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038)** |

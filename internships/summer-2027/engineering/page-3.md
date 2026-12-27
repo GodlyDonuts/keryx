@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,025 open roles** · newest first
+[← All listings](../../../README.md) · **1,026 open roles** · newest first
 
-[All](../../summer-2027.md) 4,915 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,490 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 963 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 448 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 706
+[All](../../summer-2027.md) 4,921 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 452 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 707
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Oklahoma City, OK | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Oklahoma-City-OK/Assistant-Project-Engineer-Intern---Summer-2027_R-100647)** |
 | **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Sterling, VA | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Sterling-VA/Assistant-Project-Engineer-Intern---Summer-2027_R-100649)** |
 | **The Christman Company** | Assistant Project Engineer Intern - Summer 2027 | Greensboro, NC | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Greensboro-NC/Assistant-Project-Engineer-Intern---Summer-2027_R-100652)** |
 | **The Christman Company** | Estimating Engineer Intern – Summer 2027 | Knoxville, TN | — | **[Apply](https://christmanco.wd108.myworkdayjobs.com/careers/job/Knoxville-TN/Estimating-Engineer-Intern---Summer-2027_R-100669)** |

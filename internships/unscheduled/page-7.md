@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,830 open roles** · newest first
+[← All listings](../../README.md) · **3,844 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 795 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 328 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,410 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,18 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Johns Manville** | Sales Internship- Roofing Systems | Work From Home NV | — | **[Apply](https://jm.wd103.myworkdayjobs.com/External/job/Work-From-Home-NV/Sales-Internship--Roofing-Systems_R26_1465)** |
+| **Johnson & Johnson** | Software Test Engineering Co-op - Beatbox | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--Beatbox-_R-098707)** |
+| **Johnson & Johnson** | Software Test Engineering Co-op - RLM | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--RLM-_R-098669)** |
+| **Johnson Controls** | Air Cooled Chiller Engineering Intern | New Freedom-Pennsylvania-United States of Ameri… | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314)** |
+| **Johnson Controls** | BEST Sales Intern - Security Systems | Linthicum-Maryland-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1)** |
+| **Johnson Controls** | HVAC Controls Systems Intern | Glendale-Wisconsin-United States of America | — | **[Apply](https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/HVAC-Controls-Systems-Intern_WD30282521-1)** |
+| **Johnson Controls** | Software/Controls Engineering Grad Intern - Fall Intern | Salem, VA | — | **[Apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1)** |
+| **Keysight Technologies** | Embedded Software Engineer Intern | Cambridge, MA | — | **[Apply](https://careers-keysight.icims.com/jobs/55093/job)** |
+| **Keysight Technologies** | R&D Software Engineer - Intern | Colorado Springs, CO | — | **[Apply](https://careers-keysight.icims.com/jobs/56415/job)** |
+| **Keysight Technologies** | R&D Software Engineering - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/63801/job)** |
+| **Keysight Technologies** | Software Engineer - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/58488/job)** |
+| **Keysight Technologies** | Software Verification Engineering Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/61986/job)** |
 | **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161-1)** |
 | **Kion Group** | Controls Engineer - Co-Op | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Controls-Engineer---Co-Op_JR-0089161)** |
 | **Kion Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI | — | **[Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356)** |
@@ -257,6 +269,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **MillerKnoll** | Tailored Studio Program Management Intern (Engineering) | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1)** |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730)** |
 | **Mindsmith** | Software Engineering Intern | Lehi, UT | — | **[Apply](https://app.dover.io/apply/job/e0ca8149-6811-4de9-ba38-65a0244a2b7e/)** |
+| **Minitab** | Software Quality Engineer Intern | State College, PA | — | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003)** |
 | **MiTek** | Software Engineering Intern - MiTek Production | Chesterfield, MO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/universityrecruiting/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-5)** |
 | **MiTek** | Software Engineering Intern - MiTek Structure | Greenwood Village, CO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/universityrecruiting/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668)** |
 | **Modernizing Medicine** | Security Operations Intern-1 | Boca Raton, FL | — | **[Apply](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359)** |
@@ -497,18 +510,5 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Rivet** | Full-Stack Engineering Intern | USA | — | **[Apply](https://app.dover.io/apply/job/a984ef07-3cd6-488b-9c66-ac95b6feb640/)** |
 | **Road Commission for Oakland County** | Civil Engineer Internship | Waterford, Michigan | — | **[Apply](https://rcoc.bamboohr.com/careers/316/)** |
 | **Rockwell Automation** | Intern - Firmware Engineering | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922-1)** |
-| **Rockwell Automation** | Intern - Firmware Engineering | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922)** |
-| **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1)** |
-| **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2)** |
-| **Rockwell Automation** | Intern, Customer Response Engineering | Mayfield Heights, Ohio | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Customer-Response-Engineering_R26-7270)** |
-| **Rockwell Automation** | Intern, Customer Response Engineering | Mayfield Heights, Ohio | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--Customer-Response-Engineering_R26-7270-1)** |
-| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341)** |
-| **Rockwell Automation** | Intern, Marketing Engineer | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Marketing-Engineer_R26-7211)** |
-| **Rockwell Automation** | Intern, Mechanical Design Engineer | East Setauket, New York | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1)** |
-| **Rockwell Automation** | Intern, Mechanical Design Engineer | East Setauket, New York | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671)** |
-| **Rockwell Automation** | Intern, Product Management (Digital) | Mequon, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261)** |
-| **Rockwell Automation** | Intern, Test Engineering (Milwaukee, WI) | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553-1)** |
-| **Rockwell Automation** | Intern, Test Engineering (Milwaukee, WI) | Milwaukee, Wisconsin | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553)** |
-| **ROCKWOOL Group** | Associate Product Mgmt. Intern - 1 year duration, full-time, in Chicago, IL | Chicago, Illinois | — | **[Apply](https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Chicago-Illinois/Associate-Product-Management-Intern_R0036805-2)** |
 
 Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) · [Older →](page-8.md)

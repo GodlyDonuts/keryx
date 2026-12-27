@@ -29388,7 +29388,7 @@
       "boards": [],
       "company": "Viega LLC",
       "key": "723f06275b4b780bca33657a",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://viega.us/"
     },
@@ -34124,7 +34124,7 @@
       "boards": [],
       "company": "PT Indorama Petrochemical",
       "key": "846749b6b16f75d5bdf5ed77",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.indoramaventures.com/"
     },
@@ -45453,7 +45453,7 @@
       "company": "Cooper Standard",
       "error": "public redirect lacked a destination: https://www.cooperstandard.com/",
       "key": "afdb2138d8136f32d43ff020",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.cooperstandard.com/"
     },
     {
@@ -52298,12 +52298,10 @@
       "url": "https://www.joinaligned.ai/"
     },
     {
-      "boards": [
-        "lever:walkerconsultants"
-      ],
+      "boards": [],
       "company": "Walker Consultants",
       "key": "ca56a26e9b59089395f9ddb4",
-      "last_scanned": "2026-11-29",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://walkerconsultants.com/"
     },
@@ -53480,7 +53478,7 @@
       "company": "Solar Turbines",
       "error": "public request failed for https://www.solarturbines.com/: The read operation timed out",
       "key": "cea5c5bef940afaa674ce18f",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.solarturbines.com/"
     },
     {
@@ -53589,7 +53587,7 @@
       "company": "Health Advances",
       "error": "public request failed for https://www.healthadvances.com/: HTTP Error 403: Forbidden",
       "key": "cf1c4313f04999630ccef081",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.healthadvances.com/"
     },
@@ -54299,7 +54297,7 @@
       "company": "LG Electronics",
       "error": "public response exceeded 3145728 bytes",
       "key": "d1969c88a763a49135dc78b7",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.lg.com/"
     },
@@ -55811,7 +55809,7 @@
       "company": "Axon",
       "error": "public request failed for https://www.axon.com/: HTTP Error 403: Forbidden",
       "key": "d6a5abf47b84616dd2379fa7",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.axon.com/"
     },
@@ -56013,6 +56011,13 @@
       "url": "https://www.ctrcryo.com/"
     },
     {
+      "company": "Allianz Malaysia",
+      "error": "public request failed for https://www.allianz.com.my/: HTTP Error 403: Forbidden",
+      "key": "d75d2ed45d3bf498ba8eedb1",
+      "last_scanned": "2026-12-27",
+      "url": "https://www.allianz.com.my/"
+    },
+    {
       "boards": [],
       "company": "RTM Engineering Consultants",
       "key": "d775c3dd438b5cb1a550f193",
@@ -56143,7 +56148,7 @@
       "boards": [],
       "company": "Brevan Howard",
       "key": "d7e5a5fe02c7a08553505561",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.brevanhoward.com/"
     },
@@ -56195,7 +56200,7 @@
       "company": "Blue Cross of Idaho",
       "error": "public request failed for https://www.bcidaho.com/: HTTP Error 403: Forbidden",
       "key": "d8098f8f74524aa93fe71e21",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.bcidaho.com/"
     },
     {
@@ -56769,7 +56774,7 @@
       "company": "Analog Devices",
       "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.analog.com/"
     },
     {
@@ -56900,7 +56905,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -56997,7 +57002,7 @@
       ],
       "company": "CLEAR",
       "key": "db4df2c2afb3ec8c85fd8f14",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.clearme.com/"
     },
@@ -58416,7 +58421,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.parker.com/"
     },
     {
@@ -58601,7 +58606,7 @@
       "company": "Hearst Television",
       "error": "public request failed for https://www.hearsttelevision.com/: <urlopen error [Errno 111] Connection refused>",
       "key": "e1c09e5e0635ef7a738d4986",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.hearsttelevision.com/"
     },
     {
@@ -58917,7 +58922,7 @@
       "company": "the LEGO Group",
       "error": "public request failed for https://www.lego.com/: HTTP Error 403: Forbidden",
       "key": "e3508d0b32a0d4d029131aa3",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.lego.com/"
     },
     {
@@ -60003,7 +60008,7 @@
       "company": "Yardi",
       "error": "public request failed for https://www.yardi.com/: HTTP Error 403: Forbidden",
       "key": "e75de160003411315217bfbe",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.yardi.com/"
     },
@@ -61132,7 +61137,7 @@
       "company": "Infosys",
       "error": "public request failed for https://www.infosys.com/: HTTP Error 403: Forbidden",
       "key": "eb401d2139ce32943d9ce970",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.infosys.com/"
     },
     {
@@ -62389,7 +62394,7 @@
       "company": "Gartner",
       "error": "public request failed for https://www.gartner.com/: HTTP Error 403: Forbidden",
       "key": "efd334a875d97b8825f47c8c",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.gartner.com/"
     },
     {
@@ -63526,7 +63531,7 @@
       "company": "Watts Water Technologies",
       "error": "public request failed for https://www.watts.eu/en: HTTP Error 403: Forbidden",
       "key": "f422af31d5f5f39dfb5ac659",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://wattswater.eu/"
     },
     {
@@ -63694,9 +63699,8 @@
     {
       "boards": [],
       "company": "Regeneron",
-      "error": "public request failed for https://www.regeneron.com/: HTTP Error 403: Forbidden",
       "key": "f5248115915ebc763ecaea81",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.regeneron.com/"
     },
@@ -63883,7 +63887,7 @@
       "company": "Rubrik",
       "error": "public request failed for https://www.rubrik.com/: HTTP Error 403: Forbidden",
       "key": "f61cf0c24b28035366bfaa16",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://rubrik.com/"
     },
     {
@@ -65236,14 +65240,14 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.hpe.com/"
     },
     {
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-27",
       "url": "https://www.medline.com/home.jsp"
     },
     {

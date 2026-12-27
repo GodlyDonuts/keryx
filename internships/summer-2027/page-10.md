@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **4,915 open roles** · newest first
+[← All listings](../../README.md) · **4,921 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,490 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 963 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 448 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,025 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 706
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,489 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 965 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,026 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 707
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Genentech** | 2027 Summer Intern - AI for Drug Discovery | New York City | — | **[Apply](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160)** |
+| **Generac** | 2027 Summer Intern Digital Manufacturing Engineering | Waukesha, WI - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255)** |
+| **Generac** | Summer 2027 - Operations Engineering Intern | Trenton, SC - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046)** |
+| **General Dynamics Information Technology** | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | USA LA Bossier City | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ233176)** |
+| **General Dynamics Mission Systems** | Full-Stack Application Development Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job)** |
+| **General Dynamics Mission Systems** | Full-Stack Software Engineering Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job)** |
+| **General Motors** | 2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materia… | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Computational-Materials-Science--Continuum-Scales-and-Materials-Discovery_JR-202621642)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - Defense Lab Modeling and Simulation | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Modeling-and-Simulation_JR-202621729)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - EPSR Lab | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---EPSR-Lab_JR-202623300)** |
@@ -76,7 +83,6 @@ Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/419/)** |
 | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/420/)** |
 | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/399/)** |
-| **Lyft** | PhD Machine Learning Software Engineer Intern - Summer 2027<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002)** |
 | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | — | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-High-School-Technology-Internship-Program_R92856)** |
 | **Marathon Petroleum** | Intern/Co-op - Midstream Logistics and Storage Engineering (L&SE) Project Controls (Summer 2027) | Findlay, Ohio | — | **[Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Intern-Co-op---Logistics-and-Storage-Engineering--L-SE--Project-Controls--Summer-2027-_00024212)** |
 | **Marmon Holdings** | Mechanical Engineer Co-op (Summer 2027) | Mt. Juliet, TN | — | **[Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210)** |

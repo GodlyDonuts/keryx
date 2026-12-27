@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 📈 Quant & trading
 
-[← All listings](../../README.md) · **32 open roles** · newest first
+[← All listings](../../README.md) · **34 open roles** · newest first
 
-[All](../unscheduled.md) 2,864 &nbsp;·&nbsp; [💻 Software & IT](software.md) 815 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 450 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+[All](../unscheduled.md) 2,876 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 452 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -27,6 +27,7 @@
 | **Citadel Securities** | Quantitative Trader – University Graduate | Miami, FL | Jul&nbsp;6 | **[Apply](https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/)** |
 | **Tower Research Capital** | Quantitative Trader | Chicago, IL, NYC | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142)** |
 | **IMC Trading** | Graduate Quantitative Researcher | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101)** |
+| **IMC Trading** | Graduate Quantitative Researcher - PhD | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101)** |
 | **Optiver** | Graduate Quantitative Researcher | Austin, TX; Chicago, IL | Jul&nbsp;1 | **[Apply](https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002)** |
 | **Optiver** | Graduate Quantitative Researcher | Austin, TX; Chicago, IL | Jul&nbsp;1 | **[Apply](https://www.optiver.com/join-us/jobs/8451762002/?gh_jid=8451762002)** |
 | **Susquehanna International Group (SIG)** | Quantitative Researcher | Philadelphia, PA, NYC | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11018/job?mobile=true&needsRedirect=false)** |
@@ -40,3 +41,4 @@
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;13 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Virtu Financial** | Quantitative Strategist | Austin, TX | Jun&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/4205353002)** |
 | **TransMarket Group** | Junior Quantitative Trader | Chicago, IL | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151574007?gh_jid=5151574007)** |
+| **Headlands Tech Holdings** | Quantitative Researcher – New Grad | Amsterdam; Chicago +2 more | May&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |

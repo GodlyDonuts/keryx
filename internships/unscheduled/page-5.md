@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,830 open roles** · newest first
+[← All listings](../../README.md) · **3,844 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 795 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 328 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 798 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 329 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,410 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Sundt Construction** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Tempe, AZ | Aug&nbsp;4 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/10764)** |
+| **IDEXX** | Security Operations (Cybersecurity) internship | Westbrook, ME | Aug&nbsp;3 | **[Apply](https://idexx.wd1.myworkdayjobs.com/IDEXX/job/Westbrook-ME/Security-Operations--Cybersecurity--internship_J-053268)** |
+| **Palantir** | Product Designer, Internship - US Government<br><sub>🎓 Expected 2028 graduation (required)</sub> | Palo Alto, CA | Jul&nbsp;31 | **[Apply](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a)** |
+| **University of Wyoming** | Hourly Pooled - Compliance, Proposals, Agreements and Strategic Services Intern, Research Services<br><sub>🎓 Current students (required)</sub> | Laramie, WY | Jul&nbsp;30 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261942)** |
+| **Modal** | ML Research Intern<br><sub>🎓 Current students (stated)</sub> | New York | Jul&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a)** |
+| **Hermeus** | Propulsion Engineering Intern - Fall 2027<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Jul&nbsp;23 | **[Apply](https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86)** |
+| **University of Wyoming** | Hourly Pooled-Event Technology Intern | Laramie, WY | Jul&nbsp;23 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261828)** |
+| **Virtu Financial** | 2027 Internship - Quantitative Researcher (PhD) | New York | Jul&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/8624424002)** |
+| **Legrand** | Intern Hardware Engineer<br><sub>🎓 Current students (stated)</sub> | Blumenau, SC, Brazil | Jul&nbsp;20 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/509)** |
 | **MatX** | Laboratory Operations Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Jul&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/matx/jobs/5365013008)** |
 | **Tencent** | Research Intern – Video World Models (Research & ML Systems) | US-California-Palo Alto | Jul&nbsp;15 | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Research-Intern---Video-World-Models--Research---ML-Systems-_R107752-1)** |
 | **DRW** | Quantitative Research Intern<br><sub>🎓 Graduating Dec 2027–Aug 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, New York City | Jul&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/drweng/jobs/7818540)** |
@@ -142,6 +151,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **AeroVironment** | Software Engineering Intern | San Diego, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Software-Engineering-Intern_8828)** |
 | **AeroVironment** | Software Engineering Intern | Sunrise, FL | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineering-Intern_8797)** |
 | **AFB International** | Engineering Intern | Aurora, MO | — | **[Apply](https://ebi.wd5.myworkdayjobs.com/afbcareers/job/Aurora-MO/Engineering-Intern_REQ107706-1)** |
+| **AiDash** | Software Engineering Intern - Backend<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | — | **[Apply](https://job-boards.greenhouse.io/aidashinc/jobs/4436057009)** |
 | **Air Products** | SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955)** |
 | **Air Products** | Summer Intern- IT/Digital Technology (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT-Digital-Technology--2027-_JR-2026-21953)** |
 | **Air Products** | Summer Intern/Co-op-Mechanical Engineering (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956)** |
@@ -389,6 +399,8 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Barry-Wehmiller** | Marketing Analytics Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447)** |
 | **Barry-Wehmiller** | Mechanical Engineering Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Mechanical-Engineering-Intern_R023445-1)** |
 | **Barry-Wehmiller** | Quality Engineer Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Quality-Engineer-Intern_R023450-1)** |
+| **Bask** | Backend Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/)** |
+| **Bask** | Software Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/)** |
 | **Bass Pro Shops** | Product Engineer Co-Op | Springfield, MO (Tracker Marine Base Camp) | — | **[Apply](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Engineer-Co-Op_R267071)** |
 | **Baxter International** | Research and Development Co-op | Batesville, Indiana | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-215095-1)** |
 | **Becton Dickinson** | Staked Engineering Intern | USA NE - Columbus (East) | — | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057)** |
@@ -498,17 +510,5 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Carpenter Technology** | Design Engineer Intern | Latrobe, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063)** |
 | **Carpenter Technology** | EH&S Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137)** |
 | **Carpenter Technology** | Engineering Technical Training/Writing Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Technical-Writing-Intern_26977)** |
-| **Carpenter Technology** | Maintenance Intern - Electrical | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Electrical_26884)** |
-| **Carpenter Technology** | Mechanical Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062)** |
-| **Carpenter Technology** | Process Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_26978)** |
-| **Carpenter Technology** | Project Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Project-Engineering-Intern_27044)** |
-| **Carpenter Technology** | Reliability Engineering Intern | Tanner, AL | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045)** |
-| **Carpenter Technology** | Reliability Engineering Intern | Reading, PA | — | **[Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976)** |
-| **Cboe Global Markets** | Data Pipeline Engineer Intern | Kansas City, MO | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Kansas-City-MO/Data-Pipeline-Engineer-Intern_R-4738)** |
-| **Cboe Global Markets** | Software Engineer Intern | Chicago, IL +2 | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Software-Engineer-Intern_R-4654)** |
-| **Cboe Global Markets** | Software Engineer Intern - C++ | Kansas City, MO | — | **[Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Kansas-City-MO/Software-Engineer-Intern--C---_R-4726)** |
-| **CEC Entertainment** | Information Technology Internship | Support Center; 1707 Market Place Blvd. +3 more | — | **[Apply](https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/Support-Center-1707-Market-Place-Blvd-Suite-200-Irving-TX/Information-Technology-Internship_R95289)** |
-| **CF Industries** | Intern, Instrumentation and Electrical Technician | Claremore, OK | — | **[Apply](https://cfindustries.wd1.myworkdayjobs.com/careers/job/ClaremoreOK/Intern--Instrumentation-and-Electrical-Technician_R0008017)** |
-| **Charles Schwab** | 2027 Model Risk Software Engineering Intern - Southlake Only | Southlake, TX | — | **[Apply](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)
