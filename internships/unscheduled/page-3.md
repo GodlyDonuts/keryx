@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **3,850 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 3 of 8 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Pinterest** | Sales Analytics Intern 2027 (USA)<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA; Remote | Nov&nbsp;12 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214783)** |
-| **PMG** | HR Programs Intern | Dallas, TX | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/pmg/jobs/8929431002)** |
 | **Rhoda AI** | Research Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Nov&nbsp;12 | **[Apply](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599)** |
 | **The MJ Companies** | Pharmacy Consultant Internship<br><sub>🎓 Current students (stated)</sub> | Carmel, IN | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/themjcos/jobs/5479231008)** |
 | **Toyota Research Institute** | Robotics Intern, Prototyping and Research Operations | Cambridge, MA | Nov&nbsp;12 | **[Apply](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628)** |
@@ -510,5 +508,7 @@ Page 3 of 8 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **AECOM** | Traffic/Safety Engineering Intern - Networking Event with AECOM – Atlanta, GA | Atlanta, GA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153228438)** |
 | **Anduril** | 2027 Supply Chain Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, Ohio; Atlanta, Georgia +5 more | Oct&nbsp;2 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007)** |
 | **ShopBack** | Software Engineer Intern | San Francisco, California | Oct&nbsp;2 | **[Apply](https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15)** |
+| **ShopBack** | Software Engineer Intern | New York City, New York | Oct&nbsp;2 | **[Apply](https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98)** |
+| **Wabtec** | Transducer Manufacturing Engineering Co-Op | Waltham, MA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015874986)** |
 
 Page 3 of 8 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-4.md)

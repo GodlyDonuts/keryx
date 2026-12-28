@@ -2,12 +2,14 @@
 
 [← All listings](../../README.md) · **441 open roles** · newest first
 
-[All](../unscheduled.md) 2,854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,858 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Oceaneering** | Electrical Engineer 1 | Houston, TX | Dec&nbsp;28 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218)** |
+| **NIKSUN** | Senior Engineer Product Platform Hardware | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1)** |
 | **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | **[Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors)** |
 | **imec** | Test Engineer for Superconducting Electronics | Kissimmee, FL | Dec&nbsp;26 | **[Apply](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec)** |
 | **Liquid Technology** | Level 1 Computer Hardware Technician | Brooklyn, NY | Dec&nbsp;26 | **[Apply](https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply)** |
@@ -369,7 +371,6 @@
 | **Rivian** | Hardware-in-the-Loop Engineer 2 - Charging and Energy | Torrance, CA | Jul&nbsp;27 | **[Apply](https://careers.rivian.com/jobs/32511?icims=1&lang=en-us)** |
 | **SRI International** | Analog IC Design Engineer | Princeton, NJ | Jul&nbsp;24 | **[Apply](https://careers-sri.icims.com/jobs/6441/job?mobile=true&needsRedirect=false)** |
 | **SpaceX** | Test Specialist - Hardware in the Loop - Satellites | Woodinville, WA | Jul&nbsp;23 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8639553002)** |
-| **NVIDIA** | ASIC Physical Design and Timing Engineer New Grad | United States | Jul&nbsp;22 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Timing-Engineer---New-College-Grad-2026_JR2013177)** |
 | **Analog Bits** | CMOS Mixed-Signal Circuit Design Engineer | Sunnyvale, CA | Jul&nbsp;21 | **[Apply](https://ats.rippling.com/analog-bits-inc/jobs/23a8e256-b226-4bae-8128-3c4d040e424d)** |
 | **FS Studio** | Teleoperator - Robotics | Palo Alto, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/fs-studio/cac150cd-3a76-46b1-8e6e-8c93ac5ea0e2/application?embed=true)** |
 | **Micron Technology** | New College Grad - Semiconductor Design Engineer | Boise, ID | Jul&nbsp;21 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer_JR106463)** |
@@ -426,7 +427,6 @@
 | **Apple** | SoC Physical Design Engineer - Static Timing Analysis | Beaverton, OR | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200658152)** |
 | **Apple** | SoC Physical Design Engineer - Top Level | San Jose, CA | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200645433)** |
 | **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
-| **VAST** | Battery Electronics Engineer 2 - Battery | Long Beach, CA | May&nbsp;1 | **[Apply](https://boards.greenhouse.io/vast/jobs/4678064006)** |
 | **Mesotech International** | Electronic Systems Engineer (Entry-Level) | Rancho Cordova, CA | Oct&nbsp;2025 | **[Apply](https://jobs.smartrecruiters.com/MesotechInternationalInc/744000085097170)** |
 | **Valdes Architecture & Engineering** | Electrical Engineer - Entry Level | Lombard, IL | Jan&nbsp;2022 | **[Apply](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |

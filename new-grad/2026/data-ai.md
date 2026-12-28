@@ -2,16 +2,16 @@
 
 [← All listings](../../README.md) · **102 open roles** · newest first
 
-[All](../2026.md) 589 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 133
+[All](../2026.md) 588 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 36 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 57 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 131
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Knowesis Inc.** | Data Scientist I | Alexandria, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad1254fae21edea94fd40b1?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Knowesis Inc.** | Data Scientist I | Hurlburt Field, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b12633eceef8eadd2d74504?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Knowesis Inc.** | Data Scientist I | Alexandria, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad1210c256e49282e652e62?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Knowesis Inc.** | Data Scientist I | Hurlburt Field, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b05fb01460ce5352ae3d35e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Tekmerion Capital Management, LP** | Data Analyst | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **DISH TV** | Data Analyst I | Englewood, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b131af21d0a5ca530b40963?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **DISH TV** | Data Analyst I | Englewood, CO | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Guidehouse** | Data Development Analyst | Scott Air Force Base, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af64b0880054650a5e7e008?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **BAE Systems** | Data Scientist- SPLUNK | Virginia | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0a0cec62c6023db3023760?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **BAE Systems** | Data Scientist- SPLUNK | Sterling, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09ff5bdd884ad2cc58ee6a?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -36,11 +36,11 @@
 | **CDK Global** | Pricing Data Analyst | Hoffman Estates, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af1f54d62fb9f5fcd892164?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **CVS Health** | Data Scientist - CAHPS Member Engagement | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c39018933287d37338b65?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Dana-Farber Cancer Institute** | Computational Spatial Biology Data Technician | Boston, Massachusetts | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bf2a7c59bb841665fa23f?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **DHL Supply Chain** | Business Data Analyst I | Newnan, GA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b005f1146419e65476b3720?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **DHL Supply Chain** | Business Data Analyst I | Huntsville, AL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af4b9cacbd2ee75d155ca46?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **DHL Supply Chain** | Business Data Analyst I | Newnan, GA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b256456b389ac6326ac05f6?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **DHL Supply Chain** | Business Data Analyst I | Huntsville, AL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af4f1a3cbd2ee75d155ea2b?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **DHL Supply Chain** | Business Data Analyst I | Newville, PA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0ab1c4aaf0c31c7c971fe2?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **DHL Supply Chain** | Business Data Analyst I | Fort Worth, TX | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6af4f17d3a9a26aee70a2061?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **DHL Supply Chain** | Business Data Analyst I | Newville, Pennsylvania | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ae3cea4c3139b475b5b05f4?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **DHL Supply Chain** | Business Data Analyst I | Newville, Pennsylvania | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b25648d095adb918528486e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **DHL Supply Chain** | Business Data Analyst I | Atlanta, GA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bccd77906d2159fe46931?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **DHL Supply Chain** | Business Data Analyst I | Kansas City, MO | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b249ec286593024807362b1?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **DHL Supply Chain** | Business Data Analyst I | Olive Branch, MS | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b249ecde9b6ffdcf7686b2c?utm_campaign=Data%20Analysis&utm_source=1103) |

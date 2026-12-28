@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,494 open roles** · newest first
+[← All listings](../../../README.md) · **1,498 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
+[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Great American Insurance Company** | Claims Lab Developer Intern – Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803)** |
+| **Great American Insurance Company** | Cloud Data Platform Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795)** |
+| **Great American Insurance Company** | Emerging Technology Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801)** |
+| **Great American Insurance Company** | Platform Operations Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Platform-Operations-Developer-Intern---Summer-2027_R9800)** |
 | **Greystone** | Full Stack Engineer Intern - Summer 2027 | Warrenton, VA | Oct&nbsp;27 | **[Apply](https://greyco.wd108.myworkdayjobs.com/GTI/job/Warrenton-VA/Summer-2027---Full-Stack-Engineer-Internship_JR0000145)** |
 | **Leidos** | Cybersecurity Analyst Intern<br><sub>🇺🇸 US citizens only</sub> | Pearl Harbor, HI | Oct&nbsp;27 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Pearl-Harbor-HI/Cybersecurity-Analyst-Intern_R-00195607)** |
 | **Mayo Clinic** | Graduate Engineer Intern - Software Development<br><sub>🎓 Expected Fall 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Rochester, MN | Oct&nbsp;27 | **[Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190)** |
@@ -506,9 +510,5 @@ Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **TJX** | IT Engineer Intern | Marlborough, MA | Sep&nbsp;4 | **[Apply](https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/IT-Engineer-Internship---Summer-2027_REQ153160)** |
 | **Toyota** | TFS Data & Technology Intern | Plano, TX | Sep&nbsp;4 | **[Apply](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324)** |
 | **Adobe** | Software Engineer Intern | Seattle, WA; Austin, TX +3 more | Sep&nbsp;3 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666)** |
-| **Apex** | Ground Software Intern - Spring or Summer 2027 | LA | Sep&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c/application?embed=true)** |
-| **BP** | Seismic Imaging Technology Intern | Houston, TX | Sep&nbsp;3 | **[Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-States-of-America---Texas---Houston/Summer-Intern---Seismic-Imaging-Technology---Houston--TX_RQ115638)** |
-| **DriveTime** | Software Engineering Intern (Summer 2027) | 1720 W Rio Salado Pkwy Tempe, AZ 85281 | Sep&nbsp;3 | **[Apply](https://drivetime.wd1.myworkdayjobs.com/drivetime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294)** |
-| **Hermeus** | Flight Software & GNC Intern - Summer 2027<br><sub>🇺🇸 US citizens only</sub> | Atlanta, GA | Sep&nbsp;3 | **[Apply](https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7)** |
 
 Page 2 of 3 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) · [Older →](page-3.md)

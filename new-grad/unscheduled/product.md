@@ -1,13 +1,15 @@
 # New-grad roles with no start year listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **72 open roles** · newest first
+[← All listings](../../README.md) · **74 open roles** · newest first
 
-[All](../unscheduled.md) 2,854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,858 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Petmate** | Associate Product Manager - Consumer Goods | Arlington, TX | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1)** |
+| **Tacony** | Associate Product Manager | Fenton, MO | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94)** |
 | **Identity Digital** | Associate Product Manager | Denver, CO | Dec&nbsp;26 | **[Apply](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply)** |
 | **Landis+Gyr** | Product Manager | Remote in USA | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/United-States-%28Remote%29-Product-Manager/1440735933/?ats=successfactors)** |
 | **Marketlab** | Product Management Specialist - New Product Development | Caledonia, MI | Dec&nbsp;26 | **[Apply](https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97)** |

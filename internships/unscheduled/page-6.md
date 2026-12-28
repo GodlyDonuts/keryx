@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **3,850 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Carnegie Mellon University** | AI Security Research Intern - (September 2026 – May 2027) | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Security-Research-Intern----September-2026---May-2027-_2025067-1)** |
 | **Carnegie Mellon University** | Cyber Range Development Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291)** |
 | **Carnegie Mellon University** | Engineering Outreach Intern - College of Engineering - Dean's Office | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Engineering-Outreach-Intern---College-of-Engineering---Dean-s-Office_2024675)** |
 | **Carnegie Mellon University** | Learning Engineering Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Learning-Engineering-Intern_2025286-2)** |
@@ -309,7 +308,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Globus Medical** | Mechanical Engineering Co-op | Methuen, MA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Methuen-MA/Mechanical-Engineering-Co-op_JR108269)** |
 | **Globus Medical** | Project Engineer Co-op | Audubon, PA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Project-Engineer-Co-op_JR108097)** |
 | **Gorbel** | Electrical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Electrical-Engineering-Co-Op_REQ-2026-2295-1)** |
-| **Gorbel** | Front-End Web Developer Co-Op | Victor, NY | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/en-US/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1)** |
+| **Gorbel** | Front-End Web Developer Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1)** |
 | **Gorbel** | Manufacturing Engineer Co-Op | USA, Alabama, Pell City | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1)** |
 | **Gorbel** | Manufacturing Engineer Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1)** |
 | **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2344-1)** |
@@ -324,6 +323,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Graco** | Application Engineering Intern | Dexter, Michigan | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dexter-Michigan-USA/Application-Engineering-Intern_R0023513)** |
 | **Graco** | Electrical Engineering Intern | Dexter, Michigan | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525)** |
 | **Graco** | Engineering Technician Intern | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145)** |
+| **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
 | **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |

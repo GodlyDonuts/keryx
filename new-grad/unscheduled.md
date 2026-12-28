@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,854 open roles** · newest first
+[← All listings](../README.md) · **2,858 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,18 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Oceaneering** | Electrical Engineer 1 | Houston, TX | Dec&nbsp;28 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218)** |
+| **Petmate** | Associate Product Manager - Consumer Goods | Arlington, TX | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1)** |
+| **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200)** |
 | **BOOST LLC** | Software Developer | Maryland | Dec&nbsp;27 | **[Apply](https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply)** |
 | **Domino's** | Research Scientist - Experience Intelligence | Ann Arbor, MI | Dec&nbsp;27 | **[Apply](https://jobs.smartrecruiters.com/Dominos/744000169020283)** |
 | **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1)** |
 | **Lockheed Martin** | Software Engineer Early Career - Space | Sunnyvale, CA | Dec&nbsp;27 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006)** |
+| **NIKSUN** | Junior Engineer - Products, Python | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1)** |
+| **NIKSUN** | Senior Engineer Product Platform Hardware | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1)** |
 | **Pioneering Evolution** | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1)** |
+| **Tacony** | Associate Product Manager | Fenton, MO | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94)** |
+| **Toyota Automated Logistics** | Software Developer | Noblesville, IN | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500)** |
 | **Colas** | Business Intelligence Developer | Morristown, NJ | Dec&nbsp;26 | **[Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors)** |
 | **Constellium** | Software Engineer Manufacturing Systems | Ravenswood, WV | Dec&nbsp;26 | **[Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors)** |
 | **ENGIE** | Data Analyst 1 | Iowa City, IA | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors)** |
@@ -503,12 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Intetics** | Data Surveyor | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/A9705ADC16/apply)** |
 | **Intetics** | Field Data Researcher | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply)** |
 | **Komatsu** | Software Engineer | Franklin, PA | Dec&nbsp;11 | **[Apply](https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors)** |
-| **Microsoft** | Software Engineer | Annapolis Junction, MD; Redmond, WA +1 more | Dec&nbsp;11 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591)** |
-| **Schneider Electric** | Engineer 1 / Senior Technician 1 - Electronics Hardware Tools and Methods | Lake Forest, CA | Dec&nbsp;11 | **[Apply](https://se.jibeapply.com/jobs/159112?icims=1&lang=en-us)** |
-| **Snap** | Software Engineer 3 - Augmented Reality | SF, LA; Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1)** |
-| **Sonova** | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA | Dec&nbsp;11 | **[Apply](https://jobs.sonova.com/job/Valencia-%28CA%29-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors)** |
-| **Spark the Journey** | Data Assistant - Youth Programs | Washington, DC | Dec&nbsp;11 | **[Apply](https://sparkthejourney.bamboohr.com/careers/76/)** |
-| **Stoke Space** | Hardware Integration Engineer | Kent, WA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004)** |
-| **Tesla** | Vision Engineering Technician - Energy | Brookshire, TX | Dec&nbsp;11 | **[Apply](https://www.tesla.com/careers/search/job/292288)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

@@ -16,7 +16,7 @@
 | **TikTok** | Data Scientist Graduate (Multimedia) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Atlassian** | Data Scientist, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Atlassian** | Data Scientist, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6abd3b9c064da25272dfc29a?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | Dec&nbsp;15 | **[Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186)** |
 | **Roblox** | \[2027\] Data Scientist - PhD Early Career - Economy<br><sub>🎓 Current students (required)</sub> | San Mateo, CA | Dec&nbsp;10 | **[Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556)** |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | Nov&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed)** |

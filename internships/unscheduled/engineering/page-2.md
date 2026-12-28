@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,408 open roles** · newest first
+[← All listings](../../../README.md) · **1,409 open roles** · newest first
 
-[All](../../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
+[All](../../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Ateme** | Lab Engineer Intern | Englewood, CO | Sep&nbsp;23 | **[Apply](https://careers.ateme.com/en-GB/jobs/8445632-lab-engineer-intern)** |
+| **Enpro Inc.** | Engineering Intern | Harwood Heights, IL | Sep&nbsp;23 | **[Apply](https://careers.enpro.com/jobs/engineering-intern-harwood-heights-illinois-united-states)** |
 | **Smiths Detection Group** | Engineering Intern | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151387389)** |
 | **Smiths Detection Group** | Engineering Intern – Braid Design | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151383182)** |
 | **Zachry Group** | Engineering Summer Intern<br><sub>🎓 Current students (required)</sub> | Omaha, NE | Sep&nbsp;23 | **[Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15799)** |
@@ -81,7 +83,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Northrop Grumman** | 2027 Systems Safety Engineering Intern - Roy UT | United States-Utah-Roy | Sep&nbsp;9 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Systems-Safety-Engineering-Intern---Roy-UT_R10249781)** |
 | **Northrop Grumman** | 2027 Test Engineering Intern - Roy UT | United States-Utah-Roy | Sep&nbsp;9 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Test-Engineering-Intern---Roy-UT_R10249875)** |
 | **Smiths Detection Group** | Mechanical Engineering Co-Op | Morton Grove, IL | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000148498329)** |
-| **Stanley Consultants** | Student Intern 2027 - Civil, Water Resources<br><sub>🎓 Current students (required)</sub> | Minneapolis, MN | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/9f5e063c-70b8-4ab6-9fc6-601925a2a505)** |
 | **Wade Trim** | Engineer Summer Intern - #3027<br><sub>🎓 Current students (required)</sub> | Flint, MI | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/wadetrim/17a7ff4f-46fd-4ab2-b988-9700648d2d7f)** |
 | **Wade Trim** | Engineer Summer Intern - #3030<br><sub>🎓 Current students (required)</sub> | Fort Worth, TX | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/wadetrim/9e3428d5-4fae-4642-af52-f3039da7c571)** |
 | **Wade Trim** | Engineer Summer Intern - #3033<br><sub>🎓 Current students (required)</sub> | Tampa, FL | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/wadetrim/e05c1974-f748-4930-a753-3c6acd439c5e)** |
@@ -509,6 +510,5 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-Op_2026-001532)** |
 | **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Mechanical-Engineering-Co-Op_2026-001364)** |
 | **Hargrove Engineers & Constructors** | Mechanical Engineering Intern | Baton Rouge, LA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Baton-Rouge-LA/Mechanical-Engineering-Intern_2026-001487)** |
-| **Hargrove Engineers & Constructors** | Piping Engineering Intern | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Pipe-Engineering-Co-Op_2026-001385)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

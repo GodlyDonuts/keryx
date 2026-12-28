@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **1,494 open roles** · newest first
+[← All listings](../../README.md) · **1,498 open roles** · newest first
 
-[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,13 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38)** |
+| **Amway** | Technology Integration Solutions Intern, Summer 2027 (REQ#43549) | Ada, MI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa3803b626f9945308b10fb?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Software Engineer Intern (Relational Database) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b16551a762b442799611179?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Software Engineer Intern (Traffic Infrastructure) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b11d412085aa0770a92fa59?utm_campaign=1079&utm_source=git) |
 | **Nominal** | Software Engineer - Internship (Summer 2027) | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa3c87e626f9945308b32b9?utm_campaign=1079&utm_source=git) |
+| **RouteOne** | Software Engineer Intern | Farmington Hills, MI | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1)** |
+| **RouteOne** | Software Engineer Intern - Java | Farmington Hills, MI | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1)** |
 | **Shield** | Summer 2027 - Software Engineer Intern | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63e6a68705504bebbb5e?utm_campaign=1079&utm_source=git) |
 | **Americo Financial Life and Annuity** | Software Development Intern | Kansas City, MO | Dec&nbsp;26 | **[Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)** |
 | **BAE Systems** | Programmer Analyst Intern - Summer 2027 | Fort Wayne, IN | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b0a2e530dcf7f64923b6679?utm_campaign=1079&utm_source=git) |
@@ -63,7 +67,7 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | **New York Life Insurance Company** | IBM i Developer Intern | Tampa, FL | Dec&nbsp;25 | **[Apply](https://newyorklife.eightfold.ai/careers/job/45406361)** |
 | **Oceaneering** | C++ Software Intern | Austin, TX; Lafayette, LA | Dec&nbsp;25 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514)** |
 | **Oceaneering** | Software Engineer Intern | Hanover, MD | Dec&nbsp;25 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988)** |
-| **Plexus** | Intern - Software Engineer (Summer 2027) | Neenah, WI | Dec&nbsp;25 | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782)** |
+| **Plexus** | Software Engineer Intern - Summer 2027 | Neenah, WI | Dec&nbsp;25 | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782)** |
 | **Siemens** | AI Software Developer Intern - T&I | Mason, OH | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443)** |
 | **Siemens** | Software Developer Intern | Burlington, MA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531925)** |
 | **Siemens** | Software Developer Intern | Burlington, MA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531804)** |
@@ -506,9 +510,5 @@ Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older �
 | **CACI** | Software Engineer Intern - Summer 2027 | Sarasota, FL | Oct&nbsp;27 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618)** |
 | **Centene** | Applications Security Engineer Intern (Undergraduate Summer 2027) | Remote-MO | Oct&nbsp;27 | **[Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Applications-Security-Engineer-Intern--Undergraduate-Summer-2027-_1667746)** |
 | **Chatham Financial** | Software Engineer Intern | Denver, CO | Oct&nbsp;27 | **[Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349)** |
-| **Great American Insurance Company** | Claims Lab Developer Intern – Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803)** |
-| **Great American Insurance Company** | Cloud Data Platform Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795)** |
-| **Great American Insurance Company** | Emerging Technology Intern | Cincinnati, OH | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Emerging-Technology-Intern---Summer-2027_R9801)** |
-| **Great American Insurance Company** | Platform Operations Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;27 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Platform-Operations-Developer-Intern---Summer-2027_R9800)** |
 
 Page 1 of 3 · **1** [2](software/page-2.md) [3](software/page-3.md) · [Older →](software/page-2.md)

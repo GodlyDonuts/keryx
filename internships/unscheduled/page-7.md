@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **3,850 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -142,7 +142,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Lumentum** | Internship - MOCVD Process Engineer | USA - NC- Greensboro | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---NC--Greensboro/Internship---MOCVD-Process-Engineer_20261460)** |
 | **Lumentum** | Internship - Sales Support and Market Analyst | USA - CA - San Jose (Ridder) | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647)** |
 | **Lumentum** | Internship - SW Developer Support - Program Management Office | USA +2 | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/en-US/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
-| **Lyric** | Software Engineering Internship | Remote - USA | — | **[Apply](https://tbc.wd12.myworkdayjobs.com/en-US/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933)** |
+| **Lyric** | Software Engineering Internship | Remote - US | — | **[Apply](https://tbc.wd12.myworkdayjobs.com/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933)** |
 | **Magna** | AI & Business Process Improvement Intern | Highland Park, Michigan | — | **[Apply](https://wd3.myworkdaysite.com/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270)** |
 | **Magna** | AI & Business Process Improvement Intern | Highland Park, Michigan | — | **[Apply](https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270)** |
 | **Magna** | AI Vision & Machine Learning Co-op Student | Brampton, Ontario, CA | — | **[Apply](https://wd3.myworkdaysite.com/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147)** |

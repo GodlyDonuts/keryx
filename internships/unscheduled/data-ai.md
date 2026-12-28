@@ -1,8 +1,8 @@
 # Internships with no season listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **393 open roles** · newest first
+[← All listings](../../README.md) · **395 open roles** · newest first
 
-[All](../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+[All](../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,7 @@
 | **ByteDance** | Research Intern (AI-Native Databases) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b112b3e277b2b5c22f4b065?utm_campaign=1079&utm_source=git) |
 | **Calpion Inc.** | AI Engineering Intern (Python & Agentic AI) | Addison, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b316898a1c613142a3b5400?utm_campaign=1048&utm_source=git) |
 | **ICAP** | Liquidnet Business Management & Analytics Summer Internship | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af761f33ba46d7b6c1662c5?utm_campaign=1066&utm_source=git) |
+| **Kita** | AI Engineer Intern | San Francisco, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31dc4e253dbcd7bb0254aa?utm_campaign=1048&utm_source=git) |
 | **KLA** | Machine Learning Engineer Intern | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562)** |
 | **Marvell Technology** | Ph.D. Intern - AI/ML & Design Automation | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa37ba683233ca167c8ae56?utm_campaign=1048&utm_source=git) |
 | **Menasha** | Supply Chain Analytics Intern | Neenah, Wisconsin | Dec&nbsp;27 | **[Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1)** |
@@ -19,6 +20,7 @@
 | **NVIDIA** | PhD Research Intern, Embodied and Agentic AI - 2027 | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b0770b008b131a5c657a938?utm_campaign=1048&utm_source=git) |
 | **Postman** | AI Engineer, Intern | San Francisco, CA | Dec&nbsp;27 | **[Apply](https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055)** |
 | **SambaNova** | AI Performance Engineer Intern | Austin, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b070e976c5083822fdc647c?utm_campaign=1048&utm_source=git) |
+| **Vent Now** | Intern – AI Content & Video Editing (Remote) | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31d7d3a1c613142a3b5b2d?utm_campaign=1048&utm_source=git) |
 | **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614)** |
 | **Ededge Learning** | Data Analyst Intern | United States | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2ffa78241a73c892d4523e?utm_campaign=1066&utm_source=git) |
 | **First Financial Bank** | Intern, Advanced Analytics & Product Delivery | Cincinnati, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b219b9f3e9ec7da8310c56d?utm_campaign=1066&utm_source=git) |
@@ -30,7 +32,6 @@
 | **Southern Farm Bureau Life Insurance Company** | Business Intelligence/Data Insights Intern | Jackson, MS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa054dfea127c37946966f3?utm_campaign=1066&utm_source=git) |
 | **City of New York** | Data Science Graduate Intern | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e671b76ff64cd1eb47c1e?utm_campaign=1066&utm_source=git) |
 | **ConnectPrep** | Data Analyst Internship<br><sub>🇺🇸 US citizens only</sub> | Washington, District of Columbia, United States… | Dec&nbsp;25 | **[Apply](https://apply.workable.com/connectprep/j/620BFD5091/)** |
-| **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA (French Lake) | Dec&nbsp;25 | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530)** |
 | **Hubbell Incorporated** | Finance - AI Strategy | Shelton, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b00ee10af6fea8c089b59aa?utm_campaign=1067&utm_source=git) |
 | **InterPro Pipe + Steel** | Inventory and Procurement Data Analytics Intern | Pueblo, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b22408819685f257d0ad42e?utm_campaign=1066&utm_source=git) |
 | **KLA** | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | Dec&nbsp;25 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804)** |
@@ -68,7 +69,7 @@
 | **Weave** | Data Engineer Intern<br><sub>🎓 Current students (required)</sub> | Weave - Headquarters (Lehi, UT) | Dec&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8)** |
 | **Bosch** | AI/ML: Foundation Models - Intern | Sunnyvale, CA | Dec&nbsp;22 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)** |
 | **Micron Technology** | Intern - Product Development AI | Boise, ID - Main Site | Dec&nbsp;22 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871)** |
-| **SPX Technologies** | Business Analytics Intern | Burr Ridge, IL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b0badc5a30f88bec139d9e9?utm_campaign=1067&utm_source=git) |
+| **SPX Technologies** | Business Analytics Intern | Burr Ridge, IL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b05c4c20a025d0ca4ff54bc?utm_campaign=1067&utm_source=git) |
 | **Airbnb** | Data Science Intern, Guest & Host (PhD)<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | San Francisco, CA | Dec&nbsp;21 | **[Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861)** |
 | **Baxter International** | Associate Data Scientist Co-op | Skaneateles, NY | Dec&nbsp;21 | **[Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1)** |
 | **BEUMER Group** | AI Development Intern | Somerset, New Jersey | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000168308493)** |
@@ -312,6 +313,7 @@
 | **General Motors** | 2027 Intern - AI/ML Engineer, Autonomous Vehicle ML Infrastructure | Sunnyvale, California | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410)** |
 | **GlobalFoundries** | Human Resources Intern, Digital & AI (Summer 2026) | USA - Texas - Austin | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Human-Resources-Intern--HR-Shared-Services--Summer-2026-_JR-2503145)** |
 | **Graco** | AI intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512)** |
+| **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530)** |
 | **Graco** | Marketing Analytics Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Marketing-Analytics-Intern_R0023534)** |
 | **Granite Construction** | People Analytics Intern (Data Engineering) | Watsonville, California | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545)** |
 | **Great American Insurance Company** | Third-Party Risk & Analytics Intern (Year-Round) | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Third-Party-Service-Provider-Intern--Year-Round-_R9637)** |

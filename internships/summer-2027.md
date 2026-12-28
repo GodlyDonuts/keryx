@@ -2,7 +2,7 @@
 
 [← All listings](../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](summer-2027/other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](summer-2027/software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](summer-2027/data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](summer-2027/hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](summer-2027/engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](summer-2027/quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](summer-2027/product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](summer-2027/other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,10 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38)** |
+| **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38)** |
 | **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02?utm_campaign=1048&utm_source=git) |
+| **Amway** | Technology Integration Solutions Intern, Summer 2027 (REQ#43549) | Ada, MI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa3803b626f9945308b10fb?utm_campaign=1079&utm_source=git) |
 | **Applied Materials** | Summer 2027 Product Line Management Intern- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1372b9de6c72603b512409?utm_campaign=1047&utm_source=git) |
 | **Applied Materials** | Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b13394f64a918e3999f987e?utm_campaign=1048&utm_source=git) |
 | **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae?utm_campaign=1048&utm_source=git) |
@@ -22,11 +25,10 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **ByteDance** | Software Engineer Intern (Relational Database) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b16551a762b442799611179?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Software Engineer Intern (Traffic Infrastructure) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b11d412085aa0770a92fa59?utm_campaign=1079&utm_source=git) |
 | **Charter Steel** | Controls Engineer Intern (Summer 2027) | Shawano, WI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac0448b8ff3fb9b3bc7b7bc?utm_campaign=1048&utm_source=git) |
-| **Diversified Energy Company** | 2027 Summer Intern- Engineer (Appalachia) | Charleston, WV | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad2db25f04335fc70ed7e2e?utm_campaign=1048&utm_source=git) |
 | **HDR** | Data Scientist Intern (Summer 2027) | Boise, ID | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af71f8a41166cab7564816c?utm_campaign=1066&utm_source=git) |
-| **Jacobs** | Civil Engineering Intern - Rail & Track Design - Summer 2027 | Boston, MA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adfc89f0a4cc7090f9832e5?utm_campaign=1048&utm_source=git) |
 | **Jewelers Mutual Group** | Data Science Intern - Summer of 2027 | Neenah, WI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac00fe9d9621c5b28396150?utm_campaign=1066&utm_source=git) |
 | **Kaleidoscope Innovation** | SUMMER 2027- Mechanical Engineering Co-op | Cincinnati, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adf8b8a9a8c91d5c3586763?utm_campaign=1048&utm_source=git) |
+| **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 | Omaha, NE | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aec5f85ab48a7079381b7d8?utm_campaign=1048&utm_source=git) |
 | **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 | Omaha, NE | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af0397f9f8e479a8bcff9c6?utm_campaign=1048&utm_source=git) |
 | **Kiewit** | Safety Internship - Infrastructure East (Summer 2027) | Lenexa, KS | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aeb6679f40efa43f4a16e89?utm_campaign=1048&utm_source=git) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3?utm_campaign=1048&utm_source=git) |
@@ -35,23 +37,21 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **NVIDIA** | NVIDIA 2027 Summer Internships: Ph.D. Engineering | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b124ded085aa0770a9335e4?utm_campaign=1079&utm_source=git) |
 | **OceanFirst Bank** | Department Intern - Data and Engineering | Red Bank, NJ | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700)** |
 | **Plymouth Rock Assurance** | Data Science Intern | Boston, MA | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200)** |
+| **RouteOne** | Software Engineer Intern | Farmington Hills, MI | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1)** |
+| **RouteOne** | Software Engineer Intern - Java | Farmington Hills, MI | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1)** |
 | **Shield** | Summer 2027 - Software Engineer Intern | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63e6a68705504bebbb5e?utm_campaign=1079&utm_source=git) |
 | **State Street** | State Street Product Team - Data Intelligence - Summer Internship 2027 | Boston, MA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b23d894426e365208322192?utm_campaign=1047&utm_source=git) |
 | **The Manitowoc Company** | Interns Summer 2027 - Engineering | Greencastle, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa46ca4422289703bd66914?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b04b8f213646880439e4c12?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Maitland, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af6111d8cc703bba47af8e1?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a997bcaad752e2ad54ffc1e?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | Arlington, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ae36195d7424a2a828df3c0?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | Meridian, ID | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b047d794c822a415e671428?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Mechanical Engineering Intern- Summer 2027 | Baltimore, MD | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b29596c14df4cb6e63d03d8?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Structural Engineering Intern - Summer 2027 | North Providence, RI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ae2a8ac6679108488c4ce31?utm_campaign=1048&utm_source=git) |
 | **Air Transport Services Group** | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | Dec&nbsp;26 | **[Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)** |
 | **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine… | Seattle, WA | Dec&nbsp;26 | **[Apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)** |
 | **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Dec&nbsp;26 | **[Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)** |
@@ -144,7 +144,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **BAE Systems** | Data Science Intern, Summer 2027 | Broomfield, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09ffc60dcf7f64923b5e04?utm_campaign=1066&utm_source=git) |
 | **BetaNXT** | Product Engineering Intern | Cary, NC | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99)** |
 | **Brady** | Software Development Intern | Milwaukee, WI | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800)** |
-| **HDR** | Data Scientist Intern (Summer 2027) | Omaha, NE | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ada754ae4b94611ab85cb16?utm_campaign=1066&utm_source=git) |
+| **HDR** | Data Scientist Intern (Summer 2027) | Omaha, NE | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ada7744950ef68d51857ed9?utm_campaign=1066&utm_source=git) |
 | **Hendrickson** | Machine Learning Co-op | Canton, OH | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106)** |
 | **Hidden Level** | Embedded Software Engineer Intern | Syracuse, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1)** |
 | **Hidden Level** | Full Stack Software Engineer Intern - Summer 2027 | Syracuse, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1)** |
@@ -202,7 +202,7 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Oceaneering** | C++ Software Intern | Austin, TX; Lafayette, LA | Dec&nbsp;25 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514)** |
 | **Oceaneering** | Software Engineer Intern | Hanover, MD | Dec&nbsp;25 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988)** |
 | **PennEngineering** | AI & Data Intern | Danboro, PA | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406)** |
-| **Plexus** | Intern - Software Engineer (Summer 2027) | Neenah, WI | Dec&nbsp;25 | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782)** |
+| **Plexus** | Software Engineer Intern - Summer 2027 | Neenah, WI | Dec&nbsp;25 | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782)** |
 | **Progress Rail, A Caterpillar Company** | Summer 2027 Product Management Intern | La Grange, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ae511cf77c09cb3bd4b1950?utm_campaign=1047&utm_source=git) |
 | **Randa Apparel & Accessories** | Data Analyst Intern | Farmers Branch, TX | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1)** |
 | **Randa Apparel & Accessories** | IT Product/Project Management Intern | Rosemont, IL | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1)** |
@@ -480,7 +480,6 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Corsair** | Systems Analytics Intern<br><sub>🎓 Current students (stated)</sub> | Miami, FL | Dec&nbsp;18 | **[Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047)** |
 | **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Denver, CO - US | Dec&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e)** |
 | **Crystal Dynamics** | Production Intern \[Summer 2027\]<br><sub>🎓 Graduating 2026–Spring 2027 (stated)</sub> | Remote/Flexible - United States | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005)** |
-| **DensityAI** | Technical Intern (Summer & Fall 2027) | Mountain View, CA | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009)** |
 | **DwyerOmega** | Product Management Intern - Pressure & Force | Michigan City, IN; Sunbury, OH | Dec&nbsp;18 | **[Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Product-Management-Intern---Pressure---Force_JR_1175)** |
 | **DwyerOmega** | Software Engineer Intern | Westerville, OH | Dec&nbsp;18 | **[Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Software-Engineering-Intern_JR_1213)** |
 | **Element Biosciences** | AI Intern | San Diego, CA | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004)** |
@@ -510,5 +509,6 @@ Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](
 | **Medical Associates Clinic & Health Plans** | IT AI Development Intern | Dubuque, IA | Dec&nbsp;18 | **[Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false)** |
 | **Microsoft** | Research Intern - AI Systems Architecture & Codesign | Redmond, WA; Mountain View, CA | Dec&nbsp;18 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557140508)** |
 | **MillerKnoll** | AI Solutions Engineering Intern | Holland, MI | Dec&nbsp;18 | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2)** |
+| **MillerKnoll** | Product Data Intern | Holland, MI | Dec&nbsp;18 | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1)** |
 
 Page 1 of 10 · **1** [2](summer-2027/page-2.md) [3](summer-2027/page-3.md) [4](summer-2027/page-4.md) [5](summer-2027/page-5.md) [6](summer-2027/page-6.md) [7](summer-2027/page-7.md) [8](summer-2027/page-8.md) [9](summer-2027/page-9.md) [10](summer-2027/page-10.md) · [Older →](summer-2027/page-2.md)

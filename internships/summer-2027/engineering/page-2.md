@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,048 open roles** · newest first
+[← All listings](../../../README.md) · **1,046 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 461 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
+[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **RTX** | Systems Engineering Co-Op (Summer/Fall 2027) | US-IA-CEDAR RAPIDS-105 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Co-Op--Summer-Fall-2027-_01873117)** |
-| **Stantec** | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Lexington, KY | Sep&nbsp;24 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007964)** |
 | **Stantec** | Fire Protection Engineering Intern - Buildings (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Sep&nbsp;24 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007969)** |
 | **Hermeus** | Propulsion Test Engineering Intern - Summer/Fall 2027<br><sub>🎓 Current students (required)</sub> | Jacksonville, FL | Sep&nbsp;23 | **[Apply](https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d)** |
 | **RTX** | Factory Enablement Digital Engineer Co-op | Cedar Rapids, IA | Sep&nbsp;23 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Factory-Enablement-Digital-Engineer--Spring-Summer-Co-op-_01876474)** |
@@ -510,5 +508,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Stanley Black & Decker** | Packaging Engineering Intern - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823)** |
 | **Stanley Black & Decker** | Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821)** |
 | **Stanley Black & Decker** | PMO Engineering Intern – Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705)** |
+| **STV** | Civil Engineering Intern - Summer 2027 | Briarcrest Drive, Bryan, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Briarcrest-Drive-Bryan-Texas/Civil-Engineering-Intern---Summer-2027_JR6349-1)** |
+| **STV** | Civil Engineering Intern - Summer 2027 | Harrisburg, Pennsylvania | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Harrisburg-Pennsylvania/Civil-Engineering-Intern---Summer-2027_JR6196)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

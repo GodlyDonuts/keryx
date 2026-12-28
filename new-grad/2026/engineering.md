@@ -1,8 +1,8 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **56 open roles** · newest first
+[← All listings](../../README.md) · **57 open roles** · newest first
 
-[All](../2026.md) 589 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 133
+[All](../2026.md) 588 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 36 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 131
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,6 +12,7 @@
 | **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78aefe3d8d612bf4248ba?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **American Electric Power** | Associate Infrastructure Engineer | New Albany, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **BTI360** | UI React Engineer - Polygraph Required | Chantilly, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/69a7617176bbe83d3afac3d5?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Flexential** | Critical Infrastructure Engineer - Flexential Talent Community | Douglasville, GA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Marmon Foodservice Technologies** | Quality Assurance Engineer | Charlottesville, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af6686079862a378dcf3749?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Entry Level Engineer, VERGE Mentoring Program | Endicott, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b10a80f3cc7346fb0b28e14?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -25,7 +26,7 @@
 | **L3Harris Technologies** | Associate, Integration / Test Engineer 1 | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Artos AI** | Forward Deployed Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **RA Capital Management** | Quality Assurance Engineer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b103d560e58d1ef57a40046?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0bcfc59bb841665fae5e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Technical Sourcer - Engineering - San Jose (Third-Party Associate) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4f24149469c0662034d7f6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Winthrop & Weinstine, P.A.** | Application Engineer | Minneapolis, MN | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bfc7c3e6a59afa76ca987?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **AUMOVIO** | Test Engineer | New Braunfels, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2a7f1e82ee6486b0b5121a?utm_campaign=Software%20Engineering&utm_source=1103) |

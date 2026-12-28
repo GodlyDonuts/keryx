@@ -10,9 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Cisco** | Software Engineer Data & AI II - Full Time - United States | San Jose, CA +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Full-Time----United-States_2030932)** |
-| **Cisco** | Software QA Engineer II - Full Time - United States | Richardson, TX +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-II--Full-Time----United-States_2030251)** |
-| **Citi** | Banking - Investment Banking - Summer Analyst - Boston Technology Software - US - 2028 | Boston, MA | — | **[Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368)** |
 | **City of Abilene** | Recreation - Recreation Center Program Developer - Parks & Recreation | Abilene, TX | — | **[Apply](https://jobs.dayforcehcm.com/en-US/cityofabilene/candidateportal/jobs/9444)** |
 | **City of Philadelphia** | Junior Cloud Engineer | Philadelphia, PA | — | **[Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759-junior-cloud-engineer?oga=true)** |
 | **Cla-Val** | Junior Software Developer | Costa Mesa, CA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/gih/candidateportal/jobs/6464)** |
@@ -79,6 +76,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Garmin** | Software Engineer 1 | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/23237/job)** |
 | **Garmin** | Software Engineer 2 - Android | Louisville, CO | — | **[Apply](https://careers-garmin.icims.com/jobs/23900/job)** |
 | **Garmin** | Software Engineer 2 - Computer Vision/Machine Learning | Chandler, AZ | — | **[Apply](https://careers-garmin.icims.com/jobs/20133/job)** |
+| **Garner Health** | Associate Software Engineer | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004)** |
 | **GDIT** | Full-Stack Software Developer - TS/SCI with Polygraph | Herndon, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047)** |
 | **GDIT** | Full-Stack Software Developer - TS/SCI with Polygraph | Herndon, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047-1)** |
 | **GDIT** | Software Developer - TS/SCI /w poly | USA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Annapolis-Junction/Software-Developer---TS-SCI--w-poly_RQ234449-1)** |
@@ -203,6 +201,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **North South Consulting Group** | Jr. Salesforce Developer | Elizabethtown, KY | — | **[Apply](https://northsouthconsultinggroup.applytojob.com/apply/HYYWDrn992/Jr-Salesforce-Developer)** |
 | **Northwestern Mutual** | Software Engineer II | Milwaukee, WI | — | **[Apply](https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-II_JR-46382)** |
 | **Nutanix** | Software Engineer 2 - AHV / Linux Kernel | San Jose, CA | — | **[Apply](https://jobs.jobvite.com/nutanix/job/oKQ3AfwX)** |
+| **NVIDIA** | Software Engineer - Full Stack - New College Grad 2027 | Santa Clara, CA | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572)** |
 | **Octant Bio** | Software Engineer - Agentic Discovery | Emeryville, CA | — | **[Apply](https://www.octant.bio/jobs?gh_jid=6277072004)** |
 | **Oklahoma State Government** | Applications Developer | Oklahoma City, OK | — | **[Apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Applications-Developer_JR69417)** |
 | **Oklahoma State Government** | COBOL Applications Developer | Oklahoma City, OK | — | **[Apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/COBOL-Applications-Developer_JR66062)** |
@@ -296,6 +295,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **SimIS** | Junior Software Developer - Modeling & Simulation | Suffolk, VA | — | **[Apply](https://simisinc.applytojob.com/apply/s6iMOEGK1D/Junior-Software-Developer-Modeling-Simulation)** |
 | **Sitreps** | Forward Deployed Software Engineer | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/sitrepsllc/jobs/4465108009)** |
 | **Skydio** | Autonomy Software Engineer | San Mateo, CA | — | **[Apply](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854)** |
+| **Smartsheet** | Software Engineer I - Remote Eligible | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8347710)** |
 | **SMX** | Cloud Cybersecurity Information System Security Officer - ISSO - Junior - 5917 | USA | — | **[Apply](https://www.smxtech.com/careers/?gh_jid=8236416003)** |
 | **Snap** | Software Engineer - Android - Level 4 | Los Angeles, CA +4 | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Android--Level-4_Q426SWEA2-2)** |
 | **Snap** | Software Engineer - Android - Level 4 | Los Angeles, CA +4 | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Android--Level-4_Q426SWEA2)** |

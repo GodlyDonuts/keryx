@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **704 open roles** · newest first
+[← All listings](../../README.md) · **703 open roles** · newest first
 
-[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -67,7 +67,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Antares Nuclear** | Communications Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | DC | Dec&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da)** |
 | **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Denver, CO - US | Dec&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e)** |
 | **Crystal Dynamics** | Production Intern \[Summer 2027\]<br><sub>🎓 Graduating 2026–Spring 2027 (stated)</sub> | Remote/Flexible - United States | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005)** |
-| **DensityAI** | Technical Intern (Summer & Fall 2027) | Mountain View, CA | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009)** |
 | **Faropoint** | Fund Finance Internship - Summer 2027<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Hoboken, New Jersey | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/faropoint/jobs/5327216007)** |
 | **GoFundMe** | Infrastructure Security Intern (2027) | San Francisco, CA | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380612)** |
 | **Great American Insurance Company** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Dec&nbsp;18 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015)** |
@@ -510,5 +509,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Rocket Lab** | Propulsion Analyst Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | New York, NY | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355695009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 
 Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)

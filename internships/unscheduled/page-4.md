@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **3,850 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **ShopBack** | Software Engineer Intern | New York City, New York | Oct&nbsp;2 | **[Apply](https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98)** |
-| **Wabtec** | Transducer Manufacturing Engineering Co-Op | Waltham, MA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015874986)** |
 | **AECOM** | Engineering Intern - Hydraulics - Hiring Event with AECOM – Raleigh | Raleigh, NC | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152820560)** |
 | **AECOM** | Engineering Intern - Transit/Rail - Hiring Event with AECOM - Philadelphia | Newark, DE | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152811128)** |
 | **AECOM** | Engineering Intern - Transit/Rail - Hiring Event with AECOM - Philadelphia | Conshohocken, PA | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152810869)** |
@@ -106,7 +104,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Reflect Orbital** | Ground Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/reflect-orbital/c394615d-26c6-4435-ad84-3ca3269c2952)** |
 | **Reflect Orbital** | Mission Operations Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc)** |
 | **RTX** | Systems Engineering CNS Intern - Onsite | US-FL-MELBOURNE-312 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Systems-Engineering-CNS-Intern---Onsite_01876732)** |
-| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Ateme** | Lab Engineer Intern | Englewood, CO | Sep&nbsp;23 | **[Apply](https://careers.ateme.com/en-GB/jobs/8445632-lab-engineer-intern)** |
 | **Base Power** | Organic Social Content Intern | Austin, TX | Sep&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977)** |
 | **BGE, Inc** | North Austin - Construction Management, Internship | 101 W Louis Henna Blvd; Suite 400 +2 more | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5371248008)** |
@@ -328,7 +325,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pilot Company** | Program Intern, Cloud Operations | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148578069)** |
 | **Pilot Company** | Program Intern, Product Design | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148576109)** |
 | **Smiths Detection Group** | Mechanical Engineering Co-Op | Morton Grove, IL | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000148498329)** |
-| **Stanley Consultants** | Student Intern 2027 - Civil, Water Resources<br><sub>🎓 Current students (required)</sub> | Minneapolis, MN | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/9f5e063c-70b8-4ab6-9fc6-601925a2a505)** |
 | **Stanley Consultants** | Student Intern 2027 - Electrical<br><sub>🎓 Current students (required)</sub> | Muscatine, IA | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/0be5f281-4ced-4756-a3ed-abcd066c7318)** |
 | **Stanley Consultants** | Student Intern 2027 - Transportation Traffic<br><sub>🎓 Current students (required)</sub> | Chicago, IL | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/d35b6223-29dd-474e-8920-29eaed01111f)** |
 | **Stanley Consultants** | Student Intern 2027 - Transportation Traffic<br><sub>🎓 Current students (required)</sub> | DeBary, FL | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/f149f506-b70f-4d32-a4c7-bd427659e4a2)** |
@@ -510,5 +506,9 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Micron Technology** | Intern – Process Development Engineer, 3D DRAM Wet Etch | Boise, ID - Main Site | Aug&nbsp;16 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--3D-DRAM-Wet-Etch_JR106729)** |
 | **Enviva** | Engineering and Operations Internship | Cottondale, FL; Epes, AL +4 more | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/enviva/jobs/7871647003)** |
 | **University of Wyoming** | Hourly Pooled - Community Outreach Intern - Wyoming Technology Transfer Center | Laramie, WY | Aug&nbsp;14 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262131)** |
+| **Vendelux** | Data Intern | New York, NY | Aug&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/Vendelux/ec44a794-9622-444e-a789-491fa12726dd)** |
+| **Bosch** | Technical Engineering Function (TEF) Winter Intern | Pineville, NC | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000143360199)** |
+| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027)<br><sub>🎓 Current students (stated)</sub> | Cleveland, OH | Aug&nbsp;12 | **[Apply](https://jobs.lever.co/nexuse-group/a30e0685-e8d2-457e-88a0-e47400768086)** |
+| **Nexus Engineering Group** | Substation Engineering Internship or Co-Op (Fall 2027)<br><sub>🎓 Current students (stated)</sub> | Cleveland, OH | Aug&nbsp;12 | **[Apply](https://jobs.lever.co/nexuse-group/bb1aca39-1696-43c7-849d-617e5b5cefe1)** |
 
 Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-5.md)

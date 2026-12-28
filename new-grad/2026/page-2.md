@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **589 open roles** · newest first
+[← All listings](../../README.md) · **588 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 133
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 36 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 57 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 131
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **NVIDIA** | Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | Oct&nbsp;2 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698)** |
-| **AECOM** | Entry-Level Digital Solutions Business Analyst | Germantown, MD | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153030379)** |
 | **Federal Reserve Bank of St. Louis** | Research Associate | St. Louis, MO | Oct&nbsp;1 | **[Apply](https://www.stlouisfed.org/careers/yourcareer/opportunities/research-associates)** |
 | **RTC** | Applications Developer | Rolling Meadows, IL | Oct&nbsp;1 | **[Apply](https://www.rtc.com/jobs/applications-developer)** |
 | **NVIDIA** | PhD Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | Sep&nbsp;29 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739)** |
@@ -62,6 +60,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Convective** | Software Engineer, Operations | San Francisco, CA | Aug&nbsp;17 | **[Apply](https://jobs.convectivecapital.com/companies/voltair-2/jobs/90196552-software-engineer-operations#content)** |
 | **University of Wisconsin Department of Radiology** | Radius Research Image Analyst - Clinical Division | Madison, WI | Aug&nbsp;17 | **[Apply](https://jobs.wisc.edu/jobs/radius-research-image-analyst-clinical-division-madison-wisconsin-united-states)** |
 | **WellHive** | Jr. Software Engineer, Customer Solutions Engineering | Melbourne, FL | Aug&nbsp;17 | **[Apply](https://wellhive.applytojob.com/apply/KjqKdo7JNm/Jr-Software-Engineer-Customer-Solutions-Engineering)** |
+| **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Aug&nbsp;15 | **[Apply](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq)** |
 | **CodeVertex System** | Business Analyst | North Carolina | Aug&nbsp;14 | [View on Jobright](https://jobright.ai/jobs/info/6a7f765be2030208f276e4f3?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Maverick Payments** | Product Operations Associate I | Calabasas, CA | Aug&nbsp;14 | **[Apply](https://maverickpayments.applytojob.com/apply/eH52oAltQd/Product-Operations-Associate-I)** |
 | **Granules Pharmaceuticals, Inc.** | Data Science Associate | Chantilly, VA | Aug&nbsp;12 | **[Apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4401537/Granules-Pharmaceuticals/Data-Science-Associate)** |
@@ -79,6 +78,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
 | **NVIDIA** | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | Jul&nbsp;25 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473)** |
 | **NVIDIA** | GPU Verification Engineer - New College Grad 2026 | US, MA, Westford | Jul&nbsp;24 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
+| **NVIDIA** | ASIC Physical Design and Timing Engineer - New College Grad 2026 | US, CA, Santa Clara | Jul&nbsp;22 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Timing-Engineer---New-College-Grad-2026_JR2013177)** |
 | **NVIDIA** | RTL Power Optimization Engineer – New College Grad 2026 | US, CA, Santa Clara | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
 | **Microsoft** | Software Engineer | Redmond, WA | Jul&nbsp;15 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425)** |
 | **NVIDIA** | Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara | Jul&nbsp;13 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242)** |
@@ -98,6 +98,5 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **GlobalFoundries** | Photolithography Track Equipment Engineer (2026 New College Graduate) | USA - New York - Malta | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Photolithography-Track-Equipment-Engineer--2027-New-College-Graduate-_JR-2606514)** |
 | **GlobalFoundries** | Semiconductor Manufacturing Engineer (2026 New College Graduate) | USA - Vermont - Essex Junction | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Semiconductor-Manufacturing-Engineer--2026-New-College-Graduate-_JR-2502954)** |
 | **GlobalFoundries** | Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate) | USA - New York - Malta | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Technology-Development-Engineer--Ultra-Low-Power--ULP--CMOS--2026-New-College-Graduate-_JR-2502492)** |
-| **Wolverine Trading** | Entry Level C++ Software Engineer - December 2026 Graduates | Chicago, IL | — | **[Apply](https://careers.wolve.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7)** |
 
 Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**

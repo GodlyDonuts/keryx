@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **813 open roles** · newest first
 
-[All](../../unscheduled.md) 2,854 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
+[All](../../unscheduled.md) 2,858 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Aug&nbsp;15 | **[Apply](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq)** |
+| **Boom Supersonic** | Software Engineer - Exceptional Talent | Centennial, CO | Aug&nbsp;16 | **[Apply](https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc)** |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673630747427719429/detail)** |
 | **ByteDance** | Multi-Cloud CDN Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7670355132899526965/detail)** |
 | **ByteDance** | Multi-Cloud CDN Scheduling Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673626856724023557/detail)** |

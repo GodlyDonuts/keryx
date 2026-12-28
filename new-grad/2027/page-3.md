@@ -10,7 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **PayPal** | Software Engineer | Scottsdale, AZ | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0138924)** |
 | **PayPal** | Software Engineer | New York City, NY +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1)** |
 | **PayPal** | Software Engineer - Android | Austin, TX +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139259)** |
 | **PayPal** | Software Engineer - Android | New York City, NY +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266)** |
@@ -103,6 +102,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **SimIS** | Junior Software Developer - Modeling & Simulation | Suffolk, VA | — | **[Apply](https://simisinc.applytojob.com/apply/s6iMOEGK1D/Junior-Software-Developer-Modeling-Simulation)** |
 | **Sitreps** | Forward Deployed Software Engineer | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/sitrepsllc/jobs/4465108009)** |
 | **Skydio** | Autonomy Software Engineer | San Mateo, CA | — | **[Apply](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854)** |
+| **Smartsheet** | Software Engineer I - Remote Eligible | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8347710)** |
 | **SMX** | Cloud Cybersecurity Information System Security Officer - ISSO - Junior - 5917 | USA | — | **[Apply](https://www.smxtech.com/careers/?gh_jid=8236416003)** |
 | **Snap** | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1)** |
 | **Snap** | Embedded Software Engineer - Device Security - Level 3 | San Diego, CA +1 | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/San-Diego-California/Embedded-Software-Engineer--Device-Security--Level-3_R0047851)** |

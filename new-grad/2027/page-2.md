@@ -10,9 +10,6 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **ByteDance** | Research Scientist - Driven Agent Self-Evolution - Global Frontier Tech Recruitment Program - 2027 Start - PhD | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629850132083542325/detail)** |
-| **ByteDance** | Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global F… | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629845140207061253/detail)** |
-| **ByteDance** | Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global F… | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629847495073597749/detail)** |
 | **ByteDance** | Research Scientist - Recommendation Modeling & Large-scale Computing Infrastructure - Global Frontier Tech Re… | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7631317232770500869/detail)** |
 | **Anduril** | 2027 Early Career Manufacturing Engineer | Atlanta, Georgia; Boston, Massachusetts +6 more | May&nbsp;13 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136970007?gh_jid=5136970007)** |
 | **Aquatic Capital** | Quantitative Researcher, Early Career<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Chicago; New York | Apr&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002)** |
@@ -318,6 +315,7 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Garmin** | Software Engineer 1 | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/23237/job)** |
 | **Garmin** | Software Engineer 2 - Android | Louisville, CO | — | **[Apply](https://careers-garmin.icims.com/jobs/23900/job)** |
 | **Garmin** | Software Engineer 2 - Computer Vision/Machine Learning | Chandler, AZ | — | **[Apply](https://careers-garmin.icims.com/jobs/20133/job)** |
+| **Garner Health** | Associate Software Engineer | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004)** |
 | **GDIT** | Full-Stack Software Developer - TS/SCI with Polygraph | Herndon, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047)** |
 | **GDIT** | Full-Stack Software Developer - TS/SCI with Polygraph | Herndon, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Herndon/Full-Stack-Software-Developer--TS-SCI-with-Polygraph_RQ234047-1)** |
 | **GDIT** | Software Developer - TS/SCI /w poly | USA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Annapolis-Junction/Software-Developer---TS-SCI--w-poly_RQ234449-1)** |
@@ -498,6 +496,7 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Northwestern Mutual** | Software Engineer II | Milwaukee, WI | — | **[Apply](https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-II_JR-46382)** |
 | **Nutanix** | Software Engineer 2 - AHV / Linux Kernel | San Jose, CA | — | **[Apply](https://jobs.jobvite.com/nutanix/job/oKQ3AfwX)** |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1)** |
+| **NVIDIA** | Software Engineer - Full Stack - New College Grad 2027 | Santa Clara, CA | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572)** |
 | **Octant Bio** | Software Engineer - Agentic Discovery | Emeryville, CA | — | **[Apply](https://www.octant.bio/jobs?gh_jid=6277072004)** |
 | **Oklahoma State Government** | Applications Developer | Oklahoma City, OK | — | **[Apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Applications-Developer_JR69417)** |
 | **Oklahoma State Government** | COBOL Applications Developer | Oklahoma City, OK | — | **[Apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/COBOL-Applications-Developer_JR66062)** |
@@ -510,5 +509,6 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Path Robotics** | Software Engineer - C++ | Columbus, OH | — | **[Apply](https://boards.greenhouse.io/pathrobotics/jobs/8926017002?gh_jid=8926017002)** |
 | **PathStone** | Placement & Career Services Developer | Bristol, PA +1 | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=601782)** |
 | **PathStone** | Placement & Career Services Developer | Vineland, NJ | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=601512)** |
+| **PayPal** | Software Engineer | Scottsdale, AZ | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0138924)** |
 
 Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) · [Older →](page-3.md)

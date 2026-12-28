@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **1,048 open roles** · newest first
+[← All listings](../../README.md) · **1,046 open roles** · newest first
 
-[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,9 +15,8 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae?utm_campaign=1048&utm_source=git) |
 | **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8)** |
 | **Charter Steel** | Controls Engineer Intern (Summer 2027) | Shawano, WI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac0448b8ff3fb9b3bc7b7bc?utm_campaign=1048&utm_source=git) |
-| **Diversified Energy Company** | 2027 Summer Intern- Engineer (Appalachia) | Charleston, WV | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad2db25f04335fc70ed7e2e?utm_campaign=1048&utm_source=git) |
-| **Jacobs** | Civil Engineering Intern - Rail & Track Design - Summer 2027 | Boston, MA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adfc89f0a4cc7090f9832e5?utm_campaign=1048&utm_source=git) |
 | **Kaleidoscope Innovation** | SUMMER 2027- Mechanical Engineering Co-op | Cincinnati, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adf8b8a9a8c91d5c3586763?utm_campaign=1048&utm_source=git) |
+| **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 | Omaha, NE | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aec5f85ab48a7079381b7d8?utm_campaign=1048&utm_source=git) |
 | **Kiewit** | Field/Office Engineer Intern - Underground District - Summer 2027 | Omaha, NE | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af0397f9f8e479a8bcff9c6?utm_campaign=1048&utm_source=git) |
 | **Koch** | Summer 2027 Environmental Engineering Intern | Corpus Christi, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afd42efc287c018be3aa5b3?utm_campaign=1048&utm_source=git) |
 | **Nominal** | Mission Dev Engineer - Internship (Summer 2027) | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aaf5c676956574eac8b9e87?utm_campaign=1079&utm_source=git) |
@@ -26,7 +25,6 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | Arlington, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ae36195d7424a2a828df3c0?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Mechanical Engineering Intern - Summer 2027 | Meridian, ID | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b047d794c822a415e671428?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Mechanical Engineering Intern- Summer 2027 | Baltimore, MD | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b29596c14df4cb6e63d03d8?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Structural Engineering Intern - Summer 2027 | North Providence, RI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ae2a8ac6679108488c4ce31?utm_campaign=1048&utm_source=git) |
 | **Applied Materials** | 2027 Summer Mechanical Engineer Intern - BS or MS (Gloucester, MA) | Gloucester, MA | Dec&nbsp;26 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Gloucester--MA-_R2630657)** |
 | **Applied Materials** | Summer 2027 Mechanical Engineer Intern- Bachelor's/Master's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Mechanical-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627737)** |
 | **Hubbell** | Test Engineering Intern | St. Louis, MO | Dec&nbsp;26 | **[Apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors)** |
@@ -510,5 +508,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Mill** | Product Design Engineering Intern, Summer 2027 | San Bruno, California | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4737767005)** |
 | **RTX** | Industrial Engineering Co-Op (Spring/Summer 2027) | US-FL-MELBOURNE-310 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Industrial-Engineering-Co-Op--Spring-Summer-2027-_01871770)** |
 | **RTX** | Industrial Engineering Co-Op (Summer/Fall 2027) | US-FL-MELBOURNE-310 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Industrial-Engineering-Co-Op--Summer-Fall-2027-_01871387)** |
+| **RTX** | Systems Engineering Co-Op (Summer/Fall 2027) | US-IA-CEDAR RAPIDS-105 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Co-Op--Summer-Fall-2027-_01873117)** |
+| **Stantec** | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Lexington, KY | Sep&nbsp;24 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007964)** |
 
 Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)

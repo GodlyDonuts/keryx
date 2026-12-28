@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 6 of 10 · [← Newer](page-5.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Pretium** | 2027 Tax Summer Internship<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (required)</sub> | New York, New York | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/pretiuminternships2027/jobs/8871649002)** |
 | **Renesas Electronics** | Marketing Analyst Intern | Tempe, AZ | Oct&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000154171486)** |
 | **RTX** | Digital Technology Intern (Summer 2027) | US-AZ-TUCSON-801 | Oct&nbsp;7 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Digital-Technology-Intern--Summer-2027-_01871049)** |
 | **RTX** | Electrical Engineer Intern | McKinney, TX | Oct&nbsp;7 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WH--2501-W-University-Dr--WING-H-BLDG/Electrical-Engineer-Intern--Summer2027--Onsite-_01880018)** |
@@ -383,6 +382,7 @@ Page 6 of 10 · [← Newer](page-5.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Stantec** | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Lexington, KY | Sep&nbsp;24 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007964)** |
 | **Stantec** | Fire Protection Engineering Intern - Buildings (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Sep&nbsp;24 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007969)** |
 | **Synchrony Financial** | Digital Technology Center Intern | Stamford, CT | Sep&nbsp;24 | **[Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661)** |
+| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Waymo** | 2027 Summer Intern, PhD, Research Scientist, Foundation Models<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;24 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8227640)** |
 | **AQR Capital Management** | Machine Learning Research Associate Intern | Greenwich, CT | Sep&nbsp;23 | **[Apply](https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708)** |
 | **Booz Allen** | University - Summer 2027 - Quantum Research Intern | Washington, DC | Sep&nbsp;23 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027---Quantum-Research-Intern_R0250129)** |

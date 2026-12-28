@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,854 open roles** · newest first
+[← All listings](../../README.md) · **2,858 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **T-Rex Solutions** | Web Developer | Odenton, MD | May&nbsp;27 | **[Apply](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8566159002)** |
+| **General Dynamics** | Emulation Engineer | Groton, CT | May&nbsp;26 | **[Apply](https://careers-gdeb.icims.com/jobs/18621/job?mobile=true&needsRedirect=false)** |
+| **Textron** | Engineering Test Technician | Wilmington, MA | May&nbsp;26 | **[Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342344)** |
+| **Expedia Group** | Graduate Machine Learning Scientist - PhD | Seattle, WA; San Jose, CA | May&nbsp;23 | **[Apply](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Science-Graduate---PhD---2026---San-Jose--Seattle_R-98587-1)** |
+| **NVIDIA** | ASIC Physical Design Engineer New Grad - Netlisting | Austin, TX; Santa Clara, CA | May&nbsp;23 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Physical-Design-Engineer--Netlisting---New-College-Grad-2026_JR2017681)** |
 | **Lumotive** | Firmware Engineer | San Jose, CA | May&nbsp;22 | **[Apply](https://jobs.lever.co/lumotive/869becb2-aeb0-47fd-8fcf-576003d9a012/apply)** |
 | **Olsson** | Entry-Level Geotechnical Engineer - Rail | La Vista, NE; Lincoln, NE +3 more | May&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5229228008)** |
 | **Julius** | Software Engineer - Product (New Grad) | San Francisco, CA | May&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6)** |
@@ -65,7 +70,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
 | **Apple** | STA Engineer | Austin, TX | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200656987)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
-| **VAST** | Battery Electronics Engineer 2 - Battery | Long Beach, CA | May&nbsp;1 | **[Apply](https://boards.greenhouse.io/vast/jobs/4678064006)** |
 | **Sigma Computing** | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | Apr&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003)** |
 | **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;20 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Feb&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000108865343)** |

@@ -10,7 +10,7 @@
 |---|---|---|---:|---|
 | **Five Rings** | Campus Full Time 2027 - Quantitative Trader | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a5677d710c4d945d8649c14?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Tower Research Capital** | Quantitative Trader/Researcher - 2027 | New York | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a509ca82e2ceb72963b34f6?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a42c124ff87fd527f9856fb?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ade5a2346a8cabdc1ffb78b?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ION Group** | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)** |
 | **Gauntlet Networks** | Quant Developer (Early Career) | New York City / San Francisco / Los Angeles / R… | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344)** |
 | **Old Mission** | ETF Sales Trader - 2027 Graduate Program (August Start) | New York, NY | Dec&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d)** |

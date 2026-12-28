@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,854 open roles** · newest first
+[← All listings](../../README.md) · **2,858 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 648 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **iManage** | Applied AI Engineer New Grad | Chicago, IL | Sep&nbsp;30 | **[Apply](https://imanagecom.applytojob.com/apply/2sEdqwy08T/Applied-AI-Engineer-New-Or-Recent-Grad)** |
+| **Micron Technology** | Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation | Boise, ID | Sep&nbsp;30 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer---HIG-HBM-PSE---Design-Validation_JR112996)** |
+| **NUVACORE** | CPU Design & Verification Engineer — New College Grad | Austin, TX | Sep&nbsp;30 | **[Apply](https://jobs.lever.co/nuvacore/0fa8362f-cff1-408b-a55f-18725dc311a1)** |
+| **Path Robotics** | Early Career & University Relations Recruiter | Columbus, Ohio | Sep&nbsp;30 | **[Apply](https://boards.greenhouse.io/pathrobotics/jobs/8858430002?gh_jid=8858430002)** |
+| **Procter & Gamble** | Analytics & Insights Manager | Cincinnati, OH | Sep&nbsp;30 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Manager_R000159869)** |
+| **Star Mountain Capital** | Portfolio Operations Engineer | Tampa, FL, NYC | Sep&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009)** |
+| **Eurofins** | Application Engineer | Lancaster, PA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/Eurofins/744000152416389)** |
 | **GlobalFoundries** | Device Compact Modeling Engineer | Malta, NY | Sep&nbsp;29 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318)** |
 | **Intel** | Foundry Advanced Device Development Engineer | Hillsboro, OR | Sep&nbsp;29 | **[Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Advanced--Device-Development-Engineer_JR0287391)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Arlington, VA | Sep&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4384514009)** |
@@ -407,7 +414,6 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Vanguard** | Technology Leadership Program - Application Development | Malvern, PA | Aug&nbsp;17 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Application-Development--PA-_181454)** |
 | **Boom Supersonic** | Software Engineer - Exceptional Talent | Centennial, CO | Aug&nbsp;16 | **[Apply](https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc)** |
 | **TikTok** | Data Scientist Graduate - Multimedia | San Jose, CA | Aug&nbsp;15 | **[Apply](https://lifeattiktok.com/search/7673672141010815237)** |
-| **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Aug&nbsp;15 | **[Apply](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq)** |
 | **Applied Materials** | Systems Engineer 1 New Grad - Fusion | Gloucester, MA | Aug&nbsp;14 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Engineer-Development-Rotation-Program---Systems-Engineer-I-New-College-Grad---BS-or-MS--Gloucester--MA-_R2625758-1)** |
 | **ByteDance** | ASIC Design Engineer Graduate - Video Silicon IP | San Jose, CA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673667614757374213/detail)** |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;14 | **[Apply](https://jobs.bytedance.com/en/position/7673630747427719429/detail)** |
@@ -504,11 +510,5 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TikTok** | Machine Learning Engineer Graduate - TikTok Vertical Recommendation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672532275557583157)** |
 | **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670276769459456309)** |
 | **TikTok** | Software Engineer Graduate - Recommendation | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672517471946000645)** |
-| **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670282906426476853)** |
-| **Auburn University** | Student Developer & Data Analyst | Auburn, AL | Aug&nbsp;11 | **[Apply](https://jobs.auburn.edu/jobs/10020?icims=1&lang=en-us)** |
-| **Axos Bank** | Data Engineer | San Diego, CA | Aug&nbsp;11 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA--Data-Engineer_JR5192-1)** |
-| **Blue Origin** | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA; Space Coast, FL +6 more | Aug&nbsp;11 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306)** |
-| **Blue Origin** | Software Development Engineer 1 Intern | Seattle, WA; Space Coast, FL +6 more | Aug&nbsp;11 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275)** |
-| **ByteDance** | Agent Evaluation & Evolution Researcher Graduate - Applied Machine Learning Ark | Seattle, WA | Aug&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7672391176102676741/detail)** |
 
 Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) · [Older →](page-5.md)

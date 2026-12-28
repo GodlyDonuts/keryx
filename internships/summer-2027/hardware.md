@@ -1,21 +1,18 @@
 # Summer 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **461 open roles** · newest first
+[← All listings](../../README.md) · **458 open roles** · newest first
 
-[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **BAE Systems** | Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa15bf92f936e4a53dab61d?utm_campaign=1079&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa44f5c8275e3a21175fddf?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a88545c25fc4e7ae3dafd84?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b04b8f213646880439e4c12?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Overland Park, KS | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Maitland, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af6111d8cc703bba47af8e1?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Saint Louis, MO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a997bcaad752e2ad54ffc1e?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Syracuse, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering Intern (Substation) - Summer 2027 | Burnsville, MN | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb?utm_campaign=1048&utm_source=git) |
@@ -399,7 +396,7 @@
 | **Honeywell** | Embedded Engineer Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155562)** |
 | **Honeywell** | Embedded Engineer Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155561)** |
 | **Moog** | Hardware Engineer Intern | Mineral Wells, TX | Aug&nbsp;25 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Hardware-Engineering_R-26-19417)** |
-| **Verkada** | Embedded Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
+| **Verkada** | Embedded Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008)** |
 | **Freeform** | Electrical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003)** |
 | **NVIDIA** | Autonomous Vehicles and Robotics Intern | Santa Clara, CA | Aug&nbsp;19 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496)** |

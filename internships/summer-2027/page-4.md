@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 4 of 10 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **RTX** | Advanced Effector Guidance Systems Electrical Engineer Intern | Tucson, AZ | Nov&nbsp;16 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1)** |
 | **SharkNinja** | Summer 2027: HW UX/UI Design Intern (May through August) | Needham, MA | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006)** |
 | **Stantec** | Electrical Engineering Intern/Co-op - Buildings (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Rochester, NY | Nov&nbsp;16 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007840)** |
 | **TikTok** | Client Security & Data Foundation Machine Learning Engineer Intern | San Jose, CA | Nov&nbsp;16 | **[Apply](https://lifeattiktok.com/search/7708750900450134325)** |
@@ -510,5 +509,6 @@ Page 4 of 10 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Nintendo** | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4471972009)** |
 | **Nintendo** | Software Engineer Intern - CPU Profiler | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4469762009)** |
 | **Nintendo** | Software Engineer Intern - Platform Security | Redmond, WA | Oct&nbsp;28 | **[Apply](https://careers.nintendo.com/?gh_jid=4469778009)** |
+| **Primient** | Process Engineering Intern - Summer 2027 | Duluth, MN | Oct&nbsp;28 | **[Apply](https://careers.primient.com/job/loudon/process-engineering-intern-summer-2027/50395/102557927200)** |
 
 Page 4 of 10 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-5.md)

@@ -15620,7 +15620,7 @@
       "company": "Argonne National Laboratory",
       "host": "argonne.wd1.myworkdayjobs.com",
       "key": "workday:argonne.wd1.myworkdayjobs.com:argonne:edu_pub",
-      "site": "EDU_PUB",
+      "site": "edu_pub",
       "slug": "argonne",
       "wd": "wd1"
     },

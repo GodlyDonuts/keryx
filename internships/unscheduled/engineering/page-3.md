@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,408 open roles** · newest first
+[← All listings](../../../README.md) · **1,409 open roles** · newest first
 
-[All](../../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
+[All](../../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Hargrove Engineers & Constructors** | Piping Engineering Intern | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Pipe-Engineering-Co-Op_2026-001385)** |
 | **Hargrove Engineers & Constructors** | Process Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Process-Engineering-Co-Op_2026-000691)** |
 | **Hargrove Engineers & Constructors** | Process Engineering Co-op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Process-Engineering-Co-op_2026-001531)** |
 | **Hargrove Engineers & Constructors** | Structural Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Structural-Engineering-Co-Op_2026-000718)** |

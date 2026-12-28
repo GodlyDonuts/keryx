@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 3 of 10 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Teza Technologies** | Quantitative Research Intern | London, UK; Austin, TX | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true)** |
 | **TikTok** | Product Operations Project Intern - Search Model Data | San Jose, CA | Dec&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7715241627905100037)** |
 | **US Foods** | Application Developer Intern | Rosemont, IL | Dec&nbsp;4 | **[Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447)** |
 | **USAFacts** | Graduate Research & Data Analyst Intern<br><sub>🎓 Current students (stated)</sub> | Bellevue, WA | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009)** |
@@ -487,8 +486,8 @@ Page 3 of 10 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Anduril** | 2027 Product Marketing Intern<br><sub>🎓 Returning to school (required)</sub> | Costa Mesa, California | Nov&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007)** |
 | **Astronics** | Manufacturing Engineering Intern - Summer 2027 | Redmond, Washington | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4508864009)** |
 | **Bound** | Product Management Intern | Ames, IA | Nov&nbsp;16 | **[Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316)** |
+| **Carnegie Mellon University** | AI Engineer Intern - Mission Innovation Lab | Pittsburgh, PA | Nov&nbsp;16 | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364)** |
 | **Carnegie Mellon University** | AI Engineer Intern - Mission Innovation Lab<br><sub>🛂 No visa sponsorship</sub> | Pittsburgh, PA | Nov&nbsp;16 | **[Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1)** |
-| **Carnegie Mellon University** | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA | Nov&nbsp;16 | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364)** |
 | **Duetti** | 2027 Summer Internship (MBA) - Product<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;16 | **[Apply](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2)** |
 | **Entegris** | Materials Solutions Engineer Intern | Aurora, IL | Nov&nbsp;16 | **[Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856)** |
 | **GlobalFoundries** | AI-Enabled Computational Materials & Device Engineering PhD Intern | Malta, NY | Nov&nbsp;16 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435)** |
@@ -510,5 +509,6 @@ Page 3 of 10 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Regeneron Pharmaceuticals** | Environment Intern - Health & Safety Training & Analytics | Tarrytown, NY | Nov&nbsp;16 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-1)** |
 | **Regeneron Pharmaceuticals** | Workplace Strategy & Planning Analytics Intern | Tarrytown, NY | Nov&nbsp;16 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154)** |
 | **Reliable Robotics** | Displays Engineer Intern (Summer 2027) | Mountain View, CA | Nov&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9)** |
+| **RTX** | Advanced Effector Guidance Systems Electrical Engineer Intern | Tucson, AZ | Nov&nbsp;16 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1)** |
 
 Page 3 of 10 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-4.md)

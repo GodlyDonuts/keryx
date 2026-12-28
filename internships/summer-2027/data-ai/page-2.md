@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **968 open roles** · newest first
+[← All listings](../../../README.md) · **969 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,494 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
+[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,498 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Berkshire Hathaway Energy** | Data Systems Intern<br><sub>🎓 Current students (stated)</sub> | Bridgeport, WV | Oct&nbsp;28 | **[Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005970)** |
 | **Constellation Energy** | Geothermal Production Analytics Engineer Intern | Middletown, CA | Oct&nbsp;28 | **[Apply](https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us)** |
 | **Federal Home Loan Bank of Indianapolis** | MPP Data Analytics Intern | Indianapolis, IN | Oct&nbsp;28 | **[Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641)** |
 | **Regeneron Pharmaceuticals** | AI/ML & Data Engineering Intern | Cambridge, MA; Armonk, NY +3 more | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560)** |
@@ -56,7 +57,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **JP Morgan Chase** | Machine Learning Summer Associate Intern - NLP | Palo Alto, CA; Seattle, WA | Oct&nbsp;20 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790)** |
 | **Propio Language Services** | AI Engineering Intern | Overland Park, KS | Oct&nbsp;20 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542)** |
 | **Salesforce** | AI Research Intern | Palo Alto, CA | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1)** |
-| **Salesforce** | AI Research Intern | Palo Alto, CA | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111)** |
+| **Salesforce** | Summer 2027 Intern - AI Research | California - Palo Alto | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111)** |
 | **Verizon Communications** | Basking Ridge, NJ: VTeamer for a Day: Verizon Consumer Group: Data Science Summer 2027 Internship | Basking Ridge, New Jersey | Oct&nbsp;20 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417)** |
 | **Verizon Communications** | Verizon Consumer Group: Data Science Summer 2027 Internship | Basking Ridge, New Jersey | Oct&nbsp;20 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102419)** |
 | **Adobe** | AI & Architecture Intern | San Jose, CA | Oct&nbsp;19 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998)** |

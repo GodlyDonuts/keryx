@@ -1,13 +1,14 @@
 # Fall 2026 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **23 open roles** · newest first
+[← All listings](../../README.md) · **24 open roles** · newest first
 
-[All](../fall-2026.md) 223 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../fall-2026.md) 224 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 37 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Milwaukee Bucks** | Research and Insights Intern | Milwaukee, WI | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1)** |
 | **OneEthos** | R&D Intern (Fall 2026/Spring-Summer 2027) | United States - Remote | Oct&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459193009)** |
 | **Valmont** | Product Analyst Intern | Nebraska, Valley, NE | Oct&nbsp;12 | **[Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Product-Analyst-Intern--Part-Time-_R29081)** |
 | **Center for Strategic and International Studies** | Intern--Global Health Policy Center (Fall 2026) | Washington, D.C | Sep&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4406652009)** |

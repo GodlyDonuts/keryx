@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,048 open roles** · newest first
+[← All listings](../../../README.md) · **1,046 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 461 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 704
+[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **STV** | Civil Engineering Intern - Summer 2027 | Briarcrest Drive, Bryan, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Briarcrest-Drive-Bryan-Texas/Civil-Engineering-Intern---Summer-2027_JR6349-1)** |
-| **STV** | Civil Engineering Intern - Summer 2027 | Harrisburg, Pennsylvania | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Harrisburg-Pennsylvania/Civil-Engineering-Intern---Summer-2027_JR6196)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Boston, Massachusetts | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Boston-Massachusetts/Civil-Engineering-Intern---Summer-2027_JR6534)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Franklin, Tennessee | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Franklin-Tennessee/Civil-Engineering-Intern---Summer-2027_JR6001-1)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Waco, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Waco-Texas/Civil-Engineering-Intern---Summer-2027_JR6431)** |

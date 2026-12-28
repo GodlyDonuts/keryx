@@ -1,8 +1,8 @@
 # Summer 2027 internships: 📈 Quant & trading
 
-[← All listings](../../README.md) · **98 open roles** · newest first
+[← All listings](../../README.md) · **99 open roles** · newest first
 
-[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+[All](../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -34,6 +34,7 @@
 | **Acadian Asset Management** | Quantitative Investment Intern | Boston, MA | Oct&nbsp;13 | **[Apply](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006)** |
 | **PDT Partners** | Summer 2027 Quantitative Research Intern - PhD/Postdoctoral | New York, NY | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031)** |
 | **Jain Global** | Quant Research Intern, Systematic Trading | New York, New York | Oct&nbsp;5 | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603-1)** |
+| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Five Rings** | Summer 2027 - Trading Operations Engineer Intern | New York | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008)** |
 | **Brevan Howard** | 2027 Summer Internship Program – AI & Quantitative Analyst, New York | New York | Sep&nbsp;14 | **[Apply](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---AI---Quantitative-Analyst--New-York_JR101602)** |
 | **Energy Transfer Partners** | Commodity Trading Analyst Intern | Overland Park, KS | Sep&nbsp;12 | **[Apply](https://energytransfer.taleo.net/careersection/etp_ext/jobdetail.ftl?job=2610003520)** |

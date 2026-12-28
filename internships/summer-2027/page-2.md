@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 10 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **MillerKnoll** | Product Data Intern | Holland, MI | Dec&nbsp;18 | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1)** |
 | **Monarch Quantum** | Technology Track - 2027 Monarch Quantum Summer Internship Program | San Diego, CA | Dec&nbsp;18 | **[Apply](https://apply.workable.com/j/354B8E0ED9)** |
 | **Monarch Quantum** | Technology Track Intern | Boston, MA; San Diego, CA | Dec&nbsp;18 | **[Apply](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply)** |
 | **Montenson** | Electrical Engineering Intern – Summer 2027<br><sub>🎓 Current students (required)</sub> | United States | Dec&nbsp;18 | **[Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239)** |
@@ -510,5 +509,6 @@ Page 2 of 10 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 | **TerraPower** | Fuel Delivery Support Intern | Bellevue, WA | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535613009)** |
 | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Dec&nbsp;4 | **[Apply](https://www.tesla.com/careers/search/job/292179)** |
 | **Tesla** | Software Engineer Intern - Robotaxi | Austin, TX | Dec&nbsp;4 | **[Apply](https://www.tesla.com/careers/search/job/291830)** |
+| **Teza Technologies** | Quantitative Research Intern | London, UK; Austin, TX | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true)** |
 
 Page 2 of 10 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-3.md)

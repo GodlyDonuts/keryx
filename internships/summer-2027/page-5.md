@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **4,958 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,494 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 968 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,048 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 704
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Primient** | Process Engineering Intern - Summer 2027 | Duluth, MN | Oct&nbsp;28 | **[Apply](https://careers.primient.com/job/loudon/process-engineering-intern-summer-2027/50395/102557927200)** |
 | **Regeneron Pharmaceuticals** | AI/ML & Data Engineering Intern | Cambridge, MA; Armonk, NY +3 more | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560)** |
 | **Regeneron Pharmaceuticals** | Data Analytics Intern - Dashboards & Business Process Automation | Armonk, NY; Warren, NJ +1 more | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559)** |
 | **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | Oct&nbsp;28 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1)** |
@@ -218,7 +217,7 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Turbine Aero-Thermal Systems Intern (Summer 2027) (Onsite) | US-CT-EAST HARTFORD-ETC | Oct&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Turbine-Aero-Thermal-Systems-Intern--Summer-2027---Onsite-_01882307)** |
 | **Ryan** | Application Engineering Intern | Plano, TX | Oct&nbsp;20 | **[Apply](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Application-Engineering_R0020808-1)** |
 | **Salesforce** | AI Research Intern | Palo Alto, CA | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1)** |
-| **Salesforce** | AI Research Intern | Palo Alto, CA | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111)** |
+| **Salesforce** | Summer 2027 Intern - AI Research | California - Palo Alto | Oct&nbsp;20 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111)** |
 | **Skydio** | Electrical Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Mateo, California | Oct&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4)** |
 | **Skydio** | Mobile Software Engineer Intern - Summer 2027 | San Mateo, California | Oct&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52)** |
 | **Skydio** | Wireless Hardware Engineer Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Mateo, California | Oct&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea)** |
@@ -510,5 +509,6 @@ Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Nissan Global** | Systems Engineer Intern - Summer 2027 | Canton, MS | Oct&nbsp;7 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882)** |
 | **Northrop Grumman** | Test Engineer Intern | Sunnyvale, CA | Oct&nbsp;7 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Test-Engineer-Intern---Sunnyvale-CA_R10255018-1)** |
 | **PDT Partners** | Summer 2027 Quantitative Research Intern - PhD/Postdoctoral | New York, NY | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031)** |
+| **Pretium** | 2027 Tax Summer Internship<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (required)</sub> | New York, New York | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/pretiuminternships2027/jobs/8871649002)** |
 
 Page 5 of 10 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) · [Older →](page-6.md)

@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **3,850 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,11 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Vendelux** | Data Intern | New York, NY | Aug&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/Vendelux/ec44a794-9622-444e-a789-491fa12726dd)** |
-| **Bosch** | Technical Engineering Function (TEF) Winter Intern | Pineville, NC | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000143360199)** |
-| **Nexus Engineering Group** | Electrical Engineering Internship or Co-Op (Fall 2027)<br><sub>🎓 Current students (stated)</sub> | Cleveland, OH | Aug&nbsp;12 | **[Apply](https://jobs.lever.co/nexuse-group/a30e0685-e8d2-457e-88a0-e47400768086)** |
-| **Nexus Engineering Group** | Substation Engineering Internship or Co-Op (Fall 2027)<br><sub>🎓 Current students (stated)</sub> | Cleveland, OH | Aug&nbsp;12 | **[Apply](https://jobs.lever.co/nexuse-group/bb1aca39-1696-43c7-849d-617e5b5cefe1)** |
 | **Bosch** | Powertrain Controls Software Engineering Intern (6-Months, Full-Time) | Farmington Hills, MI | Aug&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000142898574)** |
 | **Sundt** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Aug&nbsp;11 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10856)** |
 | **Sundt Construction** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Aug&nbsp;11 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/10856)** |
 | **The Voleon Group** | Research Intern | Berkeley, CA | Aug&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9)** |
+| **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210774061)** |
 | **Sundt** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Tempe, AZ | Aug&nbsp;4 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10764)** |
 | **Sundt Construction** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Tempe, AZ | Aug&nbsp;4 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/10764)** |
 | **IDEXX** | Security Operations (Cybersecurity) internship | Westbrook, ME | Aug&nbsp;3 | **[Apply](https://idexx.wd1.myworkdayjobs.com/IDEXX/job/Westbrook-ME/Security-Operations--Cybersecurity--internship_J-053268)** |
@@ -249,6 +246,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Arch Capital Group** | Loss Management IT Intern | Greensboro, NC United States of America | — | **[Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Loss-Management-IT-Intern_R26_1138)** |
 | **Arete** | Science & Software Development Intern | Falls Church, VA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=586110)** |
 | **Argonne National Laboratory** | AI for Strategic Communications Intern | Lemont, IL USA | — | **[Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853)** |
+| **Argonne National Laboratory** | Intern - Business Information Systems - Enterprise Software Solutions | Lemont, IL | — | **[Apply](https://argonne.wd1.myworkdayjobs.com/en-US/edu_pub/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702)** |
 | **Arkansas Blue Cross** | Enterprise System Team Developer Intern | Little Rock, AR | — | **[Apply](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889)** |
 | **Arkansas Blue Cross** | Federal Employee Program Developer Intern | Little Rock, AR | — | **[Apply](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890)** |
 | **ASML** | Co-Op - Optical Engineer (Internship) | Wilton, CT | — | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Co-Op---Optical-Engineer--Internship-_J-00355324)** |
@@ -410,6 +408,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Barry-Wehmiller** | Mechanical Engineering Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Mechanical-Engineering-Intern_R023445-1)** |
 | **Barry-Wehmiller** | Quality Engineer Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Quality-Engineer-Intern_R023450-1)** |
 | **Bask** | Backend Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/)** |
+| **Bask** | Frontend Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/)** |
 | **Bask** | Software Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/)** |
 | **Bass Pro Shops** | Product Engineer Co-Op | Springfield, MO (Tracker Marine Base Camp) | — | **[Apply](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Engineer-Co-Op_R267071)** |
 | **Baxter International** | Research and Development Co-op | Batesville, Indiana | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-215095-1)** |
@@ -510,5 +509,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Canadian Solar** | IE Engineer Intern | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IE-Engineer-Intern_10000945)** |
 | **Canadian Solar** | IT Intern | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IT-Intern_10000932)** |
 | **Canadian Solar** | Raw Material Test Engineer (INTERN) | Mesquite, TX | — | **[Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/Raw-Material-Test-Engineer--INTERN-_10001423)** |
+| **Carnegie Mellon University** | AI Security Research Intern - (September 2026 – May 2027) | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Security-Research-Intern----September-2026---May-2027-_2025067-1)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

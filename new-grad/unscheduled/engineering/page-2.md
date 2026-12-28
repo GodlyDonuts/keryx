@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **648 open roles** · newest first
+[← All listings](../../../README.md) · **649 open roles** · newest first
 
-[All](../../unscheduled.md) 2,854 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 441 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
+[All](../../unscheduled.md) 2,858 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 441 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Princeton, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Pittsburgh, PA | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Parsippany, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer, Scientist or Geologist | Parsippany, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009)** |
