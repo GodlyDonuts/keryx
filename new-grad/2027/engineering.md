@@ -1,8 +1,8 @@
 # 2027 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **112 open roles** · newest first
+[← All listings](../../README.md) · **113 open roles** · newest first
 
-[All](../2027.md) 1,215 &nbsp;·&nbsp; [💻 Software & IT](software.md) 897 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 19 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 89 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
+[All](../2027.md) 1,201 &nbsp;·&nbsp; [💻 Software & IT](software.md) 879 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 90 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 49
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,7 +14,7 @@
 | **TikTok** | Solutions Engineer Graduate (Advertisement Team) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83a8493eeac101cfaa1199?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Appian** | Associate Application Engineer (2027 Graduates) | McLean, VA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a626313846162391c93591e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
-| **Anduril** | 2027 New Grad Optical Engineer | Waltham, Massachusetts | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)** |
+| **NVIDIA** | Optical Package Test Engineer - New College Grad 2027 | US, CA, Santa Clara | Nov&nbsp;30 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |
 | **Relativity Space** | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California | Nov&nbsp;24 | **[Apply](https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002)** |
@@ -28,6 +28,7 @@
 | **Observable Space** | Mechanical Engineer - New Graduate 2027<br><sub>🎓 Expected Summer 2027 graduation (stated)</sub> | Los Angeles, CA | Nov&nbsp;12 | **[Apply](https://jobs.ashbyhq.com/observable-space/ee4060b8-7eeb-442a-9025-376d2ba10adb)** |
 | **Woodard & Curran** | 2027 Entry-level Instrumentation, Controls & Automation Engineer (St. Charles, MO) | St. Charles, MO | Nov&nbsp;10 | **[Apply](https://jobs.lever.co/woodardcurran/31e5954e-76c5-4021-af09-af45b26fdc61)** |
 | **Anduril** | 2027 New Grad GNC Engineer | Costa Mesa, California | Oct&nbsp;28 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270855007?gh_jid=5270855007)** |
+| **NVIDIA** | Formal Verification Engineer - New College Grad 2027 | US, CA, Santa Clara | Oct&nbsp;27 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2027_JR2028554)** |
 | **Anduril** | 2027 New Grad Low Observables Engineer | Costa Mesa, California | Oct&nbsp;23 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007)** |
 | **Anduril** | 2027 Early Career Supply Chain Engineer | Costa Mesa, California | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268564007?gh_jid=5268564007)** |
 | **SpaceX** | New Graduate Engineer, Infrastructure<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Starbase, TX | Oct&nbsp;15 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002)** |

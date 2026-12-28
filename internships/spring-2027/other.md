@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **53 open roles** · newest first
 
-[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 56 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 56 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -45,7 +45,7 @@
 | **Center for Strategic and International Studies** | Intern, Communications (Spring 2027) | Washington, D.C | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009)** |
 | **Hearst** | Intern | Winter Park, FL | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466478009)** |
 | **Illumio** | Security Research, Intern<br><sub>🎓 Expected Winter 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Sunnyvale, California - HQ | Oct&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260)** |
-| **Groma** | Spring 2027 Finance Systems Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
+| **Groma** | Finance Systems Co-op | Boston, MA | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743496005)** |
 | **Groma** | Spring 2027 Property Operations Co-op | Boston, MA | Oct&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/groma/jobs/4743488005)** |
 | **Rocket Lab** | Export Compliance Intern Spring 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003)** |
 | **Databricks** | Product Design Intern (2027 Start)<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated)</sub> | San Francisco, California; Seattle, Washington | Oct&nbsp;9 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002)** |

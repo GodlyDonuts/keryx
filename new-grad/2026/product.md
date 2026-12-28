@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **33 open roles** · newest first
 
-[All](../2026.md) 578 &nbsp;·&nbsp; [💻 Software & IT](software.md) 217 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 134
+[All](../2026.md) 589 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 133
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -30,7 +30,7 @@
 | **Hearst Television** | Associate Product Manager - Digital Mobile & Streaming | New York, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29fa26095adb9185295562?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Fashion/Hair Accessory Category | USA, NY; Port Washington, HQ | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6a563fedf7517b519ad545dc?utm_campaign=Product%20Management&utm_source=1103) |
 | **Optimum** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4ad5241a73c892d42e1b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Spencer's** | Assistant Product Manager | Egg Harbor Township, NJ | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b227583714c4b0694cebf29?utm_campaign=Product%20Management&utm_source=1103) |
+| **Spencer's** | Assistant Product Manager | Egg Harbor Township, NJ | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd?utm_campaign=Product%20Management&utm_source=1103) |
 | **Hearst Magazines** | Associate Product Manager - Digital Mobile & Streaming | New York, NY | Dec&nbsp;20 | [View on Jobright](https://jobright.ai/jobs/info/6b297fff095adb9185292122?utm_campaign=Product%20Management&utm_source=1103) |
 | **MarginEdge** | Product Owner - Payments | Arlington County, Arlington, VA | Dec&nbsp;2 | **[Apply](https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor)** |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |

@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **897 open roles** · newest first
+[← All listings](../../../README.md) · **879 open roles** · newest first
 
-[All](../../2027.md) 1,215 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 19 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 89 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 112 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 50
+[All](../../2027.md) 1,201 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 90 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 113 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 49
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,18 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **CACI** | Software Engineer | Omaha, NE | — | **[Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Omaha-NE-US/Software-Engineer_334470)** |
-| **Calyx Containers** | Software Tester - Entry Level | West Valley City, UT | — | **[Apply](https://calyxcontainers.applytojob.com/apply/JeajrFSAfK/Software-Tester-Entry-Level)** |
-| **Cambridge Associates** | Jr. Developer | Boston, MA | — | **[Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/cambridge_associates/job/Boston/Jr-Developer_JR0000457)** |
-| **Cambridge Associates** | Jr. Developer | Boston, MA | — | **[Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/handshake/job/Boston/Jr-Developer_JR0000457-2)** |
-| **Canon** | Technical Support Engineer - Software - Application Support | San Jose, CA | — | **[Apply](https://external-canoncareers.icims.com/jobs/37963/technical-support-engineer---software%2c-application-support/job)** |
-| **Carter’s** | AI Developer | Atlanta, GA | — | **[Apply](https://carters.wd1.myworkdayjobs.com/en-US/carterscareers/job/Atlanta-GA/AI-Developer_JR63439)** |
-| **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - per diem; 3161-504-H | Jamaica, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31731)** |
-| **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - Per-diem; 3161-523-H | Jamaica, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31711)** |
-| **Chekhub** | Junior Frontend Engineer | Raleigh, NC | — | **[Apply](https://apply.workable.com/chekhub/j/B38331ACEB/)** |
-| **Chewy** | Software Engineer I | Bellevue, WA +2 | — | **[Apply](https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Bellevue-WA/Software-Engineer-I_R30985-1)** |
-| **Chewy** | Software Engineer I - Full Stack - Promotions | Boston, MA | — | **[Apply](https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442)** |
-| **Cisco** | Software Engineer Data & AI I - Full Time - United States | San Jose, CA +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526)** |
 | **Cisco** | Software Engineer Data & AI II - Full Time - United States | San Jose, CA +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Full-Time----United-States_2030932)** |
 | **Cisco** | Software QA Engineer II - Full Time - United States | Richardson, TX +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-II--Full-Time----United-States_2030251)** |
 | **Citi** | Banking - Investment Banking - Summer Analyst - Boston Technology Software - US - 2028 | Boston, MA | — | **[Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368)** |
@@ -118,11 +106,9 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Healthpeak Properties** | Forward Deployed Software Engineer | New York City, NY | — | **[Apply](https://healthpeak.applytojob.com/apply/JcxzlDrgWk/Forward-Deployed-Software-Engineer)** |
 | **Hearst** | 2027 Hearst AI Newsroom Developer Fellowship Program | Albany, NY +5 | — | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466321009)** |
 | **Hedge Specialty** | Software Engineer - New Grad | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc)** |
-| **Hewlett Packard Enterprise** | Software Engineer 2 | Sunnyvale, CA | — | **[Apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070)** |
 | **Hewlett Packard Enterprise** | Software Engineer 2 | Sunnyvale, CA | — | **[Apply](https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-1)** |
 | **Hewlett Packard Enterprise** | Software Engineer 2 | Sunnyvale, CA | — | **[Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-2)** |
 | **High Side Technology** | Junior Python Developer | Springfield, VA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4671938)** |
-| **Highmark Health** | Associate Software Engineer | Pennsylvania | — | **[Apply](https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145)** |
 | **HireHawk** | Junior Backend Software Engineer - Remote - United States | Portland, OR +1 | — | **[Apply](https://apply.workable.com/hirehawk/j/75F5135280/)** |
 | **Hive** | Forward Deployed Software Engineer | San Francisco, CA | — | **[Apply](https://jobs.lever.co/hive/55154d4d-bd3e-4f83-9ec3-982da1e8da42)** |
 | **Hive** | Software Engineer - Frontend | San Francisco, CA | — | **[Apply](https://jobs.lever.co/hive/4947a174-d218-4c83-be26-89b1e889dc16)** |
@@ -231,7 +217,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **PathStone** | Placement & Career Services Developer | Vineland, NJ | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89066319-3d2d-43f2-88e4-ea45aa701c73&jobId=601512)** |
 | **PayPal** | Software Engineer | Scottsdale, AZ | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0138924)** |
 | **PayPal** | Software Engineer | New York City, NY +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1)** |
-| **PayPal** | Software Engineer | San Jose, CA | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260)** |
 | **PayPal** | Software Engineer - Android | Austin, TX +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139259)** |
 | **PayPal** | Software Engineer - Android | New York City, NY +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266)** |
 | **PayPal** | Software Engineer - Android | Austin, TX +1 | — | **[Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1)** |
@@ -267,7 +252,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Raydar** | Full Stack Engineer | New York City, NY | — | **[Apply](https://apply.workable.com/raydar/j/A0AFB9A766/)** |
 | **Raydar** | Full Stack Software Engineer | New York City, NY | — | **[Apply](https://apply.workable.com/raydar/j/42B1BE506E/)** |
 | **Raydar** | Junior Frontend Engineer | San Francisco, CA | — | **[Apply](https://apply.workable.com/raydar/j/5DB8D39F32/)** |
-| **Raydar** | Software Engineer | Palo Alto, CA | — | **[Apply](https://apply.workable.com/raydar/j/8E414F3150/)** |
 | **Raytheon** | Software Engineer New Grad - Onsite | Annapolis, MD | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343)** |
 | **RECAP** | Full Stack Developer | Clifton, NJ +1 | — | **[Apply](https://app.dover.io/apply/job/f595d9f1-2470-4c80-b0b8-c1eb053fc620/)** |
 | **RECAP** | Junior Full Stack Developer | Clifton, NJ +1 | — | **[Apply](https://app.dover.io/apply/job/5cde11c6-8609-48c7-841a-80017831517e/)** |
@@ -278,7 +262,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
 | **Robinhood** | Software Engineer | Bellevue, WA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242)** |
-| **Roblox** | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693)** |
 | **Roblox** | Software Engineer - Account Authentication | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704)** |
 | **Roblox** | Software Engineer - Communication Safety | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8386848?gh_jid=8386848)** |
 | **Roblox** | Software Engineer - Continuous Integration | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356)** |
@@ -334,7 +317,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Symbotic** | New Grad- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Software-Engineer_R6770)** |
 | **Synectic Solutions** | Software Developer II | Norco, CA | — | **[Apply](https://synecsolu.applytojob.com/apply/iEkrgj9sWZ/Software-Developer-II)** |

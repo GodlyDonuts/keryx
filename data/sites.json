@@ -26199,7 +26199,7 @@
       "company": "SIG SAUER, Inc.",
       "error": "public request failed for https://www.sigsauer.com/: HTTP Error 403: Forbidden",
       "key": "65ab42fdd08766ba5bf90249",
-      "last_scanned": "2026-11-02",
+      "last_scanned": "2026-12-27",
       "url": "https://www.sigsauer.com/"
     },
     {
@@ -26506,7 +26506,7 @@
       "boards": [],
       "company": "Calpion Inc.",
       "key": "66a9c698ce82399c3df8af64",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://www.calpion.com/"
     },
@@ -30924,7 +30924,7 @@
       ],
       "company": "Architecture49 Inc.",
       "key": "77bc53a3d120066b3495ec5b",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://architecture49.com/en/"
     },
@@ -33696,7 +33696,7 @@
       ],
       "company": "Built",
       "key": "825c85725bd852b14f07e6f4",
-      "last_scanned": "2026-12-15",
+      "last_scanned": "2026-12-27",
       "resolved_roles": 0,
       "url": "https://getbuilt.com/"
     },

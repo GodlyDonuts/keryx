@@ -1,16 +1,15 @@
 # Spring 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **109 open roles** · newest first
+[← All listings](../../README.md) · **108 open roles** · newest first
 
-[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 56 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
+[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 56 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31063ba1c613142a3b4df6?utm_campaign=1048&utm_source=git) |
-| **Precision Castparts** | Engineering Co-Op - Spring 2027 | Mentor, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1a70845eb9f35750a95c01?utm_campaign=1048&utm_source=git) |
-| **Precision Castparts** | Spring 2027 Engineering Co-op | Wickliffe, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1b998933da2cbc90ec8afe?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Mechanical Engineering Intern - Spring 2027 | Gainesville, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b230b30d650a1260a42a081?utm_campaign=1048&utm_source=git) |
 | **CLEAR** | Engineering Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, NY | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8501848)** |
 | **Teradyne** | Test Engineer Co-op | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1454985300/?ats=successfactors)** |
 | **First Solar** | Development Engineer Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026072)** |
@@ -19,9 +18,9 @@
 | **Flex** | Quality Engineering Co-Op - Spring 2027 | USA, SC, Orangeburg | Dec&nbsp;24 | **[Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-SC-Orangeburg/Quality-Engineering-Co-Op---Fall-2026_WD226046)** |
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Dec&nbsp;23 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009457)** |
 | **Howmet Aerospace** | Co-Op - Design Engineering (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Cleveland, OH | Dec&nbsp;22 | **[Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895)** |
-| **Amperesand** | Reliability Engineering Intern | Reno, NV | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Arlington Heights, IL | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4558802009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Minneapolis, MN | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4559259009)** |
+| **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **WSP** | Mechanical Engineering Intern - Spring 2027<br><sub>🎓 Graduating May 2027 or later (required) · 🎓 Current students (stated)</sub> | Gainesville, FL | Dec&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101315)** |
 | **WSP** | Civil Engineering Intern- Spring 2027<br><sub>🎓 Graduating May 2028 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Dec&nbsp;15 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101219)** |
 | **Amperesand** | Quality Engineering Internship Spring 2027<br><sub>🎓 Current students (stated)</sub> | Reno, Nevada | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4548479009)** |

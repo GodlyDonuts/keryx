@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **655 open roles** · newest first
+[← All listings](../../README.md) · **648 open roles** · newest first
 
-[All](../unscheduled.md) 2,866 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 557 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 449 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 295
+[All](../unscheduled.md) 2,854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 551 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -165,11 +165,10 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **ViaSat** | Engineering Technician | Tempe, AZ | Dec&nbsp;2 | **[Apply](https://careers.viasat.com/jobs/11238?icims=1&lang=en-us)** |
 | **ABM Industries** | Entry Level Engineer | Milwaukee, WI | Dec&nbsp;1 | **[Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/175274)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Richmond, VA | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009)** |
-| **NVIDIA** | Verification and Validation Engineer | Austin, TX | Dec&nbsp;1 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676)** |
 | **Stock Yards Bank & Trust** | Enterprise Automation Engineer 1 | Louisville, KY | Dec&nbsp;1 | **[Apply](https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393)** |
 | **TE Connectivity** | R&D/Product DVL Engineer 1 New Grad | Carpinteria, CA | Dec&nbsp;1 | **[Apply](https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors)** |
+| **Anduril** | Optical Engineer New Grad | Waltham, MA | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)** |
 | **Broadcom** | Test Engineer - Ate | San Jose, CA | Nov&nbsp;30 | **[Apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896)** |
-| **NVIDIA** | Optical Package Test Engineer New Grad | Santa Clara, CA | Nov&nbsp;30 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525)** |
 | **Tesla** | Engineering Technician - Sensors | Palo Alto, CA; Fremont, CA | Nov&nbsp;30 | **[Apply](https://www.tesla.com/careers/search/job/291301)** |
 | **Vishay Intertechnology** | Layout Engineer | San Jose, CA; Phoenix, AZ | Nov&nbsp;28 | **[Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/San-Jose-CA/Senior-Layout-Engineer-MOSFET_JR-14542)** |
 | **Burgess & Niple** | Water/Wastewater Treatment Engineer, Early Career | Columbus, OH | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4514397009)** |
@@ -279,7 +278,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Texas Instruments** | Product Engineer | Dallas, TX | Oct&nbsp;28 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015861)** |
 | **Texas Instruments** | Test Engineer - TMG | Dallas, TX | Oct&nbsp;28 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019458)** |
 | **Wade Trim** | Entry Level Civil/Environmental Engineer - #3076 | Detroit, MI | Oct&nbsp;28 | **[Apply](https://jobs.lever.co/wadetrim/fa21286f-94e6-48a7-acdd-006b03144a75)** |
-| **NVIDIA** | Formal Verification Engineer New Grad | Santa Clara, CA | Oct&nbsp;27 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2027_JR2028554)** |
 | **SambaNova Systems** | Compiler Engineer New Grad | Austin, TX; San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004)** |
 | **SambaNova Systems** | Physical Design Engineer New Grad | San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236609004)** |
 | **Analog Devices** | Senior Signal Processing and Algorithm Engineer New Grad | Wilmington, MA; Somerset County, NJ | Oct&nbsp;26 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NJ-Somerset/Senior-Signal-Processing-and-Algorithm-Engineer_R267093)** |
@@ -359,7 +357,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Phoenix, Arizona | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4425786009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Salt Lake City, UT | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4435675009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Kansas City , MO | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009)** |
-| **NVIDIA** | High Speed Serdes Validation Engineer | Santa Clara, CA | Oct&nbsp;6 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/High-Speed-SerDes-Validation-Engineer---New-College-Grad-2026_JR2026800)** |
 | **Olsson** | Entry-Level Civil Engineer - Water Resources | Overland Park, KS | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5445167008)** |
 | **Smiths Detection Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | Oct&nbsp;6 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000153858961)** |
 | **WSP** | Early Career Mechanical Engineer - Buildings | Honolulu, HI | Oct&nbsp;6 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97046)** |
@@ -367,7 +364,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Boeing** | Entry Level Test & Evaluation Engineer | Heath, OH | Oct&nbsp;5 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Test---Evaluation-Engineer_JR2026516099)** |
 | **Olsson** | Entry Level Civil Engineer (Rail Terminal/Intermodal) | Loveland, CO; Omaha, NE | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5442585008)** |
 | **AECOM** | Entry-Level Civil Engineer - Drainage/Stormwater Transportation | Tampa, FL | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153001694)** |
-| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
+| **Bot Auto** | Planning & Control Engineer, Early Career | Houston, TX | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Fort Lauderdale, Florida | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009)** |
 | **AECOM** | Entry-Level Civil Engineer - Remediation - Hiring Event with AECOM - Raleigh | Raleigh, NC | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763569)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152727409)** |
@@ -455,7 +452,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Analog Devices** | Product Engineer - Product Development | Wilmington, MA; Durham, NC | Aug&nbsp;21 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Product-Engineer--Product-Development-_R265304)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Arlington, VA | Aug&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355252009)** |
 | **Micron Technology** | Design for Test Engineer New Grad - HBM | Richardson, TX | Aug&nbsp;21 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Engineer---HBM-Design-for-Test--DFT-_JR109696)** |
-| **NVIDIA** | Architecture Energy Modeling Engineer - Power Modeling, Methodology and Analysis | Santa Clara, CA | Aug&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398)** |
 | **Burgess & Niple** | Transportation Engineer, Early Career | Oklahoma City, OK | Aug&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4361271009)** |
 | **Position Imaging** | DSP Engineer | Portsmouth, NH | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/PositionImagingInc/80703130)** |
 | **Renesas Electronics** | Systems Design Engineer New Grad | Austin, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000144160389)** |
@@ -481,14 +477,12 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Chicago Trading Company** | Associate Engineer | Chicago, IL, NYC | Jul&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/ctccampusboard/jobs/4709991005)** |
 | **Zipline** | Failure Analysis Engineer | San Bruno, CA | Jul&nbsp;27 | **[Apply](https://www.zipline.com/open-roles?gh_jid=7817824003)** |
 | **Astera Labs** | Performance Engineer | San Jose, CA | Jul&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005)** |
-| **NVIDIA** | GPU Verification Engineer New Grad | Westford, MA | Jul&nbsp;24 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
 | **Appian** | Associate Application Engineer | McLean, VA | Jul&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/appian/jobs/8035372)** |
 | **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
 | **Rantec Power Systems Inc** | PCB Design Engineer | Baywood-Los Osos, CA | Jul&nbsp;23 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/nMOXhYH0yo/PCB-Design-Engineer)** |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Jul&nbsp;22 | **[Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false)** |
 | **Dome Systems Inc** | Product Engineer | Redwood City, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/dome-systems-inc/573303b2-efe1-409d-bf58-968a6a2f82a0/application?embed=true)** |
 | **endeavorai.com** | Forward Deployed Engineer | Chicago, IL | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true)** |
-| **NVIDIA** | RTL Power Optimization Engineer New Grad | Santa Clara, CA | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Miami, Florida | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Chicago, IL; Indianapolis, IN +1 more | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009)** |
 | **Forterra** | Engineering Technician | Clarksburg, MD | Jul&nbsp;14 | **[Apply](https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4)** |
@@ -510,5 +504,11 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Cleveland, OH | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Celina, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Houston, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Austin, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297660009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Melville, NY; New York, NY +1 more | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296423009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Irvine, California | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4292373009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Princeton, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

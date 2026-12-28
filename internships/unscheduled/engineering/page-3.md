@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,417 open roles** · newest first
+[← All listings](../../../README.md) · **1,408 open roles** · newest first
 
-[All](../../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 811
+[All](../../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Greenheck Group** | Product Development Engineer Co-Op | Marion, NC | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Marion-NC/Product-Development-Engineer-Co-Op_JR104708)** |
-| **Guardant Health** | Service Engineering Intern | Redwood City, CA | — | **[Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Service-Engineering-Intern_R-101674)** |
-| **Hargrove Engineers & Constructors** | Civil/Structural Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Civil-Structural-Engineering-Co-Op_2026-001363)** |
-| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Mechanical-Engineering-Co-Op_2026-000724)** |
-| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-Op_2026-001532)** |
-| **Hargrove Engineers & Constructors** | Mechanical Engineering Co-Op | New Johnsonville, TN | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/New-Johnsonville-TN/Mechanical-Engineering-Co-Op_2026-001364)** |
-| **Hargrove Engineers & Constructors** | Mechanical Engineering Intern | Baton Rouge, LA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Baton-Rouge-LA/Mechanical-Engineering-Intern_2026-001487)** |
-| **Hargrove Engineers & Constructors** | Piping Engineering Intern | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Pipe-Engineering-Co-Op_2026-001385)** |
 | **Hargrove Engineers & Constructors** | Process Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Process-Engineering-Co-Op_2026-000691)** |
 | **Hargrove Engineers & Constructors** | Process Engineering Co-op | Philadelphia, PA | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Philadelphia-PA/Process-Engineering-Co-op_2026-001531)** |
 | **Hargrove Engineers & Constructors** | Structural Engineering Co-Op | Mobile, AL | — | **[Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Mobile-AL/Structural-Engineering-Co-Op_2026-000718)** |
@@ -341,7 +333,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **State Street** | Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Desktop-Engineering-Associate-Intern---Full-time-Internship--Jan---June-2027-_R-801463)** |
 | **Stryker** | R&D Engineering Intern | Tempe, Arizona | — | **[Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842)** |
 | **Superior Construction** | Project Engineer Intern | Tampa, FL | — | **[Apply](https://superiorconstruction.wd5.myworkdayjobs.com/supconstr/job/Tampa-FL/Project-Engineer-Intern_-9)** |
-| **SWBC** | Quality Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Quality-Engineering-Intern_R0015483-1)** |
 | **SWBC** | Quality Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Quality-Engineering-Intern_R0015483-2)** |
 | **SyberJet Aircraft** | Engineering Intern | Chandler, Arizona | — | **[Apply](https://syberjet.bamboohr.com/careers/124/)** |
 | **Symbotic** | Co-Op- Project Engineer, Commissioning | USA Wilmington, MA - ITC | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Co-Op-Project-Engineer_R8240)** |

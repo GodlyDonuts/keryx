@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **578 open roles** · newest first
+[← All listings](../../README.md) · **589 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 217 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 134
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 35 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 33 &nbsp;·&nbsp; [🔬 Research & business](other.md) 133
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,11 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Mach Industries** | Flight Software Engineer | Huntington Beach, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4385531009)** |
-| **Longevity Holdings, Inc.** | Research Associate | Fort Washington, PA | Oct&nbsp;5 | **[Apply](https://ats.rippling.com/longevity-holdings/jobs/2e72a310-e14e-4654-b055-af023fc160e1)** |
-| **Canon Medical Research USA, Inc. (CMRU)** | Embedded Software Engineer | Vernon Hills, IL | Oct&nbsp;2 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=941f165b-9d12-4257-bdfb-e4241f494540&ccId=19000101_000001&source=CC2&lang=en_US&selectedMenuKey=CareerCenter&jobId=543206)** |
+| **NVIDIA** | Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | Oct&nbsp;2 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698)** |
 | **AECOM** | Entry-Level Digital Solutions Business Analyst | Germantown, MD | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153030379)** |
 | **Federal Reserve Bank of St. Louis** | Research Associate | St. Louis, MO | Oct&nbsp;1 | **[Apply](https://www.stlouisfed.org/careers/yourcareer/opportunities/research-associates)** |
 | **RTC** | Applications Developer | Rolling Meadows, IL | Oct&nbsp;1 | **[Apply](https://www.rtc.com/jobs/applications-developer)** |
+| **NVIDIA** | PhD Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | Sep&nbsp;29 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739)** |
 | **Kentro** | Junior Performance Analyst | United States | Sep&nbsp;24 | **[Apply](https://careers.kentro.us/jobs/4343?lang=en-us)** |
 | **Veterans in Healthcare** | Clinical Research Assistant I- IT | Boston, MA | Sep&nbsp;24 | **[Apply](https://www.veteransinhealthcare.com/job/clinical-research-assistant-i-it/)** |
 | **Freeform** | Manufacturing Engineer, CNC Machining (New Grad December 2026) | Los Angeles, CA (On-site) | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004026003)** |
@@ -38,6 +37,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Achieve** | Data Scientist (AHL) | San Mateo, CA | Sep&nbsp;2 | **[Apply](https://careers.achieve.com/job/data-scientist-ahl-in-multiple-locations-jid-2048)** |
 | **Amentum** | Component Lab Computer Engineer | Crane, IN | Sep&nbsp;2 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Component-Lab-Computer-Engineer_R0169438)** |
 | **Mach Industries** | December 2026 New Graduate Engineer - Software / GNC<br><sub>🎓 Graduating Dec 2026–Jan 2027 (required)</sub> | Huntington Beach, CA | Sep&nbsp;2 | **[Apply](https://jobs.ashbyhq.com/mach/43c8b037-c77d-4efb-9379-52a6c3718bdb)** |
+| **NVIDIA** | ASIC Floorplan Design Engineer - New College Grad 2026 | US, CA, Santa Clara | Aug&nbsp;31 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Floorplan-Design-Engineer---New-College-Grad-2026_JR2024651)** |
 | **Right Click, Inc.** | Full-Stack Developer | Irvine, CA | Aug&nbsp;31 | **[Apply](https://app.trinethire.com/companies/714163-right-click-inc/jobs/124087-full-stack-developer)** |
 | **This is CNY** | Software Engineer | Skaneateles, NY | Aug&nbsp;28 | **[Apply](https://careers.thisiscny.com/companies/baxter-international/jobs/91385189-software-engineer#content)** |
 | **Global Lending Services** | Data Scientist - December 2026 | Greenville, SC | Aug&nbsp;27 | **[Apply](https://jobs.lever.co/glsllc/d81bfc16-2ba1-41ca-ab21-7d8cffac9e07/apply)** |
@@ -48,6 +48,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2026) | Tampa, FL | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380054009)** |
 | **University of Denver** | Web Developer I | Denver, CO | Aug&nbsp;24 | **[Apply](https://jobs.du.edu/en-us/job/498940/web-developer-i)** |
 | **HSA Bank, a division of Webster Bank, N.A.** | Analyst, IT Quality Assurance | Milwaukee, WI | Aug&nbsp;21 | **[Apply](https://careers.hsabank.com/analyst-it-quality-assurance/job/6BDE2C399CAE811106FE79A3294D6249)** |
+| **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | US, CA, Santa Clara | Aug&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398)** |
 | **Stagwell** | Research Analyst | Washington, DC | Aug&nbsp;21 | **[Apply](https://www.linkedin.com/jobs/view/research-analyst-at-stagwell-4447081811?position=14&pageNum=0&refId=Q96pa6LsVJ%2BMIO3SqRNIhg%3D%3D&trackingId=vFXbELF%2BXuDzdMNEs9gRRg%3D%3D)** |
 | **This is CNY** | Software Engineer, Test Automation | Skaneateles, NY | Aug&nbsp;21 | **[Apply](https://careers.thisiscny.com/companies/baxter-international/jobs/90636137-software-engineer-test-automation#content)** |
 | **WealthCounsel, LLC** | Associate Product Manager (Virtual, Full Time) | Jersey City, NJ | Aug&nbsp;21 | **[Apply](https://wealthcounsel-llc.gnahiring.com/job/1051727/associate-product-manager-virtual-full-time)** |
@@ -69,14 +70,24 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Kearney** | Kearney Activate - Data Scientist | Washington, DC | Aug&nbsp;9 | **[Apply](https://kearney.recsolu.com/jobs/Y0XvpURaJo08rkCaFWFOxA?job_board_id=EPd41qlA4_03IncZMnWyRQ)** |
 | **Zoomph** | Associate Data Analyst | United States | Aug&nbsp;8 | **[Apply](https://www.teamworkonline.com/sports-technology-jobs/zoomph-jobs/zoomph-jobs-page/associate-data-analyst-2184335)** |
 | **Freeform** | Additive Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826912003)** |
+| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Freeform** | Manufacturing Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826918003)** |
 | **Freeform** | Materials Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827091003)** |
 | **Freeform** | Mechanical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826615003)** |
 | **Freeform** | Process Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003)** |
+| **Freeform** | Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
+| **NVIDIA** | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | Jul&nbsp;25 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473)** |
+| **NVIDIA** | GPU Verification Engineer - New College Grad 2026 | US, MA, Westford | Jul&nbsp;24 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
+| **NVIDIA** | RTL Power Optimization Engineer – New College Grad 2026 | US, CA, Santa Clara | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
 | **Microsoft** | Software Engineer | Redmond, WA | Jul&nbsp;15 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425)** |
+| **NVIDIA** | Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara | Jul&nbsp;13 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242)** |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral)<br><sub>🎓 Expected Fall 2025 graduation (required)</sub> | Cape Canaveral, FL | Jul&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002)** |
 | **Ciena** | Software Engineer New Grad | Atlanta, GA | Jun&nbsp;29 | **[Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779)** |
+| **NVIDIA** | Research Scientist, Electronic Design Automation - New College Grad 2026 | US, CA, Santa Clara | Jun&nbsp;20 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979)** |
+| **NVIDIA** | Cell Modeling and Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cell-Modelling-and-Verification-Engineer---New-College-Grad-2026_JR2011631)** |
+| **NVIDIA** | Software Engineer, Hardware Tools and Methodology - New College Grad 2026 | US, CA, Santa Clara | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659)** |
+| **NVIDIA** | Systems Software Engineer - New College Grad 2026 | US, OR, Hillsboro | May&nbsp;12 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;7 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
 | **BAE Systems** | Entry Level Software Engineer<br><sub>🇺🇸 US citizens only</sub> | Totowa, NJ | May&nbsp;4 | **[Apply](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer)** |
 | **Verkada** | Technical Support Engineer - University Graduate 2026 | San Mateo, CA United States | Aug&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007)** |

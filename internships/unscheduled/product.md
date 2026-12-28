@@ -1,8 +1,8 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **74 open roles** · newest first
+[← All listings](../../README.md) · **71 open roles** · newest first
 
-[All](../unscheduled.md) 3,884 &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,417 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 811
+[All](../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,408 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,10 +17,7 @@
 | **TikTok** | GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aee71edd20350c7a507d5b0?utm_campaign=1047&utm_source=git) |
 | **TikTok** | POI Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git) |
 | **WhiteOptics LLC** | Intern - Product Management Technology | Conyers, GA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b015e5ff6ef85c61a50f198?utm_campaign=1047&utm_source=git) |
-| **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
-| **InterMetro Industries Corporation** | Intern - Product Management | Wilkes-Barre, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2ae34d2c400b47be4a3e71?utm_campaign=1047&utm_source=git) |
 | **Pegasystems** | Product Management Intern | Waltham, MA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c03bca09435ffa576f867?utm_campaign=1047&utm_source=git) |
-| **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b03be5dba759e898387b91a?utm_campaign=1047&utm_source=git) |
 | **Eulerity** | AI-First Product Manager Intern<br><sub>🎓 Graduating 2026–May 2027 (stated)</sub> | New York, New York | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006)** |
 | **Echodyne** | Operations Project Manager Intern | Woodinville, WA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4735121006)** |
 | **Vanguard** | College to Corporate IT Internship - Technical Product Manager | Malvern, PA | Dec&nbsp;16 | **[Apply](https://www.vanguardjobs.com/job/23787222/college-to-corporate-it-internship-technical-product-manager-dallas-tx/)** |
