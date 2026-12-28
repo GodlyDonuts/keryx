@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **649 open roles** · newest first
+[← All listings](../../../README.md) · **657 open roles** · newest first
 
-[All](../../unscheduled.md) 2,858 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 441 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
+[All](../../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Celina, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Houston, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Chicago, IL | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Austin, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297660009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Melville, NY; New York, NY +1 more | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296423009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Irvine, California | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4292373009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Princeton, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Pittsburgh, PA | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Parsippany, NJ | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009)** |
@@ -32,6 +39,7 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Micron Technology** | Memory Design Engineer New Grad - HBM | Richardson, TX | Jun&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Memory-Design-Engineer--HBM_JR93183-1)** |
 | **GlobalFoundries** | Senior Design Engineer | Austin, TX; Santa Clara, CA +1 more | Jun&nbsp;9 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Santa-Clara/Senior-Staff-Design-Engineer_JR-2602578)** |
 | **Tesla** | Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/244485)** |
+| **NVIDIA** | Cell Modeling and Verification Engineer New Grad | Santa Clara, CA | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cell-Modelling-and-Verification-Engineer---New-College-Grad-2026_JR2011631)** |
 | **Micron Technology** | New College Grad - DRAM Design Engineer | Boise, ID - Main Site | Jun&nbsp;1 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR103089)** |
 | **General Dynamics** | Emulation Engineer | Groton, CT | May&nbsp;26 | **[Apply](https://careers-gdeb.icims.com/jobs/18621/job?mobile=true&needsRedirect=false)** |
 | **Textron** | Engineering Test Technician | Wilmington, MA | May&nbsp;26 | **[Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342344)** |
@@ -39,7 +47,7 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | May&nbsp;19 | **[Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-1)** |
 | **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | May&nbsp;19 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-2)** |
 | **Astera Labs** | Serdes Failure Analysis Engineer | San Jose, CA | May&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4695147005)** |
-| **NVIDIA** | DFT Engineer - New College Grad | US, CA, Santa Clara | May&nbsp;12 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/DFT-Engineer---New-College-Grad_JR2016865)** |
+| **NVIDIA** | DFT Engineer – New College Grad | Santa Clara, CA | May&nbsp;12 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/DFT-Engineer---New-College-Grad_JR2016865)** |
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;11 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
 | **Apple** | Formal Verification Engineer | Austin, TX | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200657422)** |
 | **Apple** | Integration Engineer | Santa Clara, CA | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200657280)** |

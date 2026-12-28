@@ -1,22 +1,23 @@
 # Winter 2027 internships
 
-[← All listings](../README.md) · **94 open roles** · newest first
+[← All listings](../README.md) · **95 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
+**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **The Opportunity Network** | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3)** |
 | **Twitch** | Undergrad Software Engineering Intern - Grad Year: Winter 2027<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated)</sub> | San Francisco, CA | Dec&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8886605002)** |
 | **ENGIE** | Data Transformation Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)** |
 | **ENGIE** | Performance Analytics Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)** |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **IBM** | AI Native Systems Research Scientist Intern | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
-| **Engelhart** | NA Power & Gas Research Internship | Houston, Texas | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
+| **Engelhart** | Power & Gas Research Intern | Houston, TX | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
 | **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;18 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
-| **Vertiv** | AI Intern | Westerville, OH; Fort Lauderdale, FL +1 more | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
+| **Vertiv** | AI Intern (January 2027) | Huntsville, AL | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
 | **Airbus** | Data Analyst Intern - Support & Services | Grand Prairie, TX | Dec&nbsp;16 | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376)** |
 | **Winklevoss Capital** | Software Engineering Intern (Winter 2027)<br><sub>🎓 Current students (stated)</sub> | New York City | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58)** |
 | **Angi** | Data Engineering Intern | Remote - United States | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531)** |
@@ -40,12 +41,12 @@
 | **ByteDance** | Software Engineer Intern - CIS | San Jose, CA | Dec&nbsp;1 | **[Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail)** |
 | **TikTok** | AI Agent Research Engineer Intern | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474642816764213)** |
 | **TikTok** | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474541516687621)** |
-| **QuEra Computing** | Internship – Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
+| **QuEra Computing** | Photonics Data Engineer Intern - Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **GrayMatter Robotics** | Robotics Engineering Intern: Systems & Applications | Carson, CA | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b/application?embed=true)** |
 | **EFI Foundation** | Research Intern/Fellow | Washington, DC | Nov&nbsp;20 | **[Apply](https://efifoundation.bamboohr.com/careers/43/)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;19 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
 | **Kira** | Software Engineering Intern (Winter '27)<br><sub>🎓 Current students (stated)</sub> | New York or San Francisco | Nov&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe)** |
-| **Truveta** | Software Engineer Intern | Seattle, WA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
+| **Truveta** | Winter Software Engineering Intern | Seattle, WA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;18 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078)** |
 | **Parabola** | Engineering Intern | San Francisco, California | Nov&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/prowork.ai/ec64d31c-ca7e-4633-b279-1589c53d7eb0)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;17 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038)** |
@@ -70,7 +71,7 @@
 | **Risepoint** | Analytics Engineering Co-op | Remote in USA | Sep&nbsp;29 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355)** |
 | **Risepoint** | Analytics Solutions Co-op | Remote in USA | Sep&nbsp;29 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763486)** |
-| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer | Rochester, MN | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929)** |
+| **Western Digital** | Development Engineer Co-op Intern | Rochester, MN | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929)** |
 | **Intuitive Surgical** | AI Research Intern | Sunnyvale, CA | Sep&nbsp;25 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000151714759)** |
 | **Rivian and Volkswagen Group Technologies** | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)<br><sub>🎓 Current students (stated)</sub> | Champaign, Illinois | Sep&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e)** |
 | **Ernst & Young** | Assurance Intern - Data and Intelligence Delivery | Salt Lake City, UT; Indianapolis, IN +11 more | Sep&nbsp;23 | **[Apply](https://eyglobal.yello.co/jobs/b62Iqxo_xKj_eGnRD4WuOw?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
@@ -87,7 +88,7 @@
 | **Skyworks** | Product/Test Engineering Co-op | Milpitas, CA | Sep&nbsp;14 | **[Apply](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-%28Jan-June-2027%29-CA-95035/1429765300/?ats=successfactors)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |
 | **SK hynix** | Software Engineer Intern | San Jose, CA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009)** |
-| **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | Aug&nbsp;31 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
+| **Stripe** | Software Engineer Intern - Summer or Winter | Seattle; WA +2 more | Sep&nbsp;1 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
 | **Tesla** | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Aug&nbsp;27 | **[Apply](https://www.tesla.com/careers/search/job/281623)** |
 | **Netflix** | Machine Learning Scientist Intern - AI | Los Gatos, CA | Aug&nbsp;26 | **[Apply](https://explore.jobs.netflix.net/careers/job/790317916733)** |
 | **Procter & Gamble** | Analytics & Insights Intern - Advanced Analytics | Cincinnati, OH | Aug&nbsp;24 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697)** |

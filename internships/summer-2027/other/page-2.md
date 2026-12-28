@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **703 open roles** · newest first
+[← All listings](../../../README.md) · **709 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,046 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 4,988 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,501 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 972 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,055 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,20 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Dallas, TX | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405896009)** |
+| **Rendezvous Robotics** | GNC Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408587009)** |
+| **Robinhood** | Security Risk Management Intern (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Spring 2028 (preferred) · 🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;16 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970)** |
+| **Rocket Lab** | Propulsion Analyst Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | New York, NY | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355695009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | Phoenix, Arizona | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009)** |
 | **RTX** | Advanced Measurements Research and Development Intern (Summer 2027) (Onsite) | US-CT-MIDDLETOWN-220A | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurements-Research-and-Development-Intern--Summer-2027---Onsite-_01864777)** |
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Sep&nbsp;14 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049)** |
 | **Dow Jones** | Research Analyst Intern - Summer Internship Program | Houston, TX | Sep&nbsp;14 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55298)** |
 | **Formlabsinternships** | Materials Intern (Summer 2027) | Somerville, MA | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8200036)** |
 | **Graham Capital Management** | 2027 Graham Capital Summer Internship – CT / NYC | New York, New York; Norwalk, Connecticut | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4721074005?gh_jid=4721074005)** |
 | **National Life** | Customer Experience and Transformation Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX; Montpelier, VT | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009)** |
-| **National Life** | Market Research Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX; Montpelier, VT | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
+| **National Life** | Market Research Intern<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT; Addison, TX | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
 | **Robinhood** | Crypto Partnership Intern (Summer 2027)<br><sub>🎓 Expected Winter 2027 graduation (stated) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710)** |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187)** |
 | **Robinhood** | People Partner Intern (Summer 2027)<br><sub>🎓 Current students (preferred)</sub> | New York, NY | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614)** |
@@ -58,11 +65,11 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Coinbase** | Policy Intern<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Sep&nbsp;8 | **[Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556)** |
 | **Coinbase** | Sales Intern | Hybrid - New York, NY | Sep&nbsp;8 | **[Apply](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551)** |
 | **Formlabsinternships** | Global Sourcing Intern (Summer 2027) | Somerville, MA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8186605)** |
+| **ID.me** | Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **ID.me** | Summer Intern 2027 - General Program<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003)** |
-| **ID.me** | Summer Intern 2027 - Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009)** |
-| **RF-SMART** | Product Strategy Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Jacksonville, Florida | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008)** |
+| **RF-SMART** | Product Strategy Intern<br><sub>🎓 Current students (stated)</sub> | Jacksonville, FL | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008)** |
 | **RF-SMART** | SaaS Sales Internship - Summer 2027<br><sub>🎓 Current students (required)</sub> | Jacksonville, Florida | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008)** |
 | **RTX** | Systems Co-op | Cedar Rapids, IA | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Spring-Summer-Co-Op---Systems---AVI-MIL-FMS-DAS_01872835)** |
 | **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate & MBA | San Jose, CA | Sep&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000148348049)** |
@@ -97,7 +104,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Greenville, SC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380557009)** |
 | **ARCO a Family of Construction Companies** | Construction Superintendent Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Charleston, SC | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380734009)** |
 | **Google** | Research Intern - PhD | Palo Alto, CA; Cambridge, MA +23 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/86701057991680710)** |
-| **Vertiv** | Product Marketing Intern | Delaware, OH | Aug&nbsp;21 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046)** |
 | **TikTok** | Product Solutions and Operations Intern - Commerce Ads | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673340525029673221)** |
 | **TikTok** | Product Operations Intern - TikTok Shop Apps and API | Seattle, WA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7669705525866383621)** |
 | **Capital One** | Analyst Early Internship Program - Summer 2027 | McLean, VA | Aug&nbsp;12 | **[Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Analyst-Early-Internship-Program---Summer-2027_R244231)** |

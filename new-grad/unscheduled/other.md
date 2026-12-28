@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **296 open roles** · newest first
+[← All listings](../../README.md) · **297 open roles** · newest first
 
-[All](../unscheduled.md) 2,858 &nbsp;·&nbsp; [💻 Software & IT](software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -65,6 +65,7 @@
 | **DaVita** | Hospital Services Strategy and Operations Analyst | Denver, CO | Dec&nbsp;15 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033)** |
 | **SciTec** | Associate / Staff Systems Analyst | Aurora, CO | Dec&nbsp;14 | **[Apply](https://apply.workable.com/scitec/j/5BD21FA431/apply)** |
 | **CIS Secure** | Modeling and Simulation Analyst | Aberdeen Proving Ground, MD | Dec&nbsp;10 | **[Apply](https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false)** |
+| **NVIDIA** | Research Scientist New Grad - Advanced Packaging | Santa Clara, CA | Dec&nbsp;10 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378)** |
 | **Amentum** | Geophysical Analyst - Junior | Dahlgren, VA | Dec&nbsp;9 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Geophysical-Analyst--Jr_R0177546)** |
 | **Becton Dickinson** | Distribution Optimization Analyst | Four Oaks, NC | Dec&nbsp;9 | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033)** |
 | **ByteDance** | Research Scientist New Grad - Multiple Teams | San Jose, CA | Dec&nbsp;8 | **[Apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail)** |

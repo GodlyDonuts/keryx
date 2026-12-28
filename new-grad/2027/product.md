@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../2027.md) 1,201 &nbsp;·&nbsp; [💻 Software & IT](software.md) 879 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 23 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 90 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 113 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 49
+[All](../2027.md) 1,201 &nbsp;·&nbsp; [💻 Software & IT](software.md) 889 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 88 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,858 open roles** · newest first
+[← All listings](../README.md) · **2,882 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 813 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 441 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 649 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 297
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **DigiFlight** | Software Engineer L1 | Fort Meade, MD | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1)** |
+| **IBM** | Research Scientist - AI foundations | Cambridge, MA | Dec&nbsp;28 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303)** |
 | **Oceaneering** | Electrical Engineer 1 | Houston, TX | Dec&nbsp;28 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218)** |
 | **Petmate** | Associate Product Manager - Consumer Goods | Arlington, TX | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1)** |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200)** |
@@ -132,7 +134,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Lockheed Martin** | Component Engineer Associate Early Career - Space | Littleton, CO | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477853198)** |
 | **Lockheed Martin** | Data Analyst Early Career | Fort Worth, TX | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012766)** |
 | **Lockheed Martin** | Data Analyst Early Career - GRS/Core-LMLS Aero Segment | Fort Worth, TX | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012796)** |
-| **Lockheed Martin** | Data Scientist Asc – Early Career | Fort Worth, TX | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477990513)** |
 | **Lockheed Martin** | DevSecOps Software Engineer - RMS Core | Mt Laurel Township, NJ | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476521323)** |
 | **Lockheed Martin** | Early Career Software Engineer - F35 Displays Applications | Fort Worth, TX | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476225665)** |
 | **Lockheed Martin** | Electrical Engineer Early Career - RMS Core | Owego, NY | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477784508)** |
@@ -187,6 +188,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Lilac Solutions** | Applied AI Engineer | Berkeley, CA | Dec&nbsp;24 | **[Apply](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56)** |
 | **SAIC** | Electrical Engineer | Middletown, RI | Dec&nbsp;24 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291)** |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219<br><sub>🎓 Graduating Dec 2026–Aug 2027 (stated)</sub> | San Diego, CA | Dec&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6)** |
+| **United Mailing Services** | Entry-Level Data Analyst | Brookfield, WI | Dec&nbsp;24 | **[Apply](https://unitedmailingservices.bamboohr.com/careers/48/)** |
 | **AFL** | Business Intelligence Developer | Duncan, SC | Dec&nbsp;23 | **[Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c)** |
 | **Aflac** | IT Data Engineer 1 - AI/LLM | Remote in USA | Dec&nbsp;23 | **[Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/?ats=successfactors)** |
 | **Analog Devices** | Systems Integration Engineer | Wilmington, MA | Dec&nbsp;23 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineer_R266634)** |
@@ -397,6 +399,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Northrop Grumman** | Associate Software Engineer/Software Engineer | Manhattan Beach, CA | Dec&nbsp;16 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670)** |
 | **Northrop Grumman** | Associate Software Engineer/Software Engineer | Manhattan Beach, CA | Dec&nbsp;16 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666)** |
 | **NVIDIA** | Research Scientist - LLM and Foundation Model | Santa Clara, CA; Westford, MA | Dec&nbsp;16 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505)** |
+| **NVIDIA** | Research Scientist - Robotics Research | Seattle, WA | Dec&nbsp;16 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792)** |
 | **Red Cat Holdings** | Junior Autonomy and Applied AI Software Engineer | Fort Pierce, FL | Dec&nbsp;16 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464)** |
 | **Red Hawk Technologies** | AI Engineer Entry Level | Remote in USA | Dec&nbsp;16 | **[Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level)** |
 | **RTX** | Embedded Software Engineer | Cedar Rapids, IA | Dec&nbsp;16 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095)** |
@@ -452,6 +455,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Oracle** | Core Infrastructure Engineer 2 | Nashville, TN | Dec&nbsp;15 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976)** |
 | **Peraton** | Physical Scientist/Software Developer | John C. Stennis Space Center, MS | Dec&nbsp;15 | **[Apply](https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us)** |
 | **Peraton** | Physical Scientist/Software Developer | John C. Stennis Space Center, MS | Dec&nbsp;15 | **[Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false)** |
+| **Roblox** | Machine Learning Engineer – Early Career | San Mateo, CA | Dec&nbsp;15 | **[Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186)** |
 | **RTX** | Electrical Design Engineer - Traffic Surveillance | Melbourne, FL | Dec&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Electrical-Design-Engineer---Traffic-Surveillance--ONSITE-_01894686)** |
 | **SpaceX** | Full Stack Software Engineer (CI/CD) - CI/CD | Hawthorne, CA | Dec&nbsp;15 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8987261002)** |
 | **Super Micro Computer** | Software Engineer | San Jose, CA | Dec&nbsp;15 | **[Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors)** |
@@ -492,10 +496,10 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Amazon** | Systems Development Engineer | Seattle, WA; Arlington, VA | Dec&nbsp;11 | **[Apply](https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us)** |
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Dec&nbsp;11 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1)** |
 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://jobs.apple.com/en-us/details/200698930)** |
-| **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
-| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
+| **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
+| **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980510002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980511002)** |
 | **BNSF Railway** | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA | Dec&nbsp;11 | **[Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-%28Remote-US%29-US-76131/1413334400/?ats=successfactors)** |
@@ -506,9 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **DMC Engineering** | Entry Level Software Engineer | Seattle, WA; Chicago, IL | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008)** |
 | **DMC Engineering** | Entry Level Software Engineer | Seattle, WA; Chicago, IL | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008)** |
 | **DMC Engineering** | Entry Level Software Engineer - University of Dayton | Seattle, WA; Chicago, IL | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008)** |
-| **Hunter Douglas** | Associate Manufacturing Engineer | Broomfield, CO | Dec&nbsp;11 | **[Apply](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003)** |
-| **Intetics** | Data Surveyor | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/A9705ADC16/apply)** |
-| **Intetics** | Field Data Researcher | Detroit, MI | Dec&nbsp;11 | **[Apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply)** |
-| **Komatsu** | Software Engineer | Franklin, PA | Dec&nbsp;11 | **[Apply](https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

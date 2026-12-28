@@ -1,8 +1,8 @@
 # Winter 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **15 open roles** · newest first
+[← All listings](../../README.md) · **16 open roles** · newest first
 
-[All](../winter-2027.md) 94 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 36 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 95 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 36 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@
 |---|---|---|---:|---|
 | **Neptune Medical** | FPGA and Embedded Vision Engineer Co-op | Burlingame, CA | Dec&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005)** |
 | **UntilLabs** | Hardware Intern - Instrument Fabrication | California | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply)** |
+| **QuEra Computing** | Photonics Data Engineer Intern - Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **GrayMatter Robotics** | Robotics Engineering Intern: Systems & Applications | Carson, CA | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b/application?embed=true)** |
 | **SK hynix** | Embedded Software Engineer Intern | San Jose, CA | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009)** |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, California | Nov&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded)** |

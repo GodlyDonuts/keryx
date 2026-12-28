@@ -1,13 +1,17 @@
 # Internships with no season listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **340 open roles** · newest first
+[← All listings](../../README.md) · **346 open roles** · newest first
 
-[All](../unscheduled.md) 3,850 &nbsp;·&nbsp; [💻 Software & IT](software.md) 801 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,409 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 806
+[All](../unscheduled.md) 3,890 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,426 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Avynera Studios** | Electrical Engineering Intern | Milpitas, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3265862b2cc6cccfe788f4?utm_campaign=1048&utm_source=git) |
+| **Morph** | Electrical Engineering Intern | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ae45a6bd45dc30fb7d2f8e9?utm_campaign=1048&utm_source=git) |
+| **Nexiora Holdings** | Automation & Electrical Engineering Intern | New York City metropolitan area | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3267504eb7c84abddacdc5?utm_campaign=1048&utm_source=git) |
+| **X, The Moonshot Factory** | 2027 PhD Residency - Physical ML & Hardware-in-the-Loop for AI (Future of Compute) | Mountain View, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a61c22eab14335fc0f19788?utm_campaign=1048&utm_source=git) |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, California | Dec&nbsp;27 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385)** |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
 | **L3Harris Technologies** | Electrical Engineer Intern | Clifton, NJ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af82a6c86a9b19681af7f9e?utm_campaign=1048&utm_source=git) |
@@ -18,8 +22,9 @@
 | **L3Harris Technologies** | Electrical Engineering Intern (Salt Lake City, UT) | Salt Lake City, UT | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af82a554ddfc50167b960f3?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b140bbf77e3753873e205a6?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Electrical Engineering Intern | Londonderry, NH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b140bafb9c61e97cf3d1e0d?utm_campaign=1048&utm_source=git) |
-| **Microsoft** | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | Dec&nbsp;27 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557073455)** |
+| **Powell** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263)** |
 | **Powell** | Electrical Engineering Intern | Houston, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31a8d94eb7c84abddabfbc?utm_campaign=1048&utm_source=git) |
+| **Powell** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8264)** |
 | **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5?utm_campaign=1048&utm_source=git) |
 | **Structavia Consulting Engineers** | Electrical Engineer Intern | Chelmsford, Massachusetts | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b318fd576ff64cd1eb4b69a?utm_campaign=1048&utm_source=git) |
 | **VAA LLC** | Electrical Engineering Intern – Summer | Minneapolis, MN | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa41fe48275e3a21175f091?utm_campaign=1048&utm_source=git) |
@@ -284,6 +289,7 @@
 | **Micron Technology** | Intern - SSD Firmware - CICD | Longmont-MAX, CO | — | **[Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Longmont-MAX--Office-CO/Intern---SSD-Firmware---CICD_JR114542)** |
 | **Micron Technology** | Intern - YE-Electrical Failure Analysis Engineer | Boise, ID - ID1 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538)** |
 | **Microsoft** | Research Intern - Firmware Security | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557075140)** |
+| **Microsoft** | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557073455)** |
 | **Moog** | Intern, Electrical Engineering | Buffalo, NY | — | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-19569)** |
 | **National Laboratory of the Rockies** | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distr… | Golden, CO | — | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676)** |
 | **National Laboratory of the Rockies** | Graduate/PhD Graduate Intern: Electrical Engineering – Power Electronics and Grid Modeling | Golden, CO | — | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648)** |

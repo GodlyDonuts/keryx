@@ -380,6 +380,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Beli",
+      "key": "ashby:beli",
+      "slug": "Beli"
+    },
+    {
+      "ats": "ashby",
       "company": "Pryzm",
       "key": "ashby:belisar",
       "slug": "belisar"
@@ -10426,6 +10432,14 @@
     },
     {
       "ats": "oracle",
+      "company": "ICU Medical",
+      "host": "eduu.fa.us2.oraclecloud.com",
+      "key": "oracle:eduu.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "eduu"
+    },
+    {
+      "ats": "oracle",
       "company": "BXP, Inc.",
       "host": "edxn.fa.us2.oraclecloud.com",
       "key": "oracle:edxn.fa.us2.oraclecloud.com:cx_4001",
@@ -19640,10 +19654,10 @@
     },
     {
       "ats": "workday",
-      "company": "Frost",
+      "company": "Frost Bank",
       "host": "frostbank.wd5.myworkdayjobs.com",
       "key": "workday:frostbank.wd5.myworkdayjobs.com:frostbank:external",
-      "site": "External",
+      "site": "external",
       "slug": "frostbank",
       "wd": "wd5"
     },

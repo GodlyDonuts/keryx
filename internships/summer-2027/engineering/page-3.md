@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,046 open roles** · newest first
+[← All listings](../../../README.md) · **1,055 open roles** · newest first
 
-[All](../../summer-2027.md) 4,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,498 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 969 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 99 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
+[All](../../summer-2027.md) 4,988 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,501 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 972 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 98 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 185 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 709
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Stanley Black & Decker** | Engineering Co-Op; Summer and Fall 2027 | Valley City, OH | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850)** |
+| **Stanley Black & Decker** | Engineering Intern, Industrial Design 3D Surfacing - Summer 2027 | Valley City, OH | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Engineering-Intern--Industrial-Design-3D-Surfacing---Summer-2027_REQ-1000052712)** |
+| **Stanley Black & Decker** | Engineering Intern, Prototyping - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Intern--Prototyping---Summer-2027_REQ-1000052890)** |
+| **Stanley Black & Decker** | Industrial Design Engineering Intern - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666)** |
+| **Stanley Black & Decker** | Packaging Engineering Intern - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823)** |
+| **Stanley Black & Decker** | Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821)** |
+| **Stanley Black & Decker** | PMO Engineering Intern – Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705)** |
+| **STV** | Civil Engineering Intern - Summer 2027 | Briarcrest Drive, Bryan, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Briarcrest-Drive-Bryan-Texas/Civil-Engineering-Intern---Summer-2027_JR6349-1)** |
+| **STV** | Civil Engineering Intern - Summer 2027 | Harrisburg, Pennsylvania | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Harrisburg-Pennsylvania/Civil-Engineering-Intern---Summer-2027_JR6196)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Boston, Massachusetts | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Boston-Massachusetts/Civil-Engineering-Intern---Summer-2027_JR6534)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Franklin, Tennessee | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Franklin-Tennessee/Civil-Engineering-Intern---Summer-2027_JR6001-1)** |
 | **STV** | Civil Engineering Intern - Summer 2027 | Waco, Texas | — | **[Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Waco-Texas/Civil-Engineering-Intern---Summer-2027_JR6431)** |
