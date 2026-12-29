@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **54 open roles** · newest first
+[← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../spring-2027.md) 342 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 46 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -27,6 +27,7 @@
 | **Power Digital** | B2B Copywriting Intern, Spring 2027<br><sub>🎓 Current students (required)</sub> | Remote - United States | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007)** |
 | **Formlabsinternships** | Build Team Intern (Winter/Spring 2027) | Somerville, MA | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911)** |
 | **Rivet Industries** | Intern, XR Team (Winter/Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Bellevue, WA | Nov&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf)** |
+| **EFI Foundation** | Research Intern or Research Fellow, Spring 2027 | Washington, District of Columbia | Nov&nbsp;20 | **[Apply](https://efifoundation.bamboohr.com/careers/43/)** |
 | **AppLovin** | Platform Partnerships Intern<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated)</sub> | Palo Alto, CA | Nov&nbsp;18 | **[Apply](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006)** |
 | **Four Hands** | Marketing Intern<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Nov&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/fourhands/jobs/4509551009)** |
 | **Rivian** | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Nov&nbsp;17 | **[Apply](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us)** |

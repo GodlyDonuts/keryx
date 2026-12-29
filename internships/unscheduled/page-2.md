@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,890 open roles** · newest first
+[← All listings](../../README.md) · **3,916 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 346 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,426 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,437 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,29 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/310299)** |
+| **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Baltimore, MD | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310297)** |
+| **Olsson** | Civil Engineering Internship - Rail Traffic | Irvine, CA | Dec&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5511437008)** |
+| **Olsson** | Student Internship - Geotechnical | Fayetteville, AR | Dec&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5504228008)** |
+| **Oscar Health** | Technical Product Manager Intern<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;15 | **[Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484122)** |
+| **RR Donnelley** | IT Support Engineer Summer Intern | Wheeling, WV | Dec&nbsp;15 | **[Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000167310099)** |
+| **Sundt** | Central District Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | TX | Dec&nbsp;15 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12119)** |
+| **Sundt Construction** | Central District Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | TX | Dec&nbsp;15 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/12119)** |
+| **WindBorne Systems** | Electrical Engineering Intern (Sourcing/Manufacturing) | Redwood City, CA | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a)** |
+| **Woven** | Machine Learning Platform Engineer (Internship)<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | Dec&nbsp;15 | **[Apply](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c)** |
+| **AECOM** | Structural Engineering Intern | Providence, RI | Dec&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039749)** |
+| **City of Greeley** | Intern (II-III) - AI Development and Testing<br><sub>🎓 Current students (stated)</sub> | Greeley, CO | Dec&nbsp;14 | **[Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857)** |
+| **Cubit Capital** | Dream Internship | Billerica, MA | Dec&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/reframesystems/884c94f5-d61a-4721-bffb-9cb1fe809f91)** |
+| **Empire State Realty Trust** | OTA Sales Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;14 | **[Apply](https://jobs.lever.co/esrtreit/d6b5fe16-474c-4a48-8433-6f6151e429c0)** |
+| **Endeavour** | Mechatronics Engineer Intern<br><sub>🎓 Current students (stated)</sub> | United States (Remote) | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009)** |
+| **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform, ML & AI<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009)** |
+| **First Horizon Bank** | Information Technology Intern<br><sub>🎓 Graduating May 2027–Dec 2028 (stated)</sub> | Memphis, TN | Dec&nbsp;14 | **[Apply](https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1968)** |
+| **GoFundMe** | Product Design Intern (2027) | San Francisco, CA | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503)** |
+| **Guardify** | Software Engineering Intern | Omaha, Nebraska | Dec&nbsp;14 | **[Apply](https://guardify.recruitee.com/o/software-engineering-intern-1)** |
+| **Keyfactor** | Software Development Intern, Analytics & AI | United States (Remote) | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004)** |
+| **Metropolitan St. Louis Sewer District** | Engineering Intern<br><sub>🎓 Current students (required)</sub> | Saint Louis, MO | Dec&nbsp;14 | **[Apply](https://fa-eudi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100472)** |
+| **Navy Federal** | Intern - Year Round (HR Data Risk Governance)<br><sub>🎓 Current students (required)</sub> | Vienna, VA | Dec&nbsp;14 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253)** |
+| **New York ISO** | Intern - External Communications<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nyisointernships/jobs/5325990007)** |
 | **New York ISO** | Intern - Market Training<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nyisointernships/jobs/5325976007)** |
 | **New York ISO** | Intern - Regulatory Affairs<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nyisointernships/jobs/5325994007)** |
 | **Smartsheet** | Revenue Operations Analytics Internship<br><sub>🎓 Graduating 2028–2029 (stated) · 🎓 Current students (stated)</sub> | Bellevue, WA | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422)** |
@@ -20,7 +43,6 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **YETI** | Technology Business Analyst Intern | Austin, Texas | Dec&nbsp;14 | **[Apply](https://yeticoolers.wd5.myworkdayjobs.com/YETI/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563)** |
 | **Gentherm** | Engineering Intern | Racine, WI | Dec&nbsp;13 | **[Apply](https://careers.gentherm.com/job/Racine-Engineering-Intern-WI-53403/606889017/)** |
 | **Micron Technology** | Intern - Data Science, SMAI | Boise, ID - Main Site | Dec&nbsp;12 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444)** |
-| **Symbotic** | Intern- Software Engineer, Front-End | Austin, TX | Dec&nbsp;12 | **[Apply](https://www.symbotic.com/careers/jobs/R8567/)** |
 | **AECOM** | Civil Engineering Intern | Grand Rapids, MI | Dec&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000166733920)** |
 | **AECOM** | Engineering Intern II | Honolulu, HI | Dec&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000166707619)** |
 | **AECOM** | Rail Engineering Intern | Chicago, IL | Dec&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000166735427)** |
@@ -134,7 +156,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **RAVE Aerospace** | Intern - Product Support Engineering | Brea | Dec&nbsp;8 | **[Apply](https://apply.workable.com/raveaerospace/j/567199A75F/)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, FL | Dec&nbsp;8 | **[Apply](https://jobs.renesas.com/job/intern-process-engineer-in-palm-bay-florida-united-states-jid-7748)** |
 | **Renesas Electronics** | Intern, Process Engineer | Palm Bay, Florida | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959)** |
-| **Samsung Semiconductor** | Intern - Generative AI Software Engineer | San Diego, CA +1 | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
+| **Samsung** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scra… | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003)** |
 | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | Dec&nbsp;8 | **[Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd)** |
 | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017276176)** |
 | **AbbVie** | 2027 Drug Product Design and Development Intern (PhD) | North Chicago, IL | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017282886)** |
@@ -251,7 +273,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Lucid Motors** | Sales Operations Intern<br><sub>🎓 Current students (stated)</sub> | Amsterdam, NH | Dec&nbsp;2 | **[Apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007)** |
 | **Mayo Clinic** | Intern- Computational Pathology and AI<br><sub>🛂 No visa sponsorship</sub> | Rochester, MN | Dec&nbsp;2 | **[Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828)** |
 | **Minitab** | Accounting (Accounts Receivables) Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200386003)** |
-| **Minitab** | DevOps Software Engineering Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
+| **Minitab** | DevOps Software Engineering Intern | State College, PA | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
 | **Quest Diagnostics** | Summer Intern - Biomedical Engineering | Lenexa, KS | Dec&nbsp;2 | **[Apply](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75263)** |
 | **Sundt** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12026)** |
 | **Sundt Construction** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/12026)** |
@@ -443,7 +465,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Samsung** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)** |
 | **Samsung** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)** |
 | **Samsung** | Intern, HBM Memory Architecture<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911)** |
 | **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;18 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11911)** |
 | **Toyota Research Institute** | Robotics Intern, Program Management and Operations<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;18 | **[Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8)** |
@@ -488,27 +510,5 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Intuitive Surgical** | Clinical Research Engineering Intern | Sunnyvale, CA | Nov&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161896920)** |
 | **Intuitive Surgical** | Clinical Research Engineering Intern | Sunnyvale, CA | Nov&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161861679)** |
 | **Intuitive Surgical** | Mechanical Engineering Intern | Blacksburg, VA | Nov&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000161896235)** |
-| **Lunar Energy** | Power Electronics Test Intern<br><sub>🎓 Current students (preferred)</sub> | Mountain View, CA | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004)** |
-| **Minitab** | Software Engineering Intern | State College, Pennsylvania | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003)** |
-| **Nokia** | New Product Introduction (NPI) Specialist Co-Op | United States | Nov&nbsp;16 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41935)** |
-| **Nokia** | New Product Introduction (NPI) Specialist Intern | United States | Nov&nbsp;16 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41999)** |
-| **Rockland Trust** | Part Time IMG Research Summer Intern<br><sub>🎓 Current students (stated)</sub> | Rockland, MA | Nov&nbsp;16 | **[Apply](https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/3069)** |
-| **Toyota Research Institute** | Robotics Intern, Spatial Intelligence for Robotics<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;16 | **[Apply](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e)** |
-| **Toyota Research Institute** | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | Nov&nbsp;16 | **[Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3)** |
-| **Xometry** | Sales Intern<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (stated)</sub> | North Bethesda, MD | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/xometry/jobs/5296555007)** |
-| **Xometry** | Sales Intern<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (stated)</sub> | Lexington, KY | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/xometry/jobs/5296559007)** |
-| **AECOM** | Civil Engineering Intern - Civil & GET | Perth, WA, au | Nov&nbsp;15 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000161691198)** |
-| **ICONIQ Capital** | 2027 Data & Analytics Intern<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York | Nov&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973)** |
-| **ICONIQ Capital** | 2027 Tax Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969)** |
-| **Northwell Health** | Emerging Technology & AI Internship<br><sub>🎓 Current students (stated)</sub> | New Hyde Park, Nassau | Nov&nbsp;15 | **[Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746)** |
-| **VIAVI** | Software Engineering Co-op | Germantown, MD | Nov&nbsp;15 | **[Apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1)** |
-| **H.B. Fuller** | Process Engineering Intern | Covington, GA | Nov&nbsp;14 | **[Apply](https://jobs.hbfuller.com/job/fridley/process-engineering-intern/541/100145675120)** |
-| **Moog** | Intern, Electrical Engineering | Buffalo, NY | Nov&nbsp;14 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-20268)** |
-| **Northrop Grumman** | 2027 Manufacturing Engineering Intern - Sunnyvale CA | United States-California-Sunnyvale | Nov&nbsp;14 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Manufacturing-Engineering-Intern---Sunnyvale-CA_R10260394)** |
-| **Northrop Grumman** | 2027 Materials & Process Engineering Intern - Northridge CA | United States-California-Northridge | Nov&nbsp;14 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526)** |
-| **AECOM** | Civil Engineering Intern | Waterloo, IA | Nov&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000161502085)** |
-| **AECOM** | Traffic Engineering Intern | Columbus, OH | Nov&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000161561210)** |
-| **ASML** | Internship - EUV Data Science and Analytics | Austin, TX | Nov&nbsp;13 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717)** |
-| **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Nov&nbsp;13 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356548)** |
 
 Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-3.md)

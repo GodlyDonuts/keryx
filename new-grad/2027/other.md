@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔬 Research & business
 
-[← All listings](../../README.md) · **48 open roles** · newest first
+[← All listings](../../README.md) · **50 open roles** · newest first
 
-[All](../2027.md) 1,201 &nbsp;·&nbsp; [💻 Software & IT](software.md) 889 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 88 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2027.md) 1,204 &nbsp;·&nbsp; [💻 Software & IT](software.md) 892 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 86 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,7 +14,9 @@
 | **TikTok** | Global Product Strategy & Operation Graduate (Scaled Growth ) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7f600aad9ff00c26badce0?utm_campaign=Product%20Management&utm_source=1103) |
 | **TikTok** | Logistics Product Strategy & Operations Graduate - 2027 Start (MBA) | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4d5dbfbd3c7230fb19db?utm_campaign=Product%20Management&utm_source=1103) |
 | **Fidelity Investments** | April 2027 - Leap Systems Analyst | Westlake, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b0de0704ecd54c2a7ecbc29?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Anduril Industries** | 2027 Early Career Business Operations Analyst - Connected Warfare | Costa Mesa, CA | Dec&nbsp;16 | [View on Jobright](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Ramp** | Sales Development Representative / New Grad<br><sub>🎓 Graduating 2027 or later (stated)</sub> | New York, NY (HQ) | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88)** |
+| **DMC Engineering** | Business Analyst (Texas A&M Spring 2027) | Chicago, Illinois | Dec&nbsp;15 | [View on Jobright](https://jobright.ai/jobs/info/6b2160027f1a1669054ce77e?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Affirm** | Social Media Specialist - Community, Early Career (SF)<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | San Francisco, California | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | New York - New York City | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Massachusetts - Boston | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec)** |

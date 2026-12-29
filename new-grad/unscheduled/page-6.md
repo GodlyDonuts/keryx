@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,882 open roles** · newest first
+[← All listings](../../README.md) · **2,929 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,46 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Innodata** | Generative AI Associate | Alabama | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248527009)** |
+| **Innodata** | Generative AI Associate | Iowa | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266665009)** |
+| **Innodata** | Generative AI Associate | Mississippi | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266622009)** |
+| **Innodata** | Generative AI Associate | Louisiana | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266660009)** |
+| **Innodata** | Generative AI Associate | Minnesota | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248763009)** |
+| **Innodata** | Generative AI Associate | Vermont | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248783009)** |
+| **Innodata** | Generative AI Associate | Oklahoma | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248689009)** |
+| **Innodata** | Generative AI Associate | Wisconsin | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248754009)** |
+| **Innodata** | Generative AI Associate | Louisiana | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248703009)** |
+| **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
+| **Quantiq** | Hardware Developer- New Graduate | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
+| **Quantiq** | Software Developer- New Graduate | Austin, TX | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
+| **Viridien** | Seismic Imaging Analyst | Houston, TX | Jun&nbsp;11 | **[Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Seismic-Imaging-Analyst_JR101333-2)** |
+| **AQR Capital Management** | Portfolio Implementation Analyst - Stock Selection | Greenwich, CT | Jun&nbsp;10 | **[Apply](https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183)** |
+| **Aspida** | Hedging Analyst | Durham, NC | Jun&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4045074)** |
+| **Evolver** | Generative AI Engineer - Python | Palo Alto, CA | Jun&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/evolver/jobs/4092111009)** |
+| **Ensign-Bickford Aerospace & Defense Company** | Electronics Development Engineer | Simsbury, CT | Jun&nbsp;9 | **[Apply](https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Electrical-Development-Engineer_REQ107160)** |
+| **GlobalFoundries** | Senior Design Engineer | Austin, TX; Santa Clara, CA +1 more | Jun&nbsp;9 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Santa-Clara/Senior-Staff-Design-Engineer_JR-2602578)** |
+| **Super Micro Computer** | Software Engineer | San Jose, CA | Jun&nbsp;9 | **[Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors)** |
+| **EXL** | Data Scientist Associate | United States | Jun&nbsp;8 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15323)** |
+| **Markon** | Software Engineer 0 | Fort Meade, MD | Jun&nbsp;8 | **[Apply](https://markonsolutions.jibeapply.com/jobs/8403?icims=1&lang=en-us)** |
+| **Markon** | Software Engineer Level 0 | Odenton, MD | Jun&nbsp;8 | **[Apply](https://careers-markon.icims.com/jobs/8403/job?mobile=true&needsRedirect=false)** |
+| **Tesla** | Data Collection Operator - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/253975)** |
+| **Tesla** | Data Collection Operator - Optimus | Dallas, TX | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/271842)** |
+| **Tesla** | Electrical Hardware Validation Engineer - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/252030)** |
+| **Tesla** | Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/244485)** |
+| **Tesla** | Software Engineer - Traction Control - Chassis Controls | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/240332)** |
+| **Virtu Financial** | Quantitative Strategist | Austin, TX | Jun&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/4205353002)** |
+| **ByteDance** | Research Scientist - Seed AI Foundation Model Infrastructure | Seattle, WA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623552015124154629/detail)** |
+| **ByteDance** | Research Scientist - Seed Large Language Model | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623536303630469381/detail)** |
+| **ByteDance** | Research Scientist - Seed Model - Speech | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623548379708197125/detail)** |
+| **ByteDance** | Research Scientist Graduate - Multiple Teams | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623525222555961605/detail)** |
+| **ByteDance** | Research Scientist Graduate - Seed Vision Foundation Model | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623543228228536581/detail)** |
+| **ByteDance** | Research Scientist in AI Foundation Model Infrastructure - Seed - PhD | Seattle, WA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623550778255165701/detail)** |
+| **ByteDance** | Research Scientist in Multimodal Interaction and World Model | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623543401908848949/detail)** |
 | **ByteDance** | Research Scientist in Multimodal Interaction and World Model – Graduates - Seed | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623545710681016581/detail)** |
 | **ByteDance** | Research Scientist in Speech Foundation Model - Seed | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623545981743286533/detail)** |
 | **ByteDance** | Research Scientist Vision Foundation Model - Seed | San Jose, CA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623540885834107189/detail)** |
 | **NVIDIA** | Cell Modeling and Verification Engineer New Grad | Santa Clara, CA | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cell-Modelling-and-Verification-Engineer---New-College-Grad-2026_JR2011631)** |
+| **NVIDIA** | Software Engineer New Grad - Hardware Tools and Methodology | Santa Clara, CA | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659)** |
 | **ByteDance** | Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629126645119650101/detail)** |
 | **ByteDance** | Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program | Seattle, WA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629125488116451637/detail)** |
 | **ByteDance** | Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629126608919382277/detail)** |
@@ -25,6 +61,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TransMarket Group** | Junior Quantitative Trader | Chicago, IL | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151574007?gh_jid=5151574007)** |
 | **Apple** | SoC Physical Design Methodology Engineer | Beaverton, OR | Jun&nbsp;1 | **[Apply](https://jobs.apple.com/en-us/details/200665555)** |
 | **Micron Technology** | New College Grad - DRAM Design Engineer | Boise, ID - Main Site | Jun&nbsp;1 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR103089)** |
+| **Headlands Tech Holdings** | Quantitative Researcher – New Grad | Amsterdam; Chicago +2 more | May&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |
 | **Peraton** | Junior Software Engineer | Annapolis Junction, MD | May&nbsp;29 | **[Apply](https://careers-peraton.icims.com/jobs/147065/job?mobile=true&needsRedirect=false)** |
 | **Apogee Engineering** | Junior Systems Architect | Wright-Patterson AFB, OH | May&nbsp;28 | **[Apply](https://careers-apogeeusa.icims.com/jobs/1447/job?mobile=true&needsRedirect=false)** |
 | **Nightwing Intelligence Solutions** | Software Engineer - Full Stack | Dulles, VA | May&nbsp;28 | **[Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer---Full-Stack_JR101686)** |
@@ -64,6 +101,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Invisible Technologies** | AI Training Generalist - AI Trainer | Remote in USA | May&nbsp;12 | **[Apply](https://job-boards.eu.greenhouse.io/agency/jobs/4864010101)** |
 | **Invisible Technologies** | AI Training Generalist - AI Trainer | Remote in USA | May&nbsp;12 | **[Apply](https://job-boards.eu.greenhouse.io/agency/jobs/4864006101)** |
 | **NVIDIA** | DFT Engineer – New College Grad | Santa Clara, CA | May&nbsp;12 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/DFT-Engineer---New-College-Grad_JR2016865)** |
+| **NVIDIA** | Systems Software Engineer New Grad | Hillsboro, OR | May&nbsp;12 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083)** |
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;11 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
 | **Apple** | Analog Simulation/Environment Automation CAD Engineer | Sunnyvale, CA | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200656678)** |
 | **Apple** | ASIC Design and Integration Engineer – Silicon Security | Cupertino, CA | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200652710)** |
@@ -142,6 +180,13 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Valdes Architecture & Engineering** | Electrical Engineer - Entry Level | Lombard, IL | Jan&nbsp;2022 | **[Apply](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966)** |
 | **Palantir** | Software Engineer, New Grad | New York, NY | Jul&nbsp;2021 | **[Apply](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92)** |
 | **Palantir** | Software Engineer, New Grad | Denver, CO | Oct&nbsp;2020 | **[Apply](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Elk Grove, CA | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209089)** |
+| **9to9 Software Solutions** | Entry level software Developer | Copperhill, TN | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473)** |
+| **9to9 Software Solutions** | Entry level software Developer | Pittsburgh, PA | Sep&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209227)** |
+| **9to9 Software Solutions** | Entry Level .Net Developer | Louisville, CO | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047805)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Silver Creek, NY | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047363)** |
+| **9to9 Software Solutions** | Entry Level Java Developer | Portland, OR | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047567)** |
+| **9to9 Software Solutions** | Entry level software Developer | Randolph Air Force Base, TX | Jul&nbsp;2018 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Arizona City, AZ | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659664711)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | Flower Mound, TX | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659489800)** |
 | **AG Technologies** | Hiring Entry Level Software Engineer | San Francisco, CA | Sep&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999659380716)** |
@@ -183,6 +228,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **AG Technologies** | Hiring Entry Level Software Engineer | Dallas, TX | Feb&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/AGTechnologies1/108734797)** |
 | **Insilico Logix** | Entry Level Business Analyst | Old Bridge Township, NJ | Jan&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/InsilicoLogix/106414510)** |
 | **Insilico Logix** | Entry level Business Analyst | Old Bridge Township, NJ | Jan&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/InsilicoLogix/106417961)** |
+| **CACI** | Entry Level Software Engineer for DC Top Workplace 2014-2016! | Annapolis Junction, MD | Jan&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **DellFor Technologies** | Entry Level .Net Developer | Ohio, NY | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102104391)** |
 | **DellFor Technologies** | Entry Level .Net Developer | New Hampshire, OH | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102104086)** |
 | **DellFor Technologies** | Entry Level .Net Developer | Texas charter Township, MI | Nov&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/DellforTechnologies/102105123)** |
@@ -229,9 +275,10 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Beta Soft Systems** | Entry level Quality Assurance/ Software tester | California City, CA | Jul&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83880173)** |
 | **Beta Soft Systems** | Entry level and mid-level Business Analyst | California City, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83623937)** |
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
+| **Marlabs** | Entry Level Programmer Analyst | Piscataway Township, NJ | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/83216249)** |
 | **Beta Soft Systems** | Entry level Business Analyst | California City, CA | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83044399)** |
 | **Tech Tammina** | Quality Engineer - Entry Level | Morristown, TN | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/TecTammina/83059515)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
+| **Marlabs** | Entry Level Programmer / Developer | Piscataway Township, NJ | Apr&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/82334887)** |
 | **Amentum** | Early Career Mechanical Engineer | US-TN-Oak Ridge | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Jr-Level-Mechanical-Engineer----Hybrid-Remote-_R0159519)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171918-12)** |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **657 open roles** · newest first
+[← All listings](../../README.md) · **669 open roles** · newest first
 
-[All](../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Infineon Technologies** | Graduate Digital Design Engineer | San Jose, CA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972366947)** |
+| **Infineon Technologies** | Graduate Radiation Test Engineer | Leominster, MA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972103694)** |
+| **Infineon Technologies** | Graduate Test Development Engineer | Leominster, MA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972414360)** |
+| **Infineon Technologies** | Graduate Unit Test Engineer | Leominster, MA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808971993995)** |
+| **Infineon Technologies** | Senior Engineer Digital Design New Grad | San Jose, CA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972366951)** |
+| **Infineon Technologies** | Senior Engineer Digital IC Design | San Jose, CA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808961561769)** |
+| **Infineon Technologies** | Senior Systems Engineer New Grad | San Jose, CA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808969469814)** |
+| **Leonardo DRS** | Product Engineer | Dallas, TX | Dec&nbsp;28 | **[Apply](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors)** |
+| **Leonardo DRS** | Product Engineer New Grad | Dallas, TX | Dec&nbsp;28 | **[Apply](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors)** |
+| **Leonardo DRS** | Test Engineer 1 New Grad | Danbury, CT | Dec&nbsp;28 | **[Apply](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors)** |
+| **Micron Technology** | Engineer New Grad - Memory Innovation, Cmbu | San Jose, CA; Folsom, CA | Dec&nbsp;28 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172)** |
 | **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1)** |
 | **NIKSUN** | Junior Engineer - Products, Python | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1)** |
 | **Huntington Ingalls Industries** | Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors)** |
@@ -92,7 +103,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Analog Devices** | Design Evaluation Engineer - ATE Products | Wilmington, MA | Dec&nbsp;15 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362)** |
 | **Applied Materials** | Engineering Technician | Austin, TX | Dec&nbsp;15 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633441)** |
 | **Celestica** | Engineer Graduate Development Program - Program/Project Mgmt | San Jose, CA | Dec&nbsp;15 | **[Apply](https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors)** |
-| **Future Technologies** | Junior Engineer/Analyst | King George, VA | Dec&nbsp;15 | **[Apply](https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US)** |
 | **HavocAI** | Ground Vehicle Autonomy Integration Engineer | Austin, TX | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8/application?embed=true)** |
 | **Microchip Technology** | Engineer 1 - Layout - Layout | Allentown, PA | Dec&nbsp;15 | **[Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Allentown---Winchester-Rd/Engineer-I---Layout_R5346-26)** |
 | **Oracle** | Core Infrastructure Engineer 2 | Nashville, TN | Dec&nbsp;15 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974)** |
@@ -233,8 +243,10 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Bask Health** | Product Engineer New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply)** |
 | **Liquid AI** | Member of Technical Staff - Research Engineer - Omni | Boston, MA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true)** |
 | **SharkNinja** | Forward Deployed Engineer - Entry Level | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
+| **Shield AI** | Engineer II, Integration - New Grad - 6202 | Arlington, VA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989)** |
 | **Johns Hopkins Applied Physics Laboratory** | Algorithm Development Engineer | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/60916?icims=1&lang=en-us)** |
 | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst New Grad - ISRT and BMC2 Applications | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us)** |
+| **L3Harris Technologies** | Associate Systems Engineer | Carlsbad, CA | Nov&nbsp;10 | **[Apply](https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors)** |
 | **UL Solutions** | Engineer – Electric Meters | Durham, NC; Melville, NY | Nov&nbsp;10 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11244)** |
 | **AECOM** | Entry Level Civil Engineer | Minneapolis, MN SUITE 1100 800 | Nov&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000160722789)** |
 | **SpaceX** | New Graduate Engineer, Mechanical<br><sub>🎓 Graduating 2026–2027 (required)</sub> | McGregor, TX | Nov&nbsp;6 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002)** |
@@ -498,17 +510,5 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Micron Technology** | Design Engineer New Grad | San Jose, CA | Jul&nbsp;12 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Senior-Design-Engineer_JR105872)** |
 | **Micron Technology** | Design Engineer New Grad - Design Engineer - Non-Volatile Engineering Group | San Jose, CA | Jul&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Principal-Design-Engineer--NVEG_JR88223)** |
 | **Altera Corporation** | Physical Design Engineer | San Jose, CA | Jul&nbsp;9 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Physical-Design-Engineer_R02760)** |
-| **Tesla** | Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/276000)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Albany, New York | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304038009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer | Chicago, IL | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4303066009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Traffic Engineer | Cleveland, OH; Pittsburgh, PA | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302974009)** |
-| **Micron Technology** | New College Grad - Dry Etch Equipment Engineer | Boise, ID | Jul&nbsp;2 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Dry-Etch-Equipment-Engineer_JR97628)** |
-| **Micron Technology** | New College Grad - Product Yield Enhancement Engineer - High Bandwidth Memory | Boise, ID | Jul&nbsp;2 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Yield-Enhancement-Engineer--HBM_JR104805)** |
-| **Fujifilm** | Engineering Technician - Level depends on Skills Match | Hanover, NH | Jul&nbsp;1 | **[Apply](https://uscareers-fujifilm.icims.com/jobs/37311/job?mobile=true&needsRedirect=false)** |
-| **Gentex Corporation** | Machine Vision Development Engineer 1 | Holland, MI | Jul&nbsp;1 | **[Apply](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Machine-Vision-Development-Engineer-I_REQ026227)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Tyler, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294546009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Denver, Colorado | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4298885009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Milwaukee, WI | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Cleveland, OH | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

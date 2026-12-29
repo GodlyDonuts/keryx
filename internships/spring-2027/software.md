@@ -1,8 +1,8 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **62 open roles** · newest first
+[← All listings](../../README.md) · **60 open roles** · newest first
 
-[All](../spring-2027.md) 342 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 46 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 340 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 55
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@
 |---|---|---|---:|---|
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Dec&nbsp;26 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)** |
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
-| **NVIDIA** | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a5620135524ca72b0ee?utm_campaign=1079&utm_source=git) |
-| **First Solar** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;14 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
 | **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
 | **Veradigm** | Software Development Intern | Raleigh, NC | Dec&nbsp;11 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267)** |
@@ -30,8 +28,8 @@
 | **Rivian** | Software Engineer Intern Co-op - Machine Learning Research - Perception | Palo Alto, CA | Oct&nbsp;15 | **[Apply](https://careers.rivian.com/jobs/33801?icims=1)** |
 | **Standard Aero** | IT Analyst Co-op<br><sub>🎓 Current students (required)</sub> | Cincinnati, OH | Oct&nbsp;9 | **[Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10255)** |
 | **SoloPulse** | Software Engineer Intern/Co-op - Spring 2027<br><sub>🎓 Current students (required)</sub> | Peachtree Corners, GA | Oct&nbsp;8 | **[Apply](https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef)** |
+| **First Solar** | Software Engineer Intern (1st Shift) - Spring 2027<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **First Solar** | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Oct&nbsp;2 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163)** |
-| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Sep&nbsp;29 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957)** |
 | **Johnson & Johnson** | Software Engineer Co-op | Halethorpe, MD | Sep&nbsp;23 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Halethorpe-Maryland-United-States-of-America/Heart-Recovery-Software-R-D-Co-Op_R-101393)** |
 | **Rivian** | Software Engineer Co-op Intern - Enterprise Applications | Plymouth, MI | Sep&nbsp;22 | **[Apply](https://careers.rivian.com/jobs/33804?icims=1)** |
 | **Tanium** | Security Engineering Intern<br><sub>🎓 Graduating Spring 2028–Fall 2027 (stated) · 🎓 Current students (stated)</sub> | Durham, NC (Hybrid) | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/tanium/jobs/8176398)** |

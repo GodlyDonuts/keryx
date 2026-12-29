@@ -12754,6 +12754,12 @@
     },
     {
       "ats": "smartrecruiters",
+      "company": "Experian",
+      "key": "smartrecruiters:experian",
+      "slug": "Experian"
+    },
+    {
+      "ats": "smartrecruiters",
       "company": "Fannie Mae",
       "key": "smartrecruiters:fanniemae1sb",
       "slug": "FannieMae1SB"
@@ -13507,6 +13513,12 @@
       "company": "Ace IT Careers",
       "key": "workable:ace-it-careers-1",
       "slug": "ace-it-careers-1"
+    },
+    {
+      "ats": "workable",
+      "company": "Acorn Product Development",
+      "key": "workable:acorn-product-development",
+      "slug": "acorn-product-development"
     },
     {
       "ats": "workable",
@@ -20470,6 +20482,15 @@
       "site": "HexcelCareers",
       "slug": "hexcel",
       "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Herschend Family Entertainment",
+      "host": "hfecorp.wd503.myworkdayjobs.com",
+      "key": "workday:hfecorp.wd503.myworkdayjobs.com:hfecorp:palace_jobs",
+      "site": "palace_jobs",
+      "slug": "hfecorp",
+      "wd": "wd503"
     },
     {
       "ats": "workday",
@@ -27848,6 +27869,15 @@
       "host": "united.wd108.myworkdayjobs.com",
       "key": "workday:united.wd108.myworkdayjobs.com:united:direct_apply",
       "site": "Direct_Apply",
+      "slug": "united",
+      "wd": "wd108"
+    },
+    {
+      "ats": "workday",
+      "company": "United Airlines",
+      "host": "united.wd108.myworkdayjobs.com",
+      "key": "workday:united.wd108.myworkdayjobs.com:united:united_airlines",
+      "site": "United_Airlines",
       "slug": "united",
       "wd": "wd108"
     },

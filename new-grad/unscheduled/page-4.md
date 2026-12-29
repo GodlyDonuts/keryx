@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,882 open roles** · newest first
+[← All listings](../../README.md) · **2,929 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,46 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Smiths Detection Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | Oct&nbsp;6 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000153858961)** |
+| **Visa** | Software Engineer - Operations and Infrastructure | Austin, TX | Oct&nbsp;6 | **[Apply](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W-2)** |
+| **WSP** | Early Career Mechanical Engineer - Buildings | Honolulu, HI | Oct&nbsp;6 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97046)** |
+| **Atlassian** | Data Engineer New Grad | Seattle, WA | Oct&nbsp;5 | **[Apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job)** |
+| **Auto-Owners Insurance** | COBOL Software Developer | Lansing, MI | Oct&nbsp;5 | **[Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/COBOL-Software-Developer_R_14568)** |
+| **Barrios** | Software Developer 1 - Applications and Data | Houston, TX | Oct&nbsp;5 | **[Apply](https://careers-barrios.icims.com/jobs/2903/job?mobile=true&needsRedirect=false)** |
+| **Boeing** | Entry Level Equipment Engineer | Heath, OH | Oct&nbsp;5 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Equipment-Engineer_JR2026517696)** |
+| **Boeing** | Entry Level Test & Evaluation Engineer | Heath, OH | Oct&nbsp;5 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Test---Evaluation-Engineer_JR2026516099)** |
+| **Constant Contact** | Software Engineering Development Program | Waltham, MA | Oct&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/constantcontact/jobs/8212432)** |
+| **Emerson Electric** | Electrical Design Engineer | Shakopee, MN | Oct&nbsp;5 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011530)** |
+| **Hewlett Packard Enterprise** | Graduate Systems/Software Engineer 1 | Bloomington, MN | Oct&nbsp;5 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Graduate-Systems-Software-Engineer-I_1213439)** |
+| **Medpace** | Entry Clinical Intelligence Analyst | Cincinnati, OH | Oct&nbsp;5 | **[Apply](https://careers.medpace.com/jobs/13040?icims=1)** |
+| **Noblis** | Data Quality Assurance Analyst | McLean, VA | Oct&nbsp;5 | **[Apply](https://careers.noblis.org/jobs/27961?icims=1)** |
+| **RTX** | Electrical Engineer 1 - Hardware Engineering | Tucson, AZ | Oct&nbsp;5 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465)** |
+| **RTX** | Electrical Engineer 2 - Hardware Engineering | Tucson, AZ | Oct&nbsp;5 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-II---Hardware-Engineering_01879517)** |
+| **Hewlett Packard Enterprise** | Electrical Hardware Engineer 1 Graduate | Chippewa Falls, WI | Oct&nbsp;4 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineer-I---Graduate_1213428)** |
+| **Micron Technology** | Semiconductor Design Engineer New Grad - DRAM Products Group | Boise, ID | Oct&nbsp;4 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR114119)** |
+| **Medpace** | Junior Business Intelligence Analyst | Cincinnati, OH | Oct&nbsp;3 | **[Apply](https://careers.medpace.com/jobs/12986?icims=1)** |
+| **Parasail** | Software Engineer New Grad - Forward Deploy | San Mateo, CA | Oct&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true)** |
+| **Amazon** | Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC | Seattle, WA; Jessup, MD +3 more | Oct&nbsp;2 | **[Apply](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc)** |
+| **Apptronik** | Firmware Engineer - Hands | Austin, TX | Oct&nbsp;2 | **[Apply](https://boards.greenhouse.io/apptronik/jobs/6216205004)** |
+| **K1** | AI Engineer | Manhattan Beach, CA | Oct&nbsp;2 | **[Apply](https://k1im.applytojob.com/apply/7yVsObIt1i/AI-Engineer)** |
+| **NVIDIA** | Research Scientist New Grad - Fundamental Generative AI | Canada, Santa Clara, CA | Oct&nbsp;2 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698)** |
+| **Olsson** | Entry Level Civil Engineer (Rail Terminal/Intermodal) | Loveland, CO; Omaha, NE | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5442585008)** |
+| **Tesla** | Data Labeler | Austin, TX | Oct&nbsp;2 | **[Apply](https://www.tesla.com/careers/search/job/285646)** |
+| **AECOM** | Entry-Level Civil Engineer - Drainage/Stormwater Transportation | Tampa, FL | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153001694)** |
+| **Amazon** | Cloud Hardware Development Engineer 1 – Early Career | Austin, TX; Cupertino, CA | Oct&nbsp;1 | **[Apply](https://amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027)** |
+| **Amazon** | Software Development Engineer - Robotics | Seattle, WA; Nashville, TN +5 more | Oct&nbsp;1 | **[Apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027)** |
+| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
+| **ByteDance** | Software Engineer Graduate | San Jose, CA | Oct&nbsp;1 | **[Apply](https://jobs.bytedance.com/en/position/7689561253011097909/detail)** |
+| **Dandy** | Business Development Representative (NY - Entry Level) | USA - New York NY | Oct&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/dandy/ab4d88b1-4a75-424a-bfa5-2b5cc7cb47de)** |
+| **Keysight Technologies** | ASIC Digital / Digital Signal Processing Design Engineer | Colorado Springs, CO | Oct&nbsp;1 | **[Apply](https://jobs.keysight.com/jobs/54744?icims=1)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Fort Lauderdale, Florida | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009)** |
+| **M&T Bank** | Management Development Program - Forward Deployed Product Analyst | Wilmington, DE | Oct&nbsp;1 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Business-Architecture-and-Execution--Wilmington--DE-_R89995)** |
+| **MUFG** | Product Analyst - Enterprise Data Catalog | Jersey City, NJ | Oct&nbsp;1 | **[Apply](https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/Product-Analyst--Enterprise-Data-Catalog_10079328-WD-1)** |
+| **Periodic Labs** | Research Scientist - Scaling RL | Montreal, QC; Menlo Park, CA | Oct&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/periodic-labs/20b122c9-b8ec-4fb0-aaf4-9b45902affe0/application?embed=true)** |
+| **PPG Industries** | Operations Analytics Specialist | Delaware, OH | Oct&nbsp;1 | **[Apply](https://ppg.wd5.myworkdayjobs.com/PPG_CAREERS/job/USA---Delaware-Plant/Manufacturing-Data-Analyst_JR2611628)** |
+| **RoviSys** | Software Engineer/Developer | Thousand Oaks, CA | Oct&nbsp;1 | **[Apply](https://careers-additionalrovisysopportunities.icims.com/jobs/2179/job?mobile=true&needsRedirect=false)** |
+| **Sidley Austin** | Senior Software Engineer | Palo Alto, CA; Boston, MA +5 more | Oct&nbsp;1 | **[Apply](https://sidley.wd501.myworkdayjobs.com/US/job/Chicago/Senior-Software-Engineer_R00993)** |
+| **AECOM** | Entry-Level Civil Engineer - Remediation - Hiring Event with AECOM - Raleigh | Raleigh, NC | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763569)** |
 | **AECOM** | Entry-Level Data Scientist - Networking Event with AECOM - Arlington, VA | Arlington, VA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763988)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152727409)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Boston, MA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152726810)** |
@@ -112,7 +152,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Norfolk State University** | Utility Data Analysis - Energy & Sustainability, Work-Study | Norfolk, VA | Sep&nbsp;18 | **[Apply](https://nsu.wd501.myworkdayjobs.com/nsu/job/Main-Campus/Utility-Data-Analysis---Energy---Sustainability---Work-Study_JR100302)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce Recommendation Video | San Jose, CA | Sep&nbsp;18 | **[Apply](https://lifeattiktok.com/search/7686999927260105013)** |
 | **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Sep&nbsp;18 | **[Apply](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq)** |
-| **CACI** | Software Engineer | Lisle, IL | Sep&nbsp;17 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineer_332202)** |
+| **CACI** | Software Engineer | Lisle, IL | Sep&nbsp;17 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineer_332199)** |
 | **CACI** | Software Safety Developer/Analyst | Lorton, VA | Sep&nbsp;17 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Lorton-VA-US/Software-Safety-Developer-Analyst_332049)** |
 | **CSX** | Technology Leadership Development Associate | Jacksonville, FL | Sep&nbsp;17 | **[Apply](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54866)** |
 | **General Dynamics Mission Systems** | ASIC FPGA Engineer | Salt Lake City, UT; Boise, ID | Sep&nbsp;17 | **[Apply](https://careers-gdms.icims.com/jobs/75010/job?mobile=true&needsRedirect=false)** |
@@ -186,6 +226,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pennsylvania State University** | Software Engineer - Multiple Teams | Reston, VA | Sep&nbsp;10 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/R-D-Engineer--Software-Engineer_REQ_0000081569-2)** |
 | **Pennsylvania State University** | Software Engineer - Strategic Systems Operation Division | State College, PA | Sep&nbsp;10 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer--Software-Engineer_REQ_0000081602-2)** |
 | **Peraton** | Systems Engineer Associate | St. Louis, MO | Sep&nbsp;10 | **[Apply](https://careers-peraton.icims.com/jobs/170471/job?mobile=true&needsRedirect=false)** |
+| **Perpay** | Software Engineer New Grad<br><sub>🎓 Expected 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Philadelphia, PA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/perpay/jobs/4034578007)** |
 | **RTX** | Digital Hardware Design Engineer | El Segundo, CA | Sep&nbsp;10 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Digital-Hardware-Design-Engineer--2027-New-College-Graduate-_01873795)** |
 | **Virtual Technologies Group** | Web Developer - Front End | Washington, DC | Sep&nbsp;10 | **[Apply](https://virtualtechnologygroupllc.applytojob.com/apply/7eGy8jc0JK/Web-Developer)** |
 | **Axos Bank** | Developer | San Diego, CA | Sep&nbsp;9 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA---Data-Analyst_JR4770)** |
@@ -200,6 +241,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Micron Technology** | Package Layout Engineer New Grad | Boise, ID | Sep&nbsp;9 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---IC-Package-Layout-Engineer_JR108957)** |
 | **Peraton** | Software Engineer | Blacksburg, VA; Herndon, VA | Sep&nbsp;9 | **[Apply](https://careers-peraton.icims.com/jobs/169664/job?mobile=true&needsRedirect=false)** |
 | **Peraton** | Software Engineer - Ignite Innovator Program | Blacksburg, VA; Herndon, VA | Sep&nbsp;9 | **[Apply](https://peraton.jibeapply.com/jobs/169664?icims=1)** |
+| **RTX** | Flight Control Software Engineer 1 | Cedar Rapids, IA | Sep&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01870923)** |
 | **RTX** | Flight Control Software Engineer 1 | Cedar Rapids, IA | Sep&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871018)** |
 | **RTX** | Systems Engineer 1 | Portsmouth, RI | Sep&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Systems-Engineer-I--Onsite-Portsmouth--RI_01872102)** |
 | **Silicon Laboratories** | RFIC Design Engineer 1 - RFIC Design Team | Austin, TX | Sep&nbsp;9 | **[Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/RFIC-Design-Engineer-I_20918-1)** |
@@ -353,7 +395,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TrellisWare Technologies** | Hardware Engineer - Multiple Teams | San Diego, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trelliswaretechnologies-newgrads/jobs/4382014009)** |
 | **TrellisWare Technologies** | Software Engineer - Applications - Real-Time | San Diego, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trelliswaretechnologies-newgrads/jobs/4381984009)** |
 | **True Anomaly** | Flight Software Engineer 1 New Grad | Long Beach, CA; Denver, CO | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007)** |
-| **True Anomaly** | Software Engineer 1 New Grad - Spacecraft Simulation | Long Beach, CA; Denver, CO | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007)** |
+| **True Anomaly** | Software Engineer I, Spacecraft Simulation (New Grad) | Denver, CO; Long Beach, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007)** |
 | **Google** | Software Engineer - AI/Machine Learning - PhD | Madison, WI; Seattle, WA +7 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/123087196289671878)** |
 | **Google** | Software Engineer Early Career - Multiple Teams | Madison, WI; Seattle, WA +8 more | Aug&nbsp;24 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/84680705375642310)** |
 | **Johns Hopkins Applied Physics Laboratory** | Artificial Intelligence and Complex Systems BS/MS | Laurel, MD | Aug&nbsp;24 | **[Apply](https://careers.jhuapl.edu/jobs/59664?icims=1)** |
@@ -398,7 +440,6 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Burgess & Niple** | Transportation Engineer, Early Career | Oklahoma City, OK | Aug&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4361271009)** |
 | **ByteDance** | Research Scientist - DPU & AI Infrastructure | Seattle, WA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673946040656267573/detail)** |
 | **ByteDance** | Research Scientist Graduate - DPU & AI Infra - PhD | San Jose, CA | Aug&nbsp;18 | **[Apply](https://jobs.bytedance.com/en/position/7673941558289205509/detail)** |
-| **CACI** | Entry Level Software Engineer | Annapolis Junction, MD | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **Diesel Laptops** | Software Engineer | Dallas, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833)** |
 | **Fannie Mae** | Accounting Systems Product Analysis Associate - Product Analysis | Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999723768633)** |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932)** |
@@ -406,8 +447,6 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Gentex** | Electrical Component Engineer 1 | Zeeland, MI | Aug&nbsp;18 | **[Apply](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Electrical-Component-Engineer-I_REQ026311-1)** |
 | **Goldman Sachs** | Data Platform Engineering | Dallas, TX | Aug&nbsp;18 | **[Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/181810)** |
 | **Kiss Products** | Product Associate | Port Washington, NY | Aug&nbsp;18 | **[Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Assistant-Product-Developer_R3951)** |
-| **Marlabs** | Entry Level Programmer / Developer | Piscataway, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/82334887)** |
-| **Marlabs** | Entry Level Programmer Analyst | Piscataway, NJ | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/MarlabsInc1/83216249)** |
 | **Position Imaging** | DSP Engineer | Portsmouth, NH | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/PositionImagingInc/80703130)** |
 | **QualityAI** | Entry Level Moderator - Data Collection | Redmond, WA | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Rantec Power Systems Inc** | Software Engineer - Embedded Systems | Baywood-Los Osos, CA | Aug&nbsp;18 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/JPFXD1hAcH/Software-Engineer-Embedded-Systems)** |
@@ -461,6 +500,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
 | **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;14 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
 | **zaimler** | Software Engineer - Query Engine | San Mateo, CA | Aug&nbsp;14 | **[Apply](https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply)** |
+| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Accenture** | Software Engineering Associate | Arlington County, Arlington, VA | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961)** |
 | **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure | San Jose, CA | Aug&nbsp;13 | **[Apply](https://jobs.bytedance.com/en/position/7673268418623293749/detail)** |
 | **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure - PhD | San Jose, CA | Aug&nbsp;13 | **[Apply](https://jobs.bytedance.com/en/position/7673264681083898165/detail)** |
@@ -470,45 +510,5 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Dunn Solutions Group** | Java Developer | Raleigh, NC | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88657168)** |
 | **Dunn Solutions Group** | Java Developer | Skokie, IL | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88312248)** |
 | **Pennsylvania State University** | Software Research and Development Engineer - Applied Research Laboratory | State College, PA | Aug&nbsp;13 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Research-and-Development-Engineer_REQ_0000080402-2)** |
-| **PHIHONG USA** | Firmware Engineer | Bohemia, NY | Aug&nbsp;13 | **[Apply](https://phihong.bamboohr.com/careers/446/)** |
-| **Presidency Solutions** | Software Developer | Farmington Hills, MI | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/PresidencySolutions1/82551703)** |
-| **Saab** | Associate Systems Engineer | East Syracuse, NY | Aug&nbsp;13 | **[Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Associate-Systems-Engineer_R-03186)** |
-| **Sigla** | Software Engineer | St. Louis, MO | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/SiglaLLC/743999662580203)** |
-| **Specter Aerospace** | Electrical Design Engineer 1/2 | Boston, MA | Aug&nbsp;13 | **[Apply](https://specteraerospace.bamboohr.com/careers/125/)** |
-| **Stefanini** | Hardware Technician | Austin, TX | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/Stefanini1/743999657685960)** |
-| **TikTok** | Creative Product Manager Graduate - Creative and Brand Innovation | San Jose, CA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7673256057754290437)** |
-| **TikTok** | Data Science Graduate - Advertisement Team | San Jose, CA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7673232905797880069)** |
-| **TikTok** | Data Scientist Graduate - Multimedia | San Jose, CA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7670288355678177589)** |
-| **TikTok** | Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7672530785573980421)** |
-| **TikTok** | Software Engineer Graduate - Recommendation Infrastructure | San Jose, CA | Aug&nbsp;13 | **[Apply](https://lifeattiktok.com/search/7673284715407886597)** |
-| **WSP** | Early Career Substation Electrical Engineer | Hallowell, ME | Aug&nbsp;13 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93181)** |
-| **9to9 Software Solutions** | Entry Level .NET Developer | Louisville, CO | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047805)** |
-| **9to9 Software Solutions** | Entry Level Java Developer | Silver Creek, NY | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047363)** |
-| **9to9 Software Solutions** | Entry Level Java Developer | Elk Grove, CA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209089)** |
-| **9to9 Software Solutions** | Entry Level Software Developer | Randolph AFB, TX | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935)** |
-| **9to9 Software Solutions** | Entry Level Software Developer | Copperhill, TN | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473)** |
-| **9to9 Software Solutions** | Java Developer | Portland, OR | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674047567)** |
-| **9to9 Software Solutions** | Software Developer | Pittsburgh, PA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677209227)** |
-| **Apple** | Design Verification Engineer | Waltham, MA | Aug&nbsp;12 | **[Apply](https://jobs.apple.com/en-us/details/200630984)** |
-| **ASM International** | Systems Engineer 1 - Software, Robotics & Semiconductor Automation | Phoenix, AZ | Aug&nbsp;12 | **[Apply](https://www.asm.com/open-vacancies/?gh_jid=4948195101)** |
-| **BAE Systems** | Intel Analyst | McLean, VA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/BAESystems3/743999947477757)** |
-| **ByteDance** | AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD | Seattle, WA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7668855566150732037/detail)** |
-| **ByteDance** | ASIC Design Engineer Graduate - Video Silicon IP | San Jose, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7670331401866692917/detail)** |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | Seattle, WA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7670355647603984693/detail)** |
-| **ByteDance** | Research Scientist - LLM | San Jose, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7671033602288912645/detail)** |
-| **ByteDance** | Research Scientist Graduate - Foundation Model - Generative AI | San Jose, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7671030761623177477/detail)** |
-| **ByteDance** | Research Scientist Graduate - Foundation Model-Speech-Interaction & Learning | San Jose, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7671032227920431413/detail)** |
-| **ByteDance** | Video/Image AI/ML Software Engineer Graduate - Multimedia | San Diego, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7670354624860703029/detail)** |
-| **ERPA** | Software Developer | Franklin County, OH | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/ERPAnalysts1/743999677352777)** |
-| **General Matter** | Electrical Engineer - Buildings (New Grad) | Los Angeles, CA | Aug&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375921008)** |
-| **General Matter** | Mechanical Engineer (New Grad) | Los Angeles, CA | Aug&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375956008)** |
-| **Jessup University** | Data and Operations Analyst | Rocklin, CA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/WilliamJessupUniversityBayAreaCampus/87514708)** |
-| **Neros Technologies** | AI-Native Electrical Engineer - PCB Design | Torrance, CA | Aug&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007)** |
-| **SpaceX** | Machining Technician (Starlink) - Entry Level | Woodinville, WA | Aug&nbsp;12 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002)** |
-| **TikTok** | AI Infrastructure Engineer Graduate - Recommendation & LLM | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672656091025066293)** |
-| **TikTok** | AI Infrastructure Engineer Graduate - Recommendation & LLM | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672654026594093317)** |
-| **TikTok** | AI Product Manager Graduate - Content Ecosystem | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7667472978298767621)** |
-| **TikTok** | Backend Software Engineer Graduate - Creation Platform | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7670292836050422021)** |
-| **TikTok** | Big Data Engineer Graduate - TikTok Recommendation Architecture | San Jose, CA | Aug&nbsp;12 | **[Apply](https://lifeattiktok.com/search/7672518398222387461)** |
 
 Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) · [Older →](page-5.md)

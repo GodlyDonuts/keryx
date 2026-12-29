@@ -1,20 +1,21 @@
 # 2027 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **88 open roles** · newest first
+[← All listings](../../README.md) · **86 open roles** · newest first
 
-[All](../2027.md) 1,201 &nbsp;·&nbsp; [💻 Software & IT](software.md) 889 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
+[All](../2027.md) 1,204 &nbsp;·&nbsp; [💻 Software & IT](software.md) 892 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Ghost Robotics** | ENGINEER - EMBEDDED SYSTEMS - ELECTRONICS | Philadelphia, PA | Dec&nbsp;28 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4617938)** |
 | **Ford Motor Company** | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | Dec&nbsp;24 | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607)** |
 | **Draper** | Hardware Embedded Software Engineer | Cambridge, MA | Dec&nbsp;15 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251)** |
 | **Tandem Diabetes Care** | Embedded Software Engineer 1 | United States | Dec&nbsp;15 | **[Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1)** |
 | **Coats** | Embedded Software Engineer 1 | La Vergne, TN | Dec&nbsp;14 | **[Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I)** |
 | **Snap** | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | Dec&nbsp;4 | **[Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694)** |
 | **Monarch Quantum** | Robotics Software Engineer | San Diego, CA | Dec&nbsp;3 | **[Apply](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply)** |
-| **Verkada** | Embedded Software Engineer New Grad<br><sub>🎓 Graduating By Summer 2027 (stated)</sub> | San Mateo, CA | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007)** |
+| **Verkada** | Embedded Software Engineer - University Graduate 2027<br><sub>🎓 Graduating By Summer 2027 (stated)</sub> | San Mateo, CA United States | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007)** |
 | **Marvell** | Software/Firmware Engineer – Early Career | Santa Clara, CA | Nov&nbsp;30 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2)** |
 | **SpaceX** | New Graduate Engineer, Electrical (Starfall)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Nov&nbsp;21 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002)** |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA | Nov&nbsp;20 | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309)** |
@@ -42,8 +43,6 @@
 | **Blue Origin** | Avionics / Embedded Software Engineer 1 - 2027 Starts | Seattle, WA; Cape Canaveral, FL +4 more | Aug&nbsp;31 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324)** |
 | **Freeform** | Electrical Engineer New Grad - Summer 2027 | LA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003)** |
 | **SpaceX** | New Graduate Engineer, Electrical (Starship)<br><sub>🎓 Expected 2027 graduation (required)</sub> | Starbase, TX | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002)** |
-| **Northrop Grumman** | Embedded Software Engineer - Mission and Displays | Melbourne, FL | Aug&nbsp;4 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1)** |
-| **NVIDIA** | Software Engineer New Grad - Hardware Tools and Methodology | Santa Clara, CA | Jun&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659)** |
 | **AlphaOne Robotics** | Junior Robotics Software Engineer | Dallas, TX | — | **[Apply](https://app.dover.io/apply/job/7f098d3e-3028-4522-bec7-4d5c16220a92/)** |
 | **Amazon** | Robotics Software Engineer - Data Center Robotics | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10612129/apply)** |
 | **Amazon** | Software Development Engineer - ROBOTICS - 2027 | Austin, TX | — | **[Apply](https://www.amazon.jobs/jobs/10607764/apply)** |
@@ -64,13 +63,12 @@
 | **General Dynamics Mission Systems** | Junior Embedded RUST Software Engineer - cleared | Dedham, MA | — | **[Apply](https://careers-gdms.icims.com/jobs/75433/junior-embedded-rust-software-engineer-%28cleared%29/job)** |
 | **General Dynamics Mission Systems** | Junior Embedded RUST Software Engineer - cleared | Dedham, MA | — | **[Apply](https://careers-gdms.icims.com/jobs/88797/junior-embedded-rust-software-engineer-%28cleared%29/job)** |
 | **Genova Technologies** | Embedded Software Engineer - Aerospace | Cedar Rapids, IA | — | **[Apply](https://jobs.lever.co/genovatech/e2bf49c4-97c8-4dc3-8b85-087dfc64ad78)** |
-| **Ghost Robotics** | ENGINEER - EMBEDDED SYSTEMS - ELECTRONICS | Philadelphia, PA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4617938)** |
 | **GlobalFoundries** | Semiconductor Manufacturing Engineer (2027 New College Graduate) | USA - Vermont - Essex Junction | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Semiconductor-Manufacturing-Engineer--2027-New-College-Graduate-_JR-2605129)** |
 | **GlobalFoundries** | Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate) | USA - New York - Malta | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Technology-Development---Integration-Engineer--2027-New-College-Graduate-_JR-2604303)** |
 | **Great American Insurance Group** | Associate Product Analyst - Embedded Solutions | Cincinnati, OH | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Associate-Product-Analyst---Embedded-Solutions_R9882)** |
 | **HNTB** | New Grad Electrical Engineering I (2027) | Bellevue, WA (Seattle) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Bellevue-WA-Seattle/New-Grad-Electrical-Engineering-I--2027-_R-31682-1)** |
 | **HNTB** | New Grad Electrical Engineering I (2027) | Bellevue, WA (Seattle) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Bellevue-WA-Seattle/New-Grad-Electrical-Engineering-I--2027-_R-31682)** |
-| **Imagine One** | Hardware/Software Management Support | Washington | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=584389)** |
+| **Imagine One** | Hardware/Software Management Support | Keyport, WA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=584389)** |
 | **Impulse Space** | Embedded Software Engineer | Redondo Beach, CA | — | **[Apply](https://impulsespace.pinpointhq.com/en/postings/c0221837-8793-4ff0-b8de-de869c3564a3)** |
 | **Intel** | Mixed Signal Validation Engineer IOs | Folsom, CA +1 | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/Mixed-Signal-Validation-Engineer-IOs_JR0289831)** |
 | **KLA** | Software Engineer - Embedded Software/Firmware Development - Embedded Image Processing | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer---Embedded-Software-Firmware-Development---Embedded-Image-Processing--_2636711)** |

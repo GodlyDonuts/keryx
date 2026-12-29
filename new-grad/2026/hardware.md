@@ -1,13 +1,14 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **28 open roles** · newest first
+[← All listings](../../README.md) · **26 open roles** · newest first
 
-[All](../2026.md) 582 &nbsp;·&nbsp; [💻 Software & IT](software.md) 218 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 102 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 57 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 12 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 134
+[All](../2026.md) 653 &nbsp;·&nbsp; [💻 Software & IT](software.md) 225 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 145 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 11 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 159
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **SpaceX** | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Hach** | Firmware Engineer | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -19,11 +20,8 @@
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | Dec&nbsp;23 | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply)** |
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, CO | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b182a66f28a70c909495cdf?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Symetra** | Associate Electronic Data Exchange Analyst | United States | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c59138933287d37339a05?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Amazon** | MLA Design Verification Engineer, Annapurna Labs | Cupertino, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b296b9b8c05d77f41271386?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Embedded Software Engineer - Advanced Signal Processing (Relocation Available) | Cedar Rapids, IA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b172bd4b9f85466568f3dec?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **BAE Systems** | Software Engineer II – Low Level Embedded Software | Merrimack, NH | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b16cfa6a0ce988b34cf6bea?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Littelfuse** | Firmware Engineer | Highland | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b29e92b095adb91852950cd?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **the LEGO Group** | Embedded Firmware Engineer | Boston, MA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b297e8814df4cb6e63d198a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
 | **Yaskawa America, Inc. - Drives & Motion Division** | Embedded Software Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/8a2317d2-a61e-4259-a857-722d164a211c/OpportunityDetail?opportunityId=0a0e8f3a-fbce-46b0-914a-29ed393f4e4c)** |

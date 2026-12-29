@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **560 open roles** · newest first
+[← All listings](../../README.md) · **567 open roles** · newest first
 
-[All](../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 297
+[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,10 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **IBM** | Research Scientist - AI foundations | Cambridge, MA | Dec&nbsp;28 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303)** |
+| **Southern Glazer's Wine & Spirits** | NextGen OneTech Program - AI & Data | Miami, FL | Dec&nbsp;28 | **[Apply](https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors)** |
+| **Wash U** | Data Analyst - Nephrology | Remote in USA | Dec&nbsp;28 | **[Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270)** |
+| **Wellmark** | Data Wrangler | Des Moines, IA | Dec&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599)** |
+| **Xylem** | AI and Automation Solutions Analyst - Entry Level | Clackamas County, OR; Vancouver, BC | Dec&nbsp;28 | **[Apply](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250)** |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200)** |
 | **ENGIE** | Data Analyst 1 | Iowa City, IA | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors)** |
 | **Huntington Ingalls Industries** | Data Engineer Intern | Augusta, GA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-%28Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors)** |
@@ -50,6 +54,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **SciTec** | Associate / Staff Analyst for Mission Data Processing | Boulder, CO | Dec&nbsp;22 | **[Apply](https://apply.workable.com/scitec/j/F84DC847F6/apply)** |
 | **SciTec** | Associate / Staff Mission Data Analyst | Aurora, CO | Dec&nbsp;22 | **[Apply](https://apply.workable.com/scitec/j/2060C25E9A/apply)** |
 | **Seagate Technology** | Senior Engineer - Materials Science & Machine Learning | Fremont, CA | Dec&nbsp;22 | **[Apply](https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-%28Early-Career%29-CA-94536/1451764500/?ats=successfactors)** |
+| **Verisk** | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | Dec&nbsp;22 | **[Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278)** |
 | **CapTech Consulting** | Data Engineering Associate Consultant | Philadelphia, PA; Richmond, VA +4 more | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097)** |
 | **Elliott Davis** | Associate Data Engineer | Nashville, TN; Raleigh, NC +5 more | Dec&nbsp;21 | **[Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)** |
 | **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | Dec&nbsp;21 | **[Apply](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator)** |
@@ -67,6 +72,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Harvard University** | Strategic Analytics Fellow | Cambridge, MA | Dec&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636)** |
 | **Harwood International** | AI & Business Solutions Analyst | Dallas, TX | Dec&nbsp;18 | **[Apply](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e)** |
 | **Procter & Gamble** | Data Engineer | Cincinnati, OH | Dec&nbsp;18 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031)** |
+| **Rosendin** | Pursuits Data Analyst | Pflugerville, TX; Sterling, VA +1 more | Dec&nbsp;18 | **[Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621)** |
 | **The Home Depot** | Data Engineer 2 | Atlanta, GA | Dec&nbsp;18 | **[Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437)** |
 | **ABC Fitness** | Data Conversion Analyst | Remote in USA | Dec&nbsp;17 | **[Apply](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696)** |
 | **Apple** | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | Dec&nbsp;17 | **[Apply](https://jobs.apple.com/en-us/details/200700430)** |
@@ -85,16 +91,17 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **NVIDIA** | Research Scientist - LLM and Foundation Model | Santa Clara, CA; Westford, MA | Dec&nbsp;16 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505)** |
 | **Red Hawk Technologies** | AI Engineer Entry Level | Remote in USA | Dec&nbsp;16 | **[Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level)** |
 | **Actfore** | Junior Data Scientist | Reston, VA | Dec&nbsp;15 | **[Apply](https://actfore.bamboohr.com/careers/58/)** |
-| **Beth Israel Lahey Health** | Data Coordinator | United States | Dec&nbsp;15 | **[Apply](https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1)** |
 | **General Dynamics Mission Systems** | AI Innovator | Pittsfield, MA | Dec&nbsp;15 | **[Apply](https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false)** |
 | **iManage** | Applied AI Engineer | Chicago, IL | Dec&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/imanage/jobs/4551677009)** |
 | **NVIDIA** | Research Scientist New Grad - Autonomous Systems and Physical AI Research | Canada, Santa Clara, CA | Dec&nbsp;15 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1)** |
 | **Roblox** | Machine Learning Engineer – Early Career | San Mateo, CA | Dec&nbsp;15 | **[Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186)** |
 | **Ernst & Young** | Financial Services Organization Senior Engineer - Service Delivery Center - Agentic AI Engineering | Dallas, TX | Dec&nbsp;14 | **[Apply](https://careers.ey.com/ey/job/Dallas-FSO-SDC-Senior-Engineer-Agentic-AI-Engineering-TX-75270/1466100633/)** |
+| **Pekin Insurance** | Data Engineer 1 | Pekin, IL | Dec&nbsp;14 | **[Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a)** |
 | **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;14 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
+| **Qnity** | AI Productivity and Engineering Specialist | Wilmington, DE | Dec&nbsp;14 | **[Apply](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1)** |
 | **United Airlines** | Associate Analyst - Operations Performance & Analytics | Chicago, IL | Dec&nbsp;14 | **[Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108)** |
 | **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
-| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
 | **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002)** |
 | **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **ByteDance** | Research Scientist Graduate - AI-Native Database Systems | San Jose, CA | Dec&nbsp;11 | **[Apply](https://jobs.bytedance.com/en/position/7709968441256888629/detail)** |
@@ -503,12 +510,5 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Innodata** | Generative AI Associate | Michigan | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307429009)** |
 | **Innodata** | Generative AI Associate | Delaware | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307423009)** |
 | **Innodata** | Generative AI Associate | Massachusetts | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307427009)** |
-| **Innodata** | Generative AI Associate | Oklahoma | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307420009)** |
-| **Innodata** | Generative AI Associate | Concord, NH | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307419009)** |
-| **Innodata** | Generative AI Associate | Nevada | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307426009)** |
-| **Innodata** | Generative AI Associate | Rhode Island | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307428009)** |
-| **Innodata** | Generative AI Associate | Wisconsin | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307424009)** |
-| **Innodata** | Generative AI Associate | Indiana | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307417009)** |
-| **Innodata** | Generative AI Associate | Kentucky | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307418009)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

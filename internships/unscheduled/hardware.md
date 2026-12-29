@@ -1,33 +1,25 @@
 # Internships with no season listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **346 open roles** · newest first
+[← All listings](../../README.md) · **338 open roles** · newest first
 
-[All](../unscheduled.md) 3,890 &nbsp;·&nbsp; [💻 Software & IT](software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,426 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
+[All](../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,437 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Avynera Studios** | Electrical Engineering Intern | Milpitas, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3265862b2cc6cccfe788f4?utm_campaign=1048&utm_source=git) |
+| **Burgess & Niple** | Electrical Engineering Intern | Roanoke, VA | Dec&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4534703009)** |
+| **Futurewei Technologies, Inc.** | Optics and Photonics Research Intern | Basking Ridge, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32aeac241a73c892d4ca1a?utm_campaign=1048&utm_source=git) |
+| **Kiewit** | SkillBridge- Electrical Designer | Lenexa, KS | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32acbc241a73c892d4c95c?utm_campaign=1048&utm_source=git) |
+| **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adcfe4f9e3e874dbfba5be9?utm_campaign=1048&utm_source=git) |
 | **Morph** | Electrical Engineering Intern | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ae45a6bd45dc30fb7d2f8e9?utm_campaign=1048&utm_source=git) |
 | **Nexiora Holdings** | Automation & Electrical Engineering Intern | New York City metropolitan area | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3267504eb7c84abddacdc5?utm_campaign=1048&utm_source=git) |
 | **X, The Moonshot Factory** | 2027 PhD Residency - Physical ML & Hardware-in-the-Loop for AI (Future of Compute) | Mountain View, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a61c22eab14335fc0f19788?utm_campaign=1048&utm_source=git) |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, California | Dec&nbsp;27 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385)** |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
-| **L3Harris Technologies** | Electrical Engineer Intern | Clifton, NJ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af82a6c86a9b19681af7f9e?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | Rochester, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b07d245879b90d610782ee1?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b140bc5b9c61e97cf3d1e56?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | Londonderry, NH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b05bbde63d280053ef844f5?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af82a4886a9b19681af7f6e?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern (Salt Lake City, UT) | Salt Lake City, UT | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af82a554ddfc50167b960f3?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b140bbf77e3753873e205a6?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Electrical Engineering Intern | Londonderry, NH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b140bafb9c61e97cf3d1e0d?utm_campaign=1048&utm_source=git) |
 | **Powell** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263)** |
-| **Powell** | Electrical Engineering Intern | Houston, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31a8d94eb7c84abddabfbc?utm_campaign=1048&utm_source=git) |
 | **Powell** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8264)** |
-| **SIG SAUER, Inc.** | Intern, Electrical/Computer Engineering, Uncrewed Systems | Sanford, NC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a9edb42f6ea002358296cd5?utm_campaign=1048&utm_source=git) |
-| **Structavia Consulting Engineers** | Electrical Engineer Intern | Chelmsford, Massachusetts | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b318fd576ff64cd1eb4b69a?utm_campaign=1048&utm_source=git) |
-| **VAA LLC** | Electrical Engineering Intern – Summer | Minneapolis, MN | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa41fe48275e3a21175f091?utm_campaign=1048&utm_source=git) |
 | **AAR** | Product Line Intern - Electronics | Chicago, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af5eb7880054650a5e7a130?utm_campaign=1047&utm_source=git) |
 | **Bloom Energy** | Electrical Engineering Intern, Inverters | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725)** |
 | **Bloom Energy** | Electrical Engineering Intern, Microgrids | Fremont, California | Dec&nbsp;26 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723)** |
@@ -74,7 +66,7 @@
 | **Texas Instruments** | Systems Engineering Intern (Robotics and AI) at Kilby Labs<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;19 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336)** |
 | **Texas Instruments** | Systems Engineering Intern (Robotics and AI) at Kilby Labs<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;19 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336)** |
 | **Cummins** | ECJV - Electronic Systems Internship | Galesburg, MI | Nov&nbsp;18 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440079)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
+| **Samsung** | Intern, SSD Firmware Engineer | San Jose, California | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
 | **Basis Research Institute** | Electronics & Sensing Engineer (Intern or Contractor) | New York, NY | Nov&nbsp;17 | **[Apply](https://www.basis.ai/roles/electronics-sensing-engineer/)** |
 | **Shield AI** | June 2027 Co-Op - Electrical Engineering Inter | Dallas, TX | Nov&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0)** |
 | **Texas Instruments** | Analog IC Design (AI/ML) Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Nov&nbsp;17 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020319)** |
@@ -85,7 +77,7 @@
 | **Toyota Research Institute** | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | Nov&nbsp;16 | **[Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3)** |
 | **Moog** | Intern, Electrical Engineering | Buffalo, NY | Nov&nbsp;14 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-20268)** |
 | **ASML** | Internship – Mechatronics Engineer | Wilton, CT | Nov&nbsp;13 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356548)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Development | San Jose, CA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
+| **Samsung** | Intern, SSD Firmware Development | San Jose, California | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003)** |
 | **Toyota Research Institute** | Robotics Intern, Continual Adaptation for Robotics<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;13 | **[Apply](https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac)** |
 | **Toyota Research Institute** | Robotics Intern, Prototyping and Research Operations | Cambridge, MA | Nov&nbsp;12 | **[Apply](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628)** |
 | **RTX** | Electrical Engineering Intern - Test Solutions | US-MA-TEWKSBURY-TB2 | Nov&nbsp;11 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Electrical-Engineering-Intern---Test-Solutions_01887669)** |

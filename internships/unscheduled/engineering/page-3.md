@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,426 open roles** · newest first
+[← All listings](../../../README.md) · **1,437 open roles** · newest first
 
-[All](../../unscheduled.md) 3,890 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 346 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 808
+[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |
+| **Graco** | Manufacturing Engineering Co-op (May - December 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613)** |
+| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-Op_R0023504)** |
+| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023506)** |
+| **Graco** | Manufacturing Engineering Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Manufacturing-Engineering-Intern_R0023564)** |
+| **Graco** | Manufacturing Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Manufacturing-Engineering-Intern_R0023592)** |
+| **Graco** | Mechanical Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Mechanical-Engineering-Intern_R0023550)** |
+| **Graco** | Mechanical Engineering Intern | Flagstaff, Arizona | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Flagstaff-Arizona-USA/Mechanical-Engineering-Intern_R0023604)** |
+| **Graco** | Mechanical Engineering Intern | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Mechanical-Engineering-Intern_R0023509)** |
+| **Graco** | Quality Engineering Co-op | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Quality-Engineering-Co-op--January---August-2027-_R0023573)** |
+| **Granite Construction** | Engineer Intern - Bakersfield | Bakersfield, California | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Bakersfield-California/Engineer-Intern---Bakersfield_R0000008016-1)** |
 | **Granite Construction** | Engineer Intern - Santa Maria | Santa Maria, California | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Santa-Maria-California/Engineer-Intern---Santa-Maria_R0000008027-1)** |
 | **Granite Construction** | Engineer Intern-Utah | Salt Lake City, Utah | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Salt-Lake-City-Utah/Engineer-Intern-Utah_R0000008152)** |
 | **Great Lakes Water Authority** | College Intern - Water Engineering | 10100 E. Jefferson Detroit, MI 48214 | — | **[Apply](https://glwater.wd108.myworkdayjobs.com/Careers/job/10100-E-Jefferson-Detroit-MI-48214/College-Intern---Water-Engineering_R26_0000000233)** |

@@ -1,13 +1,18 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **297 open roles** · newest first
+[← All listings](../../README.md) · **303 open roles** · newest first
 
-[All](../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 451 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 657 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Boehringer Ingelheim** | Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation | Remote in USA | Dec&nbsp;28 | **[Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors)** |
+| **Grupo Bimbo** | Marketing Analyst | Irving, TX | Dec&nbsp;28 | **[Apply](https://grupobimbo.eightfold.ai/careers/job/790319851002)** |
+| **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Dec&nbsp;28 | **[Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors)** |
+| **SpaceX** | Entry Level Laser Production Technician | Redmond, WA | Dec&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8997827002?gh_jid=8997827002)** |
+| **Texas Health and Human Services** | Reimbursement Analyst 1 | Austin, TX | Dec&nbsp;28 | **[Apply](https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors)** |
 | **Domino's** | Research Scientist - Experience Intelligence | Ann Arbor, MI | Dec&nbsp;27 | **[Apply](https://jobs.smartrecruiters.com/Dominos/744000169020283)** |
 | **Liquid Technology** | Computer Technician | Bensenville, IL | Dec&nbsp;26 | **[Apply](https://liquid8.clearcompany.com/careers/jobs/a30fc3b5-5b7e-abf1-c271-319bf03b1951/apply)** |
 | **MIT Lincoln Laboratory** | Systems Analyst - Assistant Staff | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1456323800/?ats=successfactors)** |
@@ -56,6 +61,7 @@
 | **BGE, Inc** | NORTH AUSTIN - Transportation, New Grad | 101 W Louis Henna Blvd; Suite 400 +2 more | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514092008)** |
 | **BGE, Inc** | Raleigh - Land/Site Development, New Grad | 5438 Wade Park Boulevard; Suite 420 +2 more | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5514105008)** |
 | **BGE, Inc** | Raleigh - Land/Site Development, New Grad | 5438 Wade Park Boulevard; Suite 420 +2 more | Dec&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514106008)** |
+| **Global Lending Services** | Entry Level Corporate Counsel | Greenville, South Carolina | Dec&nbsp;17 | **[Apply](https://jobs.lever.co/glsllc/42bb94be-c0a4-454c-8fcc-aa1cfd9c82d0)** |
 | **Meds** | Pharmacy Technician- Entry level | Elmhurst, IL | Dec&nbsp;17 | **[Apply](https://jobs.lever.co/meds/fa70111d-7fb1-480d-9ee4-9b911e01e9e3)** |
 | **Adobe** | Research Scientist New Grad | San Jose, CA | Dec&nbsp;16 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591)** |
 | **Applied Materials** | Marketing Analyst - New College Grad-Master's | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818)** |

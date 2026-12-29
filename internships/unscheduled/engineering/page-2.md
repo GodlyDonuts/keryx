@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,426 open roles** · newest first
+[← All listings](../../../README.md) · **1,437 open roles** · newest first
 
-[All](../../unscheduled.md) 3,890 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 806 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 346 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 71 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 808
+[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AECOM** | Engineering Intern - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152506769)** |
+| **AECOM** | Engineering Intern II | Chicago, IL | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152461444)** |
+| **AECOM** | Internship and Entry-Level Graduate Opportunities - ASU - SSEBE Civil & Environmental Engineering Career Fair | Arizona City, AZ | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152547609)** |
+| **Cisco** | Associate Applications Engineer I (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Associate-Applications-Engineer-I--Co-op----United-States_2026910)** |
+| **Cisco** | Optics Engineer II (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Optics-Engineer-II--Co-op----United-States_2026914)** |
+| **Cisco** | Physical Design Engineer I (Co-op) - United States | Maynard, Massachusetts | Sep&nbsp;29 | **[Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Maynard-Massachusetts-US/Physical-Design-Engineer-I--Co-op----United-States_2026763)** |
+| **Société Générale de Surveillance** | Project Engineer - Intern | Suwanee, GA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/SGS/744000152533359)** |
+| **Sundt** | Heavy Industrial and Mining Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Sep&nbsp;29 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11386)** |
+| **Sundt Construction** | Heavy Industrial and Mining Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Sep&nbsp;29 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11386)** |
+| **Wabtec** | Co-Op, Test Engineer - Transducer (January-June 2027) | State College, PA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763566)** |
+| **Wabtec** | Co-Op, Test Engineer - Transducer (January-June 2027) | State College, PA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763266)** |
 | **AECOM** | Civil Engineering Transit Intern | Chicago, IL | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152212175)** |
 | **AECOM** | Mechanical Engineering Intern - Hiring Event with AECOM - Arlington, VA | Arlington, VA | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152172269)** |
 | **Bedrock Robotics** | 2027 Internship Simulation Engineer, Neural Rendering<br><sub>🎓 Current students (required)</sub> | San Francisco, CA | Sep&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc)** |
@@ -499,16 +510,5 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Graco** | Engineering Technician Intern | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
-| **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |
-| **Graco** | Manufacturing Engineering Co-op (May - December 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613)** |
-| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-Op_R0023504)** |
-| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023506)** |
-| **Graco** | Manufacturing Engineering Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Manufacturing-Engineering-Intern_R0023564)** |
-| **Graco** | Manufacturing Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Manufacturing-Engineering-Intern_R0023592)** |
-| **Graco** | Mechanical Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Mechanical-Engineering-Intern_R0023550)** |
-| **Graco** | Mechanical Engineering Intern | Flagstaff, Arizona | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Flagstaff-Arizona-USA/Mechanical-Engineering-Intern_R0023604)** |
-| **Graco** | Mechanical Engineering Intern | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Mechanical-Engineering-Intern_R0023509)** |
-| **Graco** | Quality Engineering Co-op | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Quality-Engineering-Co-op--January---August-2027-_R0023573)** |
-| **Granite Construction** | Engineer Intern - Bakersfield | Bakersfield, California | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Bakersfield-California/Engineer-Intern---Bakersfield_R0000008016-1)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

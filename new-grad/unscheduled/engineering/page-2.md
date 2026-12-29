@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **657 open roles** · newest first
+[← All listings](../../../README.md) · **669 open roles** · newest first
 
-[All](../../unscheduled.md) 2,882 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 810 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 451 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 297
+[All](../../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 303
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,18 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Tesla** | Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/276000)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Albany, New York | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304038009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer | Chicago, IL | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4303066009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Traffic Engineer | Cleveland, OH; Pittsburgh, PA | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302974009)** |
+| **Micron Technology** | New College Grad - Dry Etch Equipment Engineer | Boise, ID | Jul&nbsp;2 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Dry-Etch-Equipment-Engineer_JR97628)** |
+| **Micron Technology** | New College Grad - Product Yield Enhancement Engineer - High Bandwidth Memory | Boise, ID | Jul&nbsp;2 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Yield-Enhancement-Engineer--HBM_JR104805)** |
+| **Fujifilm** | Engineering Technician - Level depends on Skills Match | Hanover, NH | Jul&nbsp;1 | **[Apply](https://uscareers-fujifilm.icims.com/jobs/37311/job?mobile=true&needsRedirect=false)** |
+| **Gentex Corporation** | Machine Vision Development Engineer 1 | Holland, MI | Jul&nbsp;1 | **[Apply](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Machine-Vision-Development-Engineer-I_REQ026227)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Tyler, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294546009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Denver, Colorado | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4298885009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Milwaukee, WI | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Cleveland, OH | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Celina, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Dallas, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Houston, TX | Jul&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009)** |
