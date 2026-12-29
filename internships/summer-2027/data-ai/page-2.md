@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **983 open roles** · newest first
+[← All listings](../../../README.md) · **977 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 710
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,512 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Molina Healthcare** | Data Analytics Internship (Remote) – Summer 2027 (Undergraduate)<br><sub>🎓 Current students (required)</sub> | United States | Oct&nbsp;30 | **[Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160)** |
-| **Northrop Grumman** | Data Scientist Intern - Product Support<br><sub>🇺🇸 US citizens only</sub> | San Diego, CA | Oct&nbsp;30 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Product-Support---Data-Scientist_R10258679)** |
-| **Stratolaunch** | Manufacturing Systems & Data Intern - Systems<br><sub>🎓 Current students (stated)</sub> | Mojave, CA | Oct&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008)** |
-| **Stripe** | Machine Learning Engineer Intern<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated)</sub> | Seattle; WA +2 more | Oct&nbsp;30 | **[Apply](https://stripe.com/jobs/search?gh_jid=8328662)** |
-| **Stripe** | Machine Learning Engineer Intern<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated)</sub> | Seattle; WA +2 more | Oct&nbsp;30 | **[Apply](https://stripe.com/jobs/search?gh_jid=8333074)** |
-| **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast | Austin, Texas | Oct&nbsp;29 | **[Apply](https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast)** |
 | **Centene** | AI Engineer Intern (Undergraduate - Summer 2027) | Remote-MO | Oct&nbsp;29 | **[Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Engineer-Intern--Undergraduate---Summer-2027-_1667739)** |
 | **Centene** | Portfolio Data Analyst Intern (Undergraduate - Summer 2027) | Remote-MO | Oct&nbsp;29 | **[Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1)** |
 | **General Motors** | AI/ML Engineer Intern - Autonomous Vehicles | Seattle, WA; Sunnyvale, CA | Oct&nbsp;29 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439)** |
@@ -98,6 +92,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Assurant** | Data Support Analyst Intern | Chicago, IL | Oct&nbsp;14 | **[Apply](https://assurant.wd1.myworkdayjobs.com/en-US/Assurant_Careers/job/Illinois-Virtual/Summer-2027-Intern--Data-Support-Analyst_R-115717)** |
 | **ICF** | 2027 Summer Intern, AI Engineer (Reston, VA)<br><sub>🇺🇸 US citizens only</sub> | Reston, VA | Oct&nbsp;14 | **[Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603518)** |
 | **ICF** | 2027 Summer Intern, AI Engineer (Reston, VA)<br><sub>🛂 No visa sponsorship</sub> | Reston, VA | Oct&nbsp;14 | **[Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603521)** |
+| **JPMorganChase** | 2027 AI Research Associate Program - Internship | New York, NY | Oct&nbsp;14 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354)** |
 | **Nissan Global** | People Analytics Intern | Franklin, TN | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301)** |
 | **onsemi** | Manufacturing AI Engineering Intern | Hopewell Junction, NY | Oct&nbsp;14 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506642)** |
 | **Point72** | 2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research | New York, NY | Oct&nbsp;14 | **[Apply](https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002)** |
@@ -190,7 +185,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Cencora** | AI Intern<br><sub>🛂 No visa sponsorship</sub> | Conshohocken, PA | Sep&nbsp;28 | **[Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/AI-Intern_R2613670)** |
 | **IAT Insurance Group** | Data Engineering & Visualization Intern | Raleigh, NC | Sep&nbsp;28 | **[Apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441)** |
 | **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Graduate Student Intern - Summer 2027 | Livermore, CA, United States (Hybrid) | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990015737586)** |
-| **Lyft** | Applied Scientist Intern, PhD (Summer 2027)<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | Sep&nbsp;28 | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002)** |
 | **UL Solutions** | Data Science Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL; Chicago, IL | Sep&nbsp;28 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629)** |
 | **Waymo** | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;28 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997)** |
 | **General Dynamics Information Technology** | GDIT Summer Internship Program – Summer 2027 AI/ML Business Intelligence Development Internship<br><sub>🇺🇸 US citizens only</sub> | USA LA Bossier City | Sep&nbsp;26 | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935)** |
@@ -270,7 +264,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Merck** | Data Analytics and Insights Intern | Rahway, NJ | Sep&nbsp;11 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Data-Analytics-and-Insights---Intern_R413657)** |
 | **Oshkosh** | AI Intern | Oshkosh, Wisconsin | Sep&nbsp;11 | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/AI-Intern_R50265)** |
 | **The Toro Company** | Spatial Data R&D Intern | Bloomington, MN | Sep&nbsp;11 | **[Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187)** |
-| **Veeam Software** | AI/ML Intern Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101)** |
+| **Veeam Software** | Machine Learning Intern - AI<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101)** |
 | **Watts Water** | Strategic Marketing Intern - Analytics & Segmentation | North Andover, MA | Sep&nbsp;11 | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533)** |
 | **Bedrock Robotics** | 2027 Internship Behavior Machine Learning Engineer, World Models<br><sub>🎓 Current students (required)</sub> | San Francisco, CA | Sep&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1)** |
 | **CACI** | Configuration Control/Data Management Co-op - Engineering Department | Danbury, CT | Sep&nbsp;10 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_331440)** |

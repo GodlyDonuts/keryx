@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../../README.md) · **1,512 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 710
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,9 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Chatham Financial** | Software Engineer Intern | Kennett Square, PA | Oct&nbsp;29 | **[Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348)** |
+| **Great American Insurance Company** | Content Publishing Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;29 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813)** |
+| **Great American Insurance Company** | DevOps Developer Intern - Summer 2027 | Cincinnati, OH (USA) | Oct&nbsp;29 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826)** |
 | **Leidos** | Software Developer Intern<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Oct&nbsp;29 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00195829)** |
 | **Nintendo** | Software Engineer Intern - Connectivity | Redmond, WA | Oct&nbsp;29 | **[Apply](https://careers.nintendo.com/?gh_jid=4472147009)** |
 | **NVIDIA** | Compiler Software Engineer Intern | Redmond, WA | Oct&nbsp;29 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607)** |
@@ -211,6 +214,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **HNTB** | Intern - AI Business Process Developer (Summer 2027)<br><sub>🛂 No visa sponsorship</sub> | Austin, TX | Oct&nbsp;2 | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Austin-TX/Intern---AI-Business-Process-Developer--Summer-2027-_R-31865-1)** |
 | **Leidos** | Software Developer Intern<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Oct&nbsp;2 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193804)** |
 | **Nelnet** | Intern - IT Software Engineer .NET (Summer 2027) | Lincoln, NE | Oct&nbsp;2 | **[Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---IT-Software-Engineer-NET--Summer-2027-_R23198)** |
+| **Paylocity** | Software Engineer Intern - AI Labs | Pittsford, NY | Oct&nbsp;2 | **[Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121)** |
 | **Regeneron Pharmaceuticals** | Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT | Tarrytown, NY | Oct&nbsp;2 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Co-op-Data-Science---Digital-Innovation--Preclinical-Manufacturing---Research-IT-_R51031)** |
 | **The Imagine Group** | Software Development Intern | Shakopee, MN | Oct&nbsp;2 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538)** |
 | **Vanguard** | College to Corporate IT Intern - Application Development | Malvern, PA | Oct&nbsp;2 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757)** |
@@ -373,6 +377,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Church & Dwight** | AI Developer Co-op - Graduate Program (9 Months)<br><sub>🇺🇸 US citizens only</sub> | USA, Ewing, NJ | Sep&nbsp;17 | **[Apply](https://churchdwight.wd1.myworkdayjobs.com/chdcareers/job/USA-Ewing-NJ/AI-Developer-Co-op---Graduate-Program--9-Months-_R2026-15686)** |
 | **Honeywell** | Software Engineer Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Pittsford, NY | Sep&nbsp;17 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088)** |
 | **Honeywell** | Software Engineer Co-Op - Spring/Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Pittsford, NY | Sep&nbsp;17 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158088)** |
+| **KEB America** | Software Design Engineer Intern | Shakopee, MN | Sep&nbsp;17 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357)** |
 | **Marvell** | SRAM Software Engineer Intern, BS - Summer 2027 | Burlington, VT | Sep&nbsp;17 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760-1)** |
 | **Newell Brands** | Sales AI & Analytics Developer Intern | Huntersville, NC | Sep&nbsp;17 | **[Apply](https://jobs.newellbrands.com/job/Huntersville-2027-Newell-Brands-Intern-Sales-AI-&-Analytics-Developer-Intern-Nort/1431281200/?ats=successfactors)** |
 | **onsemi** | Technology Development Low- and Medium-Voltage Intern<br><sub>🎓 Current students (stated)</sub> | Hopewell Junction, NY | Sep&nbsp;17 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506492)** |
@@ -408,7 +413,6 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **RTX** | Software Engineering Co-op | Rockford, IL | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IL-ROCKFORD-P6--4747-Harrison-Ave--4747-HARRISON-AVE-P6/Software-Engineering-Co-op--Summer-Fall-2027-_01869928)** |
 | **SimVentions** | Software Development Intern | Fredericksburg, VA | Sep&nbsp;15 | **[Apply](https://simventions.jibeapply.com/jobs/1631?icims=1)** |
 | **SimVentions** | Software Development Intern | Fredericksburg, VA | Sep&nbsp;15 | **[Apply](https://careers-simventions.icims.com/jobs/1631/job?mobile=true&needsRedirect=false)** |
-| **SingleStore** | Software Engineer Intern- Helios- 2027<br><sub>🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | USA | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514)** |
 | **Verizon Communications** | Marketing Technology Intern - Consumer Group | Basking Ridge, Bernards, NJ | Sep&nbsp;15 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Summer-2027-Internship_R-1100887)** |
 | **Wellmark** | Software Engineer Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000149684819)** |
 | **AI Intern to the CEO** | Software Engineering Intern - SWE/ML (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Boston, Massachusetts | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/cyvl/8bfc4116-b0bb-47f8-bca1-7069a37db328)** |
@@ -428,7 +432,6 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Philips** | Intern – Medical Imaging Software Engineering, IVUS – Plymouth, MN – Summer 2027 | Plymouth, Minnesota | Sep&nbsp;14 | **[Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Software-Engineering---Plymouth--MN---Summer-2027_590403)** |
 | **Robinhood** | Software Engineering Intern, iOS (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735)** |
 | **RTX** | Software Engineer Intern - Summer 2027 | Indianapolis, IN | Sep&nbsp;14 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Engineering-Intern--Summer-2027-_01874145)** |
-| **SingleStore** | Software Engineer Intern- Engine-2027<br><sub>🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | USA | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/singlestore/jobs/8154399)** |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer<br><sub>🎓 Current students (stated)</sub> | San Francisco, California | Sep&nbsp;14 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8193731)** |
 | **Workshop** | Software Engineer Intern (Summer 2027) | Omaha, Nebraska | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/workshop/jobs/5237900007)** |
 | **TD Bank** | 2027 Summer Internship Program - Global Technology & Solutions - Cloud/DevOps | Mount Laurel, New Jersey | Sep&nbsp;13 | **[Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/XMLNAME-2027-Summer-Internship-Program---Global-Technology---Solutions---Cloud-DevOps_R_1510799)** |
@@ -449,7 +452,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Amgen** | Undergrad Intern – Software Engineer – Technology, AI & Data (Summer 2027) | United States - Remote | Sep&nbsp;11 | **[Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Software-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255719)** |
 | **Baird** | IT Data & Analytics Intern | Madison, WI; Milwaukee, WI | Sep&nbsp;11 | **[Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1)** |
 | **Booz Allen** | University - Summer 2027, Software Engineer Intern<br><sub>🇺🇸 US citizens only</sub> | Fayetteville, NC | Sep&nbsp;11 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fayetteville-NC/University---Summer-2027--Software-Engineer-Intern_R0249225)** |
-| **DV Trading** | Software Developer Intern - Summer 2027 (DV Equities)<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | New York | Sep&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005)** |
+| **DV Trading** | Software Developer Intern - Summer 2027 - DV Equities<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | New York City, NY | Sep&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005)** |
 | **ibotta** | Software Engineer Intern | Denver, CO | Sep&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/ibotta/3130669e-16aa-4f63-834d-b83571c8d269)** |
 | **Motorola** | DSP (Digital Signal Processing) Software Engineering Intern - Summer 2027 | Plantation, FL | Sep&nbsp;11 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/DSP--Digital-Signal-Processing--Software-Engineering-Intern---Summer-2027_R68734)** |
 | **Motorola** | Software Engineering Intern<br><sub>🇺🇸 US citizens only</sub> | Plantation, FL | Sep&nbsp;11 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125)** |
@@ -507,8 +510,5 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **RTX** | Software Engineer Intern ( Summer 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-130 | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-Intern---Summer-2027-_01870613)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-TX-RICHARDSON-C17 | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Intern--Summer-2027-_01872100)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-TX-RICHARDSON-C17 | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Intern--Summer-2027-_01872097)** |
-| **RTX** | Software Engineering Intern (Summer/Fall 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-179 | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-179--855-35Th-St-NE--BLDG-179/Software-Engineering-Intern--Summer-Fall-2027-_01873006)** |
-| **Talos** | Software Engineer Intern, Dealer<br><sub>🎓 Expected 2028 graduation (stated)</sub> | New York | Sep&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977)** |
-| **Talos** | Software Engineer Intern, RFQ<br><sub>🎓 Expected 2028 graduation (required)</sub> | New York | Sep&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285)** |
 
 Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) [4](page-4.md) · [Older →](page-3.md)

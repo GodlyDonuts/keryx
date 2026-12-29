@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **669 open roles** · newest first
+[← All listings](../../README.md) · **678 open roles** · newest first
 
-[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
+[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 568 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **BAE Systems** | Components Engineer 1 | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113)** |
+| **BAE Systems** | Engineer 2 – Sw | Hudson, NH; Merrimack, NH | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307735)** |
+| **BAE Systems** | Engineer 2 – Systems | Merrimack, NH | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305685)** |
+| **BAE Systems** | Engineer 2 – Test | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305201)** |
+| **BAE Systems** | Engineering Leadership Development Program 1 | Austin, TX; Dallas, TX +5 more | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934)** |
+| **BAE Systems** | Power Supply Test Engineer | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672)** |
+| **BAE Systems** | Product Test Engineer | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056)** |
+| **BAE Systems** | Senior Engineer – Test | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304705)** |
+| **BAE Systems** | Systems Engineer 1 | Nashua, NH | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823)** |
+| **BAE Systems** | Test Engineer 2 | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669)** |
+| **General Atomics** | Engineer 2 | Poway, CA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229212)** |
 | **Infineon Technologies** | Graduate Digital Design Engineer | San Jose, CA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972366947)** |
 | **Infineon Technologies** | Graduate Radiation Test Engineer | Leominster, MA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972103694)** |
 | **Infineon Technologies** | Graduate Test Development Engineer | Leominster, MA | Dec&nbsp;28 | **[Apply](https://infineon.eightfold.ai/careers/job/563808972414360)** |
@@ -24,8 +35,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **LG Energy Solution** | Engineer 1 - ESS Development | Phoenix, AZ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1)** |
 | **NIKSUN** | Junior Engineer - Products, Python | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1)** |
 | **Huntington Ingalls Industries** | Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors)** |
-| **Lam Research** | Engineering Technician 4 | Tualatin, OR | Dec&nbsp;26 | **[Apply](https://opportunities.lamresearch.com/job/Tualatin-Engineering-Technician-4-OR-97062/1453273200/?ats=successfactors)** |
-| **Lam Research** | Process Engineer 2 | Tualatin, OR | Dec&nbsp;26 | **[Apply](https://opportunities.lamresearch.com/job/Tualatin-Process-Engineer-2-OR-97062/1430408000/?ats=successfactors)** |
 | **MACOM** | Diode Integration Engineer | Lowell, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/2991/application?c=macomtech)** |
 | **MACOM** | Product Engineer | Lowell, MA | Dec&nbsp;26 | **[Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech)** |
 | **SEACORP** | System Engineer 1 - Platforms | Newport, RI | Dec&nbsp;26 | **[Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1999/application?c=seacorp)** |
@@ -501,14 +510,5 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Rantec Power Systems Inc** | PCB Design Engineer | Baywood-Los Osos, CA | Jul&nbsp;23 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/nMOXhYH0yo/PCB-Design-Engineer)** |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Jul&nbsp;22 | **[Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false)** |
 | **Dome Systems Inc** | Product Engineer | Redwood City, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/dome-systems-inc/573303b2-efe1-409d-bf58-968a6a2f82a0/application?embed=true)** |
-| **endeavorai.com** | Forward Deployed Engineer | Chicago, IL | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true)** |
-| **NVIDIA** | RTL Power Optimization Engineer New Grad | Santa Clara, CA | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Miami, Florida | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Chicago, IL; Indianapolis, IN +1 more | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009)** |
-| **Forterra** | Engineering Technician | Clarksburg, MD | Jul&nbsp;14 | **[Apply](https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4)** |
-| **Micron Technology** | New College Grad - Design Engineer - Hbm | Richardson, TX | Jul&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Design-Engineer--HBM_JR106212)** |
-| **Micron Technology** | Design Engineer New Grad | San Jose, CA | Jul&nbsp;12 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Senior-Design-Engineer_JR105872)** |
-| **Micron Technology** | Design Engineer New Grad - Design Engineer - Non-Volatile Engineering Group | San Jose, CA | Jul&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Principal-Design-Engineer--NVEG_JR88223)** |
-| **Altera Corporation** | Physical Design Engineer | San Jose, CA | Jul&nbsp;9 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Physical-Design-Engineer_R02760)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

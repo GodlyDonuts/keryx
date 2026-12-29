@@ -2,13 +2,12 @@
 
 [← All listings](../../README.md) · **34 open roles** · newest first
 
-[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
+[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 568 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Potomac** | Investment Analyst - Quantitative Research | Bethesda, MD | Dec&nbsp;22 | **[Apply](https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95)** |
 | **NVIDIA** | AI and Quant Devtech Engineer New Grad | California, NYC | Dec&nbsp;3 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894)** |
 | **All Options** | Graduate Quantitative Researcher | Austin, TX | Nov&nbsp;17 | **[Apply](https://alloptions.bamboohr.com/careers/86/)** |
 | **Osaic** | Quantitative Analyst 2 | Scottsdale, AZ | Nov&nbsp;5 | **[Apply](https://advisorgroup.wd1.myworkdayjobs.com/advisor_career_site/job/Scottsdale-AZ/Quantitative-Analyst-II_R0005358)** |
@@ -20,6 +19,7 @@
 | **Old Mission** | Quantitative Researcher - Ph.D | Chicago, IL | Jul&nbsp;30 | **[Apply](https://www.oldmissioncapital.com/careers/?gh_jid=7814534003)** |
 | **Trexquant** | Quantitative Researcher | Stamford, CT, NYC | Jul&nbsp;14 | **[Apply](https://apply.workable.com/trexquant/j/974C6CE712/apply)** |
 | **Akuna Capital University** | Junior Quantitative Developer & Strategist | Chicago, IL | Jul&nbsp;13 | **[Apply](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687)** |
+| **Akuna Capital University** | Junior Quantitative Researcher | Chicago, IL | Jul&nbsp;13 | **[Apply](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541)** |
 | **DRW** | Quantitative Researcher | Chicago, IL, NYC | Jul&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/drweng/jobs/8030406)** |
 | **Old Mission** | Quantitative Trader | Chicago, IL, NYC | Jul&nbsp;13 | **[Apply](https://www.oldmissioncapital.com/careers/?gh_jid=7796031003)** |
 | **Old Mission** | Quantitative Trader Graduate Program | Chicago, IL, NYC | Jul&nbsp;13 | **[Apply](https://www.oldmissioncapital.com/careers/?gh_jid=7796044003)** |

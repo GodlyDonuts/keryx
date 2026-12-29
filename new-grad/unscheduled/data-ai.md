@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **567 open roles** · newest first
+[← All listings](../../README.md) · **568 open roles** · newest first
 
-[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 303
+[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,17 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **General Atomics** | Machine Learning Engineer 1 | Poway, CA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877)** |
+| **Infosys** | Enterprise AI/Business Analyst - Data & Analytics-Business Consulting | Houston, TX; Dallas, TX +2 more | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134)** |
+| **Infosys** | Generative AI Engineer | Houston, TX; Dallas, TX +3 more | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350)** |
+| **Matrix Global** | AI Engineer | Miami, FL | Dec&nbsp;29 | **[Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E)** |
 | **IBM** | Research Scientist - AI foundations | Cambridge, MA | Dec&nbsp;28 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303)** |
+| **NVIDIA** | AI Research Scientist New Grad | Santa Clara, CA | Dec&nbsp;28 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405)** |
 | **Southern Glazer's Wine & Spirits** | NextGen OneTech Program - AI & Data | Miami, FL | Dec&nbsp;28 | **[Apply](https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors)** |
 | **Wash U** | Data Analyst - Nephrology | Remote in USA | Dec&nbsp;28 | **[Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270)** |
 | **Wellmark** | Data Wrangler | Des Moines, IA | Dec&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599)** |
 | **Xylem** | AI and Automation Solutions Analyst - Entry Level | Clackamas County, OR; Vancouver, BC | Dec&nbsp;28 | **[Apply](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250)** |
 | **Advantest** | AI Automation/Applications Engineer - EDA to ATE Conversion | San Jose, CA | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200)** |
-| **ENGIE** | Data Analyst 1 | Iowa City, IA | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors)** |
 | **Huntington Ingalls Industries** | Data Engineer Intern | Augusta, GA | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-%28Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Data Analyst | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Data Analysts | Lexington, MA | Dec&nbsp;26 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/?ats=successfactors)** |
@@ -57,7 +61,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Verisk** | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | Dec&nbsp;22 | **[Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278)** |
 | **CapTech Consulting** | Data Engineering Associate Consultant | Philadelphia, PA; Richmond, VA +4 more | Dec&nbsp;21 | **[Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097)** |
 | **Elliott Davis** | Associate Data Engineer | Nashville, TN; Raleigh, NC +5 more | Dec&nbsp;21 | **[Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)** |
-| **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | Dec&nbsp;21 | **[Apply](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator)** |
 | **Greenwood Village South** | Data Engineering Associate | Des Moines, IA | Dec&nbsp;21 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985)** |
 | **Lilly USA** | Associate Director – Digital/Data Lead | Houston, TX | Dec&nbsp;21 | **[Apply](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051)** |
 | **Metropolitan Council** | Associate Data Engineer | Minneapolis, MN | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0)** |
@@ -323,12 +326,10 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **SciTec** | Associate / Staff Mission Data Analyst | Boulder, CO | Sep&nbsp;29 | **[Apply](https://apply.workable.com/scitec/j/3896AA01B7/apply)** |
 | **Internet Brands** | Associate AI Research & Operations Analyst | El Segundo, CA | Sep&nbsp;28 | **[Apply](https://jobs.jobvite.com/internetbrands/job/ouLOAfwn?nl=1&nl=1&fr=false)** |
 | **Joy Baking Group** | Data Analytics Engineer | Hermitage, PA | Sep&nbsp;28 | **[Apply](https://careers-joybakinggroup.icims.com/jobs/1472/job?mobile=true&needsRedirect=false)** |
-| **Caesars Entertainment** | Data Analyst 1 Rotational Program - Corporate | Las Vegas, NV | Sep&nbsp;25 | **[Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/90004)** |
 | **Career Certified** | Business Intelligence Analyst - Real Estate | Remote in USA | Sep&nbsp;25 | **[Apply](https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210)** |
 | **Adobe** | Machine Learning Engineer New Grad | Seattle, WA; Austin, TX +3 more | Sep&nbsp;24 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085)** |
 | **Goaly** | Founding Senior Applied AI Engineer | Palo Alto, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/goaly/70f6bbdd-e300-4a47-9875-ba2dfa4ded18/application?embed=true)** |
 | **Avathon** | Associate AI Engineer - Physical AI | Pleasanton, CA | Sep&nbsp;22 | **[Apply](https://avathon.com/company/careers-job-listing/?gh_jid=4736834005)** |
-| **Eastern Research Group** | Entry-Level Occupational Safety and Health Data Analyst | Fairfax, VA | Sep&nbsp;22 | **[Apply](https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1)** |
 | **Peraton** | Artificial Intelligence/Machine Learning Engineer 1 | Laurel, MD | Sep&nbsp;22 | **[Apply](https://peraton.jibeapply.com/jobs/171011?icims=1)** |
 | **Exiger** | AI Product Builder | McLean, VA; Richmond, VA | Sep&nbsp;21 | **[Apply](https://www.exiger.com/careers/6202657004?gh_jid=6202657004)** |
 | **Detroit Tigers** | Baseball Analytics Associate | Detroit, MI | Sep&nbsp;18 | **[Apply](https://ilitch.wd5.myworkdayjobs.com/detroit-tigers/job/Detroit-MI/Baseball-Analytics-Associate--Seasonal-_R9419)** |
@@ -509,6 +510,5 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **The Brattle Group** | Data and AI Engineer | Boston, MA | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4713471005)** |
 | **Innodata** | Generative AI Associate | Michigan | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307429009)** |
 | **Innodata** | Generative AI Associate | Delaware | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307423009)** |
-| **Innodata** | Generative AI Associate | Massachusetts | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307427009)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

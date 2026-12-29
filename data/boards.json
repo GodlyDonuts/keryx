@@ -5006,6 +5006,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Codal",
+      "key": "greenhouse:codalinc",
+      "slug": "codalinc"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Cognitiv",
       "key": "greenhouse:cognitiv",
       "slug": "cognitiv"
@@ -9368,6 +9374,12 @@
     },
     {
       "ats": "lever",
+      "company": "Institute of Foundation Models",
+      "key": "lever:ifm-us",
+      "slug": "ifm-us"
+    },
+    {
+      "ats": "lever",
       "company": "Immuta",
       "key": "lever:immuta",
       "slug": "immuta"
@@ -11069,6 +11081,14 @@
       "key": "oracle:ejov.fa.ca2.oraclecloud.com:cx",
       "site": "CX",
       "slug": "ejov"
+    },
+    {
+      "ats": "oracle",
+      "company": "AMH",
+      "host": "ejpe.fa.us6.oraclecloud.com",
+      "key": "oracle:ejpe.fa.us6.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "ejpe"
     },
     {
       "ats": "oracle",
@@ -13567,6 +13587,12 @@
       "company": "Altom Transport",
       "key": "workable:altom-transport",
       "slug": "altom-transport"
+    },
+    {
+      "ats": "workable",
+      "company": "ALTREN AI",
+      "key": "workable:altrenai",
+      "slug": "altrenai"
     },
     {
       "ats": "workable",
@@ -18109,7 +18135,7 @@
     },
     {
       "ats": "workday",
-      "company": "CrowdStrike",
+      "company": "Crowdstrike",
       "host": "crowdstrike.wd5.myworkdayjobs.com",
       "key": "workday:crowdstrike.wd5.myworkdayjobs.com:crowdstrike:crowdstrikecareers",
       "site": "crowdstrikecareers",

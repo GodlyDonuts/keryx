@@ -1,8 +1,8 @@
 # Winter 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **36 open roles** · newest first
+[← All listings](../../README.md) · **35 open roles** · newest first
 
-[All](../winter-2027.md) 94 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 92 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,7 +11,6 @@
 | **The Opportunity Network** | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3)** |
 | **ENGIE** | Data Transformation Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)** |
 | **ENGIE** | Performance Analytics Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)** |
-| **IBM** | AI Native Systems Research Scientist Intern | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
 | **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;18 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
 | **Vertiv** | AI Intern (January 2027) | Huntsville, AL | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,437 open roles** · newest first
+[← All listings](../../../README.md) · **1,439 open roles** · newest first
 
-[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,903 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AECOM** | Civil Engineering Intern | Buffalo, NY | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152529489)** |
+| **AECOM** | Digital Engineering Intern - BIM – AECOM Hunt | Dallas, TX | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152538940)** |
 | **AECOM** | Engineering Intern - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152506769)** |
 | **AECOM** | Engineering Intern II | Chicago, IL | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152461444)** |
 | **AECOM** | Internship and Entry-Level Graduate Opportunities - ASU - SSEBE Civil & Environmental Engineering Career Fair | Arizona City, AZ | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152547609)** |
@@ -508,7 +510,5 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2342-1)** |
 | **Graco** | Application Engineering Intern | Dexter, Michigan | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dexter-Michigan-USA/Application-Engineering-Intern_R0023513)** |
 | **Graco** | Engineering Technician Intern | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145)** |
-| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
-| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🤖 Data & AI
 
-[← All listings](../../README.md) · **18 open roles** · newest first
+[← All listings](../../README.md) · **17 open roles** · newest first
 
-[All](../2027.md) 1,204 &nbsp;·&nbsp; [💻 Software & IT](software.md) 892 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 86 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
+[All](../2027.md) 1,176 &nbsp;·&nbsp; [💻 Software & IT](software.md) 870 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -16,7 +16,6 @@
 | **TikTok** | Data Scientist Graduate (Multimedia) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Atlassian** | Data Scientist, 2027 Graduate U.S. | Seattle, WA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b074aa520135524ca72b98f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | Nov&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed)** |
 | **Atlassian** | Machine Learning Engineer - 2027 Graduate | Seattle, WA | Sep&nbsp;24 | **[Apply](https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job)** |
 | **TikTok** | Machine Learning Engineer Graduate - Commerce Ads - 2027 Start | San Jose, CA | Aug&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7669711968024430853)** |

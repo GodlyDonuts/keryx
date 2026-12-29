@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,437 open roles** · newest first
+[← All listings](../../../README.md) · **1,439 open roles** · newest first
 
-[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,903 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
+| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
 | **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |
 | **Graco** | Manufacturing Engineering Co-op (May - December 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613)** |
 | **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-Op_R0023504)** |

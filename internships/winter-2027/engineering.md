@@ -1,8 +1,8 @@
 # Winter 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **16 open roles** · newest first
+[← All listings](../../README.md) · **15 open roles** · newest first
 
-[All](../winter-2027.md) 94 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 92 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -22,5 +22,4 @@
 | **Astranis** | Network Planning Sales Engineer Intern (Winter 2027)<br><sub>🎓 Current students (stated)</sub> | San Francisco, California | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704276006)** |
 | **Anduril** | Winter 2027 Test & Evaluation Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California | Sep&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007)** |
 | **Skyworks** | Product/Test Engineering Co-op | Milpitas, CA | Sep&nbsp;14 | **[Apply](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-%28Jan-June-2027%29-CA-95035/1429765300/?ats=successfactors)** |
-| **Peak Energy** | Systems Integration and Test Engineer Intern - Winter 2027 | Burlingame, CA | Jul&nbsp;13 | **[Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5185852007&gh_jid=5185852007)** |
 | **Figure** | Mechanical Engineer Intern \[Winter 2027\]<br><sub>🎓 Graduating By 2026 (stated)</sub> | San Jose, CA | Nov&nbsp;2023 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4303098006)** |

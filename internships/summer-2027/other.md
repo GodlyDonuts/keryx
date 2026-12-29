@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **710 open roles** · newest first
+[← All listings](../../README.md) · **711 open roles** · newest first
 
-[All](../summer-2027.md) 5,027 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../summer-2027.md) 5,013 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,12 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Codal** | Design Intern - Summer 2027 Internship<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Dec&nbsp;28 | **[Apply](http://codal.jobs?gh_jid=5520858008)** |
+| **Codal** | Sales Intern - Summer 2027 Internship<br><sub>🎓 Graduating Dec 2027–May 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Dec&nbsp;28 | **[Apply](http://codal.jobs?gh_jid=5520835008)** |
 | **ICM** | Commercial Analyst Intern | Colwich, KS | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106)** |
-| **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ab2c42830340229a322f943?utm_campaign=1048&utm_source=git) |
 | **Maximus** | 2027 Summer Internship-Business Analyst Intern | United States | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b329307241a73c892d4be40?utm_campaign=1067&utm_source=git) |
 | **Mobius Logic** | Computational Research & Autonomous Systems Intern | Remote in USA | Dec&nbsp;28 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845)** |
+| **S&P Global** | 2027 Summer Intern - Product (IMPACT) | Houston, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32e45576ff64cd1eb528db?utm_campaign=1047&utm_source=git) |
 | **The Voleon Group** | Operations Associate Intern<br><sub>🎓 Graduating Spring 2028–2027 (stated)</sub> | Berkeley, CA | Dec&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/voleon/0aecd38f-0338-4772-9523-99308a90a980)** |
 | **Applied Materials** | Summer 2027 Product Line Management Intern- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1372b9de6c72603b512409?utm_campaign=1047&utm_source=git) |
 | **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | Jersey City, NJ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31e84c4eb7c84abddac3d2?utm_campaign=1067&utm_source=git) |
@@ -35,7 +37,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Beli** | Social Media Intern - Summer 2027 | New York City | Dec&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/Beli/f81a8359-171f-46ba-ad33-0845b9cd63bf)** |
 | **Beli** | Strategy & Operations Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | New York City | Dec&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/Beli/ff684811-8848-42b3-97af-93441379bf81)** |
 | **Intuit** | Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform | Mountain View, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6abbeeabb23c6fb2b81a3e7b?utm_campaign=1047&utm_source=git) |
-| **Riot Games** | Insights Analyst Intern, League of Legends - Summer 2027 | Los Angeles, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4c7953a9a26aee70a0706?utm_campaign=1066&utm_source=git) |
 | **Crusoe** | FP&A Intern, Summer 2027<br><sub>🎓 Graduating 2027–2028 (stated)</sub> | San Francisco, CA - US | Dec&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80)** |
 | **FTI** | Business Analyst -Summer 2027 | Menasha, WI | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2b326182ee6486b0b55fa9?utm_campaign=1067&utm_source=git) |
 | **OceanX** | Business Operations Intern | New York City, NY | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301919004)** |
@@ -509,6 +510,5 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Waymo** | 2027 Summer Intern, MS/PhD, Conflict Behavior<br><sub>🎓 Current students (stated)</sub> | Mountain View, California | Sep&nbsp;17 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8210138)** |
 | **CesiumAstro** | Summer 2027 - Supply Chain Internship<br><sub>🎓 Current students (required)</sub> | Westminster, CO | Sep&nbsp;16 | **[Apply](https://jobs.lever.co/CesiumAstro/6c354949-9e6b-4716-9381-f8aa071e3465)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Land Survey (Summer 2027) | Cleveland, OH; Pittsburgh, PA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403119009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Landscape Architecture & Planning (Summer 2027) | Chicago, IL; Pittsburgh, PA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403145009)** |
 
 Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)

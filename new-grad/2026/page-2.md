@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **653 open roles** · newest first
+[← All listings](../../README.md) · **628 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 225 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 145 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 11 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 159
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 215 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 141 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 10 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,30 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Empower** | Business Analyst | United States | Dec&nbsp;10 | **[Apply](https://empower.na.teamtailor.com/jobs/685662-business-analyst)** |
-| **Cowboy Space** | Fluids Engineer - Early Career | Kent, Washington | Dec&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/28b2ac23-a7b8-4962-8667-e28060a59b20)** |
-| **Clarion Events Inc. - North America** | Digital Engagement & Product Coordinator | United States | Dec&nbsp;8 | **[Apply](https://www.linkedin.com/jobs/view/digital-engagement-product-coordinator-at-clarion-events-inc-north-america-4499018618?refId=XiBELWS%2B0AonixzBhso6rA%3D%3D&trackingId=MH8WQXIrxkap53LRoLCF9w%3D%3D)** |
-| **The MIL Corporation** | Business Analysis, Junior Analyst | Charleston, SC | Dec&nbsp;8 | **[Apply](https://phh.tbe.taleo.net/phh03/ats/careers/requisition.jsp?org=MILCORP&cws=38&rid=16495)** |
-| **Dôen** | Product Development Assistant | Van Nuys, CA | Dec&nbsp;7 | **[Apply](https://ats.rippling.com/shopdoen/jobs/d568ebb8-1630-4a25-8479-1a1649d66824)** |
-| **InnoVision Marketing Group** | Web Developer | San Diego, CA | Dec&nbsp;7 | **[Apply](https://innovisionmarketinggroup.com/career/web-developer/)** |
-| **Evio** | Product Operations Analyst - Digital Health | Remote in USA | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/evio/jobs/4760465005)** |
-| **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
-| **Comscore, Inc.** | Software Engineer | Portland, OR | Dec&nbsp;3 | **[Apply](https://www.comscore.com/About/Careers/Job-Opportunities?sfid=1765)** |
-| **MarginEdge** | Product Owner - Payments | Arlington County, Arlington, VA | Dec&nbsp;2 | **[Apply](https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor)** |
-| **Microsoft** | Software Engineer | Redmond, WA | Dec&nbsp;2 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557113257)** |
-| **Virginia Department of Health** | Statistical Analyst | Henrico County, Virginia | Dec&nbsp;2 | **[Apply](https://www.jobs.virginia.gov/jobs/statistical-analyst-henrico-virginia-united-states)** |
-| **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
-| **Centurum** | Data Scientist I (SATCOM) | San Diego, CA | Nov&nbsp;26 | **[Apply](https://centurum.applytojob.com/apply/NGHTfEGLMN/Data%20Scientist%20I%20%28SATCOM%29?source=Centurum)** |
-| **Clay** | Early Career Recruiter | New York | Nov&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/claylabs/49be9f38-09e2-4b89-8d06-eeac07c30f55)** |
-| **InterImage** | Software Engineer | Arlington, VA | Nov&nbsp;24 | **[Apply](https://www.iimage.com/inteljobs/software-engineer/)** |
-| **New York State Department of Financial Services** | Program Research Specialist 1, SG-18 | New York, NY | Nov&nbsp;24 | **[Apply](https://www.dfs.ny.gov/contact_us/careers_with_dfs/pro_res_spe_1_sg18_20261209.pdf)** |
-| **Austin Theatre Alliance (Paramount and State Theatres)** | Web Data Assistant | Austin, TX | Nov&nbsp;23 | **[Apply](https://www.austintheatre.org/about/employment/#web-data-assistant-1)** |
-| **A Full Renovation – Residential Remodeling** | Data Analyst | United States | Nov&nbsp;21 | **[Apply](https://www.afullrenovation.com/opportunities.html?title=Data%20Analyst)** |
-| **The Retail Odyssey Company** | Retail Data Collector | Ixonia, WI | Nov&nbsp;21 | **[Apply](https://retailodyssey.com/job/?req_id=PDX_ASI_39BD98F2-481E-4F0F-83BF-E4B718A18335)** |
-| **Eversource Energy** | Associate Analyst, Performance (Hybrid Schedule) | Berlin, CT | Nov&nbsp;20 | **[Apply](https://jobs.eversource.com/job/berlin/associate-analyst-performance-hybrid-schedule/7774/103575834864)** |
-| **New York State Department of Taxation and Finance** | Business Systems Analyst 1 (NY HELPS) | Albany, NY | Nov&nbsp;20 | **[Apply](https://www.linkedin.com/jobs/view/business-systems-analyst-1-ny-helps-at-new-york-state-department-of-taxation-and-finance-4493227361?refId=JRF5vstRCgLyR2yd7ruphw%3D%3D&trackingId=pTbKcpZa8STx6M26kT%2F%2F6A%3D%3D)** |
-| **Norman Fixel Institute for Neurological Diseases** | Data Management Analyst I | Gainesville, FL | Nov&nbsp;20 | **[Apply](https://explore.jobs.ufl.edu/en-us/job/542079/data-management-analyst-i)** |
-| **SpaceX** | New Graduate Engineer, Propulsion (Raptor)<br><sub>🎓 Expected Spring 2026 graduation (required)</sub> | Hawthorne, CA | Nov&nbsp;20 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002)** |
 | **AMEWAS** | Software Developer-Junior | Patuxent River, MD | Nov&nbsp;19 | **[Apply](https://amewas.applicantstack.com/x/detail/a2hcrhcxfi0j)** |
 | **California Department of Developmental Services** | ANALYST I | Cathedral City, CA | Nov&nbsp;19 | **[Apply](https://www.linkedin.com/jobs/view/analyst-i-at-california-department-of-developmental-services-4492718734?refId=w1BqA2EDiwTdI3Tld4Xxeg%3D%3D&trackingId=YyDKRm6OBye95f8uM577%2Fg%3D%3D)** |
 | **Reflex** | Design Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://www.ycombinator.com/companies/reflex/jobs/ZcB66Cg-design-engineer)** |
@@ -151,7 +127,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Freeform** | Process Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003)** |
 | **Litera** | Associate Software Engineer | Denver, CO | Aug&nbsp;6 | **[Apply](https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347)** |
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
-| **Microsoft** | Software Engineer | Redmond, WA | Jul&nbsp;15 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425)** |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral)<br><sub>🎓 Expected Fall 2025 graduation (required)</sub> | Cape Canaveral, FL | Jul&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002)** |
 | **Ciena** | Software Engineer New Grad | Atlanta, GA | Jun&nbsp;29 | **[Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;7 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |

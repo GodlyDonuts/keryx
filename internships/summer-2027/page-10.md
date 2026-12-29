@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,027 open roles** · newest first
+[← All listings](../../README.md) · **5,013 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,19 +10,6 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **CIBC** | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago, IL | — | **[Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Private-Equity-Chicago_2620147-1)** |
-| **Citi** | Markets Quantitative Analysis Summer Analyst | New York, NY | — | **[Apply](https://jobs.citi.com/job/new-york/markets-quantitative-analysis-summer-analyst-new-york-city-us-2027/287/89809477472)** |
-| **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | United States, Illinois, Geneva | — | **[Apply](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483)** |
-| **Clarios** | Product Engineering: Modeling Intern (Summer 2027) | United States, Wisconsin, Milwaukee | — | **[Apply](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Product-Engineering--Modeling-Intern--Summer-2027-_WD49904)** |
-| **CloudFit Software** | Future Intern, Early Interest (Summer 2027, Software / AI/ML / Cyber) 🇺🇸 | Lynchburg, VA | — | **[Apply](https://cloudfitsoftware.applytojob.com/apply/oaG5GcybAo)** |
-| **Conning** | Credit Research Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Credit-Research-Intern--Summer-2027-_JR1133)** |
-| **Conning** | Information Technology (IT) Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Information-Technology--IT--Intern--Summer-2027-_JR1134)** |
-| **Conning** | Insurance Research Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141)** |
-| **Cubist Systematic Strategies** | Quantitative Developer Intern | New York, NY | — | **[Apply](https://job-boards.greenhouse.io/point72/jobs/7297613002)** |
-| **Cvent** | Software Engineer Intern - Summer 2027 | Tysons, VA | — | **[Apply](https://uscareers-cvent.icims.com/jobs/10806/job)** |
-| **D. E. Shaw** | Systems Engineering Intern | New York, NY | — | **[Apply](https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916)** |
-| **Danaher** | Product Management & Marketing Intern (Summer 2027 Intern) | Logan, Utah | — | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692)** |
-| **DimeHealth AI** | Forward Deployed Engineering Intern ⏳ | New York, NY | — | **[Apply](https://www.workatastartup.com/jobs/94211)** |
 | **DMA** | Business Development Research Support Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/Business-Development-Research-Support-Intern---Summer-2027_REQ755)** |
 | **DMA** | IT Quality Assurance Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/IT-Quality-Assurance-Intern---Summer-2027_REQ657)** |
 | **DMA** | IT Support Intern - Summer 2027 | Indianapolis, IN | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Indianapolis-IN/IT-Support-Intern---Summer-2027_REQ638-1)** |
@@ -77,8 +64,6 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Generac** | 2027 Summer Intern Digital Manufacturing Engineering | Waukesha, WI - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255)** |
 | **Generac** | Summer 2027 - Operations Engineering Intern | Trenton, SC - USA | — | **[Apply](https://generac.wd5.myworkdayjobs.com/external/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046)** |
 | **General Dynamics Information Technology** | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | USA LA Bossier City | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ233176)** |
-| **General Dynamics Mission Systems** | Full-Stack Application Development Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job)** |
-| **General Dynamics Mission Systems** | Full-Stack Software Engineering Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materia… | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Computational-Materials-Science--Continuum-Scales-and-Materials-Discovery_JR-202621642)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - Defense Lab Modeling and Simulation | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Modeling-and-Simulation_JR-202621729)** |
 | **General Motors** | 2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles | Warren, Michigan | — | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733)** |
@@ -510,5 +495,20 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Walmart** | (USA) Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern | (USA) J Street Offices, Suite #2 AR BENTONVILLE… | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Last-Mile-Delivery-Data-Science-Intern_R-2686828)** |
 | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together Building AR Bentonville Home Off… | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)** |
 | **Walmart** | Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery | Bentonville, AR | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193)** |
+| **Walmart** | Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern | (USA) Together Building AR Bentonville Home Off… | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435)** |
+| **Walmart** | Summer 2027 Intern: Field Supply Chain - Process Engineer | (USA) Change Building AR Bentonville Home Office | — | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Summer-2027-Intern--Field-Supply-Chain---Process-Engineer_R-2617825)** |
+| **Watts Water** | E-Commerce Analytics & Web Intern, Summer 2027 | North Andover, MA | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/B2C-E-Commerce-Analytics---Website-Intern--Summer-2027_10017536)** |
+| **Watts Water** | Engineering Intern, Summer 2027 | Woodland, CA | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Woodland-CA/Engineering-Intern--Summer-2027_10018043)** |
+| **Watts Water** | Heat Pump Product Engineering Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Heat-Pump-Product-Support-Summer-Intern-2027_10017704)** |
+| **Watts Water** | Manufacturing Engineer Intern Summer 2027 | St Pauls, NC | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/St-Pauls-NC/Manufacturing-Engineer-Intern-Summer-2027_10017388)** |
+| **Watts Water** | NPD Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/NPD-Engineer-Intern--Summer-2027_10017809-1)** |
+| **Watts Water** | Production Engineer Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Production-Engineer-Intern--Summer-2027_10017356)** |
+| **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017592)** |
+| **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017591)** |
+| **Watts Water** | Quality Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Quality-Engineer-Intern--Summer-2027_10017593)** |
+| **Watts Water** | Research & Development Engineering Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Research---Development-Engineering-Intern--Summer-2027_10017515)** |
+| **Waymo** | 2027 Summer Intern - BS/MS - Software Engineer - Multiverse<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
 
 Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10** [11](page-11.md) · [Older →](page-11.md)

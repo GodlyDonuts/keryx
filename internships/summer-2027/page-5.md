@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,027 open roles** · newest first
+[← All listings](../../README.md) · **5,013 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,6 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Tevora** | Cybersecurity Internship Summer 2027 - Threat<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;31 | **[Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758)** |
-| **Tevora** | Cybersecurity Internship Summer2027 - Federal<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;31 | **[Apply](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d)** |
-| **Amazon** | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, Washington | Oct&nbsp;30 | **[Apply](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
-| **Amazon** | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA; Seattle, WA +6 more | Oct&nbsp;30 | **[Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
-| **ByteDance** | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA | Oct&nbsp;30 | **[Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail)** |
-| **Dow Jones** | Research Analyst Intern | Houston, TX | Oct&nbsp;30 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55874)** |
-| **Dow Jones** | Research Analyst Intern | Houston, TX | Oct&nbsp;30 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55875)** |
-| **Garda Capital Partners** | Infrastructure Engineer Intern<br><sub>🎓 Current students (preferred)</sub> | Wayzata, Minnesota | Oct&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004)** |
 | **General Motors** | 2027 Summer Intern – Research and Development – Vehicle Aerodynamics and Machine Learning | Warren, Michigan | Oct&nbsp;30 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Aerodynamics-and-Machine-Learning_JR-202622746)** |
 | **GlobalFoundries** | Device Engineering Intern - Silicon Photonics | Malta, NY | Oct&nbsp;30 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263)** |
 | **Hunt Oil Company** | IT Business Analyst Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Oct&nbsp;30 | **[Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100)** |
@@ -311,7 +303,6 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Verizon Communications** | Call Routing Optimization Engineer Intern | Basking Ridge, Bernards, NJ | Oct&nbsp;20 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Call-Routing-Optimization-Engineering-Summer-2027-Internship_R-1102398)** |
 | **Verizon Communications** | Call Routing Optimization Engineering Intern | Basking Ridge, Bernards, NJ | Oct&nbsp;20 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--V-Teamer-for-a-Day--Verizon-Consumer-Group--Call-Routing-Optimization-Engineering-Summer-2027-Internship_R-1102394)** |
 | **Verizon Communications** | Verizon Consumer Group: Data Science Summer 2027 Internship | Basking Ridge, New Jersey | Oct&nbsp;20 | **[Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102419)** |
-| **Woodard & Curran** | 2027 Summer Internship - Electrical Engineering | Portland, ME | Oct&nbsp;20 | **[Apply](https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6)** |
 | **WSP** | Civil Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY | Oct&nbsp;20 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97954)** |
 | **Adobe** | AI & Architecture Intern | San Jose, CA | Oct&nbsp;19 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998)** |
 | **Anduril** | 2027 Field Test Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007)** |
@@ -419,6 +410,7 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **ICF** | 2027 Summer Intern, Software Engineer (Reston, VA)<br><sub>🇺🇸 US citizens only</sub> | Reston, VA | Oct&nbsp;14 | **[Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Engineer--Reston--VA-_R2603522)** |
 | **Inversion Space** | Manufacturing Engineer - Summer Internship 2027 | Playa Vista, California | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005)** |
 | **Inversion Space** | Mechanical Engineer - Summer Internship 2027<br><sub>🎓 Current students (required)</sub> | Playa Vista, California | Oct&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4743740005)** |
+| **JPMorganChase** | 2027 AI Research Associate Program - Internship | New York, NY | Oct&nbsp;14 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354)** |
 | **LSEG** | Intern - Software Engineer | New York City | Oct&nbsp;14 | **[Apply](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1)** |
 | **Macy's** | Software Engineer Intern | Johns Creek, GA | Oct&nbsp;14 | **[Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91780)** |
 | **Nissan Global** | AI Robotics Research Intern | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267)** |
@@ -510,5 +502,13 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Flight Controls Systems Intern (Summer 2027) - Onsite | US-IA-CEDAR RAPIDS-193 | Oct&nbsp;10 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Controls-Systems-Intern--Summer-2027----Onsite_01871125)** |
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career | San Francisco, California | Oct&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003)** |
 | **Alcon** | Clinical Data Science Intern<br><sub>🛂 No visa sponsorship</sub> | Fort Worth, Texas | Oct&nbsp;9 | **[Apply](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Clinical-Data-Science-Intern_R-2026-50204)** |
+| **Amazon** | Business Analyst Intern | Bellevue, WA | Oct&nbsp;9 | **[Apply](https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027)** |
+| **Applied Materials** | Electrical Engineer Intern - Controls/PCB | Gloucester, MA | Oct&nbsp;9 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658)** |
+| **Coinbase** | Forward Deployed Engineer Intern (HR Technology)<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Oct&nbsp;9 | **[Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510)** |
+| **General Motors** | AI Research Intern - Embodied AI | Sunnyvale, CA | Oct&nbsp;9 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146)** |
+| **General Motors** | Data Scaling Intern - Data Scaling - Embodied AI | Sunnyvale, CA | Oct&nbsp;9 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132)** |
+| **General Motors** | Seam Intern - Embodied AI | Sunnyvale, CA | Oct&nbsp;9 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143)** |
+| **General Motors** | Summer Intern - Onboard Autonomy - Embodied AI | Sunnyvale, CA | Oct&nbsp;9 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135)** |
+| **Johnson & Johnson** | Strategic Insight and Analytics Co-op | Horsham, PA | Oct&nbsp;9 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Strategic-Insight-and-Analytics-Co-Op-Off-Cycle--March---August-_R-103640)** |
 
 Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-6.md)

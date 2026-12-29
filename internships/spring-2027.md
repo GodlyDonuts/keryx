@@ -1,8 +1,8 @@
 # Spring 2027 internships
 
-[← All listings](../README.md) · **340 open roles** · newest first
+[← All listings](../README.md) · **338 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 55
+**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,7 @@
 | **Complication** | Legal AI Research Intern — Spring 2027 | Berkeley, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cccda1c613142a3bc167?utm_campaign=1048&utm_source=git) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Dec&nbsp;28 | **[Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors)** |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44)** |
+| **WSP in the U.S.** | Mechanical Engineering Intern - Spring 2027 | Gainesville, FL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b230b30d650a1260a42a081?utm_campaign=1048&utm_source=git) |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division | Frankfort, KY | Dec&nbsp;27 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet)** |
 | **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251?utm_campaign=1079&utm_source=git) |
 | **CLEAR** | Channel Partnerships MBA Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507032)** |
@@ -125,7 +126,6 @@
 | **Tesla** | Electrical Engineer Intern - High Speed Hardware Design | Palo Alto, CA | Nov&nbsp;14 | **[Apply](https://www.tesla.com/careers/search/job/289951)** |
 | **SharkNinja** | Spring 2027: Early Talent Access CO-OP (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006)** |
 | **SharkNinja** | Spring 2027: Talent Acceleration Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006)** |
-| **Center for Strategic and International Studies** | Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program | Washington, D.C | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009)** |
 | **SharkNinja** | Spring 2027: Digital & Website Technology Intern<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728326006)** |
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006)** |
 | **DwyerOmega** | Applied AI Intern | Remote in USA | Nov&nbsp;10 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822)** |
@@ -141,7 +141,6 @@
 | **RTX** | Systems Engineering Co-op | Richardson, TX | Nov&nbsp;5 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216)** |
 | **Center for Strategic and International Studies** | Spring Intern, Americas Program | Washington, D.C | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009)** |
 | **Samsung Research America** | Robotics Lab Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
-| **SharkNinja** | Spring 2027: CMF Industrial Design Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006)** |
 | **SharkNinja** | Spring 2027: Design & Engineering Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726759006)** |
 | **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
 | **SharkNinja** | Spring 2027: Product Integrity Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006)** |
@@ -166,7 +165,6 @@
 | **Wabtec** | Software Engineering Co-op | Schenectady, NY | Oct&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016452226)** |
 | **Center for Strategic and International Studies** | Intern, Communications (Spring 2027) | Washington, D.C | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009)** |
 | **Fourth Power** | Spring 2027 Mechanical Engineering & Materials Science Co-Op | Bedford, MA | Oct&nbsp;27 | **[Apply](https://jobs.ashbyhq.com/fourth-power/3137ba54-2121-45e5-b2dc-cfd7e3601104)** |
-| **SharkNinja** | Spring 2027: Industrial Design Co-op (January through June) | New York, New York | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006)** |
 | **SharkNinja** | Spring 2027: Industrial Design Co-op (January through June) | Needham, MA | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006)** |
 | **First Solar** | Development Engineering Intern (Spring 2027) | Santa Clara, CA | Oct&nbsp;26 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026419)** |
 | **Hearst** | Intern | Winter Park, FL | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466478009)** |

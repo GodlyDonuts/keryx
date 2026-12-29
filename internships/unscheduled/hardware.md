@@ -1,21 +1,28 @@
 # Internships with no season listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **338 open roles** · newest first
+[← All listings](../../README.md) · **345 open roles** · newest first
 
-[All](../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,437 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+[All](../unscheduled.md) 3,903 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Avynera Studios** | Electrical Engineering Intern | Milpitas, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3265862b2cc6cccfe788f4?utm_campaign=1048&utm_source=git) |
 | **Burgess & Niple** | Electrical Engineering Intern | Roanoke, VA | Dec&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4534703009)** |
 | **Futurewei Technologies, Inc.** | Optics and Photonics Research Intern | Basking Ridge, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32aeac241a73c892d4ca1a?utm_campaign=1048&utm_source=git) |
+| **General Atomics** | Intern - Electrical Engineer Materials Scientist | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aed0fd53967d67f635a2407?utm_campaign=1048&utm_source=git) |
 | **Kiewit** | SkillBridge- Electrical Designer | Lenexa, KS | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32acbc241a73c892d4c95c?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Electrical Engineering Intern | Bristol, PA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adcfe4f9e3e874dbfba5be9?utm_campaign=1048&utm_source=git) |
-| **Morph** | Electrical Engineering Intern | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ae45a6bd45dc30fb7d2f8e9?utm_campaign=1048&utm_source=git) |
-| **Nexiora Holdings** | Automation & Electrical Engineering Intern | New York City metropolitan area | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3267504eb7c84abddacdc5?utm_campaign=1048&utm_source=git) |
-| **X, The Moonshot Factory** | 2027 PhD Residency - Physical ML & Hardware-in-the-Loop for AI (Future of Compute) | Mountain View, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a61c22eab14335fc0f19788?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cab776ff64cd1eb51edc?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b06a29c6d3e85b2212be995?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cac5241a73c892d4d251?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Denver, CO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6bc9a09435ffa5772ae4?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Detroit, MI | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6afcbeed2ac165125e4cc24a?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Pittsburgh, PA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b06a2a6f202e337ce5485cf?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Houston, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6bb6a09435ffa5772ae0?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Phoenix, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6bcb8933287d3733a04a?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern | Dallas, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6bf9b9c5ea21ace0d6cb?utm_campaign=1048&utm_source=git) |
+| **SmithGroup** | Electrical Engineering Intern 1 | Los Angeles, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cac9a1c613142a3bc02d?utm_campaign=1048&utm_source=git) |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, California | Dec&nbsp;27 | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385)** |
 | **KLA** | Mechatronics/Systems Engineering Internship | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532)** |
 | **Powell** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263)** |

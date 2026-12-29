@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **1,437 open roles** · newest first
+[← All listings](../../README.md) · **1,439 open roles** · newest first
 
-[All](../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+[All](../unscheduled.md) 3,903 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,46 +11,49 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA (Jan-June) | Waltham, MA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1c2816c556152b40920cac?utm_campaign=1048&utm_source=git) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Process Engineering Technician Internship | Maple Grove, Minnesota | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ad6b4023dc655658d8e88d7?utm_campaign=1048&utm_source=git) |
 | **Akona Process Solutions** | Engineering Intern/Quality | Monroe, NC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ba5a253dbcd7bb02b411?utm_campaign=1048&utm_source=git) |
-| **Ball Corporation** | Intern, Sustainability Engineering | Westminster, CO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b320add253dbcd7bb0258d2?utm_campaign=1048&utm_source=git) |
+| **AriensCo** | Product & Validation Engineer | Brillion, WI | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b329a9aa1c613142a3baf9c?utm_campaign=1048&utm_source=git) |
 | **Black & Veatch** | Civil Engineer Intern - Water (Oklahoma City) | Oklahoma City, OK | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6add1c5b46a8cabdc1ff9240?utm_campaign=1048&utm_source=git) |
 | **Braun Intertec** | 2027 Geotechnical Engineering Internship | Bloomington, MN | Dec&nbsp;28 | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Bloomington-MN/XMLNAME-2027-Geotechnical-Engineering--Internship_R4909)** |
-| **Burns & McDonnell** | Instrument & Controls Engineering Intern - Power (Phoenix) | Phoenix, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32661c76ff64cd1eb4c598?utm_campaign=1048&utm_source=git) |
+| **CalPortland** | Reliability Engineer Intern | Rillito, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3303c64eb7c84abddb39bc?utm_campaign=1048&utm_source=git) |
 | **City of Marion, Iowa** | Engineering Tech Intern (2027) | Marion, IA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ae95a1c613142a3bb811?utm_campaign=1048&utm_source=git) |
 | **Click Bond** | Intern, Engineering | Carson City, NV | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2055ddcc9b43b09beb4fdf?utm_campaign=1048&utm_source=git) |
 | **Cologix** | Summer Internship: Solutions Engineering<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545)** |
 | **Ferrovias** | Application Engineering Intern | Milwaukee, WI | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ce42241a73c892d4d482?utm_campaign=1048&utm_source=git) |
-| **Fortifi Food Processing Solutions** | Quality Engineering and Regulatory Affairs Intern | Wakeman, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aedfea4c7498922fe0c652b?utm_campaign=1048&utm_source=git) |
-| **Fortifi Food Processing Solutions** | Sustainability & Manufacturing Engineering Co-Op | Wakeman, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aede97cc7498922fe0c5886?utm_campaign=1048&utm_source=git) |
+| **Fluor Corporation** | Infrastructure Construction Engineering Intern | College Station, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cb82241a73c892d4d2a0?utm_campaign=1048&utm_source=git) |
+| **General Atomics** | Intern - Mechanical Engineer | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2054b65db7d5b78193bc16?utm_campaign=1048&utm_source=git) |
 | **General Atomics Aeronautical Systems** | Intern - Mechanical Engineer | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b20593d8c0267a494463f55?utm_campaign=1048&utm_source=git) |
-| **Graco** | Mechanical Engineering Intern | Rogers, MN | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aa37a8eb47caa3aec72c405?utm_campaign=1048&utm_source=git) |
-| **Graco** | Mechanical Engineering Intern | Flagstaff, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aa386475c11cce360364897?utm_campaign=1048&utm_source=git) |
-| **Graco** | Mechanical Engineering Intern | Erie, PA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ade0e63c5c64fa3d9cb7425?utm_campaign=1048&utm_source=git) |
-| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental Engineer, or Geologist | Princeton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aa1da02500b01124c77f5a3?utm_campaign=1048&utm_source=git) |
-| **Haley & Aldrich** | Intern, Environmental Scientist, Environmental/Civil Engineer, or Geologist | Bedford, NH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6afca1ad94232f5ac42d0327?utm_campaign=1048&utm_source=git) |
+| **Hazelett Corporation** | MANUFACTURING ENGINEERING INTERN | Colchester, VT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32e58d2b2cc6cccfe7ed5b?utm_campaign=1048&utm_source=git) |
 | **HDR** | Structural Engineering Intern | Brentwood, TN | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b294a5b6b78cb6383710337?utm_campaign=1048&utm_source=git) |
-| **HDR** | Traffic Engineering Intern | Irvine, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ab68a71634ec6aa7c0d2fe8?utm_campaign=1048&utm_source=git) |
-| **Hydromenta Systems** | Automation Engineering Intern | Atlanta, GA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3265a4241a73c892d478c3?utm_campaign=1048&utm_source=git) |
 | **Integra** | Intern - Operations Engineering | Akron, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32dde4a1c613142a3bc69d?utm_campaign=1048&utm_source=git) |
 | **Intuitive** | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cfbc241a73c892d4d50e?utm_campaign=1048&utm_source=git) |
-| **L3Harris Technologies** | Integration/Test Engineering Intern | Carlsbad, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461?utm_campaign=1079&utm_source=git) |
+| **L3Harris Technologies** | (DoD SkillBridge), Specialist, Integration/Test Engineering | Greenville, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b140b7394d171c12f0e3cf3?utm_campaign=1048&utm_source=git) |
+| **L3Harris Technologies** | Integration/Test Engineering Intern | Carlsbad, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b140bc405340fd786c52445?utm_campaign=1079&utm_source=git) |
 | **L3Harris Technologies** | Systems Engineering Intern | Salt Lake City, UT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b140bac05340fd786c52403?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Systems Engineering Intern | Rochester, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b140be705340fd786c5247a?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Systems Engineering Intern (SLC, UT) | Salt Lake City, UT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6aa51165930bff471a29cedd?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Systems Engineering Intern | Rochester, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adffa19065c4e77efafd735?utm_campaign=1048&utm_source=git) |
 | **L3Harris Technologies** | Systems Engineering Intern | Salt Lake City, UT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adffa49065c4e77efafd7cc?utm_campaign=1048&utm_source=git) |
+| **Lamb Weston** | Global Engineering Capital Projects Intern | Kennewick, WA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b20db36b60c288f0739e4d3?utm_campaign=1048&utm_source=git) |
+| **Legrand** | Mechanical Engineer Intern<br><sub>🎓 Current students (required)</sub> | Concord, NC | Dec&nbsp;28 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382)** |
+| **Legrand** | Mechanical Engineering Intern | West Hartford, CT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6af2207a0cb834dad9323fa4?utm_campaign=1048&utm_source=git) |
+| **Legrand** | Operations Engineering Intern | Mascoutah, IL | Dec&nbsp;28 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2365)** |
 | **LJC** | Commissiong Engineer Intern | St. Louis, MO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32df1b4eb7c84abddb2f0e?utm_campaign=1048&utm_source=git) |
 | **LJC** | Quality Engineer Intern | St. Louis, MO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32df1e2b2cc6cccfe7ea2c?utm_campaign=1048&utm_source=git) |
-| **Palmer Foundry** | Industrial/Process Engineering Intern | Palmer, MA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3267624eb7c84abddacdc8?utm_campaign=1048&utm_source=git) |
-| **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f?utm_campaign=1048&utm_source=git) |
-| **PPC Partners Inc.** | Automation Engineering Intern | New Berlin, WI | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ae5118bd45dc30fb7d34f13?utm_campaign=1048&utm_source=git) |
+| **Mojave Energy Systems, Inc.** | Manufacturing Engineer Intern - May through August 2027 | Greenville, SC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ef6b4eb7c84abddb3443?utm_campaign=1048&utm_source=git) |
+| **Morton Salt** | Engineering Co-Op | Weeks Island, Louisiana | Dec&nbsp;28 | **[Apply](https://recruiting2.ultipro.com/MOR1010MORTN/JobBoard/ec858bb9-ab0e-4f8d-82c3-fc21b3758af3/OpportunityDetail?opportunityId=94903822-35de-4e05-ab70-4142b13f146b)** |
+| **North Carolina Department of Agriculture and Consumer Services** | Summer Engineering Internship - White Bear Lake | White Bear Lake, MN | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ffb5241a73c892d4e2dc?utm_campaign=1048&utm_source=git) |
+| **Parallax Space** | Summer Engineer Intern | Denver, CO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33431a8e18639b5438951e?utm_campaign=1048&utm_source=git) |
 | **Precision Castparts** | Intern, Automation Engineering | Phoenix, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32dbff241a73c892d4d93c?utm_campaign=1048&utm_source=git) |
 | **Smiths Detection Group** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Dec&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189)** |
 | **Smiths Group plc** | Customer Reliability Engineer Intern (PT) | Port Arthur, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32db394eb7c84abddb2e49?utm_campaign=1048&utm_source=git) |
 | **Stantec** | Power Delivery Engineering Intern | Salt Lake City, UT | Dec&nbsp;28 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009509)** |
+| **Structavia Consulting Engineers** | Manufacturing Engineering Intern | Decatur, AL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f138253dbcd7bb02c5dc?utm_campaign=1048&utm_source=git) |
+| **The Port Authority of New York & New Jersey** | Summer Intern, Engineering | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32dd8ba1c613142a3bc67f?utm_campaign=1048&utm_source=git) |
+| **Trilon** | Transportation Engineering Intern | Houston, TX | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2069ade336e7f922a2cf30?utm_campaign=1048&utm_source=git) |
 | **Verus Aerospace** | Engineering Intern | Tacoma, WA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1b76c0fc693377edf14432?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Structural Engineering Intern - Summer 2026 | Boston, MA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6afddb05758942b6422b4b91?utm_campaign=1048&utm_source=git) |
+| **Yazaki North America** | Intern, General Engineer, TPNO Honda | Columbus, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b0de00ef91499900ee5a605?utm_campaign=1048&utm_source=git) |
 | **KLA** | System Engineering Intern | Milpitas, CA | Dec&nbsp;27 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445)** |
 | **OCLC** | Test Engineer Intern | Dublin, OH / Hybrid | Dec&nbsp;27 | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980)** |
 | **Powell** | Manufacturing Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Northlake, IL | Dec&nbsp;27 | **[Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273)** |
@@ -153,7 +156,6 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Sundt** | Central District Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | TX | Dec&nbsp;15 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12119)** |
 | **Sundt Construction** | Central District Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | TX | Dec&nbsp;15 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/12119)** |
 | **AECOM** | Structural Engineering Intern | Providence, RI | Dec&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039749)** |
-| **Metropolitan St. Louis Sewer District** | Engineering Intern<br><sub>🎓 Current students (required)</sub> | Saint Louis, MO | Dec&nbsp;14 | **[Apply](https://fa-eudi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100472)** |
 | **Smiths Detection Group** | Customer Reliability Engineer Intern (PT) | Corpus Christi, TX | Dec&nbsp;14 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000167041749)** |
 | **Gentherm** | Engineering Intern | Racine, WI | Dec&nbsp;13 | **[Apply](https://careers.gentherm.com/job/Racine-Engineering-Intern-WI-53403/606889017/)** |
 | **AECOM** | Civil Engineering Intern | Grand Rapids, MI | Dec&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000166733920)** |
@@ -508,7 +510,5 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **Wabtec** | Controls Engineering Intern | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802916)** |
 | **Wabtec** | Mechanical Engineer Intern - New Product Development | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802516)** |
 | **Wabtec** | Mechanical Engineer Intern - Production Operations | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802856)** |
-| **AECOM** | Civil Engineering Intern | Buffalo, NY | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152529489)** |
-| **AECOM** | Digital Engineering Intern - BIM – AECOM Hunt | Dallas, TX | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152538940)** |
 
 Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)

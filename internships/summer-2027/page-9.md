@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,027 open roles** · newest first
+[← All listings](../../README.md) · **5,013 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,19 +10,6 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008)** |
-| **General Matter** | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008)** |
-| **RTX** | Software Development Intern | Tewksbury, MA | Aug&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01867943)** |
-| **RTX** | Software Engineer Intern - Summer 2027 | Tucson, AZ | Aug&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Software-Engineer-Intern--Summer-2027-_01867664)** |
-| **RTX** | Systems Technology Intern | Tucson, AZ | Aug&nbsp;20 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Systems-Technology-Intern----Summer-2027-_01868533)** |
-| **TikTok** | Machine Learning Engineer Intern | Seattle, WA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7675847556668295429)** |
-| **TikTok** | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7675845333947812149)** |
-| **TikTok** | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7672926068681951493)** |
-| **TikTok** | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | San Jose, CA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7672930401597671733)** |
-| **TikTok** | Software Engineer Intern - Recommendation Infra - Performance Efficiency | San Jose, CA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7675159726676101381)** |
-| **TikTok** | Software Engineer Intern - TikTok Search Architecture | San Jose, CA | Aug&nbsp;20 | **[Apply](https://lifeattiktok.com/search/7675517686256863541)** |
-| **Vanguard** | College to Corporate IT Internship - Data Analyst (NC) | Charlotte, NC | Aug&nbsp;20 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Data-Analyst--NC-_181767)** |
-| **Vanguard** | College to Corporate IT Internship - Data Science (NC) | Charlotte, NC | Aug&nbsp;20 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Data-Science--NC-_181765)** |
 | **Vanguard** | Data Science Intern - Information Technology | Malvern, PA | Aug&nbsp;20 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766)** |
 | **ByteDance** | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | Seattle, WA | Aug&nbsp;19 | **[Apply](https://jobs.bytedance.com/en/position/7675477254269765941/detail)** |
 | **ByteDance** | Machine Learning Engineer Intern - E-Commerce Risk Control - PhD | San Jose, CA | Aug&nbsp;19 | **[Apply](https://jobs.bytedance.com/en/position/7675478684795881781/detail)** |
@@ -510,5 +497,18 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Charter Manufacturing** | Quality Engineer Intern (Summer 2027) | Charter Steel - Cleveland, OH | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Cleveland-OH/Quality-Engineer-Intern--Summer-2027-_R08068)** |
 | **Charter Manufacturing** | Smart Manufacturing Engineer Intern (Summer 2027) | Charter Steel - Saukville, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Saukville-WI/Smart-Manufacturing-Engineer-Intern--Summer-2027-_R08133)** |
 | **CIBC** | 2027 Summer Intern Data Science and Reporting | Chicago, IL | — | **[Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124)** |
+| **CIBC** | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago, IL | — | **[Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Private-Equity-Chicago_2620147-1)** |
+| **Citi** | Markets Quantitative Analysis Summer Analyst | New York, NY | — | **[Apply](https://jobs.citi.com/job/new-york/markets-quantitative-analysis-summer-analyst-new-york-city-us-2027/287/89809477472)** |
+| **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | United States, Illinois, Geneva | — | **[Apply](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483)** |
+| **Clarios** | Product Engineering: Modeling Intern (Summer 2027) | United States, Wisconsin, Milwaukee | — | **[Apply](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Product-Engineering--Modeling-Intern--Summer-2027-_WD49904)** |
+| **CloudFit Software** | Future Intern, Early Interest (Summer 2027, Software / AI/ML / Cyber) 🇺🇸 | Lynchburg, VA | — | **[Apply](https://cloudfitsoftware.applytojob.com/apply/oaG5GcybAo)** |
+| **Conning** | Credit Research Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Credit-Research-Intern--Summer-2027-_JR1133)** |
+| **Conning** | Information Technology (IT) Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Information-Technology--IT--Intern--Summer-2027-_JR1134)** |
+| **Conning** | Insurance Research Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141)** |
+| **Cubist Systematic Strategies** | Quantitative Developer Intern | New York, NY | — | **[Apply](https://job-boards.greenhouse.io/point72/jobs/7297613002)** |
+| **Cvent** | Software Engineer Intern - Summer 2027 | Tysons, VA | — | **[Apply](https://uscareers-cvent.icims.com/jobs/10806/job)** |
+| **D. E. Shaw** | Systems Engineering Intern | New York, NY | — | **[Apply](https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916)** |
+| **Danaher** | Product Management & Marketing Intern (Summer 2027 Intern) | Logan, Utah | — | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692)** |
+| **DimeHealth AI** | Forward Deployed Engineering Intern ⏳ | New York, NY | — | **[Apply](https://www.workatastartup.com/jobs/94211)** |
 
 Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) **9** [10](page-10.md) [11](page-11.md) · [Older →](page-10.md)

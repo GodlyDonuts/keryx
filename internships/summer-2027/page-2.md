@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,027 open roles** · newest first
+[← All listings](../../README.md) · **5,013 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,6 @@ Page 2 of 11 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Amazon** | Junior Software Development Engineer Intern | San Luis Obispo, CA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program)** |
-| **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program)** |
-| **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program)** |
-| **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program)** |
-| **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program)** |
 | **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington, VA; Herndon, VA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program)** |
 | **Amazon** | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA; Bellevue, WA | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program)** |
 | **Amazon** | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | Dec&nbsp;18 | **[Apply](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program)** |
@@ -182,7 +177,6 @@ Page 2 of 11 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 | **Anduril** | 2027 Product Sourcing Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Bellevue, Washington; Costa Mesa, California | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007)** |
 | **Anduril** | Software Engineer Intern - Connected Warfare<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Washington, DC | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007)** |
 | **Applied Materials** | AI/Machine Learning Engineering Intern | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961)** |
-| **Barracuda Networks** | Data Engineer Intern | Campbell, CA | Dec&nbsp;16 | **[Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false)** |
 | **CareSource** | AI Healthcare Operations Intern | Remote in USA | Dec&nbsp;16 | **[Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126)** |
 | **Collaborative Robotics** | AI Research Engineer Intern | Seattle, WA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true)** |
 | **Collaborative Robotics** | Software Engineer Intern - Agentic Robotics | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true)** |
@@ -482,7 +476,7 @@ Page 2 of 11 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 | **Samsung Research America** | 2027 Summer Intern, Computational Designer<br><sub>🎓 Current students (stated)</sub> | 201 Spear Street, San Francisco, CA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002)** |
 | **Samsung Research America** | 2027 Summer Intern, Computational Designer, 3D Specialist<br><sub>🎓 Current students (stated)</sub> | 201 Spear Street, San Francisco, CA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002)** |
 | **Samsung Research America** | Machine Learning Research Engineer Intern - AI Agent Security<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002)** |
-| **Scout AI** | Embedded Software Engineer Intern<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Sunnyvale, CA | Dec&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true)** |
+| **Scout AI** | Embedded Software Engineer Intern (Summer 2027)<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Sunnyvale, CA | Dec&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292)** |
 | **Stantec** | Structural Engineering Internship (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Cincinnati, OH | Dec&nbsp;8 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203)** |
 | **Tactile Medical** | Product Marketing Intern | Minneapolis, Minnesota | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009)** |
 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA; Fremont, CA | Dec&nbsp;8 | **[Apply](https://www.tesla.com/careers/search/job/291563)** |
@@ -510,5 +504,11 @@ Page 2 of 11 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [
 | **Firefly Aerospace** | Internship - Propulsion Engineering - Summer 2027 | Briggs, TX | Dec&nbsp;7 | **[Apply](https://fireflyspace.com/careers/?job=JR100488#jobopenings)** |
 | **Firefly Aerospace** | Internship - Software Engineering - Summer 2027 | Cedar Park, TX | Dec&nbsp;7 | **[Apply](https://fireflyspace.com/careers/?job=JR100491#jobopenings)** |
 | **Firefly Aerospace** | Software Engineering Intern | Cedar Park, TX | Dec&nbsp;7 | **[Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491)** |
+| **HeartFlow** | Information Security Analyst Intern (Summer 2027)<br><sub>🎓 Graduating 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | San Francisco, California | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004)** |
+| **HeartFlow** | Software Development Intern - Reporting and Visualization - Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004)** |
+| **iCapital Network** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002)** |
+| **iCapital Network** | Platform Infrastructure - Summer 2027 Intern<br><sub>🛂 No visa sponsorship</sub> | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002)** |
+| **iCapital Network** | Quality Assurance - Summer 2027 Intern | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958724002)** |
+| **Intuitive Surgical** | Computer Vision Engineer Intern | Sunnyvale, CA | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379)** |
 
 Page 2 of 11 · [← Newer](../summer-2027.md) · [1](../summer-2027.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-3.md)

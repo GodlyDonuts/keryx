@@ -39,7 +39,7 @@
 | **RTX** | Software Engineer Intern | San Diego, CA | Aug&nbsp;19 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Software-Engineering-Intern--Onsite-_01867845)** |
 | **RTX** | Digital Technology Intern | East Hartford, CT | Aug&nbsp;18 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Digital-Technology-Intern----Hybrid-_01867766)** |
 | **University of St. Thomas** | Digital Innovation & Learning Technology Intern | St Paul, MN | Aug&nbsp;18 | **[Apply](https://studentemployment-stthomas.icims.com/jobs/9527/job?mobile=true&needsRedirect=false)** |
-| **Crowe** | Data Analytics Developer Intern - Consulting Practice | Chicago, IL | Aug&nbsp;14 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041)** |
+| **Crowe** | Data Analytics Developer Intern | Chicago IL USA | Aug&nbsp;14 | **[Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041)** |
 | **Inbulks** | Junior Front End Developer Intern | Long Island City, Queens, NY | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753)** |
 | **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
 | **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |

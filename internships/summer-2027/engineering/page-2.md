@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,067 open roles** · newest first
+[← All listings](../../../README.md) · **1,065 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 710
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Langan Engineering & Environmental Services** | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Houston, TX | Sep&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4419508009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | New York, NY | Sep&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421070009)** |
 | **Skyworks** | Characterization Engineer Co-op | Thousand Oaks, CA | Sep&nbsp;28 | **[Apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1434277600/?ats=successfactors)** |
 | **UL Solutions** | 2027 Summer Intern: Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL | Sep&nbsp;28 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10623)** |
@@ -194,7 +193,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Mapei** | Automation Engineer, Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Aurora, IL | Sep&nbsp;2 | **[Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4869)** |
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Austin<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Austin, Texas | Sep&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5414372008)** |
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Fort Worth | Fort Worth, TX | Sep&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5387202008)** |
-| **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Houston<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Houston, Texas | Sep&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5414387008)** |
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Lubbock<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Lubbock, TX | Sep&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5414392008)** |
 | **Booz Allen** | Systems Engineer Intern - Summer Games | San Diego, CA | Sep&nbsp;1 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366)** |
 | **Booz Allen** | Systems Engineer Intern - University | Colorado Springs, CO | Sep&nbsp;1 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University---2027-Summer-Games-Systems-Engineer-Intern---Colorado-Springs--CO_R0248368)** |
@@ -510,5 +508,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26992)** |
 | **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26994-1)** |
 | **Schreiber Foods** | Controls Engineer Intern - Summer 2027 - Logan, UT | Logan, UT | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Logan-UT/Controls-Engineer-Intern---Summer-2027---Logan--UT_R0037596)** |
+| **Schreiber Foods** | Manufacturing Engineer Intern (Summer 2027) | Grand Rapids, MI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026)** |
+| **Schreiber Foods** | Process Engineer Intern (Summer 2027) | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Process-Engineer-Intern--Summer-2027-_R0037592)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **710 open roles** · newest first
+[← All listings](../../../README.md) · **711 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Landscape Architecture & Planning (Summer 2027) | Chicago, IL; Pittsburgh, PA | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403145009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Dallas, TX | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405896009)** |
 | **Rendezvous Robotics** | GNC Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408587009)** |
 | **Robinhood** | Security Risk Management Intern (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Spring 2028 (preferred) · 🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;16 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970)** |

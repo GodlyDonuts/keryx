@@ -1,8 +1,8 @@
 # Internships with no season listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **826 open roles** · newest first
+[← All listings](../../../README.md) · **811 open roles** · newest first
 
-[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,437 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,903 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,32 +10,16 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Dover** | Intern, IT Leadership Development Program | Downers Grove, Illinois | — | **[Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548)** |
-| **Drive Medical** | Intern I - Software | Somerset, PA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959)** |
-| **Electric Power Engineers** | Software Power Systems Engineering Intern | Austin, TX | — | **[Apply](https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job)** |
-| **Element Biosciences** | Software Automation Test Intern | San Diego, CA | — | **[Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004)** |
-| **Engramme** | Back-End Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696)** |
-| **Engramme** | Full-Stack Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2)** |
-| **Entrust** | AI Developer Intern | Shakopee, MN | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397)** |
-| **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
-| **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle Campus | — | **[Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310)** |
-| **First Financial Bank** | Intern, Information Security | OH - Cincinnati - 5th St | — | **[Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---5th-St/Intern--Information-Security_R9469)** |
-| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1)** |
-| **First Premier Bank** | PREMIER Information Security Intern | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549)** |
-| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547)** |
-| **First Premier Bank** | PREMIER IT Architecture Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547-2)** |
-| **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559-1)** |
 | **First Premier Bank** | PREMIER IT Desktop Support Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559)** |
 | **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1)** |
 | **First Premier Bank** | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550)** |
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
 | **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
 | **First Quality** | INTERN OR CO-OP - Information Technology | US SC Anderson | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403)** |
 | **Foot Locker** | Technology - IOS Mobile Engineering - Intern | New York City, NY | — | **[Apply](https://us-corp-footlocker.icims.com/jobs/75798/job)** |
 | **Fresenius Medical Care North America** | Software Engineering Co-op | Lawrence, MA | — | **[Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309)** |
-| **Game Plan Tech** | Software Engineering Intern | Reston, VA | — | **[Apply](https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea)** |
 | **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
 | **Garmin** | Software Engineer Intern | Brea, CA | — | **[Apply](https://careers-garmin.icims.com/jobs/20129/job)** |
 | **Garmin** | Software Engineer Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/23236/job)** |
@@ -105,7 +89,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Johnson & Johnson** | Software Test Engineering Co-op - Beatbox | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--Beatbox-_R-098707)** |
 | **Johnson & Johnson** | Software Test Engineering Co-op - RLM | Danvers, MA | — | **[Apply](https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--RLM-_R-098669)** |
 | **Johnson Controls** | Software/Controls Engineering Grad Intern - Fall Intern | Salem, VA | — | **[Apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1)** |
-| **KEB America** | Software Design Engineer Intern - Onsite: Shakopee - MN | Shakopee, MN | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357)** |
 | **Keysight Technologies** | R&D Software Engineer - Intern | Colorado Springs, CO | — | **[Apply](https://careers-keysight.icims.com/jobs/56415/job)** |
 | **Keysight Technologies** | R&D Software Engineering - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/63801/job)** |
 | **Keysight Technologies** | Software Engineer - Intern | Santa Rosa, CA | — | **[Apply](https://careers-keysight.icims.com/jobs/58488/job)** |
@@ -116,7 +99,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **KLA** | Software Engineer Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014)** |
 | **KLA** | Software Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Engineering-Intern_2642953)** |
 | **KLA** | Software Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2)** |
-| **KLA** | Software Engineering Intern | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821)** |
 | **KLA** | Software Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572)** |
 | **KLA** | Software Engineering Intern - Tooling Analytics & Automation | Ann Arbor, MI +1 | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1)** |
 | **KLA** | Software Engineering Intern - Tooling Analytics & Automation | Ann Arbor, MI +1 | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517)** |
@@ -268,12 +250,15 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Simons Foundation** | Network Engineer Intern | 162 Fifth Avenue, New York, NY | — | **[Apply](https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Network-Engineer-Intern_R0002213)** |
 | **Simons Foundation** | Software Engineer Intern | New York City, NY | — | **[Apply](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210)** |
 | **SimVentions** | 2027 Software Development Intern | Fredericksburg, VA | — | **[Apply](https://careers-simventions.icims.com/jobs/1631/2027-software-development-intern/job)** |
+| **SingleStore** | Software Engineer Intern- Engine-2027<br><sub>🎓 Current students (stated)</sub> | USA | — | **[Apply](https://job-boards.greenhouse.io/singlestore/jobs/8154399)** |
+| **SingleStore** | Software Engineer Intern- Helios- 2027<br><sub>🎓 Current students (stated)</sub> | USA | — | **[Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514)** |
 | **SiTime** | Intern - Validation and Software - 1805 | Tempe, AZ | — | **[Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009)** |
 | **Solidigm** | AI Software Engineer Intern | Longmont, CO | — | **[Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern?oga=true)** |
 | **Solidigm** | AI Software Engineer Intern | San Jose, CA | — | **[Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern?oga=true)** |
 | **Sonoco** | RPC Technology & Development- Internship | Hartsville, SC | — | **[Apply](https://sonoco.wd1.myworkdayjobs.com/CorporateCareers/job/Hartsville-SC-USA/RPC-Technology---Development--Internship_JR-159921)** |
 | **Sophinea** | Mobile App Developer Intern | Manassas, VA | — | **[Apply](https://apply.workable.com/sophinea/j/B392177653/)** |
 | **State of Wisconsin Investment Board** | Information Security Intern | Madison Wisconsin | — | **[Apply](https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Information-Security-Intern_R-001332)** |
+| **State Street** | Software Engineer Internship - Full-time - Jan - June 2027 | Quincy, MA | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732)** |
 | **Stevens Capital Management** | Developer Internship | Radnor, PA | — | **[Apply](https://job-boards.greenhouse.io/scm/jobs/721888)** |
 | **SWBC** | DevOps Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swbccareers/job/San-Antonio-TX/DevOps-Intern_R0015484-2)** |
 | **SWBC** | DevOps Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/collegeinternships/job/San-Antonio-TX/DevOps-Intern_R0015484-1)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,916 open roles** · newest first
+[← All listings](../../README.md) · **3,903 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,437 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,15 +10,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
-| **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
-| **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true)** |
-| **Bosch** | Software Engineering Intern - Agentic AI Platform | Sunnyvale, CA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true)** |
-| **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | — | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)** |
-| **Bracco** | Electrical Engineering Intern (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Electrical-Engineering-Intern--R-D-Sustaining-_JR100315)** |
-| **Bracco** | Manufacturing Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Manufacturing-Engineering-Co-op_JR100310)** |
-| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100317)** |
-| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100316)** |
 | **Bracco** | Product Security Engineering Intern | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318)** |
 | **Bracco** | Product Support Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Support-Engineering-Co-op_JR100325)** |
 | **Bracco** | R&D Engineering Co-op (Spring - Summer) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op--Spring---Summer-_JR100322-1)** |
@@ -119,10 +110,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12184)** |
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12183)** |
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12185)** |
-| **Clearwater Analytics** | Software Development Intern | Boise, ID | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12192)** |
 | **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187)** |
-| **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186)** |
-| **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12188)** |
 | **Cmu** | Learning Engineering Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/Learning-Engineering-Intern_2025286)** |
 | **CodeRabbit** | Software Engineer - Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a)** |
 | **Colorfuel** | Software Developer Intern | Minneapolis, Minnesota | — | **[Apply](https://colorfuel.bamboohr.com/careers/59/)** |
@@ -185,7 +173,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Dayton Freight** | Software Developer Intern | Dayton, OH | — | **[Apply](https://careers-daytonfreight.icims.com/jobs/18249/software-developer-intern/job)** |
 | **Direct Supply** | AI Engineer Intern | Milwaukee, WI | — | **[Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553)** |
 | **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30499/job)** |
-| **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job)** |
 | **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30496/job)** |
 | **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30488/job)** |
 | **Docusign** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30470/job)** |
@@ -254,7 +241,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
 | **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
 | **First Quality** | Controls Engineer Intern | US PA Lock Haven | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R12306)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R10171)** |
@@ -296,7 +283,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **FTI** | Digital Analyst Intern | WI - Menasha | — | **[Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/Digital-Analyst-Intern_R13511)** |
 | **FTI** | Engineering Project Management Internship | WI - Appleton | — | **[Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Appleton/Engineering-Project-Management-Internship_R12177)** |
 | **GAF** | HR Analytics & Workforce Planning Intern | Parsippany, NJ | — | **[Apply](https://gafsgi.wd5.myworkdayjobs.com/GAF_Careers/job/Parsippany-NJ/Human-Resources-Intern_26427)** |
-| **Game Plan Tech** | Software Engineering Intern | Reston, VA | — | **[Apply](https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea)** |
 | **Garmin** | Embedded Software Engineer Intern - Audio Products | Portland, OR | — | **[Apply](https://careers-garmin.icims.com/jobs/19887/job)** |
 | **Garmin** | IT DevOps Administrator Intern | Olathe, KS | — | **[Apply](https://careers-garmin.icims.com/jobs/21321/job)** |
 | **Garmin** | Software Engineer Intern | Brea, CA | — | **[Apply](https://careers-garmin.icims.com/jobs/20129/job)** |
@@ -510,5 +496,19 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **iHeartMedia** | Sales Research Insights Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3)** |
 | **iHeartMedia** | UX Research Team Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3)** |
 | **iHerb** | Software Development Intern | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/iherb/jobs/7776154003)** |
+| **IKO North America** | Engineering Internship | Sylacauga, AL | — | **[Apply](https://iko.wd3.myworkdayjobs.com/IKO_Careers/job/Sylacauga-AL/Engineering-Internship_REQ-13890)** |
+| **IMEG** | Chemical Engineering Intern / Ann Arbor, MI | Ann Arbor, MI | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668)** |
+| **IMEG** | Civil Engineering Intern / Billings, MT | Billings, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546)** |
+| **IMEG** | Civil Engineering Intern / Bozeman, MT | Bozeman, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Bozeman-MT/Civil-Engineering-Intern---Bozeman--MT_R-16529)** |
+| **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337)** |
+| **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333)** |
+| **IMEG** | Civil Engineering Intern / Hardin, MT | Hardin, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994)** |
+| **IMEG** | Civil Engineering Intern / Havre, MT | Havre, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993)** |
+| **IMEG** | Civil Engineering Intern / Macomb, IL | Macomb, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399)** |
+| **IMEG** | Civil Engineering Intern / Manassas, VA | Washington, DC | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561)** |
+| **IMEG** | Civil Engineering Intern / Melbourne, FL | Melbourne, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Melbourne-FL/Civil-Engineering-Intern---Melbourne--FL_R-16840)** |
+| **IMEG** | Civil Engineering Intern / Rock Island, IL | Rock Island, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern---Rock-Island--IL_R-16401)** |
+| **IMEG** | Civil Engineering Intern / Sioux Falls, SD | Sioux Falls, SD | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357)** |
+| **IMEG** | Electrical Engineering Intern / Idaho Falls, ID | Idaho Falls, ID | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

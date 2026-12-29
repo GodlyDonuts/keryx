@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔬 Research & business
 
-[← All listings](../../README.md) · **55 open roles** · newest first
+[← All listings](../../README.md) · **54 open roles** · newest first
 
-[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -34,7 +34,6 @@
 | **Hill House Home** | Social Media & Content Intern (Spring 2027) | New York, New York | Nov&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/hillhousehome/jobs/4729984006)** |
 | **SharkNinja** | Spring 2027: Early Talent Access CO-OP (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006)** |
 | **SharkNinja** | Spring 2027: Talent Acceleration Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006)** |
-| **Center for Strategic and International Studies** | Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program | Washington, D.C | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009)** |
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006)** |
 | **Hearst** | WGAL News Intern - 2027 Spring<br><sub>🎓 Current students (required)</sub> | Lancaster, PA | Nov&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4472833009)** |
 | **Center for Strategic and International Studies** | Spring Intern, Americas Program | Washington, D.C | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009)** |

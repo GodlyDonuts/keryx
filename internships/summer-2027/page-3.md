@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,027 open roles** · newest first
+[← All listings](../../README.md) · **5,013 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **HeartFlow** | Information Security Analyst Intern (Summer 2027)<br><sub>🎓 Graduating 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | San Francisco, California | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004)** |
-| **HeartFlow** | Software Development Intern - Reporting and Visualization - Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004)** |
-| **iCapital Network** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002)** |
-| **iCapital Network** | Platform Infrastructure - Summer 2027 Intern<br><sub>🛂 No visa sponsorship</sub> | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002)** |
-| **iCapital Network** | Quality Assurance - Summer 2027 Intern | New York, New York | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958724002)** |
-| **Intuitive Surgical** | Computer Vision Engineer Intern | Sunnyvale, CA | Dec&nbsp;7 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379)** |
 | **KLA** | Electrical Engineer Intern | Milpitas, CA | Dec&nbsp;7 | **[Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1)** |
 | **KLA** | Electrical Engineer Intern | Milpitas, CA | Dec&nbsp;7 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759)** |
 | **Lilly USA** | AI PhD ML Engineering Intern | Indianapolis, IN | Dec&nbsp;7 | **[Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863)** |
@@ -36,7 +30,6 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Samsung Research America** | 2027 Spring/Summer Intern, Memory and Personalization<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002)** |
 | **Snap** | Research Intern | Bellevue, WA | Dec&nbsp;7 | **[Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI)** |
 | **State of North Carolina** | Economic Research Intern | North Carolina | Dec&nbsp;7 | **[Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894)** |
-| **Underwriters Laboratories** | Data Science Intern | Remote in USA | Dec&nbsp;7 | **[Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1)** |
 | **Varda Space** | Supply Chain Internship - Summer 2027<br><sub>🎓 Current students (required)</sub> | El Segundo, California | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003)** |
 | **WSP** | Geotechnical Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Baltimore, MD | Dec&nbsp;7 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100708)** |
 | **WSP** | Mechanical Engineering Intern- Summer 2027<br><sub>🎓 Graduating May 2028 or later (required) · 🎓 Current students (stated)</sub> | Washington, DC | Dec&nbsp;7 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518)** |
@@ -154,7 +147,7 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Stantec** | Civil Engineering Intern/Co-op - Transportation (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Mechanicsburg, PA | Dec&nbsp;2 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156)** |
 | **Staples** | Software Engineer Intern - Enterprise Product & Pricing Platforms<br><sub>🎓 Current students (required)</sub> | Framingham, MA | Dec&nbsp;2 | **[Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151)** |
 | **Sygaldry Technologies** | Quantum Hardware Intern | Ann Arbor, MI | Dec&nbsp;2 | **[Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true)** |
-| **Tapestry** | Data Analyst Intern | Jacksonville, FL | Dec&nbsp;2 | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950)** |
+| **Tapestry** | Data Analyst Intern | Jacksonville, Florida, USA (Jacksonville) | Dec&nbsp;2 | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950)** |
 | **Tesla** | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Dec&nbsp;2 | **[Apply](https://www.tesla.com/careers/search/job/291767)** |
 | **Tesla** | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto, CA | Dec&nbsp;2 | **[Apply](https://www.tesla.com/careers/search/job/291570)** |
 | **Tesla** | Hardware Validation Engineer Intern - Optimus | Palo Alto, CA | Dec&nbsp;2 | **[Apply](https://www.tesla.com/careers/search/job/291556)** |
@@ -367,7 +360,7 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Illinois Tool Works** | Software or Computer Engineer Intern | Fairmont, MN | Nov&nbsp;23 | **[Apply](https://careers.itw.com/global/en/job/JR11356)** |
 | **Illumio** | Engineering Intern, Security Platforms<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, California - HQ | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45)** |
 | **Illumio** | Product Management Intern, Solution Economics<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, California - HQ | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101)** |
-| **Legrand** | Electrical Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948)** |
+| **Legrand** | Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948)** |
 | **Lifeway** | Front-End Engineer Intern | Nashville, TN, Remote in USA | Nov&nbsp;23 | **[Apply](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false)** |
 | **Lifeway** | Software Engineer Intern - Full Stack - Back-End | Remote in USA | Nov&nbsp;23 | **[Apply](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false)** |
 | **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Nov&nbsp;23 | **[Apply](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007)** |
@@ -510,5 +503,12 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **DLR Group** | Electrical Engineering Intern / Summer 2027 | Chicago, Illinois | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008)** |
 | **DLR Group** | Mechanical Engineering Intern / Summer 2027 | Chicago, Illinois | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5486642008)** |
 | **DLR Group** | Structural Engineering Intern / Summer 2027 | Chicago, Illinois | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008)** |
+| **Galaxy** | 2027 Site Reliability Engineer Intern-Afton, Texas<br><sub>🎓 Graduating Dec 2026–Jun 2028 (required) · 🎓 Current students (stated)</sub> | Afton, Texas | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004)** |
+| **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | Albany, NY | Nov&nbsp;18 | **[Apply](https://higher.gs.com/roles/189373?type=students)** |
+| **Great American Insurance Company** | Data Engineer Intern | Cincinnati, OH | Nov&nbsp;18 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919)** |
+| **iCapital Network** | Corporate Finance - Summer 2027 Intern | New York, New York | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8937982002)** |
+| **iCapital Network** | Data Solutions - Summer 2027 Intern | Stamford, Connecticut | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8945261002)** |
+| **iCapital Network** | Fund Finance - Summer 2027 Intern | New York, New York | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938097002)** |
+| **iCapital Network** | Fund Origination - Summer 2027 Intern | New York, New York | Nov&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938112002)** |
 
 Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-4.md)

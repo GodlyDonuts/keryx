@@ -2,16 +2,17 @@
 
 [← All listings](../../README.md) · **187 open roles** · newest first
 
-[All](../summer-2027.md) 5,027 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 97 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 710
+[All](../summer-2027.md) 5,013 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Apex Tool Group** | Product Management Intern | Hunt Valley, Cockeysville, MD | Dec&nbsp;28 | **[Apply](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors)** |
-| **AriensCo** | Product Management Intern | Brillion, WI | Dec&nbsp;27 | **[Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353)** |
+| **AriensCo** | Product Management Intern | Brillion, WI | Dec&nbsp;28 | **[Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353)** |
+| **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Dec&nbsp;28 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420)** |
 | **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Dec&nbsp;26 | **[Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)** |
-| **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b076329fbcb892eea5e2aeb?utm_campaign=1047&utm_source=git) |
+| **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b330d5fa1c613142a3bd3eb?utm_campaign=1047&utm_source=git) |
 | **apexanalytix** | Product Management (Discovery) Intern - Summer 2027 | Greensboro, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af4764e3a9a26aee709d650?utm_campaign=1047&utm_source=git) |
 | **iA** | Product Management Intern | Binghamton, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1)** |
 | **IBM** | Product Manager Intern | Austin, TX; San Jose, CA +2 more | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509)** |
@@ -101,6 +102,7 @@
 | **TikTok** | GEO Content Product Manager Intern | San Jose, CA | Nov&nbsp;7 | **[Apply](https://lifeattiktok.com/search/7696000178264361269)** |
 | **DwyerOmega** | Product Management Intern - Pressure & Force | Michigan City, IN; Sunbury, OH | Nov&nbsp;6 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741)** |
 | **Honeywell** | Product Management Intern - MBA<br><sub>🎓 Graduating Dec 2027 or later (required)</sub> | Atlanta, GA | Nov&nbsp;6 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658)** |
+| **iCIMS** | Product Management Intern - Summer 2027 | Holmdel, NJ | Nov&nbsp;6 | **[Apply](https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq)** |
 | **TikTok** | POI Content Product Manager Intern | San Jose, CA | Nov&nbsp;6 | **[Apply](https://lifeattiktok.com/search/7696000179569854725)** |
 | **Invesco** | Digital Product Management Intern | Atlanta, GA | Nov&nbsp;5 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Digital-Product-Management_R-15876-1)** |
 | **Applied Materials** | Data Intelligence/Technical Program Manager Intern | Santa Clara, CA | Nov&nbsp;2 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705)** |
@@ -139,7 +141,6 @@
 | **Qualcomm** | Product Management Intern | Seattle, WA; Louisville, KY +9 more | Sep&nbsp;18 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446720741706)** |
 | **AspenTech** | Product Owner Intern - Product Management | Houston, TX; Bedford, MA | Sep&nbsp;16 | **[Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471)** |
 | **Illinois Tool Works** | Product Management Intern | Troy, OH | Sep&nbsp;15 | **[Apply](https://careers.itw.com/global/en/job/JR10105)** |
-| **Illinois Tool Works** | Product Management Intern | Troy, MI | Sep&nbsp;15 | **[Apply](https://itw.wd5.myworkdayjobs.com/external/job/Troy---101-Trade-Sq-E/Product-Management-Intern---Summer-2026_JR10105)** |
 | **NVIDIA** | Product Management MBA Intern - Data Center GPU | Santa Clara, CA | Sep&nbsp;15 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1)** |
 | **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner | Los Angeles, California | Sep&nbsp;15 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8198582)** |
 | **Intuit** | Product Manager Intern | Mountain View, CA; San Diego, CA | Sep&nbsp;14 | **[Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632)** |
@@ -155,7 +156,6 @@
 | **Shure** | Global Product Management Intern - Conferencing | Niles, IL | Sep&nbsp;3 | **[Apply](https://careersus-shure.icims.com/jobs/4990/job?mobile=true&needsRedirect=false)** |
 | **TikTok** | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA | Sep&nbsp;3 | **[Apply](https://lifeattiktok.com/search/7677493272788683013)** |
 | **Allied Solutions** | Product Management Intern - Risk Management | St Paul, MN | Sep&nbsp;2 | **[Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083)** |
-| **Vanguard** | Technical Product Manager Intern | Dallas, TX; Malvern, PA +1 more | Sep&nbsp;1 | **[Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Coppell, TX | Aug&nbsp;31 | **[Apply](https://careers-blackhawknetwork.icims.com/jobs/26868/job?mobile=true&needsRedirect=false)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Coppell, TX | Aug&nbsp;31 | **[Apply](https://blackhawknetwork.jibeapply.com/jobs/26868?icims=1)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Pleasanton, CA | Aug&nbsp;31 | **[Apply](https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1)** |

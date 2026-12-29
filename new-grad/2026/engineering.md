@@ -1,19 +1,20 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **56 open roles** · newest first
+[← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../2026.md) 653 &nbsp;·&nbsp; [💻 Software & IT](software.md) 225 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 145 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 11 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 159
+[All](../2026.md) 628 &nbsp;·&nbsp; [💻 Software & IT](software.md) 215 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 141 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 10 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Clera** | Product Engineer | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b334e978e18639b54389687?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **IBM** | Solution Engineer - Confluent | Lisle, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f2b3253dbcd7bb02c6ba?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **NIKSUN** | Junior Engineer, Product Mangement | Princeton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103) |
 | **Ballast Research** | Engineer | Washington, DC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3233fd4eb7c84abddac9c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78aefe3d8d612bf4248ba?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78af1d0eefb7d11b8d97a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Dev Sec Engineering Asc - Onsite in Orlando, Fl - | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac3c18a8ff3fb9b3bc81f98?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Engineering Aide Sr | Manassas, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afdb4680cde47528ec0db85?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -39,8 +40,6 @@
 | **AUMOVIO** | Test Engineer | New Braunfels, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2a7f1e82ee6486b0b5121a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Nonin Medical, Inc.** | Design Assurance Engineer | Plymouth, MN | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2a8ec80ca95bbbff87b7f1?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Junior Solutions Engineer - SMB, Ads | San Jose, CA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a62ea081ed5b0056a939389?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Hewlett Packard Enterprise** | Technical Enablement Engineer | Greenwood Village, CO | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b25ac15095adb9185286f40?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Supermicro** | Application Engineer | San Jose, CA | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2a00a78adab3bec5619a97?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Cowboy Space** | Tooling Design Engineer (Early Career I) | Kent, Washington | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)** |
 | **Cowboy Space** | Turbomachinery Engineer - Early Career | Kent, Washington | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48)** |
 | **Micron Technology** | New College Grad - Product Applications Engineer | Longmont-MAX- Office, CO | Dec&nbsp;11 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/New-College-Grad---Product-Applications-Engineer_JR115693-1)** |

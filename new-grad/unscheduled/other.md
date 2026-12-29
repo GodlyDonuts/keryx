@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **303 open roles** · newest first
+[← All listings](../../README.md) · **301 open roles** · newest first
 
-[All](../unscheduled.md) 2,929 &nbsp;·&nbsp; [💻 Software & IT](software.md) 824 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 567 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 669 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 568 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -19,7 +19,6 @@
 | **Mitsubishi Electric Research Laboratories** | Postdoctoral Research Fellow - Quantum Technologies | Cambridge, MA | Dec&nbsp;26 | **[Apply](https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply)** |
 | **NEP Group** | Broadcast Systems Technician | Pittsburgh, PA | Dec&nbsp;26 | **[Apply](https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply)** |
 | **Wayne State University** | Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences | Detroit, MI | Dec&nbsp;26 | **[Apply](https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent)** |
-| **IBM** | Research Scientist | Chicago, IL | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735)** |
 | **Ipsos** | Research Analyst | Washington, DC; Chicago, IL +3 more | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325)** |
 | **Ipsos** | Research Analyst - Global Modeling Unit | Chicago, IL; Culver City, CA | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409)** |
 | **Ipsos** | Research Analyst - Online Communities | Chicago, IL; Cincinnati, OH | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682)** |
@@ -189,7 +188,6 @@
 | **Burgess & Niple** | Early Career Treatment CADD Technician | Columbus, OH | Aug&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4361283009)** |
 | **Fannie Mae** | Accounting Systems Product Analysis Associate - Product Analysis | Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999723768633)** |
 | **Fannie Mae** | Product Analyst Associate - Accounting Systems | Plano, TX | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999723515361)** |
-| **Kiss Products** | Product Associate | Port Washington, NY | Aug&nbsp;18 | **[Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Assistant-Product-Developer_R3951)** |
 | **TikTok** | Global Product Strategy & Operations Graduate - Scaled Growth | San Jose, CA | Aug&nbsp;14 | **[Apply](https://lifeattiktok.com/search/7673335985398106373)** |
 | **BAE Systems** | Intel Analyst | McLean, VA | Aug&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/BAESystems3/743999947477757)** |
 | **ByteDance** | Research Scientist Graduate - Foundation Model-Speech-Interaction & Learning | San Jose, CA | Aug&nbsp;12 | **[Apply](https://jobs.bytedance.com/en/position/7671032227920431413/detail)** |

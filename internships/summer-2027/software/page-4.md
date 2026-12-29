@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../../README.md) · **1,512 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 710
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 4 of 4 · [← Newer](page-3.md) · [1](../software.md) [2](page-2.md) [3](
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
 | **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13787)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13791)** |

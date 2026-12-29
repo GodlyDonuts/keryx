@@ -1,13 +1,14 @@
 # Spring 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **105 open roles** · newest first
+[← All listings](../../README.md) · **104 open roles** · newest first
 
-[All](../spring-2027.md) 340 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 55
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **WSP in the U.S.** | Mechanical Engineering Intern - Spring 2027 | Gainesville, FL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b230b30d650a1260a42a081?utm_campaign=1048&utm_source=git) |
 | **CLEAR** | Engineering Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, NY | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8501848)** |
 | **Teradyne** | Test Engineer Co-op | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1454985300/?ats=successfactors)** |
 | **SMS group** | Engineering Intern | East Pittsburgh, PA | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184)** |
@@ -35,7 +36,6 @@
 | **NVIDIA** | Performance Engineering Intern - Platform Performance and Power | Canada, Santa Clara, CA | Nov&nbsp;10 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541)** |
 | **SharkNinja** | Spring 2027: Product Test Engineering Co-op (January through June) | Needham, MA | Nov&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006)** |
 | **RTX** | Systems Engineering Co-op | Richardson, TX | Nov&nbsp;5 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216)** |
-| **SharkNinja** | Spring 2027: CMF Industrial Design Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006)** |
 | **SharkNinja** | Spring 2027: Design & Engineering Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726759006)** |
 | **RISE® Robotics** | Mechanical & Test Engineering Intern (Spring 2027) | Somerville | Nov&nbsp;2 | **[Apply](https://apply.workable.com/rise-robotics/j/E63BD4BC07/)** |
 | **Rocket Lab** | Ground Systems Engineering Intern Spring 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Middle River, MD | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003)** |
@@ -44,7 +44,6 @@
 | **SharkNinja** | Spring 2027: Mechanical Engineering Co-op, Ninja (January to June) | Needham, MA | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720340006)** |
 | **SharkNinja** | Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June)<br><sub>🎓 Current students (stated)</sub> | Needham, MA | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720191006)** |
 | **Fourth Power** | Spring 2027 Mechanical Engineering & Materials Science Co-Op | Bedford, MA | Oct&nbsp;27 | **[Apply](https://jobs.ashbyhq.com/fourth-power/3137ba54-2121-45e5-b2dc-cfd7e3601104)** |
-| **SharkNinja** | Spring 2027: Industrial Design Co-op (January through June) | New York, New York | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006)** |
 | **SharkNinja** | Spring 2027: Industrial Design Co-op (January through June) | Needham, MA | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006)** |
 | **First Solar** | Development Engineering Intern (Spring 2027) | Santa Clara, CA | Oct&nbsp;26 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026419)** |
 | **Path Robotics** | Manufacturing Design Engineering Internship - Spring 2027 | Columbus, Ohio | Oct&nbsp;23 | **[Apply](https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../../README.md) · **1,512 open roles** · newest first
 
-[All](../../summer-2027.md) 5,027 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 472 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 97 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 710
+[All](../../summer-2027.md) 5,013 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 465 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,065 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,9 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **RTX** | Software Engineering Intern (Summer/Fall 2027)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-179 | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-179--855-35Th-St-NE--BLDG-179/Software-Engineering-Intern--Summer-Fall-2027-_01873006)** |
+| **Talos** | Software Engineer Intern, Dealer<br><sub>🎓 Expected 2028 graduation (stated)</sub> | New York | Sep&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977)** |
+| **Talos** | Software Engineer Intern, RFQ<br><sub>🎓 Expected 2028 graduation (required)</sub> | New York | Sep&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285)** |
 | **U.S. Bank** | 2027 Information Security Summer Intern | Cincinnati, OH | Sep&nbsp;8 | **[Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/XMLNAME-2027-Information-Security-Summer-Intern_2026-0025770)** |
 | **ICF** | 2027 Summer Intern, Software Developer (Reston, VA)<br><sub>🛂 No visa sponsorship</sub> | Reston, VA | Sep&nbsp;7 | **[Apply](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Developer--Reston--VA-_R2603002)** |
 | **Aspida** | IT Intern | Durham, NC | Sep&nbsp;4 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111)** |
@@ -158,7 +161,6 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **RTX** | Software Engineer Intern - Summer 2027 | Woburn, MA | Aug&nbsp;26 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-Intern--Summer-2027-_01869890)** |
 | **Steven's Capital Management** | Software Engineer<br><sub>🛂 Offers visa sponsorship</sub> | Radnor, PA | Aug&nbsp;26 | **[Apply](https://grnh.se/abfli75k1us)** |
 | **The Hartford** | Tech & Data Program Summer 2027 - Software Engineer Intern (Charlotte)<br><sub>🛂 No visa sponsorship</sub> | Charlotte, NC | Aug&nbsp;26 | **[Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Software-Engineer-Intern--Charlotte-_R2626649)** |
-| **Brunswick** | G3 Software Engineer Intern | Oshkosh, WI | Aug&nbsp;25 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160)** |
 | **DTCC** | Application Developer Intern<br><sub>🎓 Expected May 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Tampa, FL; Dallas, TX +1 more | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214459)** |
 | **Esri** | Software Development Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007)** |
 | **Honeywell** | Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155555)** |
@@ -172,10 +174,10 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **RTX** | Software Engineer Intern - Summer 2027 | Anaheim, CA | Aug&nbsp;25 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-ANAHEIM-406--160-N-Riverview-Dr--BLDG-406-Ste-150/Software-Engineering-Intern--Summer-2027-_01867697)** |
 | **RTX** | Software Engineering Co-op (Summer/Fall 2027) (Onsite)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-131 | Aug&nbsp;25 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer-Fall-2027---Onsite-_01869518)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-AZ-TUCSON-M10 | Aug&nbsp;25 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Software-Engineering-Intern--Summer-2027-_01869473)** |
-| **Verkada** | Backend Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
-| **Verkada** | Frontend Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
-| **Verkada** | Mobile Software Engineering Intern 2027<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
-| **Verkada** | Security Software Engineering Intern 2027<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA United States | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
+| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
+| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
+| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
+| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
 | **BNY** | 2027 BNY Summer Internship Program - Engineering (Developer) - New York, NY<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | New York, NY | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81253)** |
 | **BNY** | Engineering Developer Intern - Engineering<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81252)** |
 | **BNY** | Engineering Intern - Engineering - Developer<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Aug&nbsp;24 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81254)** |
@@ -393,8 +395,6 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **GDIT** | Summer 2027 Cloud Services Internship | Chantilly, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)** |
 | **GDIT** | Summer 2027 Cloud Services Internship | Chantilly, VA | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855)** |
 | **General Dynamics Information Technology** | GDIT Summer Internship Program – Summer 2027 Summer Enterprise IT Internship | USA LA Bossier City | — | **[Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ233176)** |
-| **General Dynamics Mission Systems** | Full-Stack Application Development Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job)** |
-| **General Dynamics Mission Systems** | Full-Stack Software Engineering Intern - Summer 2027 | Scottsdale, AZ +2 | — | **[Apply](https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job)** |
 | **Great American Insurance Company** | IT Asset Management Analyst Intern - Summer 2027 | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906)** |
 | **Great American Insurance Company** | IT Hosting Intern - Summer 2027 | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Hosting-Intern---Summer-2027_R9956)** |
 | **Great American Insurance Company** | IT Intern - Summer 2027 | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Intern---Summer-2027_R9816-1)** |
@@ -509,6 +509,6 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **Victaulic** | 2027 Summer Internship – Information Technology | Easton, Pennsylvania | — | **[Apply](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)** |
 | **Voya Financial** | Summer 2027 Technology Intern | United States-Remote | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187)** |
 | **Watts Water** | E-Commerce Analytics & Web Intern, Summer 2027 | North Andover, MA | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/B2C-E-Commerce-Analytics---Website-Intern--Summer-2027_10017536)** |
-| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
+| **Waymo** | 2027 Summer Intern - BS/MS - Software Engineer - Multiverse<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832)** |
 
 Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3** [4](page-4.md) · [Older →](page-4.md)

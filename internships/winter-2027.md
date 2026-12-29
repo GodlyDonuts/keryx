@@ -1,8 +1,8 @@
 # Winter 2027 internships
 
-[← All listings](../README.md) · **94 open roles** · newest first
+[← All listings](../README.md) · **92 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
+**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,7 +13,6 @@
 | **ENGIE** | Data Transformation Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)** |
 | **ENGIE** | Performance Analytics Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)** |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
-| **IBM** | AI Native Systems Research Scientist Intern | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
 | **Engelhart** | Power & Gas Research Intern | Houston, TX | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
 | **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;18 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
@@ -91,7 +90,6 @@
 | **Procter & Gamble** | Analytics & Insights Intern - Advanced Analytics | Cincinnati, OH | Aug&nbsp;24 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Aug&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014629016)** |
 | **Western Digital** | Software Engineering Co-op (Winter 2027) | Milpitas, CA | Jul&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000138184309)** |
-| **Peak Energy** | Systems Integration and Test Engineer Intern - Winter 2027 | Burlingame, CA | Jul&nbsp;13 | **[Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5185852007&gh_jid=5185852007)** |
 | **Figure** | Special Projects Intern \[Winter 2027\] | San Jose, CA | Jul&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4694889006)** |
 | **Rippling** | Software Engineer Intern, Backend / Full Stack / ML (Winter 2027) | San Francisco; CA / New York +2 more | Jun&nbsp;27 | **[Apply](https://ats.rippling.com/rippling/jobs/00cbc991-d2fb-452c-a8b6-2978f109a484)** |
 | **ByteDance** | Research Scientist Intern - LLM Training System as a Service | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629483617265289525/detail)** |
