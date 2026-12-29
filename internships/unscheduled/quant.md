@@ -1,13 +1,14 @@
 # Internships with no season listed: 📈 Quant & trading
 
-[← All listings](../../README.md) · **29 open roles** · newest first
+[← All listings](../../README.md) · **31 open roles** · newest first
 
-[All](../unscheduled.md) 3,904 &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+[All](../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Engineers Gate** | Quantitative Researcher Intern | New York | Dec&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152)** |
 | **Voloridge Investment Management, LLC** | Quantitative Research Fellowship 2027 | Jupiter, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a3b8f084d047136e092de2f?utm_campaign=1066&utm_source=git) |
 | **Teza Technologies** | Teza 2027 "Quantitative Research" Internship | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b12e32a8871bada0e27d179?utm_campaign=1066&utm_source=git) |
 | **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Dec&nbsp;7 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038)** |
@@ -16,6 +17,7 @@
 | **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Base Power** | Quantitative Developer Intern | Austin, TX | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e)** |
 | **RTX Fintech & Research** | Intern Software Engineer - Trading Systems | New York, NY | Aug&nbsp;31 | **[Apply](https://app.trinethire.com/companies/656577-rtx-fintech-research-llc/jobs/123659-intern-software-engineer-trading-systems)** |
+| **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774061)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210774061)** |
 | **Virtu Financial** | 2027 Internship - Quantitative Researcher (PhD) | New York | Jul&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/8624424002)** |
 | **DRW** | Quantitative Research Intern<br><sub>🎓 Graduating Dec 2027–Aug 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, New York City | Jul&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/drweng/jobs/7818540)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,430 open roles** · newest first
+[← All listings](../../../README.md) · **1,439 open roles** · newest first
 
-[All](../../unscheduled.md) 3,904 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 348 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 339 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
+| **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
+| **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |
+| **Graco** | Manufacturing Engineering Co-op (May - December 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613)** |
+| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-Op_R0023504)** |
+| **Graco** | Manufacturing Engineering Co-Op (May - December 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023506)** |
+| **Graco** | Manufacturing Engineering Intern | Dayton, Minnesota, USA (French Lake) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Manufacturing-Engineering-Intern_R0023564)** |
+| **Graco** | Manufacturing Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Manufacturing-Engineering-Intern_R0023592)** |
+| **Graco** | Mechanical Engineering Intern | Erie, Pennsylvania | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Erie-Pennsylvania-USA/Mechanical-Engineering-Intern_R0023550)** |
 | **Graco** | Mechanical Engineering Intern | Flagstaff, Arizona | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Flagstaff-Arizona-USA/Mechanical-Engineering-Intern_R0023604)** |
 | **Graco** | Mechanical Engineering Intern | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Mechanical-Engineering-Intern_R0023509)** |
 | **Graco** | Quality Engineering Co-op | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Quality-Engineering-Co-op--January---August-2027-_R0023573)** |

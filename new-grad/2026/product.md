@@ -1,14 +1,15 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **31 open roles** · newest first
+[← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../2026.md) 627 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 10 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Capital One** | Senior Associate, Product Manager- Global Payment Network | McLean, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ac139ff372c01f6cd72d1df?utm_campaign=Product%20Management&utm_source=1103) |
+| **NJM Insurance Group** | Insurance Product Management Analyst, Associate - HYBRID | Trenton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c?utm_campaign=Product%20Management&utm_source=1103) |
 | **WhiteOptics LLC** | BUILD Program - Business Analyst / Tech Product Management Specialist | Atlanta, GA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6af861a542ae65e2c8f3cb7b?utm_campaign=Product%20Management&utm_source=1103) |
 | **Legrand** | Associate Product Manager | Syracuse, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b328f6f2b2cc6cccfe7c304?utm_campaign=Product%20Management&utm_source=1103) |
 | **Capital One** | Sr Associate, Product Management - PULSE | McLean, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ab9dcf881e327c4bf2063ae?utm_campaign=Product%20Management&utm_source=1103) |
@@ -26,9 +27,6 @@
 | **Tyler Technologies** | Associate Product Manager | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103) |
 | **ATEC Spine** | Product Manager | Carlsbad, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ad68c893dc655658d8e7626?utm_campaign=Product%20Management&utm_source=1103) |
 | **Clever Devices** | Associate (Product Management) | Woodbury, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9?utm_campaign=Product%20Management&utm_source=1103) |
-| **Continuum AI** | Associate Product Manager Platform | Chicago, IL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2af9170ca95bbbff87f02b?utm_campaign=Product%20Management&utm_source=1103) |
-| **LG Electronics** | HVAC Product Planning Program Manager | Alpharetta, GA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6af5fa95a4a5218a07e81e01?utm_campaign=Product%20Management&utm_source=1103) |
-| **Motorola Solutions** | Product Owner - Remote | Illinois | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2ad2702c400b47be4a32e2?utm_campaign=Product%20Management&utm_source=1103) |
 | **TheGuarantors** | Product Manager | New York, NY | Dec&nbsp;22 | **[Apply](https://ats.rippling.com/theguarantors-open-positions/jobs/1e9a62b8-1865-4bee-a773-46d59c645b66)** |
 | **MarginEdge** | Product Owner - Payments | Arlington County, Arlington, VA | Dec&nbsp;2 | **[Apply](https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor)** |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |

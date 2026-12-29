@@ -54,7 +54,7 @@
 | **Argmax** | On-device AI Frameworks Engineer Intern | Palo Alto, CA; Union City, NJ | Jul&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/argmax/jobs/4067268009)** |
 | **Amcor** | AI Innovation Engineer Intern | Atlanta, GA | Jul&nbsp;13 | **[Apply](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/ASC-Atlanta-HQ-GA/AI-Innovation-Engineer_REQ_93190)** |
 | **1X** | AI Residency Intern | San Carlos, CA | Jul&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application)** |
-| **Bot Auto** | Intern, Deep Learning Engineer | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
+| **Bot Auto** | Deep Learning Engineer Intern | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
 | **NVIDIA** | Applied Research Intern, NLP - Fall 2026 | US, CA, Santa Clara | Jul&nbsp;1 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488)** |
 | **Tesla** | Machine Learning Intern - AI Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275331)** |
 | **Tesla** | RL Engineer Intern - RL Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275494)** |

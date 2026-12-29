@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,904 open roles** · newest first
+[← All listings](../../README.md) · **3,923 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,19 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Oshkosh** | Autonomy Engineering Intern | Frederick, Maryland | — | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)** |
+| **Palo Alto Networks** | Cortex Cloud Product Marketing Manager Intern | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Cortex-Cloud-Product-Marketing-Manager-Intern_JR-012726)** |
+| **Palo Alto Networks** | Intern - Security Researcher (PhD) | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Security-Researcher--PhD-_JR-022416)** |
+| **Palo Alto Networks** | Intern - Software Engineer (Bachelors) EG | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-014348-1)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Bachelors EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-022385)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Master's EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Master-s--EG_JR-022384)** |
+| **Palo Alto Networks** | Intern - Systems Engineer | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Intern---Systems-Engineer_JR-024642)** |
+| **Palo Alto Networks** | Sales Engineer - Intern | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Sales-Engineer---Intern_JR-011313)** |
+| **Panduit** | Fiber Optic Engineering Intern | USA IL Tinley Park Rdg | — | **[Apply](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-Rdg/Fiber-Optic-Engineering-Intern_R-30373)** |
+| **Parsons** | Software Engineer Co-Op - TS/SCI | Centreville, VA | — | **[Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147)** |
+| **Peloton** | 2027 Platform Data Management Internship Program | Katy, Texas | — | **[Apply](https://pelotonwellfocused.bamboohr.com/careers/181/)** |
+| **Penlink** | Software Support Intern | Lincoln, NE | — | **[Apply](https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675)** |
+| **Pepsi Bottling Ventures** | IT Intern | Raleigh, NC | — | **[Apply](https://pbv.wd503.myworkdayjobs.com/external/job/Raleigh-NC/IT-Intern_R-2026-4641)** |
 | **Peraton** | Mission Systems Software & Edge Computing Intern - Norman - OK | Oklahoma | — | **[Apply](https://careers-peraton.icims.com/jobs/172378/mission-systems-software-%26-edge-computing-intern---norman%2c-ok/job)** |
 | **Performance Contracting Group** | IT Software Development Intern | Lenexa, KS | — | **[Apply](https://jobs.dayforcehcm.com/en-US/pcg/candidateportal/jobs/11345)** |
 | **PHI Aviation** | Operations, PE Analyst Intern | Lafayette, LA | — | **[Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Operations--PE-Analyst-Intern_REQ001671)** |
@@ -24,7 +37,7 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Plexus** | Intern - Mechanical Engineer (Fall 2027) | Neenah, WI | — | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Mechanical-Engineer--Fall-2027-_R041068)** |
 | **Plexus** | Intern - Process Engineer (Fall 2027) | Neenah, WI | — | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Process-Engineer--Fall-2027-_R043852)** |
 | **Plexus** | Intern - Product Engineer (Fall 2027) | Neenah, WI | — | **[Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Product-Engineer--Fall-2027-_R040311-1)** |
-| **Plus3 IT Systems** | Cloud Engineer Intern | Reston, VA | — | **[Apply](https://p3it.bamboohr.com/careers/37)** |
+| **Plus3 IT Systems** | Cloud Engineer Intern | Reston, Virginia | — | **[Apply](https://p3it.bamboohr.com/careers/37/)** |
 | **Poet** | Software Developer Intern | Sioux Falls, SD | — | **[Apply](https://poet.wd1.myworkdayjobs.com/en-US/poet/job/Sioux-Falls-SD/Software-Developer-Intern_R101786-1)** |
 | **Powers & Sons Construction** | Project Engineer Internship | Indianapolis, Indiana | — | **[Apply](https://powersandsons.bamboohr.com/careers/91/)** |
 | **Priceline** | Software Engineering - Full Stack - Northeastern Co-op | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822)** |
@@ -163,6 +176,9 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Simons Foundation** | Software Engineer Intern | New York City, NY | — | **[Apply](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210)** |
 | **Simplehuman** | R&D Engineering Intern | Torrance, California | — | **[Apply](https://simplehuman.bamboohr.com/careers/188/)** |
 | **SimVentions** | 2027 Software Development Intern | Fredericksburg, VA | — | **[Apply](https://careers-simventions.icims.com/jobs/1631/2027-software-development-intern/job)** |
+| **SiTime** | Intern - Validation and Software - 1805 | Tempe, AZ | — | **[Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009)** |
+| **SkillSecure X** | Full Stack Web Developer Intern - Remote | USA | — | **[Apply](https://app.dover.io/apply/job/6767df0a-4866-4806-aba3-2b533d3b5ad7/)** |
+| **Skylarq** | Full-Stack Engineering Intern - Application-Layer AI | USA | — | **[Apply](https://app.dover.io/apply/job/13535740-728a-48b9-be27-a2c946442fb9/)** |
 | **Slate Auto** | Plant Vehicle Engineering Intern, Electrical Systems & Harness Support | Warsaw, Indiana | — | **[Apply](https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Plant-Vehicle-Engineering-Intern--Electrical-Systems---Harness-Support_JR101531)** |
 | **Snap** | 2027 Generative Media Research Intern | Los Angeles, California | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179)** |
 | **Snap** | Research Intern 2027 | Bellevue, Washington | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)** |
@@ -200,6 +216,7 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-3)** |
 | **SWBC** | Quality Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Quality-Engineering-Intern_R0015483-2)** |
+| **SWBC** | Software Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/collegeinternships/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-1)** |
 | **SWBC** | Software Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swbccareers/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-2)** |
 | **Swivel** | DevOps Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/DevOps-Intern_R0015484)** |
 | **Swivel** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |
@@ -213,7 +230,6 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Symbotic** | Intern- Data Engineer | USA Wilmington, MA - HQ | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967)** |
 | **Symbotic** | Intern- PhD Applied Scientist, Robotics Planning | USA Wilmington, MA - HQ | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966)** |
 | **Symbotic** | Intern- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963)** |
-| **Syska Hennessy Group** | Software Developer - Innovation Summer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938)** |
 | **Systems Planning and Analysis** | Full Stack AI Developer Intern | Alexandria, VA | — | **[Apply](https://careers-spa.icims.com/jobs/25121/job)** |
 | **T.D. Williamson** | Engineering Intern | USA, OK, Tulsa | — | **[Apply](https://tdwilliamson.wd1.myworkdayjobs.com/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern_REQ-04067)** |
 | **Tapestry** | Summer IT, Digital & Data Analytics Internship | New York, New York, USA (Corporate Headquarters) | — | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-IT--Digital---Data-Analytics-Internship_JR20965)** |
@@ -342,6 +358,7 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **University of Texas at Austin** | Research Assistant Internship (Open to Current UT Students Only) | UT MAIN CAMPUS | — | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Research-Assistant-Internship--Open-to-Current-UT-Students-Only-_R_00040596)** |
 | **University of Texas at Austin** | Research Assistant, Language and Development Internship (Open to Current UT Students Only) | UT MAIN CAMPUS | — | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Research-Assistant-Internship--Open-to-Current-UT-Students-Only-_R_00041046)** |
 | **University of Virginia** | Wireless Systems Deployment Technician Internship (Student Wage) | Charlottesville, VA | — | **[Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761)** |
+| **USAFacts** | AI & Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Bellevue, WA | — | **[Apply](https://job-boards.greenhouse.io/usafacts/jobs/4472154009)** |
 | **Valeo** | Maintenance Engineering Trainee/Intern | Reno, NV | — | **[Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Maintenance-Engineering-Trainee-Intern_REQ2026082014)** |
 | **Valeo** | Valeo Production Systems Engineering Intern/Trainee | Greensburg, IN | — | **[Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925)** |
 | **Valeo** | VPS Engineering Intern (12 Months in Duration) | Reno, NV | — | **[Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/VPS-Intern--Year-Round-_REQ2026082013)** |
@@ -360,6 +377,7 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Verdantas** | Civil Engineer Intern | Wilmington DE | — | **[Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1)** |
 | **Verdantas** | Energy Engineering & Auditing Intern | New York, NY (En-Power) | — | **[Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Energy-Engineering---Auditing-Intern_R-101293-1)** |
 | **Verdantas** | Geotechnical Engineer Intern | Fort Worth TX | — | **[Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Fort-Worth-TX/Geotechnical-Engineer-Intern_R-101118-1)** |
+| **Vestmark** | Cloud Engineer Co-op | Wakefield, MA | — | **[Apply](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712)** |
 | **Viasat** | Cybersecurity Software Engineer Intern | Carlsbad, CA | — | **[Apply](https://careers-viasat.icims.com/jobs/14009/job)** |
 | **VIAVI** | Software Engineering Co-Op | Bothell, WA | — | **[Apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457)** |
 | **VIAVI** | Software Engineering Co-Op | Germantown, MD | — | **[Apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Germantown-MD-USA/Software-Engineering-Co-Op_260005140-1)** |
@@ -404,6 +422,7 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Zekelman Industries** | Intern, Production Analytics | Wheatland, PA - Council Ave | — | **[Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Wheatland-PA---Council-Ave/Intern--Production-Analytics_JR002898)** |
 | **Zekelman Industries** | Intern, Quality Engineer | Warren, OH | — | **[Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Warren-OH/Intern--Quality-Engineer_JR002821)** |
 | **Zekelman Industries** | Manufacturing Engineer Intern | Blytheville, AR - Wheatland | — | **[Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Blytheville-AR---Wheatland/Manufacturing-Engineer-Intern_JR002765)** |
+| **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | — | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |
 | **ZOLL** | Software Automation Intern | Chelmsford, MA | — | **[Apply](https://zoll.wd5.myworkdayjobs.com/en-US/zollmedicalcorp/job/Chelmsford-MA/Software-Automation-Intern_R20929)** |
 | **ZOLL** | Software Engineering Intern | Chelmsford, MA | — | **[Apply](https://zoll.wd5.myworkdayjobs.com/en-US/zollmedicalcorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923)** |
 | **ZOLL Medical** | IT Application Intern | Pittsburgh, PA | — | **[Apply](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/IT-Application-Intern_R21061)** |

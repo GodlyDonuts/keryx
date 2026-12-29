@@ -1,13 +1,14 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **72 open roles** · newest first
+[← All listings](../../README.md) · **73 open roles** · newest first
 
-[All](../unscheduled.md) 3,904 &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+[All](../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
 | **Cologix** | Summer Internship - IT Project Management / Analyst<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5)** |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3334564eb7c84abddb41b0?utm_campaign=1047&utm_source=git) |
 | **Trace3** | Program Management Intern | Colorado Springs, CO | Dec&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788)** |
@@ -69,7 +70,7 @@
 | **Great American Insurance Company** | Underwriting/Product Management Intern (Year-Round) | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Underwriting-Product-Management-Intern--Year-Round-_R9910-1)** |
 | **Health Care Service** | Early Careers - Security Program Management Senior Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515)** |
 | **iHeartMedia** | Digital Product Management Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3)** |
-| **Lumentum** | Internship - SW Developer Support - Program Management Office | USA - CA - San Jose (Ridder) | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
+| **Lumentum** | Internship - SW Developer Support - Program Management Office | San Jose, CA | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/en-US/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
 | **Micron Technology** | Intern – AI & Product Management, Mobile Memory (LPDRAM) | San Jose, CA | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---AI---Product-Management--Mobile-Memory--LPDRAM-_JR115839)** |
 | **MillerKnoll** | Tailored Studio Program Management Intern (Engineering) | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1)** |
 | **ODL, Inc** | Corporate Product Management Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251)** |

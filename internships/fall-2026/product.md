@@ -8,5 +8,5 @@
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **OneEthos** | Product Management Intern (Fall 2026/Spring- Summer 2027) | United States - Remote | Oct&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009)** |
+| **OneEthos** | Product Management Intern | Remote in USA | Oct&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009)** |
 | **Brunswick** | Product Management Intern - Parts & Accessories | Fond du Lac, WI | Aug&nbsp;25 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142)** |

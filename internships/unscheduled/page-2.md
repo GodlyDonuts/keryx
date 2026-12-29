@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,904 open roles** · newest first
+[← All listings](../../README.md) · **3,923 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Baltimore, MD | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/310297)** |
 | **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Greenville, SC | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/310300)** |
 | **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Greenville, SC | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310300)** |
 | **Michael Baker International** | Civil Engineering Intern, Water/Wastewater<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Dec&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299)** |
@@ -276,7 +275,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Lucid Motors** | Sales Operations Intern<br><sub>🎓 Current students (stated)</sub> | Amsterdam, NH | Dec&nbsp;2 | **[Apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007)** |
 | **Mayo Clinic** | Intern- Computational Pathology and AI<br><sub>🛂 No visa sponsorship</sub> | Rochester, MN | Dec&nbsp;2 | **[Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828)** |
 | **Minitab** | Accounting (Accounts Receivables) Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200386003)** |
-| **Minitab** | DevOps Software Engineering Intern | State College, Pennsylvania | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
+| **Minitab** | DevOps Software Engineering Intern | State College, PA | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003)** |
 | **Quest Diagnostics** | Summer Intern - Biomedical Engineering | Lenexa, KS | Dec&nbsp;2 | **[Apply](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75263)** |
 | **Sundt** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12026)** |
 | **Sundt Construction** | Water Wastewater Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Denton, TX | Dec&nbsp;2 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/12026)** |
@@ -395,7 +394,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **AECOM** | Highway Design Engineering Intern | Mechanicsburg, PA | Nov&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000163324070)** |
 | **Blueprint** | Product Engineering Internship | Chicago, United States (Remote) | Nov&nbsp;23 | **[Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/)** |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007)** |
-| **Capital Technology Group** | Summer Internship - Software Development | Silver Spring, MD | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
+| **Capital Technology Group** | Summer Internship - Software Development | Hybrid (Silver Spring, MD) | Nov&nbsp;23 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
 | **Castelion** | Intern, Electrical Integration<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4483188009)** |
 | **Contoro** | Robotics Software Engineer Intern, Autonomy \[Automation\] | Austin, TX | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434)** |
 | **GHD** | Engineering Intern (Water)<br><sub>🎓 Current students (required)</sub> | HARRISBURG, PA | Nov&nbsp;23 | **[Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28188)** |
@@ -410,6 +409,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Legrand** | Mechanical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;23 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1983)** |
 | **Lincoln Industries** | Integration Engineering Intern | Lincoln, NE | Nov&nbsp;23 | **[Apply](https://jobs.jobvite.com/lincolnindustries/job/oBD8AfwG)** |
 | **Marriott International** | IT Intern - Excelsior Hotel Gallia | Milano, MI, Italy | Nov&nbsp;23 | **[Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26153168)** |
+| **Oscar** | Software Engineering Intern<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York City, NY | Nov&nbsp;23 | **[Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472)** |
 | **REGENT** | Supply Chain Intern | North Kingstown, Rhode Island | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1)** |
 | **Sundt** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;23 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11948)** |
 | **Sundt Construction** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;23 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11948)** |

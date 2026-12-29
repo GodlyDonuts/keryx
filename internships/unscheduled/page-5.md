@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,904 open roles** · newest first
+[← All listings](../../README.md) · **3,923 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;27 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
-| **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005)** |
-| **Astera Labs** | Hardware Design Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005)** |
 | **Astera Labs** | Hardware Test/Mechanical Engineer Intern | San Jose, California | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005)** |
 | **Astera Labs** | NPI Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005)** |
 | **Astera Labs** | Platform Software Diagnostics Intern | San Jose, California | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005)** |
@@ -67,6 +64,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Sundt** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Aug&nbsp;11 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10856)** |
 | **Sundt Construction** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | AZ | Aug&nbsp;11 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/10856)** |
 | **The Voleon Group** | Research Intern | Berkeley, CA | Aug&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9)** |
+| **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774061)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210774061)** |
 | **Sundt** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Tempe, AZ | Aug&nbsp;4 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10764)** |
 | **Sundt Construction** | Advanced Facilities - Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | Tempe, AZ | Aug&nbsp;4 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/10764)** |
@@ -119,6 +117,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Rilla** | Generalist Intern, 2027<br><sub>🎓 Current students (stated)</sub> | New York City | Mar&nbsp;19 | **[Apply](https://jobs.ashbyhq.com/rilla/450c6d61-15d8-40b8-8f72-bfbe49935831)** |
 | **Palantir** | Forward Deployed Software Engineer, Internship - France<br><sub>🎓 Current students (required)</sub> | New York, NY | Mar&nbsp;10 | **[Apply](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f)** |
 | **Neuralink** | Analog and Mixed-Signal IC Design Engineer Intern | South San Francisco, California | Feb&nbsp;18 | **[Apply](https://boards.greenhouse.io/neuralink/jobs/7565469003?gh_jid=7565469003)** |
+| **Altis** | Paid Intern, Venture Intelligence Program<br><sub>🎓 Current students (stated)</sub> | New York City | Feb&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/altis/163872c4-f988-4223-a646-b10c19aa4b7c)** |
 | **First Solar** | Intern- Manufacturing Engineer | Gaffney, SC | Jan&nbsp;12 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1023167)** |
 | **Palantir** | Deployment Strategist, Internship - US Government | Honolulu, HI | Dec&nbsp;2025 | **[Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e)** |
 | **Palantir** | Forward Deployed Software Engineer, Internship - US Government<br><sub>🎓 Expected 2027 graduation (required)</sub> | Honolulu, HI | Dec&nbsp;2025 | **[Apply](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e)** |
@@ -212,12 +211,15 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **AeroVironment** | Software Engineering Intern | San Diego, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Software-Engineering-Intern_8828)** |
 | **AeroVironment** | Software Engineering Intern | Sunrise, FL | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineering-Intern_8797)** |
 | **AFB International** | Engineering Intern | Aurora, MO | — | **[Apply](https://ebi.wd5.myworkdayjobs.com/afbcareers/job/Aurora-MO/Engineering-Intern_REQ107706-1)** |
+| **AiDash** | Software Engineering Intern - Backend<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | — | **[Apply](https://job-boards.greenhouse.io/aidashinc/jobs/4436057009)** |
 | **Air Products** | SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955)** |
 | **Air Products** | Summer Intern- IT/Digital Technology (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT-Digital-Technology--2027-_JR-2026-21953)** |
 | **Air Products** | Summer Intern/Co-op-Mechanical Engineering (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956)** |
 | **Airbus** | Long-Term Internship - A320 Liaison Engineering | Mobile Area, AL | — | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-Term-Internship---A320-Liaison-Engineering_JR10467799)** |
 | **Airbus** | Long-term Internship - Engineering Applications Developer | Wichita, KS | — | **[Apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337)** |
 | **Airbus** | Summer Internship - Digital/AI Transformation | Herndon Area, VA | — | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/Summer-Internship---Digital-AI-Transformation_JR10437881)** |
+| **Akeshya** | Flutter Developer Intern | USA | — | **[Apply](https://app.dover.io/apply/job/db8a8cb8-0238-4f63-8408-1740fbefa088/)** |
+| **Akeshya** | Full Stack Developer Intern | USA | — | **[Apply](https://app.dover.io/apply/job/0aa6a206-9884-4597-ad3b-f6b2e37e6af5/)** |
 | **Allegion** | Summer Intern - Manufacturing Process Engineer | Colorado Springs, CO | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Colorado-Springs-CO/Summer-Intern---Manufacturing-Process-Engineer_JR37469)** |
 | **Allegion** | Summer Intern - Manufacturing Process Engineer | Colorado Springs, CO | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Colorado-Springs-CO/Summer-Intern---Manufacturing-Process-Engineer_JR37469-1)** |
 | **Allegion** | Summer Intern - Project Engineer | Princeton, IL | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Princeton-IL/Summer-Intern---Project-Engineer_JR37405-1)** |
@@ -228,7 +230,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Allegion** | Summer Intern - Software Engineering - Quality Assurance | Golden, CO | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/en-US/earlytalent_careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472)** |
 | **Allegion** | Summer Intern - Software Systems Engineering | Golden, CO | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1)** |
 | **Allegion** | Summer Intern - Software Systems Engineering | Golden, CO | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/en-US/earlytalent_careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395)** |
-| **Allegion** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645)** |
 | **Allegion** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1)** |
 | **Allegion** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-1)** |
 | **Allegion** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2)** |
@@ -509,6 +510,5 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **BorgWarner** | Electric Machine Design Engineering Intern | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040)** |
 | **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)** |
 | **BorgWarner** | IT Technician Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600)** |
-| **BorgWarner** | Manufacturing Process Engineering Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

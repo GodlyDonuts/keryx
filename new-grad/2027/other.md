@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔬 Research & business
 
-[← All listings](../../README.md) · **50 open roles** · newest first
+[← All listings](../../README.md) · **49 open roles** · newest first
 
-[All](../2027.md) 1,183 &nbsp;·&nbsp; [💻 Software & IT](software.md) 873 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2027.md) 1,230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 921 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 84 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,19 +13,18 @@
 | **TikTok** | Global Content Ecosystem Policy Operation Graduate (TikTok-Product-Content Ecosystem) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a755fefb17cba569035a0ce?utm_campaign=Product%20Management&utm_source=1103) |
 | **TikTok** | Global Product Strategy & Operation Graduate (Scaled Growth ) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7f600aad9ff00c26badce0?utm_campaign=Product%20Management&utm_source=1103) |
 | **TikTok** | Logistics Product Strategy & Operations Graduate - 2027 Start (MBA) | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4d5dbfbd3c7230fb19db?utm_campaign=Product%20Management&utm_source=1103) |
-| **Fidelity Investments** | April 2027 - Leap Systems Analyst | Westlake, TX | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b0de0704ecd54c2a7ecbc29?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Anduril Industries** | 2027 Early Career Business Operations Analyst - Connected Warfare | Costa Mesa, CA | Dec&nbsp;16 | [View on Jobright](https://jobright.ai/jobs/info/6ad92e91e4b94611ab853f60?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Ramp** | Sales Development Representative / New Grad<br><sub>🎓 Graduating 2027 or later (stated)</sub> | New York, NY (HQ) | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88)** |
-| **DMC Engineering** | Business Analyst (Texas A&M Spring 2027) | Chicago, Illinois | Dec&nbsp;15 | [View on Jobright](https://jobright.ai/jobs/info/6b2160027f1a1669054ce77e?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Affirm** | Social Media Specialist - Community, Early Career (SF)<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | San Francisco, California | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | New York - New York City | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Massachusetts - Boston | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Wisconsin - Madison | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/cba5ee70-2c9c-47d3-9604-0fefe7d557b1)** |
 | **Base Power** | Member Experience (New Grad)<br><sub>🎓 Graduating 2025–2027 (stated)</sub> | Austin, TX | Dec&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a)** |
+| **Further** | Graduate Program: Entry Level Analyst 2027 | Cleveland, Ohio | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002)** |
 | **Affirm** | Capital Markets Specialist I, Early Career<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York, New York | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003)** |
 | **Affirm** | Internal Auditor I, Early Career<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York, New York | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003)** |
 | **Momentum** | 2027 Launch Graduate Program: Associate Recruiting Coordinator<br><sub>🎓 Graduating Winter 2026–Spring 2027 (stated)</sub> | Dallas, Texas | Nov&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8947897002)** |
 | **Anduril** | 2027 Early Career Test & Evaluation Operations Analyst | Costa Mesa, California | Nov&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296757007?gh_jid=5296757007)** |
+| **Anduril** | 2027 Early Career Business Operations Analyst - Connected Warfare | Costa Mesa, California; Seattle, Washington +1 more | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007)** |
 | **Veeva Systems** | Associate Business Consultant - Entry-Level Life Sciences Consulting<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Massachusetts - Boston | Oct&nbsp;14 | **[Apply](https://jobs.lever.co/veeva/e2f879c3-cfdd-4d1b-b866-7f0987576865)** |
 | **Veeva Systems** | Associate Business Consultant - Entry-Level Life Sciences Consulting<br><sub>🎓 Expected 2027 graduation (stated)</sub> | New York - New York City | Oct&nbsp;14 | **[Apply](https://jobs.lever.co/veeva/c1d438b2-42e0-4f35-bcdd-42ec61ffd5d5)** |
 | **Anduril** | 2027 Early Career Associate Product Designer | Costa Mesa, California | Oct&nbsp;13 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007)** |

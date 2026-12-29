@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 📈 Quant & trading
 
-[← All listings](../../README.md) · **10 open roles** · newest first
+[← All listings](../../README.md) · **5 open roles** · newest first
 
-[All](../2026.md) 627 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,6 @@
 |---|---|---|---:|---|
 | **Akuna Capital** | Junior Quantitative Researcher | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32e2b376ff64cd1eb527cc?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Arrowstreet Capital, Limited Partnership** | Quantitative Researcher | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4fc963f57ed168c3416b4c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel** | Quantitative Research Engineer – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6affac7b6f4ca73dfeb4623d?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel** | Quantitative Research Engineer – PhD Graduate (US) | New York | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ada8b1e54bbabbab071768e?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel** | Quantitative Researcher – PhD Graduate (US) | New York | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6ada8b633a69033df225a535?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel Securities** | Quantitative Research Engineer – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeb430f76006e96e0dcd5?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Citadel Securities** | Quantitative Research Engineer – PhD Graduate (US) | Miami, FL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeb5e90afa188b0bcf71b?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Citadel Securities** | Quantitative Researcher – PhD Graduate (US) | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeb492c400b47be4a43d6?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Citadel Securities** | Quantitative Researcher – PhD Graduate (US) | Miami, FL | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeb4e0ca95bbbff87e971?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **AXQ Capital** | Quantitative Developer | New York | Nov&nbsp;1 | **[Apply](https://www.axqcap.com/careers/5575451004.html)** |

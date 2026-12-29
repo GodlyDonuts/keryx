@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **712 open roles** · newest first
+[← All listings](../../../README.md) · **713 open roles** · newest first
 
-[All](../../summer-2027.md) 5,004 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 977 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,055 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 187 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,023 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,520 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,066 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 189 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -26,7 +26,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Formlabsinternships** | Materials Intern (Summer 2027) | Somerville, MA | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8200036)** |
 | **Graham Capital Management** | 2027 Graham Capital Summer Internship – CT / NYC | New York, New York; Norwalk, Connecticut | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4721074005?gh_jid=4721074005)** |
 | **National Life** | Customer Experience and Transformation Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX; Montpelier, VT | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009)** |
-| **National Life** | Market Research Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX; Montpelier, VT | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
+| **National Life** | Market Research Intern<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT; Addison, TX | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
 | **Robinhood** | Crypto Partnership Intern (Summer 2027)<br><sub>🎓 Expected Winter 2027 graduation (stated) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710)** |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187)** |
 | **Robinhood** | People Partner Intern (Summer 2027)<br><sub>🎓 Current students (preferred)</sub> | New York, NY | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614)** |
@@ -68,11 +68,11 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Coinbase** | Policy Intern<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Sep&nbsp;8 | **[Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556)** |
 | **Coinbase** | Sales Intern | Hybrid - New York, NY | Sep&nbsp;8 | **[Apply](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551)** |
 | **Formlabsinternships** | Global Sourcing Intern (Summer 2027) | Somerville, MA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8186605)** |
+| **ID.me** | Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **ID.me** | Summer Intern 2027 - General Program<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003)** |
-| **ID.me** | Summer Intern 2027 - Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009)** |
-| **RF-SMART** | Product Strategy Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Jacksonville, Florida | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008)** |
+| **RF-SMART** | Product Strategy Intern<br><sub>🎓 Current students (stated)</sub> | Jacksonville, FL | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008)** |
 | **RF-SMART** | SaaS Sales Internship - Summer 2027<br><sub>🎓 Current students (required)</sub> | Jacksonville, Florida | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008)** |
 | **RTX** | Systems Co-op | Cedar Rapids, IA | Sep&nbsp;8 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Spring-Summer-Co-Op---Systems---AVI-MIL-FMS-DAS_01872835)** |
 | **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate & MBA | San Jose, CA | Sep&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000148348049)** |
@@ -203,6 +203,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **RTX** | Next Gen Systems - Intern Summer 2027 - Onsite | US-IA-CEDAR RAPIDS-112 | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587)** |
 | **Salesforce** | Summer 2027 Intern - Slack Research, PhD | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1)** |
 | **Salesforce** | Summer 2027 Intern - Slack Research, PhD | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622)** |
+| **Salesforce** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2)** |
 | **Salesforce** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-1)** |
 | **Sanofi** | 2027 Summer Co-op Drug Product Development and Biopharmaceutics, Framingham, MA | Framingham, MA | — | **[Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Drug-Product-Development-and-Biopharmaceutics--Framingham--MA_R2863415)** |
 | **Slack** | Summer 2027 Intern - Slack Research, PhD | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3)** |

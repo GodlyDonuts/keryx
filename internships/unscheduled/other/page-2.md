@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **814 open roles** · newest first
 
-[All](../../unscheduled.md) 3,904 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 72 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
 | **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
 | **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;15 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
 | **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
@@ -115,6 +114,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Scout AI** | Skillbridge Internship | Paso Robles, CA | Mar&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/scout-ai/b332579a-7c3b-42ab-955d-cd5688edb2b0)** |
 | **Scout AI** | Skillbridge Internship | Sunnyvale, CA or Paso Robles, CA | Mar&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/scoutai/jobs/5170793008)** |
 | **Rilla** | Generalist Intern, 2027<br><sub>🎓 Current students (stated)</sub> | New York City | Mar&nbsp;19 | **[Apply](https://jobs.ashbyhq.com/rilla/450c6d61-15d8-40b8-8f72-bfbe49935831)** |
+| **Altis** | Paid Intern, Venture Intelligence Program<br><sub>🎓 Current students (stated)</sub> | New York City | Feb&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/altis/163872c4-f988-4223-a646-b10c19aa4b7c)** |
 | **Palantir** | Deployment Strategist, Internship - US Government | Honolulu, HI | Dec&nbsp;2025 | **[Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e)** |
 | **ITS Logistics** | Student Intern- Logistics Sales- South Center | Fort Worth, TX | Dec&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/itslogisticsllc/jobs/5022396008)** |
 | **Toyota Research Institute** | Human Interactive Driving Research Intern, World Models<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;2025 | **[Apply](https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149)** |

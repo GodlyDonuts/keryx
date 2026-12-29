@@ -916,7 +916,7 @@
       "boards": [],
       "company": "SmartMove Solutions",
       "key": "039164cb7b604be15275d415",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/103764286"
     },
@@ -2653,7 +2653,7 @@
       ],
       "company": "Impiricus",
       "key": "0aa862fa41cb2f92508a4ba0",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://impiricus.com/"
     },
@@ -3983,7 +3983,7 @@
       "boards": [],
       "company": "Philips",
       "key": "10582c54822331946e68c4ff",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.philips.com/"
     },
@@ -4838,6 +4838,13 @@
       "last_scanned": "2026-12-23",
       "resolved_roles": 0,
       "url": "https://www.racap.com/"
+    },
+    {
+      "company": "Allegiant",
+      "error": "public request failed for https://www.allegiantair.com/: HTTP Error 403: Forbidden",
+      "key": "13698a6aa96f9a377b754e6d",
+      "last_scanned": "2026-12-29",
+      "url": "https://www.allegiantair.com/"
     },
     {
       "boards": [
@@ -5802,9 +5809,8 @@
     {
       "boards": [],
       "company": "Kenworth Truck Co.",
-      "error": "public request failed for https://www.kenworth.com/: HTTP Error 403: Forbidden",
       "key": "176cd7af74105d207e91b278",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.kenworth.com/"
     },
@@ -6069,6 +6075,14 @@
     },
     {
       "boards": [],
+      "company": "QuidelOrtho",
+      "key": "189aba5d28a02355ae39d34b",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.quidelortho.com/"
+    },
+    {
+      "boards": [],
       "company": "State of Ohio",
       "key": "189e0e053768fbc95737035d",
       "last_scanned": "2026-12-19",
@@ -6221,7 +6235,7 @@
       "boards": [],
       "company": "Skanska",
       "key": "1992e27c4b7126430c97f8f5",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://skanska.com/"
     },
@@ -6370,7 +6384,7 @@
       ],
       "company": "PURE Insurance",
       "key": "1a22234ac880492c38324744",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.pureinsurance.com/index"
     },
@@ -6387,7 +6401,7 @@
       ],
       "company": "General Matter",
       "key": "1a33f0701d3ca4bc71a51348",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://generalmatter.com/"
     },
@@ -8559,7 +8573,7 @@
       "boards": [],
       "company": "Buywander",
       "key": "21b5c0fc756a27e2c8e433c3",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://buywander.com/"
     },
@@ -9153,7 +9167,7 @@
       "company": "MKS Inc.",
       "error": "Invalid IPv6 URL",
       "key": "2402c0a34e52eb5afe5f918e",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.mks.com/"
     },
@@ -9432,6 +9446,14 @@
       "last_scanned": "2026-09-30",
       "resolved_roles": 0,
       "url": "https://www.directcompanies.com/"
+    },
+    {
+      "boards": [],
+      "company": "AST",
+      "key": "2527fef7197a60fba152ec30",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://ast-inc.com/"
     },
     {
       "boards": [],
@@ -10275,6 +10297,16 @@
       "last_scanned": "2026-10-02",
       "resolved_roles": 0,
       "url": "https://veronicabeard.com/"
+    },
+    {
+      "boards": [
+        "ashby:altis"
+      ],
+      "company": "Altis",
+      "key": "28e175b0a637a0d94cb615ad",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://altis.vc/"
     },
     {
       "boards": [
@@ -12124,7 +12156,7 @@
       "boards": [],
       "company": "ICONIQ",
       "key": "2fa5b57a6ea5f0fd59483a5e",
-      "last_scanned": "2026-12-15",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.iconiq.com/"
     },
@@ -12319,7 +12351,7 @@
       ],
       "company": "Team Georgia Careers",
       "key": "302a4111adb138d7aa6dda04",
-      "last_scanned": "2026-11-03",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://careers.georgia.gov/"
     },
@@ -13723,7 +13755,7 @@
       "boards": [],
       "company": "QuikTrip",
       "key": "3513d52a816feaf9a0b8c5ac",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.quiktrip.com/"
     },
@@ -14915,7 +14947,7 @@
       "boards": [],
       "company": "Mortenson",
       "key": "39d49e17fe3f714dcd481eea",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.mortenson.com/"
     },
@@ -15556,7 +15588,7 @@
       "company": "Philadelphia Gas Works",
       "error": "public request failed for https://www.pgworks.com/: HTTP Error 403: Forbidden",
       "key": "3c88a8925ca2276f89730c15",
-      "last_scanned": "2026-11-10",
+      "last_scanned": "2026-12-29",
       "url": "https://www.pgworks.com/"
     },
     {
@@ -17293,6 +17325,14 @@
       "url": "https://www.wrenvironmental.com/"
     },
     {
+      "boards": [],
+      "company": "Vantage MedTech",
+      "key": "435a58f7fd0614d6bd19bfbf",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://vantagemedtech.com/"
+    },
+    {
       "company": "DigiKey",
       "error": "public request failed for https://www.digikey.co.il/: HTTP Error 403: Forbidden",
       "key": "435dee0d3957f1457a093506",
@@ -18076,6 +18116,14 @@
       "last_scanned": "2026-12-16",
       "resolved_roles": 0,
       "url": "https://www.KnowBe4.com/"
+    },
+    {
+      "boards": [],
+      "company": "California Governor's Office of Emergency Services",
+      "key": "466949857dfd5954f3d57ec9",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.caloes.ca.gov/"
     },
     {
       "company": "TransUnion",
@@ -19561,7 +19609,7 @@
       "company": "VivSoft",
       "error": "Invalid IPv6 URL",
       "key": "4bce8e39a3374dc2ea7bee96",
-      "last_scanned": "2026-10-22",
+      "last_scanned": "2026-12-29",
       "url": "https://www.vivsoft.io/"
     },
     {
@@ -20462,7 +20510,7 @@
       "boards": [],
       "company": "Parsons Corporation",
       "key": "4f26027ec6c69ec6cf7c435a",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.parsons.com/"
     },
@@ -22111,7 +22159,7 @@
       "boards": [],
       "company": "Current",
       "key": "55130ff90ca1268a9e7ae066",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://current.com/"
     },
@@ -24008,7 +24056,7 @@
       "boards": [],
       "company": "Armstrong World Industries",
       "key": "5c05bf2fd6fee47956a2837d",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.armstrong.com/"
     },
@@ -25706,7 +25754,7 @@
       "boards": [],
       "company": "Syska Hennessy Group",
       "key": "6332bc89beff75e6fddc4e99",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.syska.com/"
     },
@@ -26904,7 +26952,7 @@
       "boards": [],
       "company": "Mead & Hunt",
       "key": "6776b4691767146f08f872ce",
-      "last_scanned": "2026-11-13",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://meadhunt.com/"
     },
@@ -26940,7 +26988,7 @@
       ],
       "company": "NJM Insurance Group",
       "key": "67926a09a1d05309a0aef385",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.njm.com/"
     },
@@ -28446,6 +28494,14 @@
     },
     {
       "boards": [],
+      "company": "Seattle Institute for Biomedical and Clinical Research",
+      "key": "6d260d336717632733a448f2",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.sibcr.org/"
+    },
+    {
+      "boards": [],
       "company": "Matrix Design Group LLC",
       "key": "6d26392f4e12d4d6388d59d8",
       "last_scanned": "2026-10-29",
@@ -29500,6 +29556,16 @@
       "url": "https://www.datacor.com/"
     },
     {
+      "boards": [
+        "greenhouse:oklo"
+      ],
+      "company": "Oklo Inc",
+      "key": "72160340dd0df543922070b0",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://oklo.com/"
+    },
+    {
       "boards": [],
       "company": "Spartan Light Metal Products",
       "key": "7216e1e974e8c096708d7084",
@@ -30043,7 +30109,7 @@
       "boards": [],
       "company": "Great West Casualty Company",
       "key": "73e4d36bd88a4b0c24ad43e6",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://ssl.gwccnet.com/"
     },
@@ -31806,7 +31872,7 @@
       ],
       "company": "Flowserve Corporation",
       "key": "7a5b36979d14b18962ab4f30",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.flowserve.com/"
     },
@@ -33449,7 +33515,7 @@
       ],
       "company": "Prologis",
       "key": "8078859a2c268a2c8491576a",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.prologis.com/"
     },
@@ -33705,7 +33771,7 @@
       "boards": [],
       "company": "The Foth Companies",
       "key": "81b4d1e743c32dd0eb7e6401",
-      "last_scanned": "2026-11-04",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.foth.com/"
     },
@@ -33963,7 +34029,7 @@
       "boards": [],
       "company": "Newbury Franklin Industrials",
       "key": "82e2785c0e20a802a40505ff",
-      "last_scanned": "2026-10-15",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.newburyfranklin.com/"
     },
@@ -34810,7 +34876,7 @@
       "boards": [],
       "company": "Engineers Gate",
       "key": "8646bbc24259dbe27ab8dba7",
-      "last_scanned": "2026-10-07",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.eglp.com/"
     },
@@ -39438,8 +39504,9 @@
     {
       "boards": [],
       "company": "Chobani",
+      "error": "Invalid IPv6 URL",
       "key": "987a148ea8ce6ca1d5785ab6",
-      "last_scanned": "2026-10-20",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.chobani.com/"
     },
@@ -41377,6 +41444,14 @@
       "last_scanned": "2026-11-18",
       "resolved_roles": 0,
       "url": "https://denverconcrete.com/"
+    },
+    {
+      "boards": [],
+      "company": "ATIS",
+      "key": "9fdaf99ee388c4769a818018",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://atis.com/"
     },
     {
       "boards": [],
@@ -43545,6 +43620,14 @@
       "url": "https://business.toshiba.com/"
     },
     {
+      "boards": [],
+      "company": "National Vision Administrators (NVA)",
+      "key": "a7798ef9c01b04cc97381d45",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.e-nva.com/"
+    },
+    {
       "boards": [
         "greenhouse:robinhood",
         "greenhouse:sherwoodmedia"
@@ -45128,7 +45211,7 @@
       "company": "IFF",
       "error": "public request failed for https://www.iff.com/: HTTP Error 403: Forbidden",
       "key": "adb2d9ffd6476dd7c08cbb5f",
-      "last_scanned": "2026-11-30",
+      "last_scanned": "2026-12-29",
       "url": "https://iff.com/"
     },
     {
@@ -45201,7 +45284,7 @@
       "boards": [],
       "company": "Morgan Stanley",
       "key": "ade9abef1e457214375b6f6d",
-      "last_scanned": "2026-12-02",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.morganstanley.com/"
     },
@@ -46354,6 +46437,13 @@
       "last_scanned": "2026-08-20",
       "resolved_roles": 0,
       "url": "https://www.ericksoncompanies.com/"
+    },
+    {
+      "company": "United Piping, Inc.",
+      "error": "public request failed for https://www.unitedpiping.us/: HTTP Error 403: Forbidden",
+      "key": "b2a1654b7987b51e09802ccd",
+      "last_scanned": "2026-12-29",
+      "url": "https://www.unitedpiping.us/"
     },
     {
       "boards": [],
@@ -47802,6 +47892,14 @@
       "last_scanned": "2026-11-20",
       "resolved_roles": 0,
       "url": "https://whitewatermidstream.com/"
+    },
+    {
+      "boards": [],
+      "company": "Find Me",
+      "key": "b8651c0e65e7761017e1c005",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://fyndme.co/"
     },
     {
       "boards": [],
@@ -50456,7 +50554,7 @@
       "boards": [],
       "company": "Cowan Group Engineering, LLC",
       "key": "c27927a817024bbb38e153ba",
-      "last_scanned": "2026-10-15",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.cowangroup.co/"
     },
@@ -51301,7 +51399,7 @@
       "boards": [],
       "company": "W.E. O'Neil Construction",
       "key": "c59728fdaa22cd0d289b86cf",
-      "last_scanned": "2026-09-02",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.weoneil.com/"
     },
@@ -57974,7 +58072,7 @@
       "boards": [],
       "company": "Jacobs",
       "key": "de695d04728cef40ea172975",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.jacobs.com/"
     },
@@ -58596,7 +58694,7 @@
       "boards": [],
       "company": "CrossCountry Consulting",
       "key": "e09eeab9f3980902e5ac0365",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.crosscountry-consulting.com/"
     },
@@ -59673,7 +59771,7 @@
       ],
       "company": "Together AI",
       "key": "e512e355fe7a020bceb61811",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.together.ai/"
     },
@@ -59875,7 +59973,7 @@
       "company": "Henkel",
       "error": "public request failed for https://www.henkel.com/.enodia/challenge?redirect=%2F: HTTP Error 400: Bad Request",
       "key": "e5852b9497738ebf4705599c",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.henkel.com/"
     },
@@ -59886,6 +59984,14 @@
       "last_scanned": "2026-10-07",
       "resolved_roles": 0,
       "url": "https://www.proenergyservices.com/"
+    },
+    {
+      "boards": [],
+      "company": "Meridian Review Group",
+      "key": "e5909b59565145316ac76071",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://meridianreviewgroup.com/"
     },
     {
       "boards": [],
@@ -59923,7 +60029,7 @@
       "boards": [],
       "company": "Perpay Inc.",
       "key": "e5b88a7953b42448336bf923",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.perpay.com/"
     },
@@ -61506,6 +61612,14 @@
     },
     {
       "boards": [],
+      "company": "Nwabufo Research Group",
+      "key": "eb81f1900555142f07aa8e53",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.linkedin.com/company/144008617"
+    },
+    {
+      "boards": [],
       "company": "FTI Consulting",
       "key": "eb83b0bf629fa8798aacd918",
       "last_scanned": "2026-12-18",
@@ -62817,6 +62931,16 @@
       "url": "https://www.equipmentshare.com/"
     },
     {
+      "boards": [
+        "workday:primerica.wd1.myworkdayjobs.com:primerica:pri"
+      ],
+      "company": "Primerica",
+      "key": "f02183974914c01def13b800",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.primerica.com/"
+    },
+    {
       "boards": [],
       "company": "Ookla",
       "key": "f0256e05584910635ed266c4",
@@ -63745,7 +63869,7 @@
       ],
       "company": "Allegion",
       "key": "f392cba727cfb5a6150ee11f",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.allegion.com/"
     },
@@ -64753,6 +64877,13 @@
       "url": "https://www.nera.com/"
     },
     {
+      "company": "Forj Medical",
+      "error": "public requests require HTTPS and a hostname",
+      "key": "f7d7a2258ae51034e888c692",
+      "last_scanned": "2026-12-29",
+      "url": "https://forjmedical.com/"
+    },
+    {
       "boards": [],
       "company": "Nova-Tech Engineering",
       "key": "f7de92b9f6e5fb98d102f407",
@@ -64926,7 +65057,7 @@
       "company": "WSP",
       "error": "public request failed for https://www.wsp.com/: HTTP Error 403: Forbidden",
       "key": "f87ce539e493ffa8dd66c10d",
-      "last_scanned": "2026-12-26",
+      "last_scanned": "2026-12-29",
       "url": "https://www.wsp.com/"
     },
     {
@@ -66267,7 +66398,7 @@
       ],
       "company": "Sharp Electronics Corporation USA",
       "key": "fd8c35e1ed012bfeddcab3bf",
-      "last_scanned": "2026-09-19",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.sharpusa.com/"
     },
@@ -66807,7 +66938,7 @@
       "boards": [],
       "company": "Hidden Level",
       "key": "ffa1a22a64e18dee1a51866d",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.hiddenlevel.com/"
     },

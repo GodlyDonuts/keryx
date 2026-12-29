@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **457 open roles** · newest first
+[← All listings](../../README.md) · **456 open roles** · newest first
 
-[All](../unscheduled.md) 2,954 &nbsp;·&nbsp; [💻 Software & IT](software.md) 852 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 561 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 299
+[All](../unscheduled.md) 2,951 &nbsp;·&nbsp; [💻 Software & IT](software.md) 850 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 565 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 676 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,9 +11,9 @@
 | **BAE Systems** | Electrical Engineer 1 | Cedar Rapids, IA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306369)** |
 | **BAE Systems** | Electrical Engineer 1 | Cedar Rapids, IA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305853)** |
 | **BAE Systems** | Hardware Engineer 1 | Manchester, NH; Nashua, NH +1 more | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563)** |
+| **Rocket Lab Corporation** | Electrical Engineer 1 | Long Beach, CA | Dec&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003)** |
 | **Crown Equipment Corporation** | Electronic Test Engineer | New Bremen, OH | Dec&nbsp;28 | **[Apply](https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors)** |
 | **New Eagle** | Hardware Test Engineer | Ann Arbor, MI | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1)** |
-| **Oak Ridge National Laboratory** | R&D Associate - Robotics and Navigation | Oak Ridge, TN | Dec&nbsp;28 | **[Apply](https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors)** |
 | **SpaceX** | Embedded Software Engineer - Wireless | Redmond, WA | Dec&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9001002002)** |
 | **NIKSUN** | Senior Engineer Product Platform Hardware | Princeton, NJ | Dec&nbsp;27 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1)** |
 | **Guerbet** | Electrical Engineer 1 | Cincinnati, OH | Dec&nbsp;26 | **[Apply](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors)** |
@@ -116,7 +116,7 @@
 | **Intel** | Design Verification Engineer | Santa Clara, CA | Dec&nbsp;8 | **[Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930)** |
 | **Leidos** | Early Career Electrical Design Engineer | Huntsville, AL | Dec&nbsp;8 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Electrical-Design-Engineer_R-00198679)** |
 | **SiTime** | Analog / Mixed Signal Verification Engineer | Arizona | Dec&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4538884009)** |
-| **SpaceX** | Electrical Engineer New Grad - Starlink - Starmind<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Dec&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8930370002)** |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Dec&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002)** |
 | **TTM Technologies** | Electrical Engineer 1 | Syracuse, NY | Dec&nbsp;7 | **[Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineer-I_R19469)** |
 | **WSP** | Early Career Electrical Engineer - Buildings | Tempe, AZ | Dec&nbsp;7 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100775)** |
 | **Autonomous Solutions** | Electrical Engineer 1 | Mendon, UT | Dec&nbsp;5 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4550558)** |
@@ -133,7 +133,6 @@
 | **Qualcomm** | Microprocessor Silicon Validation and Optimization Engineer - ASICS Engineering | San Diego, CA | Nov&nbsp;25 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446722155837)** |
 | **Karman Industries** | Embedded Software Engineer | LA | Nov&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/Karman%20Industries/79d3076d-9b38-4bbd-b956-2bd4d33254d2/application?embed=true)** |
 | **onsemi** | Silicon Architect - Product and IP | Scottsdale, AZ | Nov&nbsp;23 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507211)** |
-| **SpaceX** | New Graduate Engineer - Electrical<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Nov&nbsp;21 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8957873002)** |
 | **Anduril** | RF Integration Systems Engineer, Early Career | Costa Mesa, California | Nov&nbsp;20 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007)** |
 | **Astera Labs** | Post-Si Electrical Validation Engineer | San Jose, CA | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4753762005)** |
 | **Hottinger Brüel & Kjaer** | Electrical Engineer | Willow Grove, PA | Nov&nbsp;20 | **[Apply](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466)** |
@@ -187,7 +186,7 @@
 | **Amazon** | Software Development Engineer – Early Career - Embedded Systems | Redmond, WA; Northridge, LA | Nov&nbsp;5 | **[Apply](https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us)** |
 | **General Dynamics Mission Systems** | Electrical Test Engineer Entry Level | Pittsfield, MA | Nov&nbsp;5 | **[Apply](https://careers-gdms.icims.com/jobs/74927/job?mobile=true&needsRedirect=false)** |
 | **Keysight Technologies** | Software Engineer-Semiconductor Technology - C#/.NET | Santa Rosa, CA | Nov&nbsp;5 | **[Apply](https://jobs.keysight.com/jobs/56448?icims=1)** |
-| **SpaceX** | Electrical Engineer New Grad - Multiple Teams<br><sub>🎓 Graduating 2026–Summer 2027 (required)</sub> | Redmond, WA | Nov&nbsp;5 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8931507002)** |
+| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink)<br><sub>🎓 Graduating 2026–Summer 2027 (required)</sub> | Redmond, WA | Nov&nbsp;5 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002)** |
 | **Astrion** | Electronic Component Engineer - EEE Parts | Houston, TX | Nov&nbsp;4 | **[Apply](https://careers.astrion.us/jobs/25474?icims=1)** |
 | **RTX** | Display Electrical Engineer 1 | Cedar Rapids, IA | Nov&nbsp;4 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Electrical-Engineer-1--Onsite-_01887217)** |
 | **Amazon** | Software Development Engineer – Early Career - Embedded Systems | Seattle, WA; Cupertino, CA | Nov&nbsp;3 | **[Apply](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us)** |
@@ -224,7 +223,6 @@
 | **Shield AI** | Electrical Engineer I - New Grad (BOS) | Boston, MA | Oct&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/shield/4abd60c3-04fa-4168-bed7-bc63707e1d0a)** |
 | **Shield AI** | Electrical Engineer I, Integration & Test - New Grad (R5136) | Seattle, WA | Oct&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2)** |
 | **Anduril** | Electrical Test Technician - Dive-XL | North Kingstown, RI | Oct&nbsp;20 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270349007)** |
-| **SpaceX** | Electrical Engineer New Grad - Electrical<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Oct&nbsp;20 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8900641002)** |
 | **HP Inc** | Linux/Android Embedded Firmware Developer - Poly | Austin, TX | Oct&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/hp/jobs/6228640004)** |
 | **AECOM** | Entry-Level Electrical Engineer | Los Angeles, CA | Oct&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000156173519)** |
 | **Blissway** | Electrical or Embedded Systems Engineer | Denver, CO | Oct&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/blissway/9cc9751f-5995-422b-baa9-3ac57f3d24e1/application?embed=true)** |
@@ -253,6 +251,7 @@
 | **RTX** | Electrical Engineer 1 - RCP Hardware | Cedar Rapids, IA | Oct&nbsp;12 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Electrical-Engineer-1----RCP-Hardware--Onsite-_01881717-1)** |
 | **Star Catcher** | Electrical Engineer | Jacksonville, FL | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/star-catcher/jobs/4448765009)** |
 | **NVIDIA** | ASIC Clocks Verification Engineer New Grad | Santa Clara, CA | Oct&nbsp;9 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Clocks-Verification-Engineer---New-College-Grad-2026_JR2027579)** |
+| **Freeform** | FPGA Engineer New Grad | LA | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003)** |
 | **General Dynamics Mission Systems** | Embedded Software Engineer Entry Level | Bloomington, MN | Oct&nbsp;7 | **[Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false)** |
 | **Qualcomm** | Memory and Cache Controller Design Engineer - ASIC Engineering | San Diego, CA | Oct&nbsp;7 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721410827)** |
 | **Qualcomm** | Next-Gen System Cache ASIC Digital Design Engineer - ASICS Engineering | San Diego, CA | Oct&nbsp;7 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721413542)** |
@@ -352,7 +351,7 @@
 | **Johns Hopkins Applied Physics Laboratory** | Robotics Engineer - Research and Exploratory Development | Laurel, MD | Aug&nbsp;14 | **[Apply](https://careers.jhuapl.edu/jobs/59458?icims=1)** |
 | **Johns Hopkins Applied Physics Laboratory** | Robotics Researcher - Research and Exploratory Development Department - Robotics Group | Laurel, MD | Aug&nbsp;14 | **[Apply](https://careers.jhuapl.edu/jobs/59459?icims=1)** |
 | **Johns Hopkins Applied Physics Laboratory** | Subsea Robotics Engineer New Grad | Laurel, MD | Aug&nbsp;14 | **[Apply](https://careers.jhuapl.edu/jobs/59364?icims=1)** |
-| **SpaceX** | Electrical Engineer New Grad - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696490002)** |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002)** |
 | **PHIHONG USA** | Firmware Engineer | Bohemia, NY | Aug&nbsp;13 | **[Apply](https://phihong.bamboohr.com/careers/446/)** |
 | **Specter Aerospace** | Electrical Design Engineer 1/2 | Boston, MA | Aug&nbsp;13 | **[Apply](https://specteraerospace.bamboohr.com/careers/125/)** |
 | **Stefanini** | Hardware Technician | Austin, TX | Aug&nbsp;13 | **[Apply](https://jobs.smartrecruiters.com/Stefanini1/743999657685960)** |
@@ -367,6 +366,7 @@
 | **Micron Technology** | Electrical Engineer New Grad - DRAM Design Engineering | Boise, ID | Aug&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR107861)** |
 | **Qualcomm** | Design Verification Engineer - ASICS Engineering | San Diego, CA | Aug&nbsp;10 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446720352855)** |
 | **Apple** | SoC Physical Design Engineer - PnR | Austin, TX | Aug&nbsp;8 | **[Apply](https://jobs.apple.com/en-us/details/200676744)** |
+| **Freeform** | Electrical Engineer New Grad | LA | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Saalex** | Junior Data Integrity Engineer - Avionics Software & Data Analysis | Patuxent River, MD | Aug&nbsp;6 | **[Apply](https://apply.workable.com/saalex/j/2D1B9D4A3C/apply)** |
 | **Faraday Future** | Robotics Data Operator | El Segundo, CA | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828491003)** |
 | **Garmin** | Electrical Design Engineer 1 | Olathe, KS | Aug&nbsp;5 | **[Apply](https://careers.garmin.com/jobs/19537?icims=1)** |
@@ -403,7 +403,6 @@
 | **GM Performance Power Units** | Embedded Software Engineer - Energy Recovery System | Concord, NC | Jun&nbsp;15 | **[Apply](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887)** |
 | **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;13 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
-| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
 | **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
 | **Ensign-Bickford Aerospace & Defense Company** | Electronics Development Engineer | Simsbury, CT | Jun&nbsp;9 | **[Apply](https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Electrical-Development-Engineer_REQ107160)** |
 | **Tesla** | Electrical Hardware Validation Engineer - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/252030)** |

@@ -1,13 +1,14 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **299 open roles** · newest first
+[← All listings](../../README.md) · **296 open roles** · newest first
 
-[All](../unscheduled.md) 2,954 &nbsp;·&nbsp; [💻 Software & IT](software.md) 852 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 561 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,951 &nbsp;·&nbsp; [💻 Software & IT](software.md) 850 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 565 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 676 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Applied Materials** | Product Line Management I, New College Grad- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;29 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Line-Management-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2630862-1)** |
 | **Boehringer Ingelheim** | Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation | Remote in USA | Dec&nbsp;28 | **[Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors)** |
 | **Grupo Bimbo** | Marketing Analyst | Irving, TX | Dec&nbsp;28 | **[Apply](https://grupobimbo.eightfold.ai/careers/job/790319851002)** |
 | **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Dec&nbsp;28 | **[Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors)** |
@@ -19,7 +20,6 @@
 | **Mitsubishi Electric Research Laboratories** | Postdoctoral Research Fellow - Quantum Technologies | Cambridge, MA | Dec&nbsp;26 | **[Apply](https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply)** |
 | **NEP Group** | Broadcast Systems Technician | Pittsburgh, PA | Dec&nbsp;26 | **[Apply](https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply)** |
 | **Wayne State University** | Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences | Detroit, MI | Dec&nbsp;26 | **[Apply](https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent)** |
-| **Ipsos** | Research Analyst | Washington, DC; Chicago, IL +3 more | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325)** |
 | **Ipsos** | Research Analyst - Global Modeling Unit | Chicago, IL; Culver City, CA | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409)** |
 | **Ipsos** | Research Analyst - Online Communities | Chicago, IL; Cincinnati, OH | Dec&nbsp;25 | **[Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682)** |
 | **Oceaneering** | Navigation Analyst 1 | Suitland-Silver Hill, MD | Dec&nbsp;25 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12123)** |
@@ -105,7 +105,6 @@
 | **National Laboratory of the Rockies** | Postdoctoral Researcher - Privacy-Preserving Federated Learning and Super Intelligent Systems Security | Golden, CO | Nov&nbsp;23 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Privacy-Preserving-Federated-Learning-and-SI-Security_R14628)** |
 | **Urban Science** | Analyst | Long Beach, CA | Nov&nbsp;23 | **[Apply](https://careers-urbanscience.icims.com/jobs/5237/job?mobile=true&needsRedirect=false)** |
 | **Vanasse Hangen Brustlin** | Entry Level Transportation Safety Analyst | Washington, DC; Raleigh, NC +1 more | Nov&nbsp;23 | **[Apply](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false)** |
-| **Further** | Graduate Program: Entry Level Analyst | Cleveland, OH | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002)** |
 | **Los Angeles Dodgers** | Analyst, International Baseball Strategy & Information | LA | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/LOS1000LADOD/JobBoard/5365ad6e-23ff-4703-bb77-1e9451fb855e/OpportunityDetail?opportunityId=20423a68-4102-4a60-929a-d562b37746ca)** |
 | **United States Cold Storage** | Customer Experience Analyst | Camden, NJ | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/uni1105uscs/JobBoard/f098a23a-c6d0-4336-8e06-18c0579c891d/OpportunityDetail?opportunityId=832aeda6-0c4c-4599-98ed-6b77ae57cbc1)** |
 | **Specialized** | Early Career Equipment Product & Launch Manager | Morgan Hill, CA | Nov&nbsp;19 | **[Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Equipment-Product---Launch-Manager_R0012128)** |
@@ -144,7 +143,6 @@
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;22 | **[Apply](https://jobs.bytedance.com/en/position/7698902624003229957/detail)** |
 | **DriveTime** | Analyst – Performance Reporting | Tempe, AZ | Oct&nbsp;22 | **[Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst--Performance-Reporting_R16542)** |
 | **General Dynamics Mission Systems** | Operations Analyst | Pittsburgh, PA | Oct&nbsp;22 | **[Apply](https://careers-gdms.icims.com/jobs/75777/job?mobile=true&needsRedirect=false)** |
-| **Anduril** | Early Career Business Operations Analyst - Connected Warfare | Seattle, WA; Washington, DC +1 more | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271811007)** |
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;21 | **[Apply](https://jobs.bytedance.com/en/position/7698902624389482757/detail)** |
 | **AECOM** | Entry-Level Project Control Analyst - Hiring Event with AECOM - Boston, MA | Boston, MA | Oct&nbsp;20 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000156587420)** |
 | **Olsson** | Entry-Level Surveyor | Holdrege, NE; Kearney, NE | Oct&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5456726008)** |
@@ -289,7 +287,6 @@
 | **Apollo Mission Critical Engineering** | Business Analyst – Strategy & Innovation - Entry Level | Atlanta, Georgia | — | **[Apply](https://apollomce.bamboohr.com/careers/71/)** |
 | **Applied Materials** | FP&A Analyst New College Grad (MBA - Austin, TX) | Austin, TX | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/FP-A-Analyst--MBA---Austin--TX-_R2627306)** |
 | **Applied Materials** | FP&A Analyst New College Grad (MBA - Santa Clara, CA) | Santa Clara, CA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/FP-A-Analyst-New-College-Grad--MBA---Santa-Clara--CA-_R2624935)** |
-| **Applied Materials** | Product Line Management I, New College Grad- Bachelor's (Santa Clara, CA) | Santa Clara, CA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Line-Management-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2630862-1)** |
 | **Applied Materials** | Product Marketing II New College Grad (Gloucester, MA) | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Product-Marketing-II-New-College-Grad--Gloucester--MA-_R2626597)** |
 | **Applied Materials** | Product Marketing New College Grad - Masters Degree (Santa Clara, CA) | Santa Clara, CA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Marketing-New-College-Grad---Masters-Degree--Santa-Clara--CA-_R2633649)** |
 | **Boeing** | Entry-Level Supply Chain Management Analyst | USA - Huntsville, AL | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Entry-Level-Supply-Chain-Management-Analyst_JR2026525308-1)** |

@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **28 open roles** · newest first
+[← All listings](../../README.md) · **26 open roles** · newest first
 
-[All](../2026.md) 627 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 10 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -21,7 +21,6 @@
 | **Qualcomm** | #Embedded Firmware Engineer | Santa Clara, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b0fabf5a4a88ed18814df1a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **MatX** | Firmware Engineer - Platform & Board Management | Mountain View, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | Dec&nbsp;23 | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply)** |
-| **BAE Systems** | Engineer I – Embedded Software | Broomfield, CO | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b182a66f28a70c909495cdf?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Symetra** | Associate Electronic Data Exchange Analyst | United States | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c59138933287d37339a05?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
@@ -34,5 +33,4 @@
 | **DornerWorks** | Embedded Engineer (New Graduate Opportunities) (based in Grand Rapids, MI) | Grand Rapids, MI | Sep&nbsp;3 | **[Apply](https://dornerworks.com/company/careers/apply/?gnk=job&gni=8a7885a8a03fc26101a058218357300e)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000147364844-embedded-software-engineer-ii)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Aug&nbsp;26 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000145820426-embedded-software-engineer-ii)** |
-| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **GlobalFoundries** | Semiconductor Manufacturing Engineer (2026 New College Graduate) | USA - Vermont - Essex Junction | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Semiconductor-Manufacturing-Engineer--2026-New-College-Graduate-_JR-2502954)** |

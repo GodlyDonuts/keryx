@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **627 open roles** · newest first
+[← All listings](../../README.md) · **615 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 10 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **European Energy Exchange AG** | Working Student (f/m/d) – IT Strategy & Governance | Clearing, Illinois | Nov&nbsp;17 | **[Apply](https://career.deutsche-boerse.com/ecc/job/Leipzig-Working-Student-%28fmd%29-IT-Strategy-&-Governance/1415669133/)** |
-| **European Energy Exchange AG** | Working Student (f/m/d) - Data Innovation & Risk Management | Clearing, Illinois | Nov&nbsp;14 | **[Apply](https://career.deutsche-boerse.com/job-invite/27336/)** |
-| **Connection Technology Center** | Full Stack Developer I | Victor, NY | Nov&nbsp;13 | **[Apply](https://ctconline.com/opportunities/careers-at-ctc/full-stack-developer-i/)** |
-| **The Cadmus Group** | Junior Energy Data Analyst | New York, NY | Nov&nbsp;13 | **[Apply](https://cadmusgroup.com/job/?job_id=2026-3241)** |
-| **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |
-| **Louisiana Healthcare Connections** | Business Analyst I, Healthcare Analytics | Connecticut | Nov&nbsp;12 | **[Apply](https://jobs.centene.com/us/en/jobs/1655832/business-analyst-i-healthcare-analytics/)** |
-| **Specialty Equipment Market Association (SEMA)** | Solutions Analyst | Diamond Bar, CA | Nov&nbsp;12 | **[Apply](https://jobs.sema.org/jobs/22738076/?utm_source=948651&utm_medium=featuredJobs&utm_campaign=mainLanding&utm_term=?utm_source=948651&utm_medium=recentJobs&utm_campaign=mainLanding&utm_term=)** |
-| **California Department of Developmental Services** | ANALYST I | California | Nov&nbsp;10 | **[Apply](https://www.linkedin.com/jobs/view/analyst-i-at-california-department-of-developmental-services-4487848037?refId=dvgr%2BAsQ6XDBHRPmU%2F8uTA%3D%3D&trackingId=e%2BmJcYZJBPud7HCoZmxSlw%3D%3D)** |
 | **Wise** | Graduate Data Scientist | Austin, Texas | Nov&nbsp;10 | **[Apply](https://wise.jobs/job/graduate-data-scientist-in-austin-jid-4490)** |
 | **Johnson & Johnson** | Software Test Engineering Co-op (RLM) | Danvers, MA | Nov&nbsp;8 | **[Apply](https://www.careers.jnj.com/en/jobs/r-098669/software-test-engineering-co-op-rlm/)** |
 | **OnPay** | QA Analyst I | United States | Nov&nbsp;5 | **[Apply](https://careers.onpay.com/jobs/8674026-qa-analyst-i)** |
@@ -51,7 +43,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **AdvanceCT** | Business Associate, Research | New Haven, CT | Oct&nbsp;13 | **[Apply](https://www.advancect.org/our-team/job-opportunities/business-associate-research)** |
 | **California State University-San Bernardino** | Business Systems Analyst (Business Systems Analyst I), Strategic Enrollment Management | San Bernardino, CA | Oct&nbsp;13 | **[Apply](https://careers.csusb.edu/sb/en-us/job/563149/business-systems-analyst-business-systems-analyst-i-strategic-enrollment-management)** |
 | **Concept Solutions, LLC** | Associates Software Engineer – Go (Golang) | Washington, DC | Oct&nbsp;12 | **[Apply](https://www.concept-solutions.com/careers/jobs/associates-software-engineer-go-golang-4579798/)** |
-| **TriNet** | Software Engineer | Remote in USA, Atlanta, GA | Oct&nbsp;12 | **[Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087)** |
 | **GL Solutions- GL Suite Software & Services** | Business Analyst | Kalispell, MT | Oct&nbsp;9 | **[Apply](https://glsolutions.com/jobs/business-analyst/)** |
 | **University of Southern California** | Postdoctoral Scholar - Research Associate | Los Angeles, CA - Health Sciences Campus | Oct&nbsp;9 | **[Apply](https://usccareers.usc.edu/job/los-angeles/postdoctoral-scholar-research-associate/1209/101712037888)** |
 | **Canoe Intelligence** | Data Analyst, Private Markets | New York, NY | Oct&nbsp;7 | **[Apply](https://careers.canoeintelligence.com/jobs/715896-data-analyst-private-markets)** |
@@ -117,16 +108,13 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Kearney** | Kearney Activate - Data Scientist | Washington, DC | Aug&nbsp;9 | **[Apply](https://kearney.recsolu.com/jobs/Y0XvpURaJo08rkCaFWFOxA?job_board_id=EPd41qlA4_03IncZMnWyRQ)** |
 | **Zoomph** | Associate Data Analyst | United States | Aug&nbsp;8 | **[Apply](https://www.teamworkonline.com/sports-technology-jobs/zoomph-jobs/zoomph-jobs-page/associate-data-analyst-2184335)** |
 | **Freeform** | Additive Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826912003)** |
-| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Freeform** | Manufacturing Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826918003)** |
 | **Freeform** | Materials Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827091003)** |
 | **Freeform** | Mechanical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826615003)** |
 | **Freeform** | Process Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003)** |
-| **Freeform** | Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **Litera** | Associate Software Engineer | Denver, CO | Aug&nbsp;6 | **[Apply](https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347)** |
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral)<br><sub>🎓 Expected Fall 2025 graduation (required)</sub> | Cape Canaveral, FL | Jul&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002)** |
-| **Ciena** | Software Engineer New Grad | Atlanta, GA | Jun&nbsp;29 | **[Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;7 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
 | **BAE Systems** | Entry Level Software Engineer<br><sub>🇺🇸 US citizens only</sub> | Totowa, NJ | May&nbsp;4 | **[Apply](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer)** |
 | **Verkada** | Technical Support Engineer - University Graduate 2026 | San Mateo, CA United States | Aug&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007)** |
