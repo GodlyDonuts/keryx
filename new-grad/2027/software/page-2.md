@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **870 open roles** · newest first
+[← All listings](../../../README.md) · **873 open roles** · newest first
 
-[All](../../2027.md) 1,176 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 50
+[All](../../2027.md) 1,183 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,12 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Corvus AI** | Software Engineer | New York City, NY | — | **[Apply](https://app.dover.io/apply/job/c4e44d44-219f-47c1-9eb5-71baca6523dd/)** |
+| **Cox** | Entry Level Software Engineer - Atlanta - GA | Atlanta, GA | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1)** |
+| **Cox** | Entry Level Software Engineer - Atlanta - GA | Atlanta, GA | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202682766)** |
+| **Cox** | Entry Level Software Engineer - Austin - TX | Austin, TX | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Austin-TX/Entry-Level-Software-Engineer---Austin--TX_R202682548-1)** |
+| **Cox** | Entry Level Software Engineer - Burlington - VT | Burlington, VT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Burlington-VT/Entry-Level-Software-Engineer--Burlington--VT-_R202681784)** |
+| **Cox** | Entry Level Software Engineer - Draper - UT | Draper, UT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Draper-UT/Entry-Level-Software-Engineer--Draper--UT-_R202681804)** |
 | **Cox** | Entry Level Software Engineer Carmel - IN | Carmel, IN | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Carmel-IN/Entry-Level-Software-Engineer-Carmel--IN_R202680859)** |
 | **CPI Card Group** | DevOps Engineer I | Nashville, TN | — | **[Apply](https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job)** |
 | **CRB** | Control Systems Developer I | Kansas City, MO | — | **[Apply](https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i?oga=true)** |
@@ -209,7 +215,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Peraton** | Software Engineering - Associate - Herndon - VA | Herndon, VA | — | **[Apply](https://careers-peraton.icims.com/jobs/182597/software-engineering%2c-associate---herndon%2c-va/job)** |
 | **Peraton** | Software Engineering - Ignite Innovator Pgm - Associate- Blacksburg - VA | Blacksburg, VA | — | **[Apply](https://careers-peraton.icims.com/jobs/177377/software-engineering-%28ignite-innovator-pgm%29%2c-associate--blacksburg%2c-va/job)** |
 | **Percival Engineering** | Cyber - CNO Software Developer | Columbia, MD | — | **[Apply](https://percival-engineering.breezy.hr/p/e9efea275c8f-cyber-cno-software-developer)** |
-| **Philadelphia Corporation for Aging** | Junior Software Developer | Philadelphia, PA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019)** |
 | **Philips** | Software Test Engineer | Cambridge, MA | — | **[Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Atlanta, GA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/476)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Huntsville, AL | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/477)** |
@@ -249,7 +254,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
 | **Robinhood** | Software Engineer | Bellevue, WA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242)** |
-| **Roblox** | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693)** |
 | **Roblox** | Software Engineer - Account Authentication | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704)** |
 | **Roblox** | Software Engineer - Communication Safety | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8386848?gh_jid=8386848)** |
 | **Roblox** | Software Engineer - Continuous Integration | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356)** |
@@ -306,7 +310,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Symbotic** | New Grad- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Software-Engineer_R6770)** |
 | **Synectic Solutions** | Software Developer II | Norco, CA | — | **[Apply](https://synecsolu.applytojob.com/apply/iEkrgj9sWZ/Software-Developer-II)** |

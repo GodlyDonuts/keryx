@@ -1,8 +1,8 @@
 # 2027 new-grad roles
 
-[← All listings](../../README.md) · **1,176 open roles** · newest first
+[← All listings](../../README.md) · **1,183 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 870 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 18 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 873 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,14 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AHRC New York City** | Community Transition Developer - Disability Services - Manhattan | Manhattan, NY | — | **[Apply](https://jobs.smartrecruiters.com/AHRCNYC1/744000168609162-community-transition-developer-disability-services-manhattan?oga=true)** |
+| **Ajaia** | Developer - EdTech - AI | New York City, NY | — | **[Apply](https://apply.workable.com/ajaia/j/CD4D14E6F6/)** |
+| **Akima** | Junior SharePoint and Power Platform Developer | Herndon, VA | — | **[Apply](https://careers-akima.icims.com/jobs/28020/job)** |
+| **Akima** | Web Developer - Junior - Active Secret Clearance or Able to Obtain | Orlando, FL | — | **[Apply](https://careers-akima.icims.com/jobs/27268/job)** |
+| **All Lines Technology** | Application Developer - Emerging | Cranberry Township, PA | — | **[Apply](https://alllinestechnology.applytojob.com/apply/Wrf3CfpaGL/Application-Developer-Emerging)** |
+| **Ally Bank** | Cloud Engineer | Detroit, MI +1 | — | **[Apply](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Detroit-MI/Cloud-Engineer_R2601591)** |
+| **AlphaOne Robotics** | Junior Robotics Software Engineer | Dallas, TX | — | **[Apply](https://app.dover.io/apply/job/7f098d3e-3028-4522-bec7-4d5c16220a92/)** |
+| **Altamira Technologies** | Junior Algorithm Developer | Warrenton, VA +1 | — | **[Apply](https://jobs.jobvite.com/altamiracorps/job/oOgKAfw8)** |
 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | — | **[Apply](https://www.amazon.jobs/jobs/10621291/apply)** |
 | **Amazon** | Executive Assistant I - Software Device OS | Irvine, CA | — | **[Apply](https://www.amazon.jobs/jobs/10623393/apply)** |
 | **Amazon** | Forward Deployed Engineer - AWS SDE Early Career - US 2027 | New York City, NY | — | **[Apply](https://www.amazon.jobs/jobs/10624863/apply)** |
@@ -162,6 +170,7 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Avalore** | Site Reliability Engineer | Arlington, VA | — | **[Apply](https://apply.workable.com/avalore/j/F21E77744E/)** |
 | **Avarint** | DIADS Novice Software Engineer | Buffalo, NY | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528)** |
 | **AxisCare** | Software Support Specialist | Waco, TX | — | **[Apply](https://axiscare.bamboohr.com/careers/182)** |
+| **Axon** | Unity Developer - Internal Tools | Seattle, WA | — | **[Apply](https://job-boards.greenhouse.io/axon/jobs/8040053003)** |
 | **Barclays** | 2027 Quantitative Analytics Analyst Graduate Program New York | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/XMLNAME-2027-Quantitative-Analytics-Analyst-Graduate-Program-New-York_JR-0000131452)** |
 | **Barclays** | Banking Analyst (Coverage M&A) Graduate Program 2027 New York City | New York, 745 7th Avenue | — | **[Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Banking-Analyst--Coverage-M-A--Graduate-Program-2027-New-York-City_JR-0000123420-1)** |
 | **Barrios** | Ground Software Engineer | Houston, TX | — | **[Apply](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job)** |
@@ -208,6 +217,7 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Cisco** | Software Engineer Data & AI I - Full Time - United States | San Jose, CA +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526)** |
 | **Cisco** | Software Engineer Data & AI II - Full Time - United States | San Jose, CA +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Full-Time----United-States_2030932)** |
 | **Cisco** | Software QA Engineer II - Full Time - United States | Richardson, TX +2 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-II--Full-Time----United-States_2030251)** |
+| **Cisco** | Software Solutions Engineer II - Full Time - United States | San Jose, CA +1 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Solutions-Engineer-II--Full-Time----United-States_2035362)** |
 | **Citi** | Banking - Investment Banking - Summer Analyst - Boston Technology Software - US - 2028 | Boston, MA | — | **[Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368)** |
 | **City of Abilene** | Recreation - Recreation Center Program Developer - Parks & Recreation | Abilene, TX | — | **[Apply](https://jobs.dayforcehcm.com/en-US/cityofabilene/candidateportal/jobs/9444)** |
 | **City of Philadelphia** | Junior Cloud Engineer | Philadelphia, PA | — | **[Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759-junior-cloud-engineer?oga=true)** |
@@ -488,7 +498,6 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Peraton** | Software Engineering - Associate - Herndon - VA | Herndon, VA | — | **[Apply](https://careers-peraton.icims.com/jobs/182597/software-engineering%2c-associate---herndon%2c-va/job)** |
 | **Peraton** | Software Engineering - Ignite Innovator Pgm - Associate- Blacksburg - VA | Blacksburg, VA | — | **[Apply](https://careers-peraton.icims.com/jobs/177377/software-engineering-%28ignite-innovator-pgm%29%2c-associate--blacksburg%2c-va/job)** |
 | **Percival Engineering** | Cyber - CNO Software Developer | Columbia, MD | — | **[Apply](https://percival-engineering.breezy.hr/p/e9efea275c8f-cyber-cno-software-developer)** |
-| **Philadelphia Corporation for Aging** | Junior Software Developer | Philadelphia, PA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019)** |
 | **Philips** | Software Test Engineer | Cambridge, MA | — | **[Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Atlanta, GA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/476)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Huntsville, AL | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/477)** |
@@ -501,14 +510,5 @@ Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) �
 | **Priceline** | Associate Software Engineer | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline/job/New-York/Associate-Software-Engineer_R5911)** |
 | **Primefocus Health** | Software Engineer - Solutions | Remote - New York City, NY | — | **[Apply](https://jobs.gusto.com/postings/primefocus-health-inc-software-engineer-solutions-2c8a9f29-83b7-4be5-892d-86678e31b07e)** |
 | **Primefocus Health** | Software Engineer - Solutions | Huntington, WV | — | **[Apply](https://jobs.gusto.com/postings/primefocus-health-inc-software-engineer-solutions-a9cee059-17ab-403f-948d-6eb21db79265)** |
-| **Promega** | Software Integration Engineer | Madison, WI | — | **[Apply](https://careers-promega.icims.com/jobs/4373/job)** |
-| **PTC** | Associate Cloud Operations and Quality Engineer | Remote - Shoreview, MN +1 | — | **[Apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380)** |
-| **PwC** | Forward Deployed Software Engineer-Palantir Foundry-Experienced Associate | Chicago, IL +58 | — | **[Apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Forward-Deployed-Software-Engineer-Palantir-Foundry-Experienced-Associate_763755WD)** |
-| **PwC** | Managed Services - Oracle Cloud EPM - Experienced Associate | Tampa, FL +2 | — | **[Apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/FL-Tampa/Managed-Services---Oracle-Cloud-EPM---Experienced-Associate_778395WD-1)** |
-| **PwC** | Tax Innovation - DevOps - Experienced Associate | Dallas, TX +2 | — | **[Apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/TX-Dallas/Tax-Innovation---DevOps---Experienced-Associate_774452WD)** |
-| **PwC** | Tax Innovation - Software Engineering - Experienced Associate | New York City, NY +3 | — | **[Apply](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/NY-New-York/Tax-Innovation---Software-Engineering---Experienced-Associate_774467WD)** |
-| **Qualcomm** | #Engineer - Full-Stack Platform Development | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722333246)** |
-| **Qualcomm** | #Linux Device Driver Software Engineer | San Diego, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722445757)** |
-| **Qualcomm** | #Software Engineer | Santa Clara, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722449905)** |
 
 Page 2 of 3 · [← Newer](../2027.md) · [1](../2027.md) **2** [3](page-3.md) · [Older →](page-3.md)

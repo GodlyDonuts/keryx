@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **568 open roles** · newest first
+[← All listings](../../../README.md) · **561 open roles** · newest first
 
-[All](../../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 855 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 301
+[All](../../unscheduled.md) 2,954 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 852 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Innodata** | Generative AI Associate | Massachusetts | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307427009)** |
-| **Innodata** | Generative AI Associate | Oklahoma | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307420009)** |
-| **Innodata** | Generative AI Associate | Concord, NH | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307419009)** |
-| **Innodata** | Generative AI Associate | Nevada | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307426009)** |
-| **Innodata** | Generative AI Associate | Rhode Island | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307428009)** |
-| **Innodata** | Generative AI Associate | Wisconsin | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307424009)** |
 | **Innodata** | Generative AI Associate | Indiana | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307417009)** |
 | **Innodata** | Generative AI Associate | Kentucky | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307418009)** |
 | **Innodata** | Generative AI Associate | Remote in USA | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307430009)** |
@@ -55,7 +49,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Evolver** | Generative AI Engineer - Python | Palo Alto, CA | Jun&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/evolver/jobs/4092111009)** |
 | **EXL** | Data Scientist Associate | United States | Jun&nbsp;8 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15323)** |
 | **Tesla** | Data Collection Operator - Optimus | Palo Alto, CA | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/253975)** |
-| **Tesla** | Data Collection Operator - Optimus | Dallas, TX | Jun&nbsp;7 | **[Apply](https://www.tesla.com/careers/search/job/271842)** |
 | **ByteDance** | Research Scientist - Seed AI Foundation Model Infrastructure | Seattle, WA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623552015124154629/detail)** |
 | **ByteDance** | Research Scientist in AI Foundation Model Infrastructure - Seed - PhD | Seattle, WA | Jun&nbsp;4 | **[Apply](https://jobs.bytedance.com/en/position/7623550778255165701/detail)** |
 | **ByteDance** | Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2 | **[Apply](https://jobs.bytedance.com/en/position/7629126645119650101/detail)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,903 open roles** · newest first
+[← All listings](../../README.md) · **3,904 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 72 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
+| **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
+| **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true)** |
+| **Bosch** | Software Engineering Intern - Agentic AI Platform | Sunnyvale, CA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true)** |
+| **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | — | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)** |
+| **Bracco** | Electrical Engineering Intern (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Electrical-Engineering-Intern--R-D-Sustaining-_JR100315)** |
+| **Bracco** | Manufacturing Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Manufacturing-Engineering-Co-op_JR100310)** |
+| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100317)** |
+| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100316)** |
 | **Bracco** | Product Security Engineering Intern | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318)** |
 | **Bracco** | Product Support Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Support-Engineering-Co-op_JR100325)** |
 | **Bracco** | R&D Engineering Co-op (Spring - Summer) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op--Spring---Summer-_JR100322-1)** |
@@ -31,7 +40,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Austin) | Austin, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Austin-TX/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Austin-_R4903)** |
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Dickinson) | Dickinson, ND | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Dickinson-ND/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Dickinson-_R4912)** |
 | **Braun Intertec** | 2027 Civil Engineering and Construction Materials Testing 6-month Co-op (Lubbock) | Lubbock, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Lubbock-TX/XMLNAME-2027-Civil-Engineering-and-Construction-Materials-Testing-6-month-Co-op--Lubbock-_R4919)** |
-| **Braze** | Intern - Software Engineering | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/braze/jobs/8301086)** |
 | **Bristol Myers Squibb** | Agentic AI & Knowledge Graphs Intern | San Diego - CA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333)** |
 | **Bristol Myers Squibb** | Devens Fall Co-op Program (Engineering) | Devens - MA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Devens-Fall-Co-op-Program--STEM-_R1609601)** |
 | **Bristol Myers Squibb** | Oncology Research Co-op (Undergraduate or Graduate) | Cambridge Crossing - MA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Oncology-Research-Co-op--Undergraduate-or-Graduate-_R1608777)** |
@@ -125,10 +133,10 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Copart** | Field Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Field-Engineering-Intern_JR110512)** |
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671)** |
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR111181-1)** |
-| **Copart** | Software Engineer Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1)** |
+| **Copart** | Software Engineer Intern | Dallas, TX | — | **[Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397)** |
+| **Copart** | Software Engineering Intern | Dallas, TX | — | **[Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861)** |
+| **Copart** | Software Engineering Intern | Dallas, TX | — | **[Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593)** |
+| **Copart** | Software Engineering Intern | Dallas, TX | — | **[Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1)** |
 | **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111173)** |
 | **Copart** | Strategic Analyst Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1)** |
 | **Copart** | Strategic Analyst Intern - Remote | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446)** |
@@ -218,6 +226,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Entrust** | Mechanical Engineering Co-Op | United States - Shakopee, MN (GHQ) | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415)** |
 | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081)** |
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
+| **Eulerity** | Backend Developer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Everest** | 2027 Everest Design Engineering Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Everest-Design-Engineering-Internship-Program_R7401)** |
 | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896)** |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906)** |
@@ -241,7 +250,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1)** |
 | **First Premier Bank** | PREMIER IT Networking Operations Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/equest/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555)** |
 | **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557)** |
-| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
+| **First Premier Bank** | PREMIER Software Development Internship | Sioux Falls, SD | — | **[Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1)** |
 | **First Quality** | Controls Engineer Intern | US PA Lock Haven | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R12306)** |
 | **First Quality** | Controls Engineering Intern | US PA McElhattan | — | **[Apply](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-PA-McElhattan/Controls-Engineering-Intern_R10171)** |
@@ -424,7 +433,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Health Care Service** | Early Careers - Security Program Management Senior Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515)** |
 | **Health Care Service** | Early Careers – Technology Delivery Analyst Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Technology-Delivery-Analyst-Intern_R0059494)** |
 | **Healthpeak Properties** | Forward Deployed Software Engineer Internship | New York City, NY | — | **[Apply](https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship)** |
-| **Hearst** | Software Engineering Intern | Carmel, IN | — | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466334009)** |
 | **Heidelberg Materials** | Electrical Engineer Intern | Mitchell, IN | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mitchell-IN/Electrical-Engineer-Intern_JR10018450)** |
 | **Heidelberg Materials** | IT Intern | Irving, TX | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Irving-TX/IT-Intern_JR10019234)** |
 | **Heidelberg Materials** | Mining Engineer Intern | Mccook, IL | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mccook-IL/Mining-Engineer-Intern_JR10018751)** |
@@ -502,13 +510,5 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **IMEG** | Civil Engineering Intern / Bozeman, MT | Bozeman, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Bozeman-MT/Civil-Engineering-Intern---Bozeman--MT_R-16529)** |
 | **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337)** |
 | **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333)** |
-| **IMEG** | Civil Engineering Intern / Hardin, MT | Hardin, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994)** |
-| **IMEG** | Civil Engineering Intern / Havre, MT | Havre, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993)** |
-| **IMEG** | Civil Engineering Intern / Macomb, IL | Macomb, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399)** |
-| **IMEG** | Civil Engineering Intern / Manassas, VA | Washington, DC | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561)** |
-| **IMEG** | Civil Engineering Intern / Melbourne, FL | Melbourne, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Melbourne-FL/Civil-Engineering-Intern---Melbourne--FL_R-16840)** |
-| **IMEG** | Civil Engineering Intern / Rock Island, IL | Rock Island, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern---Rock-Island--IL_R-16401)** |
-| **IMEG** | Civil Engineering Intern / Sioux Falls, SD | Sioux Falls, SD | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357)** |
-| **IMEG** | Electrical Engineering Intern / Idaho Falls, ID | Idaho Falls, ID | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

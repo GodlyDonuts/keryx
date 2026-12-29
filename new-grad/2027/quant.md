@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 📈 Quant & trading
 
-[← All listings](../../README.md) · **18 open roles** · newest first
+[← All listings](../../README.md) · **17 open roles** · newest first
 
-[All](../2027.md) 1,176 &nbsp;·&nbsp; [💻 Software & IT](software.md) 870 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
+[All](../2027.md) 1,183 &nbsp;·&nbsp; [💻 Software & IT](software.md) 873 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 50
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,13 @@
 |---|---|---|---:|---|
 | **Five Rings** | Campus Full Time 2027 - Quantitative Trader | New York, NY | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255334008)** |
 | **Tower Research Capital** | Quantitative Trader/Researcher - 2027 | New York | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a509ca82e2ceb72963b34f6?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Susquehanna International Group** | Quantitative Researcher - PhD: 2027 | Philadelphia, PA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6a42c124ff87fd527f9856fb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ION Group** | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)** |
 | **Gauntlet Networks** | Quant Developer (Early Career) | New York City / San Francisco / Los Angeles / R… | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344)** |
 | **Old Mission** | ETF Sales Trader - 2027 Graduate Program (August Start) | New York, NY | Dec&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d)** |
 | **Graham Capital Management** | Trading Technology Software Developer | Norwalk, CT | Oct&nbsp;21 | **[Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005)** |
 | **Belvedere Trading** | Quantitative Researcher - Entry Level 2027 | Chicago, Illinois | Oct&nbsp;5 | **[Apply](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68)** |
 | **Optiver** | Graduate Quantitative Researcher, PhD (2027 Start) | New York, NY | Oct&nbsp;5 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/graduate-quantitative-researcher-phd-2027-start/)** |
-| **Voloridge** | Quantitative Developer Grad | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009)** |
+| **Voloridge** | Quantitative Developer - New University Graduate | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009)** |
 | **Old Mission** | Floor Trader - 2027 Graduate Program (February/August Start) | Chicago, IL | Sep&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161)** |
 | **Old Mission Capital** | Floor Trader - 2027 Graduate Program (August Start) | Chicago, IL | Sep&nbsp;15 | **[Apply](https://www.oldmissioncapital.com/careers/?gh_jid=7993756003)** |
 | **Old Mission** | Trading Production Engineer - 2027 Graduate Program | Chicago, IL | Sep&nbsp;8 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/c15a04cc-696a-4463-aae4-6b73bcf07162)** |

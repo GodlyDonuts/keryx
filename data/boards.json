@@ -4514,6 +4514,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Atwell, LLC",
+      "key": "greenhouse:atwellgroup",
+      "slug": "atwellgroup"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Audax Group",
       "key": "greenhouse:audaxgroup",
       "slug": "audaxgroup"
@@ -18135,7 +18141,7 @@
     },
     {
       "ats": "workday",
-      "company": "Crowdstrike",
+      "company": "CrowdStrike",
       "host": "crowdstrike.wd5.myworkdayjobs.com",
       "key": "workday:crowdstrike.wd5.myworkdayjobs.com:crowdstrike:crowdstrikecareers",
       "site": "crowdstrikecareers",
@@ -26724,7 +26730,7 @@
       "company": "Symbotic",
       "host": "symbotic.wd504.myworkdayjobs.com",
       "key": "workday:symbotic.wd504.myworkdayjobs.com:symbotic:symbotic",
-      "site": "symbotic",
+      "site": "Symbotic",
       "slug": "symbotic",
       "wd": "wd504"
     },

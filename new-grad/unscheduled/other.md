@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **301 open roles** · newest first
+[← All listings](../../README.md) · **299 open roles** · newest first
 
-[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 568 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,954 &nbsp;·&nbsp; [💻 Software & IT](software.md) 852 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 561 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -30,10 +30,8 @@
 | **Marvell** | Accelerated Computing Solutions Analyst – Early Career | Santa Clara, CA | Dec&nbsp;22 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1)** |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Dec&nbsp;22 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635)** |
 | **Cogent Analytics** | General Assembly Technician - HVAC (Entry Level) | Baton Rouge, LA | Dec&nbsp;21 | **[Apply](https://jobs.lever.co/cogentanalytics/dbb72cdc-ddac-409a-8963-cb9cbb232145)** |
-| **Fulton County, Georgia** | Geospatial Systems Analyst 1 | Atlanta, GA | Dec&nbsp;21 | **[Apply](https://www.governmentjobs.com/careers/fulton/jobs/5587689-0)** |
 | **Skysong Innovations** | Student Marketing Analyst | Scottsdale, AZ | Dec&nbsp;21 | **[Apply](https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615)** |
 | **SpaceX** | Starlink Production Technician - Entry Level | Redmond, WA | Dec&nbsp;21 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002)** |
-| **Axios** | Revenue Analyst | Washington, DC | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/axios/jobs/8502237)** |
 | **BGE, Inc** | FRISCO - Land Development, New Grad | 2595 Dallas Pkwy.; Suite 101 +2 more | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515511008)** |
 | **BGE, Inc** | FRISCO - Land Development, New Grad | 2595 Dallas Pkwy.; Suite 101 +2 more | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5515512008)** |
 | **BGE, Inc** | FRISCO - Land/Site Development, New Grad | 2595 Dallas Pkwy.; Suite 101 +2 more | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5515570008)** |
@@ -67,6 +65,7 @@
 | **National Software Management** | Entry Level Business Analyst | Dallas, TX | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167527529)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167532259)** |
 | **State of Louisiana** | Education Research Analyst 1 | Baton Rouge, LA | Dec&nbsp;16 | **[Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0)** |
+| **American Bankers Association** | Economic Research Associate | Washington, DC | Dec&nbsp;15 | **[Apply](https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642)** |
 | **DaVita** | Hospital Services Strategy and Operations Analyst | Denver, CO | Dec&nbsp;15 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033)** |
 | **SciTec** | Associate / Staff Systems Analyst | Aurora, CO | Dec&nbsp;14 | **[Apply](https://apply.workable.com/scitec/j/5BD21FA431/apply)** |
 | **CIS Secure** | Modeling and Simulation Analyst | Aberdeen Proving Ground, MD | Dec&nbsp;10 | **[Apply](https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false)** |
@@ -74,11 +73,11 @@
 | **Amentum** | Geophysical Analyst - Junior | Dahlgren, VA | Dec&nbsp;9 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Geophysical-Analyst--Jr_R0177546)** |
 | **Becton Dickinson** | Distribution Optimization Analyst | Four Oaks, NC | Dec&nbsp;9 | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033)** |
 | **ByteDance** | Research Scientist New Grad - Multiple Teams | San Jose, CA | Dec&nbsp;8 | **[Apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail)** |
-| **Canal Barge** | Financial Management Analyst | New Orleans, LA | Dec&nbsp;8 | **[Apply](https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835)** |
 | **DaVita** | Business Analyst - Rops | Georgia | Dec&nbsp;8 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0489321)** |
 | **FHLBank Chicago** | Model Risk Analyst | Chicago, IL | Dec&nbsp;8 | **[Apply](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578)** |
 | **Smiths Detection Group** | Backlog Analyst | Laconia, NH | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000166006189)** |
 | **Olsson** | Entry-Level Land Surveyor | Oklahoma City, OK | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5503793008)** |
+| **Evio** | Product Operations Analyst - Digital Health | Remote in USA | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/evio/jobs/4760465005)** |
 | **Genius AI** | Customer Support Expert - New Grad | USA | Dec&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee)** |
 | **KBP Brands** | Associate Business System Analyst | Leawood, KS | Dec&nbsp;3 | **[Apply](https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987)** |
 | **Johns Hopkins Applied Physics Laboratory** | Mission Modeling Analyst New Grad | Laurel, MD | Nov&nbsp;30 | **[Apply](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us)** |
@@ -181,7 +180,6 @@
 | **BarkleyOKRP** | Analyst – Reporting | Chicago, IL; Kansas City, MO +1 more | Sep&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/barkleyokrp/jobs/6184401004)** |
 | **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Sep&nbsp;3 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant--CSE_REQ_0000082236-1)** |
 | **Jupiter Intelligence** | Quantitative Economic Modeler | San Mateo, CA; Boulder, CO | Sep&nbsp;1 | **[Apply](https://jobs.lever.co/jupiterintel/a5004b2b-3724-417d-bdca-eaba0d760e93/apply)** |
-| **CNA** | Research Specialist - Geospatial/Stats | Houston, TX | Aug&nbsp;28 | **[Apply](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7134)** |
 | **Global Lending Services** | Business Analyst | Greenville, SC | Aug&nbsp;27 | **[Apply](https://jobs.lever.co/glsllc/f9b3c57e-7e60-4f99-bd2e-6ffd92ee66b5/apply)** |
 | **Maximor AI** | Startup Generalist (New Grad) | New York City | Aug&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/maximor/b75360eb-63dc-4cb0-99b7-67e25986c584)** |
 | **TikTok** | Creative Product Operations Graduate - International Advertising - Creative and Brand Innovation | San Jose, CA | Aug&nbsp;19 | **[Apply](https://lifeattiktok.com/search/7673910154845014325)** |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **76 open roles** · newest first
+[← All listings](../../README.md) · **75 open roles** · newest first
 
-[All](../unscheduled.md) 2,970 &nbsp;·&nbsp; [💻 Software & IT](software.md) 855 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 568 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 458 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+[All](../unscheduled.md) 2,954 &nbsp;·&nbsp; [💻 Software & IT](software.md) 852 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 561 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -34,7 +34,6 @@
 | **Fin** | Senior Forward Deployed Product Manager | Chicago, IL | Dec&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/intercom/jobs/8437896)** |
 | **NEOGOV** | Product Manager - Recruiting & Commercial Strategy | Remote in USA | Dec&nbsp;1 | **[Apply](https://www.governmentjobs.com/careers/neogovpe/jobs/5565629-0)** |
 | **M&T Bank** | Management Development Program New Grad - Commercial Product Management | Buffalo, NY | Nov&nbsp;23 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Commercial-Product-Management--Buffalo--NY-_R90323)** |
-| **TransCore** | Associate Product Manager | Atlanta, GA | Nov&nbsp;20 | **[Apply](https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3)** |
 | **TikTok** | Logistics Product Manager Graduate - Supply Chain and Logistics | Seattle, WA | Nov&nbsp;18 | **[Apply](https://lifeattiktok.com/search/7704910847553931573)** |
 | **Hanes Companies** | Product Management Trainee | Winston-Salem, NC | Nov&nbsp;17 | **[Apply](https://hanescompanies.applytojob.com/apply/NKLr584hFW/Product-Management-Trainee)** |
 | **Bask Health** | Associate Product Manager | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E3BA07B52A/apply)** |
@@ -57,7 +56,6 @@
 | **Alto-Shaam** | Associate Product Manager | Menomonee Falls, WI | Sep&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Alto-Shaam/744000152265170)** |
 | **Adobe** | Product Manager MBA Graduate | SF, San Jose, CA | Sep&nbsp;22 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900)** |
 | **BNY** | Product Management Analyst Program - Product Management | Boston, MA; Pittsburgh, PA +2 more | Sep&nbsp;16 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/80895)** |
-| **Stripe** | Product Manager New Grad | Seattle; WA +2 more | Sep&nbsp;16 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **Acuity** | AI Product Management Specialist - Business Analyst | Atlanta, GA | Sep&nbsp;12 | **[Apply](https://careers.acuityinc.com/job/Atlanta-BUILD-Leadership-Program-Business-Analyst-Tech-Product-Management-Specialist-GA-30309/1429284000/?ats=successfactors)** |
 | **Eurofins** | Entry Level Associate Project Manager: Biopharmaceutical Product Testing | Lancaster, PA | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/Eurofins/744000148601579)** |
 | **Eurofins** | Entry Level Associate Project Manager: Biopharmaceutical Product Testing | Lancaster, PA | Sep&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/Eurofins/744000148330969)** |
@@ -82,5 +80,6 @@
 | **Capital One** | Manager Product Management - Multiple Teams | McLean, VA; Richmond, VA | Jul&nbsp;10 | **[Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management--HR--Risk-or-Finance-_R246647-1)** |
 | **Micron Technology** | HBM Product Manager – New College Grad | Boise, ID | Jul&nbsp;4 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001)** |
 | **Globus Medical** | Associate Product Manager | Audubon, PA | Jun&nbsp;13 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Product-Manager_JR105815)** |
+| **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;20 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **Uncountable** | Product Manager (New Grad) | New York; London +2 more | Jun&nbsp;2025 | **[Apply](https://jobs.ashbyhq.com/uncountable/1f8425be-cd39-4397-a9c1-6511ecfc39fc)** |
 | **Voya Financial** | IM Entry Level Analyst Program - Product Management Analyst | New York, NY | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/IM-Entry-Level-Analyst-Program---Product-Management-Analyst_JR0033438)** |

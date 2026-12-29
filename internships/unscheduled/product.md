@@ -1,8 +1,8 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **73 open roles** · newest first
+[← All listings](../../README.md) · **72 open roles** · newest first
 
-[All](../unscheduled.md) 3,903 &nbsp;·&nbsp; [💻 Software & IT](software.md) 811 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 808
+[All](../unscheduled.md) 3,904 &nbsp;·&nbsp; [💻 Software & IT](software.md) 812 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 399 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 348 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,430 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,7 +17,6 @@
 | **WhiteOptics LLC** | Finance AI Product Management Intern - Onsite | Atlanta, GA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b015e2edf73191d2e6b1137?utm_campaign=1047&utm_source=git) |
 | **Dodge Industrial** | Engineering/Product Management Co-Op | Simpsonville, SC | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b104fe0311724ec505f800c?utm_campaign=1047&utm_source=git) |
 | **Pegasystems** | Product Management Intern | Waltham, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c03bca09435ffa576f867?utm_campaign=1047&utm_source=git) |
-| **TikTok** | AI Product Manager Intern (TikTok-Product-OpenPlatform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27cb568adab3bec5610487?utm_campaign=1047&utm_source=git) |
 | **TikTok** | GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aee71edd20350c7a507d5b0?utm_campaign=1047&utm_source=git) |
 | **TikTok** | POI Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git) |
 | **Eulerity** | AI-First Product Manager Intern<br><sub>🎓 Graduating 2026–May 2027 (stated)</sub> | New York, New York | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006)** |
@@ -70,7 +69,7 @@
 | **Great American Insurance Company** | Underwriting/Product Management Intern (Year-Round) | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Underwriting-Product-Management-Intern--Year-Round-_R9910-1)** |
 | **Health Care Service** | Early Careers - Security Program Management Senior Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515)** |
 | **iHeartMedia** | Digital Product Management Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3)** |
-| **Lumentum** | Internship - SW Developer Support - Program Management Office | San Jose, CA | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/en-US/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
+| **Lumentum** | Internship - SW Developer Support - Program Management Office | USA - CA - San Jose (Ridder) | — | **[Apply](https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
 | **Micron Technology** | Intern – AI & Product Management, Mobile Memory (LPDRAM) | San Jose, CA | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---AI---Product-Management--Mobile-Memory--LPDRAM-_JR115839)** |
 | **MillerKnoll** | Tailored Studio Program Management Intern (Engineering) | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1)** |
 | **ODL, Inc** | Corporate Product Management Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251)** |

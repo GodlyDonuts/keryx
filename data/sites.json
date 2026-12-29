@@ -386,6 +386,14 @@
     },
     {
       "boards": [],
+      "company": "ICIMS",
+      "key": "0195fce546b4d746ccb209b9",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://www.icims.com/"
+    },
+    {
+      "boards": [],
       "company": "ASRC Industrial",
       "key": "019bc7368a9394aa1583d6a8",
       "last_scanned": "2026-10-30",
@@ -1345,9 +1353,9 @@
     },
     {
       "company": "Washington Nationals",
-      "error": "public request failed for https://nationals.mlb.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nationals.mlb.com'. (_ssl.c:1000)>",
+      "error": "public request failed for https://nationals.mlb.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nationals.mlb.com'. (_ssl.c:1081)>",
       "key": "0555d61de4c8ba59b2fc59bc",
-      "last_scanned": "2026-10-12",
+      "last_scanned": "2026-12-29",
       "url": "https://nationals.mlb.com/"
     },
     {
@@ -7177,7 +7185,7 @@
       "boards": [],
       "company": "N.C. Department of Information Technology",
       "key": "1d33011b5b0e67a54f29c149",
-      "last_scanned": "2026-12-14",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://it.nc.gov/"
     },
@@ -11334,7 +11342,7 @@
       "boards": [],
       "company": "Freeleaps",
       "key": "2d22464b6dc4a3146f1685f1",
-      "last_scanned": "2026-09-16",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://freeleaps.com/"
     },
@@ -12134,7 +12142,7 @@
       ],
       "company": "Woven by Toyota",
       "key": "2fae9877878cadeb67c17cb4",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://woven.toyota/en"
     },
@@ -15329,7 +15337,7 @@
       "company": "Oracle",
       "error": "public request failed for https://www.oracle.com/: HTTP Error 403: Forbidden",
       "key": "3bdd3eb53277825b1e794d32",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.oracle.com/"
     },
     {
@@ -19594,7 +19602,7 @@
       "boards": [],
       "company": "Pure Storage",
       "key": "4c129d2d667c3e7e5262e5f7",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.everpuredata.com/"
     },
@@ -19751,7 +19759,7 @@
       "boards": [],
       "company": "McCormick & Company",
       "key": "4cb725a8da3e55bcf1e387b9",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.mccormickcorporation.com/"
     },
@@ -21549,8 +21557,8 @@
       ],
       "company": "CareSource",
       "key": "53627bd1def93ee74a2e391b",
-      "last_scanned": "2026-12-01",
-      "resolved_roles": 1,
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
       "url": "https://www.caresource.com/"
     },
     {
@@ -22653,7 +22661,7 @@
       "boards": [],
       "company": "Forterra",
       "key": "57197876ea1e6260d7895def",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.forterra.com/"
     },
@@ -24668,7 +24676,7 @@
       "boards": [],
       "company": "Hitachi Energy",
       "key": "5eb84e283befa4fb670ea267",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.hitachienergy.com/in/en"
     },
@@ -26340,7 +26348,7 @@
       ],
       "company": "InterDigital, Inc.",
       "key": "65b874f5c217387dbdcf0a9c",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.interdigital.com/"
     },
@@ -28148,7 +28156,7 @@
       ],
       "company": "Zeno Group",
       "key": "6c4245529cc5a9422e084dee",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.zenogroup.com/"
     },
@@ -31177,7 +31185,7 @@
       "boards": [],
       "company": "Nexora Solutions",
       "key": "781bf47f3d77168a53ee4650",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/74301328"
     },
@@ -31569,7 +31577,7 @@
       "boards": [],
       "company": "Twenty-Six Defense",
       "key": "79ae86fce31946819acffdd3",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.elbitamerica.com/"
     },
@@ -34949,7 +34957,7 @@
       "company": "SPX Technologies",
       "error": "public request failed for https://spx.com/: HTTP Error 403: Forbidden",
       "key": "87293238f5e7c38f3b042627",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.spx.com/"
     },
@@ -35209,7 +35217,7 @@
       "boards": [],
       "company": "Zotec Partners",
       "key": "88055c0e8699367be751335a",
-      "last_scanned": "2026-11-11",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.zotecpartners.com/"
     },
@@ -35975,7 +35983,7 @@
       "boards": [],
       "company": "fairlife",
       "key": "8a93f572615a5d747705497e",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.fairlife.com/"
     },
@@ -39527,7 +39535,7 @@
       "company": "Meijer",
       "error": "public request failed for https://www.meijer.com/: HTTP Error 403: Forbidden",
       "key": "98d54458ad464986308c6906",
-      "last_scanned": "2026-12-27",
+      "last_scanned": "2026-12-29",
       "url": "https://www.meijer.com/"
     },
     {
@@ -39652,7 +39660,7 @@
       ],
       "company": "Lumentum",
       "key": "99649dd57ef9cf0d3f3660c2",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.lumentum.com/en"
     },
@@ -42437,7 +42445,7 @@
       "boards": [],
       "company": "ID Logistics US",
       "key": "a368a7bc578fae2d8ed5cf3a",
-      "last_scanned": "2026-11-27",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.id-logistics.com/"
     },
@@ -42546,7 +42554,7 @@
       "boards": [],
       "company": "Philadelphia Corporation for Aging",
       "key": "a3a8a1952bb3a24afc491532",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.pcacares.org/"
     },
@@ -47006,7 +47014,7 @@
       "boards": [],
       "company": "Braze",
       "key": "b57258a677491d6ea39f97c7",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.braze.com/"
     },
@@ -49293,7 +49301,7 @@
       "boards": [],
       "company": "Snohomish County PUD",
       "key": "be1fd842d5faff4c9b7bbdce",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.snopud.com/"
     },
@@ -52163,8 +52171,8 @@
       ],
       "company": "Firefly Aerospace",
       "key": "c8f61a7af63e8634918642f3",
-      "last_scanned": "2026-12-07",
-      "resolved_roles": 5,
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 6,
       "url": "https://fireflyspace.com/"
     },
     {
@@ -53027,6 +53035,14 @@
       "key": "cbea7bfd71dcd4a3e65d35ac",
       "last_scanned": "2026-11-26",
       "url": "https://ccsusa.com/"
+    },
+    {
+      "boards": [],
+      "company": "JSL Technologies, Inc.",
+      "key": "cbefa1829a169e27f95cbe53",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://jsltechinc.com/"
     },
     {
       "boards": [],
@@ -56175,7 +56191,7 @@
       "company": "ABB",
       "error": "public request failed for https://www.abb.com/global/en: The read operation timed out",
       "key": "d6f42a2109607bc74736215f",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://global.abb/group/en"
     },
     {
@@ -56299,7 +56315,7 @@
       "company": "Allianz Malaysia",
       "error": "public request failed for https://www.allianz.com.my/: HTTP Error 403: Forbidden",
       "key": "d75d2ed45d3bf498ba8eedb1",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.allianz.com.my/"
     },
     {
@@ -57066,7 +57082,7 @@
       "company": "Analog Devices",
       "error": "public request failed for https://www.analog.com/: The read operation timed out",
       "key": "da5b6ccc15041bc6fbc26e91",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.analog.com/"
     },
     {
@@ -57197,7 +57213,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -58498,7 +58514,7 @@
       "boards": [],
       "company": "State of Hawai\u02bbi",
       "key": "e025d41eaccbddd918354f8a",
-      "last_scanned": "2026-08-16",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://jobs.hawaii.gov/"
     },
@@ -58727,7 +58743,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.parker.com/"
     },
     {
@@ -60324,7 +60340,7 @@
       "company": "Yardi",
       "error": "public request failed for https://www.yardi.com/: HTTP Error 403: Forbidden",
       "key": "e75de160003411315217bfbe",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.yardi.com/"
     },
@@ -60803,7 +60819,7 @@
       "company": "Knowesis Inc.",
       "error": "Invalid IPv6 URL",
       "key": "e93b7d34f5e5c97c54372bad",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.knowesis-inc.com/"
     },
     {
@@ -61718,7 +61734,7 @@
       "company": "Delta Air Lines",
       "error": "public request failed for https://www.delta.com/: HTTP Error 444: Unknown",
       "key": "ec7c99f34f2e512e16326371",
-      "last_scanned": "2026-12-10",
+      "last_scanned": "2026-12-29",
       "url": "https://www.delta.com/"
     },
     {
@@ -62252,7 +62268,7 @@
       "company": "The Atlantic",
       "error": "public request failed for https://www.theatlantic.com/: HTTP Error 403: Forbidden",
       "key": "ee6333d6339c71c24888f1f0",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.theatlantic.com/"
     },
     {
@@ -62409,7 +62425,7 @@
       "company": "Burns & McDonnell",
       "error": "Invalid IPv6 URL",
       "key": "eec8917d7550e69bd17e19be",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.burnsmcd.com/"
     },
     {
@@ -62717,7 +62733,7 @@
       "company": "Gartner",
       "error": "public request failed for https://www.gartner.com/: HTTP Error 403: Forbidden",
       "key": "efd334a875d97b8825f47c8c",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.gartner.com/"
     },
     {
@@ -63280,6 +63296,16 @@
       "last_scanned": "2026-09-03",
       "resolved_roles": 0,
       "url": "https://www.buckleup.com/"
+    },
+    {
+      "boards": [
+        "greenhouse:atwellgroup"
+      ],
+      "company": "Atwell, LLC",
+      "key": "f1d92335d769eaf2055e7dd8",
+      "last_scanned": "2026-12-29",
+      "resolved_roles": 0,
+      "url": "https://atwell.com/"
     },
     {
       "boards": [],
@@ -64047,7 +64073,7 @@
       "company": "Ericsson",
       "error": "public request failed for https://www.ericsson.com/en: HTTP Error 403: Forbidden",
       "key": "f53ce3ad208b14b94c9e584f",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-29",
       "url": "https://www.ericsson.com/"
     },
     {
@@ -64210,7 +64236,7 @@
       "company": "Rubrik",
       "error": "public request failed for https://www.rubrik.com/: HTTP Error 403: Forbidden",
       "key": "f61cf0c24b28035366bfaa16",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://rubrik.com/"
     },
     {
@@ -65107,7 +65133,7 @@
       "company": "ICAP",
       "error": "public request failed for https://www.icap.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icap.com'. (_ssl.c:1081)>",
       "key": "f9b8f723a520b25eb2094568",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.icap.com/"
     },
     {
@@ -65581,14 +65607,14 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.hpe.com/"
     },
     {
       "company": "Medline",
       "error": "public request failed for https://www.medline.com/home.jsp: HTTP Error 403: Forbidden",
       "key": "fba9f138ac3501568473f595",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2026-12-29",
       "url": "https://www.medline.com/home.jsp"
     },
     {
@@ -65611,7 +65637,7 @@
       "company": "AbbVie",
       "error": "public request failed for https://www.abbvie.com/: HTTP Error 403: Forbidden",
       "key": "fbba7a3efaed795ea7ce58d7",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2026-12-29",
       "url": "https://www.abbvie.com/"
     },
     {
@@ -65827,7 +65853,7 @@
       ],
       "company": "Proofpoint",
       "key": "fc6626a552a79d3290eb82c9",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-29",
       "resolved_roles": 0,
       "url": "https://www.proofpoint.com/"
     },

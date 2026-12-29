@@ -1,16 +1,15 @@
 # Spring 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **59 open roles** · newest first
+[← All listings](../../README.md) · **58 open roles** · newest first
 
-[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 337 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Complication** | Legal AI Research Intern — Spring 2027 | Berkeley, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cccda1c613142a3bc167?utm_campaign=1048&utm_source=git) |
+| **Complication** | AI Training Intern — Spring 2027 | Berkeley, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33c3558c97ce6de29763fa?utm_campaign=1048&utm_source=git) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Dec&nbsp;28 | **[Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors)** |
-| **CLEAR** | Conversational AI & Member Experience Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507036)** |
 | **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)** |
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
@@ -29,7 +28,7 @@
 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Dec&nbsp;9 | **[Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us)** |
 | **Rescale** | Intern - Agentic AI Solutions<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)** |
 | **Analysis Group** | Senior Data Science Intern | Boston, MA | Dec&nbsp;3 | **[Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)** |
-| **Mill** | Data Infrastructure Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, CA | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
+| **Mill** | Data Infrastructure Intern, Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, California | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
 | **Red Bull** | Data Analytics & CRM Intern | Harrison, NJ | Dec&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832)** |
 | **Veradigm** | Client Success Analytics Intern | Raleigh, NC | Dec&nbsp;2 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224)** |
 | **Live Nation Entertainment** | Strategy and Analytics Intern | Beverly Hills, CA | Nov&nbsp;30 | **[Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525)** |
@@ -64,6 +63,6 @@
 | **The Nuclear Company** | AI Applied Research Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391888008)** |
 | **Medpace** | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Aug&nbsp;10 | **[Apply](https://careers.medpace.com/jobs/12921?icims=1)** |
 | **Omya** | Data Scientist Co-op | Cincinnati, OH | Aug&nbsp;10 | **[Apply](https://omya.wd3.myworkdayjobs.com/Omya/job/CincinnatiOH/Data-Scientist-Spring-Co-Op-2027_JR018275)** |
-| **The Nuclear Company** | Spring 2027 Data Science Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383218008)** |
+| **The Nuclear Company** | Data Science Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383218008)** |
 | **Delta Air Lines** | Reservations Co-op (Spring 2027, data analytics / process improvement) | Atlanta, GA | Jun&nbsp;23 | **[Apply](https://delta.avature.net/en_US/careers/JobDetail?jobId=32928)** |
 | **Vertex Pharmaceuticals** | Spring Co-Op 2027, Supply Chain Master Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1)** |
