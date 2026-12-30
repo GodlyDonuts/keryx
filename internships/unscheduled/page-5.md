@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,945 open roles** · newest first
+[← All listings](../../README.md) · **3,944 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 344 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,456 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 817
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
 | **Syngenta Group** | Engineering Internship with Seed Quality | Nampa, Idaho | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146751758)** |
 | **Tencent** | AI Business Analyst Intern | US-California-Palo Alto | Sep&nbsp;1 | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Business-Analyst-Intern_R108039-1)** |
 | **Bosch** | Calibration Process Data Science Intern (8 months/40 hours per week) | Farmington Hills, MI | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000146546699)** |
@@ -238,7 +239,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **AeroVironment** | Software Engineering Intern | San Diego, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Software-Engineering-Intern_8828)** |
 | **AeroVironment** | Software Engineering Intern | Sunrise, FL | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineering-Intern_8797)** |
 | **AFB International** | Engineering Intern | Aurora, MO | — | **[Apply](https://ebi.wd5.myworkdayjobs.com/afbcareers/job/Aurora-MO/Engineering-Intern_REQ107706-1)** |
-| **AiDash** | Software Engineering Intern - Backend<br><sub>🎓 Current students (required)</sub> | Palo Alto, CA | — | **[Apply](https://job-boards.greenhouse.io/aidashinc/jobs/4436057009)** |
 | **Air Products** | SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955)** |
 | **Air Products** | Summer Intern- IT/Digital Technology (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT-Digital-Technology--2027-_JR-2026-21953)** |
 | **Air Products** | Summer Intern/Co-op-Mechanical Engineering (2027) | Allentown, Pennsylvania | — | **[Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956)** |
@@ -312,7 +312,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Analog Devices** | Mechatronics Engineering Intern | US, OR, Beaverton | — | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Mechatronics-Engineering-Intern_R268831)** |
 | **Analog Devices** | Product Applications Intern | US; CA +2 more | — | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555)** |
 | **Analog Devices** | Product Applications Intern | US; CO +2 more | — | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465)** |
-| **Analog Devices** | Test Engineering Intern | US; CA +2 more | — | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868)** |
 | **Analytical Mechanics Associates** | Mechanical Engineering Intern | Hampton, VA | — | **[Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Mechanical-Engineering-Intern_R-100764)** |
 | **Analytical Mechanics Associates** | Systems Safety Engineering Intern | Edwards, CA | — | **[Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Edwards-CA/Systems-Safety-Engineering-Intern_R-100871)** |
 | **Andersen Corporation** | Engineering Intern | Bayport, MN | — | **[Apply](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Bayport-MN/Engineering-Intern_R-8112)** |
@@ -323,7 +322,7 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Anyware Robotics** | Robotics Infrastructure Software Intern | Fremont, CA | — | **[Apply](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177)** |
 | **Applied Materials** | 2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX) | Austin, TX | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Instructional-Systems-Designer-Intern-Co-Op-Bachelor-s--Austin--TX-_R2633963)** |
 | **Aptiv** | Embedded Software - Engineering Intern | Walnut Creek, CA | — | **[Apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Walnut-Creek-CA---WR/Embedded-Software---Engineering-Intern_J000704386)** |
-| **Aptiv** | Linux Software Development Intern | USA | — | **[Apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398)** |
+| **Aptiv** | Linux Software Development Intern - Hybrid - San Antonio - TX | USA | — | **[Apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398)** |
 | **Aptiv** | Linux Software Development Intern - Hybrid San Antonio - TX | USA | — | **[Apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399)** |
 | **Aptiv** | Software Development Intern | Troy, MI | — | **[Apply](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Troy-MI---USA/Software-Development-Intern_J000704861)** |
 | **Arch Capital Group** | Loss Management IT Intern | Greensboro, NC United States of America | — | **[Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Loss-Management-IT-Intern_R26_1138)** |
@@ -488,9 +487,9 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Barry-Wehmiller** | Industrial Engineering Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Industrial-Engineering-Intern_R023522)** |
 | **Barry-Wehmiller** | Marketing Analytics Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447)** |
 | **Barry-Wehmiller** | Mechanical Engineering Intern | Green Bay, WI | — | **[Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Mechanical-Engineering-Intern_R023445-1)** |
-| **Bask** | Backend Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/)** |
-| **Bask** | Frontend Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/)** |
-| **Bask** | Software Engineering Intern | USA | — | **[Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/)** |
+| **Bask** | Backend Engineering Intern | USA +4 | — | **[Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/)** |
+| **Bask** | Frontend Engineering Intern | USA +4 | — | **[Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/)** |
+| **Bask** | Software Engineering Intern | USA +4 | — | **[Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/)** |
 | **Bass Pro Shops** | Product Engineer Co-Op | Springfield, MO (Tracker Marine Base Camp) | — | **[Apply](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Engineer-Co-Op_R267071)** |
 | **Baxter International** | Research and Development Co-op | Batesville, Indiana | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-215095-1)** |
 | **Becton Dickinson** | Staked Engineering Intern | USA NE - Columbus (East) | — | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057)** |
@@ -510,5 +509,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York | New York, NY | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477)** |
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco | San Francisco, CA | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---San-Francisco_R266476)** |
 | **Blattner** | IT Help Desk Intern | Avon, MN | — | **[Apply](https://blattner.wd5.myworkdayjobs.com/BlattnerCompany/job/Avon-MN/IT-Help-Desk-Intern_R9125)** |
+| **Bloom Energy** | AI Ecosystem Sales Associate Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Ecosystem-Sales-Associate-Intern_JR-25455)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

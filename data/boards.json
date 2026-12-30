@@ -3638,6 +3638,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "JB Harris Group",
+      "host": "jbh.bamboohr.com",
+      "key": "bamboohr:jbh",
+      "slug": "jbh"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Munich Airport NJ LLC",
       "host": "jfknto.bamboohr.com",
       "key": "bamboohr:jfknto",
@@ -8333,6 +8340,18 @@
       "company": "TrellisWare Technologies",
       "key": "greenhouse:trelliswaretechnologies-newgrads",
       "slug": "trelliswaretechnologies-newgrads"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Trove Brands",
+      "key": "greenhouse:trovebrands",
+      "slug": "trovebrands"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Trove Brands",
+      "key": "greenhouse:trovenutrition",
+      "slug": "trovenutrition"
     },
     {
       "ats": "greenhouse",
@@ -20378,6 +20397,15 @@
     },
     {
       "ats": "workday",
+      "company": "Haemonetics",
+      "host": "haemonetics.wd5.myworkdayjobs.com",
+      "key": "workday:haemonetics.wd5.myworkdayjobs.com:haemonetics:hae",
+      "site": "HAE",
+      "slug": "haemonetics",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
       "company": "GE Appliances",
       "host": "haier.wd3.myworkdayjobs.com",
       "key": "workday:haier.wd3.myworkdayjobs.com:haier:ge_appliances",
@@ -27248,7 +27276,7 @@
       "company": "The Jackson Laboratory",
       "host": "thejacksonlaboratory.wd503.myworkdayjobs.com",
       "key": "workday:thejacksonlaboratory.wd503.myworkdayjobs.com:thejacksonlaboratory:external_jax",
-      "site": "external_jax",
+      "site": "External_JAX",
       "slug": "thejacksonlaboratory",
       "wd": "wd503"
     },

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,945 open roles** · newest first
+[← All listings](../../README.md) · **3,944 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 344 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,456 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 817
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -185,6 +185,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Reflect Orbital** | Ground Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/reflect-orbital/c394615d-26c6-4435-ad84-3ca3269c2952)** |
 | **Reflect Orbital** | Mission Operations Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hawthorne, CA | Sep&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc)** |
 | **RTX** | Systems Engineering CNS Intern - Onsite | US-FL-MELBOURNE-312 | Sep&nbsp;24 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Systems-Engineering-CNS-Intern---Onsite_01876732)** |
+| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Ateme** | Lab Engineer Intern | Englewood, CO | Sep&nbsp;23 | **[Apply](https://careers.ateme.com/en-GB/jobs/8445632-lab-engineer-intern)** |
 | **Base Power** | Organic Social Content Intern | Austin, TX | Sep&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977)** |
 | **Enpro Inc.** | Engineering Intern | Harwood Heights, IL | Sep&nbsp;23 | **[Apply](https://careers.enpro.com/jobs/engineering-intern-harwood-heights-illinois-united-states)** |
@@ -194,6 +195,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Smiths Detection Group** | Engineering Intern | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151387389)** |
 | **Smiths Detection Group** | Engineering Intern – Braid Design | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151383182)** |
 | **Zachry Group** | Engineering Summer Intern<br><sub>🎓 Current students (required)</sub> | Omaha, NE | Sep&nbsp;23 | **[Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15799)** |
+| **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |
 | **Dunham Associates, Inc.** | Electrical Internship | Minneapolis, MN | Sep&nbsp;22 | **[Apply](https://www.dunhameng.com/job/electrical-internship/)** |
 | **Esri** | Enterprise Business Intelligence Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246028007)** |
 | **Esri** | Events Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246047007)** |
@@ -505,10 +507,8 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
 | **digest.pro** | Intern .NET+Angular Developer | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-netangular-developer/)** |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-front-end-developer-angular/)** |
-| **Eulerity** | Backend Developer Intern | New York, New York | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op<br><sub>🎓 Current students (required)</sub> | United States | Sep&nbsp;1 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769634)** |
 | **Intuitive Surgical** | Mechanical Engineering Intern | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769559)** |
-| **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
 
 Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-5.md)

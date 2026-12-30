@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,459 open roles** · newest first
+[← All listings](../../../README.md) · **1,456 open roles** · newest first
 
-[All](../../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 812
+[All](../../unscheduled.md) 3,944 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 344 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 817
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
 | **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |
 | **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / MO / St. Louis - 6 South Old Orchard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--MO--St-Louis---6-South-Old-Orchard/Intern-Mechanical-Engineering-Designer_6611)** |
 | **Global Infrastructure** | Stagiaire – Concepteur en génie, Ponts / Intern Engineering Designer, Bridge | CA / QC / Montréal - 1010 De La Gauchetière Oue… | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--QC--Montral---1010-De-La-Gauchetire-Ouest/Stagiaire---Concepteur-en-gnie--Ponts---Intern-Engineering-Designer--Bridge_6855)** |

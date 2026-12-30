@@ -1,8 +1,8 @@
 # Winter 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **35 open roles** · newest first
+[← All listings](../../README.md) · **36 open roles** · newest first
 
-[All](../winter-2027.md) 93 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 95 &nbsp;·&nbsp; [💻 Software & IT](software.md) 20 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -26,12 +26,13 @@
 | **Trackman** | Baseball Data Operations Intern | Stamford, CT | Dec&nbsp;2 | **[Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1)** |
 | **TikTok** | AI Agent Research Engineer Intern | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474642816764213)** |
 | **TikTok** | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Dec&nbsp;1 | **[Apply](https://lifeattiktok.com/search/7712474541516687621)** |
+| **QuEra Computing** | Internship – Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;19 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;18 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;17 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038)** |
 | **bioMérieux** | Machine Learning Co-op | Durham, NC | Nov&nbsp;16 | **[Apply](https://jobs.jobvite.com/biofiredx/job/ol94AfwS?nl=1&nl=1&fr=false)** |
 | **Hitachi** | Research Intern - Knowledge Engineering & Generative AI | Santa Clara, CA | Oct&nbsp;14 | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396)** |
-| **Bose** | Audio Machine Learning Co-op | Framingham, MA | Oct&nbsp;13 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274)** |
+| **Bose** | Audio Machine Learning Co-op | US, MA - Framingham | Oct&nbsp;13 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274)** |
 | **Risepoint** | Analytics Engineering Co-op | Remote in USA | Sep&nbsp;29 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355)** |
 | **Risepoint** | Analytics Solutions Co-op | Remote in USA | Sep&nbsp;29 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354)** |
 | **Intuitive Surgical** | AI Research Intern | Sunnyvale, CA | Sep&nbsp;25 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000151714759)** |

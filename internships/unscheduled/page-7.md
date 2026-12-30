@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,945 open roles** · newest first
+[← All listings](../../README.md) · **3,944 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 344 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,456 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 817
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **HP** | Software Engineering Intern - AIML Platform - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800)** |
 | **HP** | Software Engineering Intern - Connectivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1)** |
 | **HP** | Software Engineering Intern - Connectivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812)** |
 | **HP** | Software Engineering Intern - Product & Developer Productivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803)** |
@@ -63,6 +62,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **IMEG** | Technology Design Intern - St. Louis, MO | St. Louis, MO | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/St-Louis-MO/Technology-Design-Intern---St-Louis--MO_R-16440)** |
 | **IMEG** | Transportation Engineering Intern / Fort Lauderdale, FL | Fort Lauderdale, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Fort-Lauderdale-FL/Transportation-Engineering-Intern---Fort-Lauderdale--FL_R-16506)** |
 | **Impact Advisors** | Cloud ERP Implementation Intern | Remote - USA | — | **[Apply](https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Cloud-ERP-Implementation-Intern_R101899)** |
+| **Imprivata** | Cloud Platform DevOps Co-op - January-June | Waltham, MA | — | **[Apply](https://jobs.jobvite.com/imprivata/job/oZMgBfwm)** |
 | **Ingredion** | Functional Fiber Research Intern | Bridgewater, NJ | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Functional-Fiber-Research-Intern_Req-40204-1)** |
 | **Ingredion** | Process Engineer Co-op 2027 (May-Dec) | North Kansas City, MO | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/North-Kansas-City-MO/Process-Engineer-Co-op-2027--May-Dec-_Req-40188-1)** |
 | **Ingredion** | Process Engineer Intern | Salem, OR | — | **[Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Salem-OR/Process-Engineer-Intern_Req-40362-1)** |
@@ -83,7 +83,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Intel** | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233)** |
 | **Intel** | Module Engineer PhD Intern New 2027 | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951)** |
 | **Intel** | Module Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287021)** |
-| **Intel** | Software Engineering PhD Intern New 2027 | Hillsboro, OR | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1)** |
+| **Intel** | Software Engineering - PhD Intern | Hillsboro, OR | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1)** |
 | **Intelura** | Backend Engineering & Security Intern | USA | — | **[Apply](https://app.dover.io/apply/job/4dbd116b-f15f-473c-81c4-42e1b8d2e8d7/)** |
 | **Intelura** | Mobile Application Developer Intern | USA | — | **[Apply](https://app.dover.io/apply/job/780e6c6d-900b-472b-a3df-52b16e110ef1/)** |
 | **Interclypse** | Junior Full Stack Software Engineer - Part-Time/Internship | Annapolis Junction, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767)** |
@@ -161,6 +161,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **KLA** | Software Engineering Intern - Tooling Analytics & Automation | Ann Arbor, MI +1 | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517)** |
 | **KLA** | Software Engineering Intern – AI/ML for Diagnostics & Calibration | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129)** |
 | **KLA** | Software Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Intern_2642700)** |
+| **KLA** | Software Quality Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2)** |
 | **KLA** | Software Quality Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1)** |
 | **KLA** | Systems Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1)** |
 | **KLA Corporation** | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1)** |
@@ -509,6 +510,5 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Novacore** | IT/Security Intern | Conshohocken-PA | — | **[Apply](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102)** |
 | **Novanta** | Intern Engineering | Apex, NC | — | **[Apply](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Apex-NC/Intern-Engineering_R009486)** |
 | **Novanta** | Intern Engineering | Apex, NC | — | **[Apply](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Apex-NC/Intern-Engineering_R009485-1)** |
-| **Novogradac** | JUNIOR ANALYST INTERN | Dallas, TX | — | **[Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Dallas-TX/JUNIOR-ANALYST-INTERN_JR100240-1)** |
 
 Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) · [Older →](page-8.md)

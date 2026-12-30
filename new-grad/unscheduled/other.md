@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **301 open roles** · newest first
+[← All listings](../../README.md) · **299 open roles** · newest first
 
-[All](../unscheduled.md) 2,966 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 562 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 460 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 674 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,964 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 559 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -66,8 +66,6 @@
 | **Adobe** | Research Scientist New Grad | San Jose, CA | Dec&nbsp;16 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591)** |
 | **Applied Materials** | Marketing Analyst - New College Grad-Master's | Santa Clara, CA | Dec&nbsp;16 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818)** |
 | **National Software Management** | Entry Level Business Analyst | Dallas, TX | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167527529)** |
-| **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Dec&nbsp;16 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167532259)** |
-| **State of Louisiana** | Education Research Analyst 1 | Baton Rouge, LA | Dec&nbsp;16 | **[Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0)** |
 | **American Bankers Association** | Economic Research Associate | Washington, DC | Dec&nbsp;15 | **[Apply](https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642)** |
 | **DaVita** | Hospital Services Strategy and Operations Analyst | Denver, CO | Dec&nbsp;15 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033)** |
 | **SciTec** | Associate / Staff Systems Analyst | Aurora, CO | Dec&nbsp;14 | **[Apply](https://apply.workable.com/scitec/j/5BD21FA431/apply)** |

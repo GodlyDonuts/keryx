@@ -2,13 +2,13 @@
 
 [← All listings](../../README.md) · **22 open roles** · newest first
 
-[All](../2027.md) 1,129 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,165 &nbsp;·&nbsp; [💻 Software & IT](software.md) 874 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 83 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Jefferies** | 2027 Technology Analyst - IB Tech Product Manager | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce?utm_campaign=Product%20Management&utm_source=1103) |
+| **Procter & Gamble** | IT Project & Product Manager (2027 Grads) | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6a8cb49c25fc4e7ae3dba0f9?utm_campaign=Product%20Management&utm_source=1103) |
 | **Anduril** | 2027 Early Career Technical Program Manager | Costa Mesa, California; Seattle, Washington +1 more | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268883007?gh_jid=5268883007)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | King of Prussia, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381585009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | Pittsburgh, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381588009)** |

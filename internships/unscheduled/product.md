@@ -1,8 +1,8 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **78 open roles** · newest first
+[← All listings](../../README.md) · **77 open roles** · newest first
 
-[All](../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+[All](../unscheduled.md) 3,944 &nbsp;·&nbsp; [💻 Software & IT](software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 344 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,456 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 817
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,10 @@
 |---|---|---|---:|---|
 | **DC Water** | 601012-087:Summer Intern, IT-Project Management<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2385)** |
 | **Nexiora Holdings** | Product Management Intern | Santa Clara County, California | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b350bc24c09c305ccd90e78?utm_campaign=1047&utm_source=git) |
+| **Procter & Gamble** | IT Project & Product Manager Internship | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6a8ca1e025fc4e7ae3db9886?utm_campaign=1047&utm_source=git) |
 | **Samsung Semiconductor** | Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics) | Mountain View, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6afbd05007bef169f5ffdf09?utm_campaign=1047&utm_source=git) |
 | **TAIRC** | Technical Product Owner | Indiana | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b34ebae2509c7c268dd7023?utm_campaign=1047&utm_source=git) |
+| **TE Connectivity** | Product Manager Intern | Middletown, PA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b355d38d57a28677af87bdb?utm_campaign=1047&utm_source=git) |
 | **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
 | **Cologix** | Summer Internship - IT Project Management / Analyst<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5)** |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3334564eb7c84abddb41b0?utm_campaign=1047&utm_source=git) |
@@ -22,9 +24,6 @@
 | **Molex** | Molex Product Management Internship 2027 - Aerospace & Defense Solutions | Georgetown, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af7b168c7349029d709838b?utm_campaign=1047&utm_source=git) |
 | **WhiteOptics LLC** | Finance AI Product Management Intern - Onsite | Atlanta, GA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b015e2edf73191d2e6b1137?utm_campaign=1047&utm_source=git) |
 | **Dodge Industrial** | Engineering/Product Management Co-Op | Simpsonville, SC | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b104fe0311724ec505f800c?utm_campaign=1047&utm_source=git) |
-| **Pegasystems** | Product Management Intern | Waltham, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c03bca09435ffa576f867?utm_campaign=1047&utm_source=git) |
-| **TikTok** | GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aee71edd20350c7a507d5b0?utm_campaign=1047&utm_source=git) |
-| **TikTok** | POI Content Product Manager Intern (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git) |
 | **Eulerity** | AI-First Product Manager Intern<br><sub>🎓 Graduating 2026–May 2027 (stated)</sub> | New York, New York | Dec&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006)** |
 | **Echodyne** | Operations Project Manager Intern | Woodinville, WA | Dec&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4735121006)** |
 | **Vanguard** | College to Corporate IT Internship - Technical Product Manager | Malvern, PA | Dec&nbsp;16 | **[Apply](https://www.vanguardjobs.com/job/23787222/college-to-corporate-it-internship-technical-product-manager-dallas-tx/)** |

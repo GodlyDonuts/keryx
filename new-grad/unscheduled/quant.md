@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 📈 Quant & trading
 
-[← All listings](../../README.md) · **34 open roles** · newest first
+[← All listings](../../README.md) · **33 open roles** · newest first
 
-[All](../unscheduled.md) 2,966 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 562 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 460 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 674 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+[All](../unscheduled.md) 2,964 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 559 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -41,4 +41,3 @@
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;13 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Virtu Financial** | Quantitative Strategist | Austin, TX | Jun&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/4205353002)** |
 | **TransMarket Group** | Junior Quantitative Trader | Chicago, IL | Jun&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151574007?gh_jid=5151574007)** |
-| **Headlands Tech Holdings** | Quantitative Researcher – New Grad | Amsterdam; Chicago +2 more | May&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009)** |

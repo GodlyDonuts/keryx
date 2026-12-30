@@ -2051,7 +2051,7 @@
       "company": "First Merchants Corporation",
       "error": "public request failed for https://www.firstmerchants.com/: HTTP Error 403: Forbidden",
       "key": "081d370c99218f22ca4b5f7e",
-      "last_scanned": "2026-10-16",
+      "last_scanned": "2026-12-30",
       "url": "https://www.firstmerchants.com/"
     },
     {
@@ -2349,7 +2349,7 @@
       "boards": [],
       "company": "State of Nebraska",
       "key": "095864f234e7fe80cff225f5",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.nebraska.gov/"
     },
@@ -4602,7 +4602,7 @@
       "company": "Acosta",
       "error": "public request failed for https://www.acosta.com/Home.aspx: HTTP Error 404: Not Found",
       "key": "129351d34458837e7052c9d6",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-30",
       "url": "https://www.acosta.com/Home.aspx"
     },
     {
@@ -4751,7 +4751,7 @@
       "boards": [],
       "company": "KPFF Consulting Engineers",
       "key": "1323ec853bdfcae16ed7d877",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.kpff.com/"
     },
@@ -6163,6 +6163,13 @@
       "last_scanned": "2026-08-18",
       "resolved_roles": 0,
       "url": "https://regalboats.com/"
+    },
+    {
+      "company": "Factory6",
+      "error": "public hostname did not resolve: www.factory6mfg.com",
+      "key": "1909d5568fe9cf00d567b641",
+      "last_scanned": "2026-12-30",
+      "url": "https://www.factory6mfg.com/"
     },
     {
       "company": "Tesla",
@@ -8807,8 +8814,8 @@
       "boards": [],
       "company": "RESPEC",
       "key": "2276c317123d7d2cf3e5de5c",
-      "last_scanned": "2026-10-22",
-      "resolved_roles": 0,
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 1,
       "url": "https://www.respec.com/"
     },
     {
@@ -11055,6 +11062,16 @@
     },
     {
       "boards": [
+        "workday:haemonetics.wd5.myworkdayjobs.com:haemonetics:hae"
+      ],
+      "company": "Haemonetics",
+      "key": "2be24ec69fd0e06208565391",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://www.haemonetics.com/"
+    },
+    {
+      "boards": [
         "ashby:engramme"
       ],
       "company": "Engramme",
@@ -11180,6 +11197,14 @@
       "url": "https://worldstrides.com/"
     },
     {
+      "boards": [],
+      "company": "Quecon, Inc.",
+      "key": "2c63da0140067e5c8db6c2c9",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://www.quecon.com/"
+    },
+    {
       "boards": [
         "workday:diamondbackenergy.wd12.myworkdayjobs.com:diamondbackenergy:dbe"
       ],
@@ -11285,12 +11310,11 @@
       "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:amery-hospital-and-clinic",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
-        "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi"
       ],
       "company": "Amery Hospital & Clinic",
       "key": "2cbf49c2c031830eba6bd880",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.amerymedicalcenter.org/"
     },
@@ -14648,11 +14672,13 @@
       "url": "https://www.chartersteel.com/"
     },
     {
-      "boards": [],
+      "boards": [
+        "greenhouse:trovebrands",
+        "greenhouse:trovenutrition"
+      ],
       "company": "Trove Brands",
-      "error": "public request failed for https://trovebrands.com/: HTTP Error 429: Too Many Requests",
       "key": "3859f09d870ad52e239f419c",
-      "last_scanned": "2026-10-08",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://trovebrands.com/"
     },
@@ -14694,7 +14720,7 @@
       "boards": [],
       "company": "Fortress Information Security",
       "key": "389a4c6852c53b798c2165e6",
-      "last_scanned": "2026-12-08",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.fortressinfosec.com/"
     },
@@ -18595,7 +18621,7 @@
       ],
       "company": "Moog Inc.",
       "key": "47e98d102869c43701d37508",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.moog.com/"
     },
@@ -21383,12 +21409,10 @@
       "url": "https://louisianahealthconnect.com/"
     },
     {
-      "boards": [
-        "oracle:eicl.fa.em5.oraclecloud.com:hagroup"
-      ],
+      "boards": [],
       "company": "Princess Cruises",
       "key": "5226eec5513ee672033d9ebc",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.princess.com/"
     },
@@ -26447,7 +26471,7 @@
       "company": "SIG SAUER, Inc.",
       "error": "public request failed for https://www.sigsauer.com/: HTTP Error 403: Forbidden",
       "key": "65ab42fdd08766ba5bf90249",
-      "last_scanned": "2026-12-27",
+      "last_scanned": "2026-12-30",
       "url": "https://www.sigsauer.com/"
     },
     {
@@ -26637,8 +26661,9 @@
     {
       "boards": [],
       "company": "Liebherr USA",
+      "error": "public request failed for https://www.liebherr.us/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>",
       "key": "665c3c0c3ae216d05b15b7cb",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.liebherr.us/"
     },
@@ -33649,6 +33674,14 @@
     },
     {
       "boards": [],
+      "company": "Washington Yu Ying Public Charter School",
+      "key": "80a32f89d7d67fd1d6e62430",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://washingtonyuying.org/"
+    },
+    {
+      "boards": [],
       "company": "K\u00f6rber Pharma",
       "key": "80a8604ba0b121c3df1fd77d",
       "last_scanned": "2026-08-17",
@@ -35758,6 +35791,14 @@
       "url": "https://www.persistentsystems.com/"
     },
     {
+      "boards": [],
+      "company": "Matrix PDM Engineering",
+      "key": "8957eaada3555cceac750130",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://www.matrixpdm.com/"
+    },
+    {
       "boards": [
         "workday:travere.wd1.myworkdayjobs.com:travere:traverecareers"
       ],
@@ -36270,8 +36311,8 @@
       "boards": [],
       "company": "APPRISE",
       "key": "8b0ac6e0b7f1df2db8b434d9",
-      "last_scanned": "2026-12-18",
-      "resolved_roles": 0,
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 1,
       "url": "https://appriseinc.org/"
     },
     {
@@ -36874,7 +36915,7 @@
       "boards": [],
       "company": "Abercrombie & Fitch Co.",
       "key": "8d636b9fb3a994b0c4c9e010",
-      "last_scanned": "2026-10-07",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://abercrombie.com/"
     },
@@ -37097,6 +37138,14 @@
       "last_scanned": "2026-10-17",
       "resolved_roles": 0,
       "url": "https://realalloy.com/"
+    },
+    {
+      "boards": [],
+      "company": "Wall Colmonoy",
+      "key": "8e520d440c01229b71fd9d09",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://www.wallcolmonoy.com/"
     },
     {
       "boards": [],
@@ -41522,7 +41571,7 @@
       "boards": [],
       "company": "Future Mode",
       "key": "9fc52a336d182bc761357183",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/80148032"
     },
@@ -41708,7 +41757,7 @@
       "company": "Genuine Parts Company",
       "error": "public request failed for https://genpt.com/: <urlopen error [Errno 111] Connection refused>",
       "key": "a0497054ff9a7e3fcef078f9",
-      "last_scanned": "2026-12-22",
+      "last_scanned": "2026-12-30",
       "url": "https://genpt.com/"
     },
     {
@@ -42999,7 +43048,7 @@
       ],
       "company": "U-Haul",
       "key": "a4b59d608c1ae3a154374467",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.uhaul.com/"
     },
@@ -43286,12 +43335,11 @@
     {
       "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
-        "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi"
       ],
       "company": "HealthPartners",
       "key": "a5b2fd2dfdc2d7b04ccc7f8b",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.healthpartners.com/"
     },
@@ -44304,7 +44352,7 @@
       "boards": [],
       "company": "FanDuel",
       "key": "a9ab9401b7de39bd3fa639ca",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.fanduel.com/"
     },
@@ -45165,7 +45213,7 @@
       "company": "JLL",
       "error": "Invalid IPv6 URL",
       "key": "ad067c824f14408f1ded7003",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-30",
       "url": "https://www.jll.com/"
     },
     {
@@ -45612,7 +45660,7 @@
       "boards": [],
       "company": "Leaf Home",
       "key": "ae98db360a3b725a5091370b",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.leafhome.com/"
     },
@@ -47462,12 +47510,11 @@
     },
     {
       "boards": [
-        "greenhouse:pathward",
-        "greenhouse:pathward%22%7d%7d"
+        "greenhouse:pathward"
       ],
       "company": "Pathward",
       "key": "b63a87f79d52b249840333fa",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.pathward.com/"
     },
@@ -49179,7 +49226,7 @@
       ],
       "company": "Muon Space",
       "key": "bca5c40cdfc6e67760f08984",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.muonspace.com/"
     },
@@ -51268,6 +51315,13 @@
       "last_scanned": "2026-12-17",
       "resolved_roles": 0,
       "url": "https://www.wm.com/"
+    },
+    {
+      "company": "NuAxis Innovations",
+      "error": "public request failed for https://www.nuaxis.com/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "key": "c490a4bac47086b324e4511b",
+      "last_scanned": "2026-12-30",
+      "url": "https://www.nuaxis.com/"
     },
     {
       "company": "Harris Teeter",
@@ -53378,7 +53432,7 @@
       ],
       "company": "Ascension",
       "key": "cc693586afc91e50c1e91343",
-      "last_scanned": "2026-12-15",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://healthcare.ascension.org/"
     },
@@ -54078,7 +54132,7 @@
       "boards": [],
       "company": "Sandisk",
       "key": "cedd087a02a8b5e203af38da",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.sandisk.com/"
     },
@@ -55409,7 +55463,7 @@
       "company": "Carollo Engineers",
       "error": "public request failed for https://www.carollo.com/: HTTP Error 403: Forbidden",
       "key": "d316d567af507d8f1dc4fdd5",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-30",
       "url": "https://www.carollo.com/"
     },
     {
@@ -55655,7 +55709,7 @@
       ],
       "company": "Lansing Board of Water & Light",
       "key": "d4048e0f101cd309820400eb",
-      "last_scanned": "2026-09-11",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://lbwl.com/"
     },
@@ -56910,7 +56964,7 @@
       "boards": [],
       "company": "Fish & Richardson P.C.",
       "key": "d88c2a139d80df2d28cbab94",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.fr.com/"
     },
@@ -57387,7 +57441,7 @@
       "boards": [],
       "company": "The Maritime Aquarium at Norwalk",
       "key": "da6c9ea3f7d7f944b3156a25",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://maritimeaquarium.org/"
     },
@@ -57414,13 +57468,12 @@
     {
       "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
-        "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:hudson-hospital"
       ],
       "company": "Hudson Hospital & Clinic",
       "key": "da9f417924f97413ffc32df8",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.hudsonhospital.org/"
     },
@@ -59878,12 +59931,11 @@
     {
       "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
-        "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi"
       ],
       "company": "Park Nicollet Health Services",
       "key": "e4dc7482404e3fab3c648748",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.parknicollet.com/"
     },
@@ -61157,7 +61209,7 @@
       "boards": [],
       "company": "OTTO Engineering, Inc.",
       "key": "e95e6588697f2a6c9299d368",
-      "last_scanned": "2026-12-07",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.ottoexcellence.com/"
     },
@@ -62605,13 +62657,12 @@
     {
       "boards": [
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
-        "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-clinic-stillwater",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners-ghi",
         "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:olivia-hospital-and-clinic"
       ],
       "company": "Olivia Hospital & Clinic",
       "key": "ee63cfd2089c423945ed6258",
-      "last_scanned": "2026-12-01",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.oliviahospital.com/"
     },
@@ -63626,7 +63677,7 @@
       "company": "Schreiber Foods",
       "error": "public request failed for https://www.schreiberfoods.com/en-us: HTTP Error 403: Forbidden",
       "key": "f1d244ea0bed9aee7c6b806d",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.schreiberfoods.com/en-us"
     },
@@ -64003,7 +64054,7 @@
       "boards": [],
       "company": "L&T Technology Services",
       "key": "f32d986ac91c539e7a0ae0f9",
-      "last_scanned": "2026-11-18",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.ltts.com/"
     },
@@ -64777,7 +64828,7 @@
       "boards": [],
       "company": "Tetra Pak",
       "key": "f6cdb29686c41445f0b80f08",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://www.tetrapak.com/"
     },
@@ -65281,7 +65332,7 @@
       "company": "WSP",
       "error": "public request failed for https://www.wsp.com/: HTTP Error 403: Forbidden",
       "key": "f87ce539e493ffa8dd66c10d",
-      "last_scanned": "2026-12-29",
+      "last_scanned": "2026-12-30",
       "url": "https://www.wsp.com/"
     },
     {
@@ -65709,6 +65760,14 @@
       "last_scanned": "2026-12-16",
       "resolved_roles": 0,
       "url": "https://www.corcept.com/"
+    },
+    {
+      "boards": [],
+      "company": "Miltec UV",
+      "key": "fa8c6c000035790feb7e3364",
+      "last_scanned": "2026-12-30",
+      "resolved_roles": 0,
+      "url": "https://www.miltec.com/"
     },
     {
       "boards": [],
@@ -66412,7 +66471,7 @@
       "boards": [],
       "company": "Recology",
       "key": "fd0ec4baa5d0d4966807a88c",
-      "last_scanned": "2026-12-16",
+      "last_scanned": "2026-12-30",
       "resolved_roles": 0,
       "url": "https://recology.com/"
     },
