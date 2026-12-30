@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../README.md) · **921 open roles** · newest first
+[← All listings](../../README.md) · **872 open roles** · newest first
 
-[All](../2027.md) 1,230 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 84 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 49
+[All](../2027.md) 1,174 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,8 +12,11 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 |---|---|---|---:|---|
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Google** | Platform Customer Engineer Startups - Google Cloud | Austin, TX | Dec&nbsp;29 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/137245359217746630)** |
+| **MongoDB** | Software Engineer 2 - Atlas Growth Partner Integrations | New York City, NY | Dec&nbsp;29 | **[Apply](https://www.mongodb.com/careers/job/?gh_jid=8383896)** |
 | **Morgan Stanley** | Associate - Software Engineer | Alpharetta, GA | Dec&nbsp;29 | **[Apply](https://ms.wd5.myworkdayjobs.com/en-US/external/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440)** |
 | **Philadelphia Corporation for Aging** | Junior Software Developer | Philadelphia, PA | Dec&nbsp;29 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019)** |
+| **Roblox** | Software Engineer - Communication Safety | San Mateo, CA | Dec&nbsp;29 | **[Apply](https://careers.roblox.com/jobs/8386848?gh_jid=8386848)** |
+| **Teradyne** | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b342bb129124bfbce9bd22b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Together AI** | Software Engineer, New Grad (2027) | San Francisco, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3419c78c97ce6de297824f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **ByteDance** | Software Engineer Graduate (Traffic Infrastructure)- 2027 Start | San Jose, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b112b5154b2ba99e32ce741?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **ByteDance** | Test Software Engineer Graduate (Douyin Research and Development Middle Platform) - 2027 Start | San Jose, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6affeba789d8ca1e84953fef?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -28,7 +31,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Citi** | Digital Android Software Engineer | Irving, TX | Dec&nbsp;26 | **[Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1)** |
 | **Deutsche Bank** | Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) – Cary 2027 | Cary, NC | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a83ae892dbaf907b076a246?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **IBM** | Associate Application Developer IBM Tech & Red Hat - 2027 | Baton Rouge, Louisiana | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b134284593d8542eff55df2?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **NVIDIA** | Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1239dfd9699dd7c0d9286a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **ROKT** | Junior Software Engineer - Rokt Residency | New York City, NY | Dec&nbsp;26 | **[Apply](https://apply.workable.com/rokt/j/616F2D0286/)** |
 | **Twitch** | Software Engineer I - Engagement Growth | San Francisco, CA | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8917377002)** |
 | **ASML** | Software Quality Assurance Engineer | San Jose, CA | Dec&nbsp;25 | **[Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00361197-1)** |
@@ -55,10 +57,11 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Argonne National Laboratory** | Assistant Software Engineer - Data Systems | Lemont, IL | Dec&nbsp;23 | **[Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1)** |
 | **ByteDance** | Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c32163e6a59afa76cc619?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Datalab USA** | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | Dec&nbsp;23 | **[Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28)** |
+| **PlanetiQ** | Entry-Level Full-Stack Software Engineer | Golden, CO | Dec&nbsp;23 | **[Apply](https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer)** |
 | **TikTok** | (General Hire) Backend Software Engineer Graduate (Trust & Safety) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a991733dd171c7285793b6e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | (General hire) Backend Software Engineer Graduate (Trust & Safety) - 2027 Start | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Backend Software Engineer Graduate (Business Governance) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a6ffdc5cd3bac13d3709520?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Backend Software Engineer Graduate (Creation Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7cf4c0d77e8156a8e35419?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **TikTok** | Backend Software Engineer Graduate (Creation Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7ed2b919ce4e6e9d9346e3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Backend Software Engineer Graduate (Feed Safety) - 2027 Start | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Backend Software Engineer Graduate (Global E-commerce) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a71a42bee751e0c7934463e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Backend Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a71a42571acd469eeda3932?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -84,10 +87,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **TikTok** | Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a701a4dcd3bac13d3709858?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Topstep** | Junior Software Development Engineer in Test - SDET | USA | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/topsteptrader/jobs/8228651003)** |
 | **Amentum** | Junior C or C++ Developer | Dahlgren, VA | Dec&nbsp;22 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112)** |
-| **Boeing** | Real-Time Software Engineer - Associate or Experienced | Saint Charles, MO | Dec&nbsp;22 | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971-1)** |
-| **Boeing** | Software Engineer - Associate or Experienced | Colorado Springs, CO | Dec&nbsp;22 | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026523054-1)** |
-| **Boeing** | Software Engineer - Associate or Experienced | Chantilly, VA | Dec&nbsp;22 | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1)** |
-| **Boeing** | Software Systems Engineer - Associate or Experienced | Colorado Springs, CO | Dec&nbsp;22 | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215)** |
 | **Iowa State University** | Software Developer 1 | Ames, IA | Dec&nbsp;22 | **[Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451)** |
 | **Shield AI** | Engineer I, Software Test and Automation - New Grad - 6218<br><sub>🎓 Graduating Dec 2026–Aug 2027 (stated) · 🎓 Current students (required)</sub> | San Diego, CA | Dec&nbsp;22 | **[Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d)** |
 | **Tangram Flex** | Software Engineer 1 | Dayton, OH | Dec&nbsp;22 | **[Apply](https://tangramflex.bamboohr.com/careers/157/)** |
@@ -110,7 +109,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **DMC Engineering** | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA; Chicago, IL | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008)** |
 | **DMC Engineering** | Entry Level Software Engineer - NC State Spring 2027 | United States | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008)** |
 | **Snap** | Software Engineer 3 - Augmented Reality | SF, LA; Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766)** |
-| **SpaceX** | New Graduate Software Engineer (Starshield)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Dec&nbsp;11 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002)** |
+| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Dec&nbsp;11 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8743440002)** |
 | **World View Enterprises** | Software Engineer I (Entry Level) | Tucson, AZ | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8)** |
 | **Internet Brands** | Associate AI Software Engineer | El Segundo, CA | Dec&nbsp;10 | **[Apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false)** |
 | **Parsons** | Software Developer | Fort Meade, MD | Dec&nbsp;10 | **[Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505)** |
@@ -154,8 +153,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **WebAI** | Junior Software Developer | Austin, TX | Nov&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true)** |
 | **Calyx Containers** | Junior Software Developer - Print & Packaging | West Valley City, UT | Nov&nbsp;22 | **[Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging)** |
 | **Secureframe** | Software Engineer, New Grad<br><sub>🎓 Current students (required)</sub> | New York, NY | Nov&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb)** |
-| **Further** | Graduate Program: Entry Level Analytics Developer 2027 | Cleveland, Ohio | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002)** |
-| **Further** | Graduate Program: Entry Level Developer 2027 | Dallas, Texas | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002)** |
+| **Further** | Analytics Developer New Grad | Cleveland, OH | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002)** |
+| **Further** | Entry Level Developer New Grad | Dallas, TX | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002)** |
 | **Motorola Solutions** | Web Interface Software Engineer | LA | Nov&nbsp;19 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70951)** |
 | **Kira** | Software Engineer (Entry Level) | New York or San Francisco | Nov&nbsp;18 | **[Apply](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7)** |
 | **Motorola Solutions** | Web Interface Software Engineer | LA | Nov&nbsp;18 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70910)** |
@@ -166,7 +165,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Shield AI** | Engineer I, Software - New Grad - 6531<br><sub>🎓 Graduating Dec 2026–Aug 2027 (stated) · 🎓 Current students (required)</sub> | Arlington, VA | Nov&nbsp;13 | **[Apply](https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527)** |
 | **Sierra Nevada Corporation** | Software Engineer 1 | Lone Tree, CO | Nov&nbsp;13 | **[Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292)** |
 | **Bask Health** | Frontend Engineer New Grad | Remote in USA | Nov&nbsp;12 | **[Apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply)** |
-| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Nov&nbsp;12 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002)** |
 | **ZettaSquared** | Forward Engineer / AI Developer | Houston, TX | Nov&nbsp;12 | **[Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?embed=true)** |
 | **Allegion** | Full Stack Software Engineer | Carmel, IN | Nov&nbsp;11 | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Full-Stack-Software-Engineer_JR38204)** |
 | **Bask Health** | Backend Engineer New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/472CF47F60/apply)** |
@@ -208,7 +206,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Demiurge Studios** | 2027 Associate Software Engineer | United States | Oct&nbsp;27 | **[Apply](https://demiurgestudios.com/job-details/?jobid=85f401d2-5242-4096-b852-2947492d0035)** |
 | **Draper** | Software Machine Learning Engineer - GNSS - Software Defined Radio | Cambridge, MA | Oct&nbsp;22 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Mach-Learn-Engr--GNSS--Software-Defined-Radio-_JR003064)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed<br><sub>🎓 Graduating Dec 2026–Spring 2027 (required)</sub> | New York, NY | Oct&nbsp;22 | **[Apply](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7)** |
-| **Rendezvous Robotics** | Flight Software Engineer (Early Career)<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Golden, CO | Oct&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009)** |
 | **Affirm** | Analyst – Early Career - Full Stack<br><sub>🎓 Current students (stated)</sub> | SF, Remote in USA, NYC | Oct&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003)** |
 | **Galatea Associates** | Entry-Level Financial Software Consultant | Somerville, MA | Oct&nbsp;21 | **[Apply](https://jobs.lever.co/galatea-associates/6f2672b3-5b7e-4950-9866-c6ab1b871b33)** |
 | **Twitch** | Software Engineer 1 | Seattle, WA | Oct&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8906750002)** |
@@ -234,7 +231,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **IMC Trading** | Software Engineer, Early Career<br><sub>🎓 Expected 2027 graduation (stated)</sub> | Chicago | Sep&nbsp;30 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101)** |
 | **Early Warning** | Software Engineer - Java - Paze | Chicago, IL; Scottsdale, AZ | Sep&nbsp;29 | **[Apply](https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Software-Engineer---Java--Paze_REQ2026933)** |
 | **Fidelity Investments** | Software Engineer | Boston, MA; Westlake, TX +2 more | Sep&nbsp;29 | **[Apply](https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1)** |
-| **SpaceX** | New Graduate Engineer, Software (Starfall)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Sep&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002)** |
 | **Quora** | Software Engineer New Grad - Machine Learning Platform | Remote in USA, Remote in Canada | Sep&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true)** |
 | **Adobe** | Software Engineer New Grad | Seattle, WA; Austin, TX +2 more | Sep&nbsp;24 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083)** |
 | **ZipRecruiter** | Software Engineer New Grad - Multiple Teams<br><sub>🎓 Expected 2027 graduation (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108)** |
@@ -256,8 +252,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Pentair** | 2027 Engineering Leadership Development Program - Computer Science / Computer Engineering | Apex, NC; Delavan, WI +1 more | Sep&nbsp;8 | **[Apply](https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Golden-Valley-MN/XMLNAME-2027-Engineering-Leadership-Development-Program---Computer-Science---Computer-Engineering_R23949)** |
 | **SpaceX** | New Graduate Engineer, Software (Starship)<br><sub>🎓 Expected 2027 graduation (required)</sub> | Hawthorne, CA | Sep&nbsp;8 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002)** |
 | **Edgehog Trading** | Graduate Software Engineer | Chicago, IL | Sep&nbsp;4 | **[Apply](https://ats.rippling.com/edgehog-trading/jobs/0d6b0e5c-be84-4324-8ee3-b875504e01d8)** |
-| **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, California | Sep&nbsp;2 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007)** |
-| **Mach Industries** | December 2026 New Graduate Engineer, Software / GNC<br><sub>🎓 Graduating Dec 2026–Jan 2027 (required)</sub> | Huntington Beach, California | Sep&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009)** |
 | **Ciena** | Software Developer New Grad | Atlanta, GA | Sep&nbsp;1 | **[Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608)** |
 | **Johns Hopkins Applied Physics Laboratory** | Software Developer 2027 Graduate - Tactical System Prototyping and Deployment | Laurel, MD | Sep&nbsp;1 | **[Apply](https://careers.jhuapl.edu/jobs/59558?icims=1)** |
 | **Stripe** | Software Engineer New Grad | Seattle; WA +2 more | Sep&nbsp;1 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128744)** |
@@ -268,13 +262,9 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Veeva Systems** | Associate Consultant - Entry-Level Technology Consulting<br><sub>🎓 Expected Apr 2027 graduation (stated)</sub> | New York - New York City | Aug&nbsp;28 | **[Apply](https://jobs.lever.co/veeva/f792925e-aefc-418c-8bf8-a1bdb6250a25)** |
 | **DTCC** | Application Developer Analyst - 2027 EDGE Program | Tampa, FL; Dallas, TX +1 more | Aug&nbsp;25 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214463)** |
 | **Freeform** | Software Engineer New Grad - Summer 2027 | LA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003)** |
-| **SpaceX** | New Graduate Engineer, Software (Application Software)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002)** |
-| **SpaceX** | New Graduate Engineer, Software (Starship)<br><sub>🎓 Expected 2027 graduation (required)</sub> | Starbase, TX | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002)** |
 | **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Hawthorne, CA | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002)** |
 | **Notion** | Software Engineer, New Grad (Dec 2026)<br><sub>🎓 Graduating Dec 2026–Feb 2027 (required) · 🎓 Current students (stated)</sub> | San Francisco, California | Aug&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816)** |
-| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002)** |
 | **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002)** |
-| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002)** |
 | **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Palo Alto, CA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002)** |
 | **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Bastrop, TX | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002)** |
 | **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Redmond, WA | Aug&nbsp;14 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002)** |
@@ -284,7 +274,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Momentum** | 2027 Launch Graduate Program: IT Operations Associate<br><sub>🎓 Graduating Winter 2026–Spring 2027 (stated)</sub> | Dallas, Texas | Jul&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8608791002)** |
 | **TikTok** | Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program - 2027 Start - PhD | San Jose, CA | Jul&nbsp;2 | **[Apply](https://lifeattiktok.com/search/7629188203299735813)** |
 | **ActioNet** | Junior Developer | Rosslyn, Arlington, VA | Jul&nbsp;1 | **[Apply](https://jobs.jobvite.com/actionet/job/ofYQzfwm?nl=1&nl=1&fr=false)** |
-| **Anduril** | 2027 Early Career Software Engineer | Atlanta, Georgia; Boston, Massachusetts +7 more | Jun&nbsp;11 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007)** |
 | **Authentic** | New Grad Software Engineer<br><sub>🎓 Expected Fall 2026 graduation (stated)</sub> | New York, New York | Feb&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009)** |
 | **ABB** | R&D Software Engineer | Bartlesville, OK | — | **[Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Bartlesville-Oklahoma-United-States-of-America/R-D-Software-Engineer_JR00047145)** |
 | **Accelya** | Cloud Engineer - NDC-MAR AWS Platform Operations | Remote - Hawaii | — | **[Apply](https://accelya.wd103.myworkdayjobs.com/en-US/careers/job/USA-Hawaii---Remote/Cloud-Engineer---NDC-MAR-AWS-Platform-Operations_JR102708)** |
@@ -294,11 +283,8 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Accenture Federal Services** | Cloud DevOps Engineer | Los Angeles, CA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4715587006?gh_jid=4715587006)** |
 | **Accenture Federal Services** | Cloud Support Specialist | Suitland, MD | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006)** |
 | **Accenture Federal Services** | DevOps Engineer | Chantilly, VA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4722580006?gh_jid=4722580006)** |
-| **Accenture Federal Services** | Junior Cloud Administrator | Hill Air Force Base, UT | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006)** |
 | **Accenture Federal Services** | Software Engineer | San Diego, CA | — | **[Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4714235006?gh_jid=4714235006)** |
 | **Ace IT Careers** | Junior Salesforce Developer | Dallas, TX +4 | — | **[Apply](https://apply.workable.com/ace-it-careers-1/j/6BD9358146/)** |
-| **ActioNet** | Cloud Architect - Req#4774 | Silver Spring, MD | — | **[Apply](https://jobs.jobvite.com/actionet-review/job/otv7Afwp)** |
-| **ActioNet** | Cloud Architect - Req#4774 | Silver Spring, MD | — | **[Apply](https://jobs.jobvite.com/actionet/job/otv7Afwp)** |
 | **Added Innovation** | Software Engineer | Remote - Tulsa, OK | — | **[Apply](https://jobs.gusto.com/postings/added-innovation-software-engineer-2a5002a1-c822-4167-b68e-a6392e37deb5)** |
 | **AeroVironment** | Junior Software Quality Engineer | San Diego, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522)** |
 | **AeroVironment** | Software Engineer - EMB - I | Moorpark, CA | — | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineer--EMB---I_9055)** |
@@ -311,12 +297,10 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **All Lines Technology** | Application Developer - Emerging | Cranberry Township, PA | — | **[Apply](https://alllinestechnology.applytojob.com/apply/Wrf3CfpaGL/Application-Developer-Emerging)** |
 | **Ally Bank** | Cloud Engineer | Detroit, MI +1 | — | **[Apply](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Detroit-MI/Cloud-Engineer_R2601591)** |
 | **Altamira Technologies** | Junior Algorithm Developer | Warrenton, VA +1 | — | **[Apply](https://jobs.jobvite.com/altamiracorps/job/oJ9gBfwt)** |
-| **Altamira Technologies** | Junior Algorithm Developer | Warrenton, VA +1 | — | **[Apply](https://jobs.jobvite.com/altamiracorps/job/oOgKAfw8)** |
 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | — | **[Apply](https://www.amazon.jobs/jobs/10621291/apply)** |
 | **Amazon** | Executive Assistant I - Software Device OS | Irvine, CA | — | **[Apply](https://www.amazon.jobs/jobs/10623393/apply)** |
 | **Amazon** | Forward Deployed Engineer - AWS SDE Early Career - US 2027 | New York City, NY | — | **[Apply](https://www.amazon.jobs/jobs/10624863/apply)** |
 | **Amazon** | Forward Deployed Engineer - AWS SDE Early Career - US Gov Cleared 2027 | Arlington, VA | — | **[Apply](https://www.amazon.jobs/jobs/10624864/apply)** |
-| **Amazon** | Front End Engineer - Amazon Leo - Deployment & Release Engineering | Redmond, WA | — | **[Apply](https://www.amazon.jobs/jobs/10634823/apply)** |
 | **Amazon** | Front-End Engineer | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10634457/apply)** |
 | **Amazon** | Front-End Engineer - Measurement - Ad Tech - and Data Science - Reporting Experience | Austin, TX | — | **[Apply](https://www.amazon.jobs/jobs/10633605/apply)** |
 | **Amazon** | Front-End Engineer II - AMZ10587263 | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10624933/apply)** |
@@ -330,7 +314,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Amazon** | Jr. Software Development Engineer - Arlington/Herndon - VA - Jr. Developer Program | Arlington, VA | — | **[Apply](https://www.amazon.jobs/jobs/10629606/apply)** |
 | **Amazon** | Jr. Software Development Engineer - Austin - TX - Jr. Developer Program | Austin, TX | — | **[Apply](https://www.amazon.jobs/jobs/10628277/apply)** |
 | **Amazon** | Jr. Software Development Engineer - Detroit - MI - Jr. Developer Program | Detroit, MI | — | **[Apply](https://www.amazon.jobs/jobs/10633686/apply)** |
-| **Amazon** | Jr. Software Development Engineer - New York - NY - Jr. Developer Program | New York City, NY | — | **[Apply](https://www.amazon.jobs/jobs/10628296/apply)** |
 | **Amazon** | Jr. Software Development Engineer - Portland - OR - Jr. Developer Program | Portland, OR | — | **[Apply](https://www.amazon.jobs/jobs/10633691/apply)** |
 | **Amazon** | Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program | San Diego, CA | — | **[Apply](https://www.amazon.jobs/jobs/10633694/apply)** |
 | **Amazon** | Jr. Software Development Engineer - San Luis Obispo - CA - Jr. Developer Program | San Luis Obispo, CA | — | **[Apply](https://www.amazon.jobs/jobs/10628427/apply)** |
@@ -418,6 +401,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **AnaVation** | Junior Mobile Device RE and Software Engineer - HYBRID! | Lorton, VA | — | **[Apply](https://jobs.lever.co/anavationllc/b6d788eb-e17a-42ff-9c06-821103960654)** |
 | **Andrew Morgan Consulting** | Federal OneStream Developer | Tampa, FL | — | **[Apply](https://andrew-morgan.com/current-openings/?gh_jid=5480834008)** |
 | **Andrew Morgan Consulting** | OneStream Developer | Remote - USA | — | **[Apply](https://andrew-morgan.com/current-openings/?gh_jid=5456692008)** |
+| **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, CA | — | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007)** |
 | **Appian** | Software Engineer II - Cloud Operations | McLean, VA | — | **[Apply](https://job-boards.greenhouse.io/appian/jobs/8476867)** |
 | **Apple** | AR/VR Applications Engineer - visionOS Spatial Media - Vision Products Software | Sunnyvale, CA | — | **[Apply](https://jobs.apple.com/en-us/details/200698930-3956)** |
 | **Apple** | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA | — | **[Apply](https://jobs.apple.com/en-us/details/200696147-3956)** |
@@ -452,7 +436,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Astranis Space Technologies** | Flight Software Associate - Winter 2027 | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704714006)** |
 | **Aurora Innovation** | Software Engineer - Performance Engineering Optimization | Mountain View, CA | — | **[Apply](https://jobs.ashbyhq.com/aurora-operations-inc/b755dc84-3600-4a44-ae04-0f366883d553)** |
 | **Aurora Innovation** | Software Engineer II - Perception | Mountain View, CA | — | **[Apply](https://jobs.ashbyhq.com/aurora-operations-inc/70b6130c-1207-47bc-8bba-06ad3a1d4154)** |
-| **Avalore** | Site Reliability Engineer | Arlington, VA | — | **[Apply](https://apply.workable.com/avalore/j/F21E77744E/)** |
 | **Avarint** | DIADS Novice Software Engineer | Buffalo, NY | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528)** |
 | **AxisCare** | Software Support Specialist | Waco, TX | — | **[Apply](https://axiscare.bamboohr.com/careers/182)** |
 | **Axon** | Unity Developer - Internal Tools | Seattle, WA | — | **[Apply](https://job-boards.greenhouse.io/axon/jobs/8040053003)** |
@@ -466,14 +449,12 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Benchling** | Software Engineer - Data Platform | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005)** |
 | **Bitdeer** | AI & Cloud Infra Software Engineer - Fresh Grad | Austin, TX +2 | — | **[Apply](https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad)** |
 | **Bitdeer** | SRE Monitoring Platform Software Engineer | San Jose, CA +1 | — | **[Apply](https://bitdeer.breezy.hr/p/ed6314823d0c-sre-monitoring-platform-software-engineer)** |
-| **Blackstone** | 2027 Blackstone Technology & Innovation Software Engineer Analyst - London | Berkeley, CA | — | **[Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/blackstone_campus_careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667)** |
 | **Bloomberg Industry Group** | Cloud Infrastructure Security 1 | Arlington, VA | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/en-US/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Cloud-Infrastructure-Security-1_145101)** |
 | **Blue Origin** | Test Engineer III - Launch and Test Operations - Ground Software | Florida | — | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Space-Coast-FL/Test-Engineer-III---Launch-and-Test-Operations--Ground-Software-_R74912)** |
 | **Boeing** | Associate Software Engineer | Huntsville, AL | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390)** |
 | **Boeing** | Associate Software Engineer | Huntsville, AL | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1)** |
 | **Boeing** | Associate Software Engineer | Maryland Heights, MO | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1)** |
 | **Boeing** | Associate Software Engineer | Maryland Heights, MO | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323)** |
-| **Boeing** | Software Systems Engineer - Associate or Experienced | Colorado Springs, CO | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1)** |
 | **Booz Allen** | AI Software Developer - Mid | San Diego, CA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Diego-CA/AI-Software-Developer--Mid_R0253885)** |
 | **Booz Allen** | Cloud Cybersecurity Engineer | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cloud-Cybersecurity-Engineer_R0253733)** |
 | **Booz Allen** | Cloud Network Engineer | Macdill Air Force Base, FL +1 | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/MacDill-AFB-FL/Cloud-Network-Engineer_R0254627)** |
@@ -493,7 +474,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Cambridge Associates** | Jr. Developer | Boston, MA | — | **[Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/cambridge_associates/job/Boston/Jr-Developer_JR0000457)** |
 | **Cambridge Associates** | Jr. Developer | Boston, MA | — | **[Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/handshake/job/Boston/Jr-Developer_JR0000457-2)** |
 | **Canon** | Technical Support Engineer - Software - Application Support | San Jose, CA | — | **[Apply](https://external-canoncareers.icims.com/jobs/37963/technical-support-engineer---software%2c-application-support/job)** |
-| **Carter’s** | AI Developer | Atlanta, GA | — | **[Apply](https://carters.wd1.myworkdayjobs.com/en-US/carterscareers/job/Atlanta-GA/AI-Developer_JR63439)** |
 | **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - per diem; 3161-504-H | Queens, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31731)** |
 | **Catholic Charities Brooklyn and Queens** | Community Hab Skill Developer - Per-diem; 3161-523-H | Queens, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31711)** |
 | **Chekhub** | Junior Frontend Engineer | Raleigh, NC | — | **[Apply](https://apply.workable.com/chekhub/j/B38331ACEB/)** |
@@ -505,10 +485,30 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Cisco** | Software Solutions Engineer II - Full Time - United States | San Jose, CA +1 | — | **[Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Solutions-Engineer-II--Full-Time----United-States_2035362)** |
 | **Citi** | Banking - Investment Banking - Summer Analyst - Boston Technology Software - US - 2028 | Boston, MA | — | **[Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368)** |
 | **City of Abilene** | Recreation - Recreation Center Program Developer - Parks & Recreation | Abilene, TX | — | **[Apply](https://jobs.dayforcehcm.com/en-US/cityofabilene/candidateportal/jobs/9444)** |
-| **City of Philadelphia** | Junior Cloud Engineer | Philadelphia, PA | — | **[Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759-junior-cloud-engineer?oga=true)** |
 | **Cla-Val** | Junior Software Developer | Costa Mesa, CA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/gih/candidateportal/jobs/6464)** |
 | **Clear Street** | DevOps Production Engineer | New York City, NY +1 | — | **[Apply](https://job-boards.greenhouse.io/clearstreet/jobs/8304159)** |
 | **Client First Technologies** | Full Stack Developer - Junior | USA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743071)** |
 | **CloudFit** | Software Development Engineer I | Lynchburg, VA | — | **[Apply](https://cloudfitsoftware.applytojob.com/apply/bXvFUzTcGv/Software-Development-Engineer-I)** |
+| **Co-Intelligence Labs** | Junior Full Stack Engineer | Austin, TX | — | **[Apply](https://app.dover.io/apply/job/4ef34030-cd76-4c84-9a34-dbfa58993e6f/)** |
+| **Cognition** | Developer Field Marketer | Americas +1 | — | **[Apply](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd)** |
+| **Coinbase** | Software Engineer | Remote - USA | — | **[Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792)** |
+| **CompuGroup Medical SE & Co. KGaA** | Software Support Specialist I | Austin, TX +2 | — | **[Apply](https://cgm.wd3.myworkdayjobs.com/en-US/cgm/job/Austin--13640-Briarwick-Dr-Suite-110/Software-Support-Specialist-I_JR110615)** |
+| **CompuGroup Medical SE & Co. KGaA** | Territory Sales Manager - Laboratory Software | Remote - USA | — | **[Apply](https://cgm.wd3.myworkdayjobs.com/en-US/cgm/job/Remote---United-States-of-America/Territory-Sales-Manager---Laboratory-Software_JR110710-1)** |
+| **Computer Services** | Software Engineer - full stack | Paducah, KY | — | **[Apply](https://csiweb.wd1.myworkdayjobs.com/en-US/csi_careers/job/Paducah-KY-Corporate/Software-Engineer---full-stack_R-100757)** |
+| **ConstructConnect** | Software Engineer I - Full Stack | Atlanta, GA | — | **[Apply](https://careers-constructconnect.icims.com/jobs/2373/software-engineer-i---%28full-stack%29/job)** |
+| **CoreIntel** | Software Engineer - New Grad | New York City, NY | — | **[Apply](https://app.dover.io/apply/job/2d471cb2-d4d8-4e46-8dc8-95be2dcfbb6d/)** |
+| **Cortrucent** | Junior Full Stack Engineer | Berlin, NJ | — | **[Apply](https://jobs.gusto.com/postings/cortrucent-security-junior-full-stack-engineer-30ac76ec-d69b-425f-95b7-f2b4b5bfd962)** |
+| **Corvus AI** | Software Engineer | New York City, NY | — | **[Apply](https://app.dover.io/apply/job/c4e44d44-219f-47c1-9eb5-71baca6523dd/)** |
+| **Cox** | Entry Level Software Engineer - Atlanta - GA | Atlanta, GA | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1)** |
+| **Cox** | Entry Level Software Engineer - Atlanta - GA | Atlanta, GA | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202682766)** |
+| **Cox** | Entry Level Software Engineer - Austin - TX | Austin, TX | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Austin-TX/Entry-Level-Software-Engineer---Austin--TX_R202682548-1)** |
+| **Cox** | Entry Level Software Engineer - Burlington - VT | Burlington, VT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Burlington-VT/Entry-Level-Software-Engineer--Burlington--VT-_R202681784)** |
+| **Cox** | Entry Level Software Engineer - Draper - UT | Draper, UT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Draper-UT/Entry-Level-Software-Engineer--Draper--UT-_R202681804)** |
+| **Cox** | Entry Level Software Engineer Carmel - IN | Carmel, IN | — | **[Apply](https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Carmel-IN/Entry-Level-Software-Engineer-Carmel--IN_R202680859)** |
+| **CPI Card Group** | DevOps Engineer I | Nashville, TN | — | **[Apply](https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job)** |
+| **CRB** | Control Systems Developer I | Kansas City, MO | — | **[Apply](https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i?oga=true)** |
+| **Credence** | Junior SAP ABAP Developer | McLean, VA | — | **[Apply](https://apply.workable.com/credence/j/207F2F6631/)** |
+| **CrowdStrike** | Network Development Engineer - IT Cloud & Infrastructure | Remote - California | — | **[Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810)** |
+| **Daifuku** | Software Support Specialist I | Ellabell, GA | — | **[Apply](https://careers-daifuku-america.icims.com/jobs/22041/ilus---software-support-specialist-i/job)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

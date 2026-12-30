@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,923 open roles** · newest first
+[← All listings](../../README.md) · **3,926 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Bloomberg Industry Group** | Engineering Intern - News Automation | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017)** |
+| **BlueScope** | Electrical Engineering Co-Op | OH-Delta | — | **[Apply](https://bluescopenac.wd5.myworkdayjobs.com/BNACareers/job/OH-Delta/Electrical-Engineering-Co-Op_REQ-2346)** |
+| **Booz Allen** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911)** |
+| **Booz Allen** | Design and Verification Engineer Intern | Beavercreek, OH | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)** |
+| **Booz Allen** | Hardware Test Engineer Intern | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)** |
+| **Booz Allen** | Software Engineer Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712)** |
+| **Booz Allen** | Systems Administrator - Summer Intern | Annapolis Junction, MD | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)** |
+| **Booz Allen** | University, Digital Transformation Analyst - Summer Intern | Arlington, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403)** |
+| **BorgWarner** | Electric Machine Design Engineering Intern | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040)** |
+| **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)** |
+| **BorgWarner** | IT Technician Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600)** |
 | **BorgWarner** | Manufacturing Process Engineering Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913)** |
 | **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
 | **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
@@ -49,7 +60,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417)** |
 | **Bristol Myers Squibb** | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308)** |
 | **Brown & Brown Insurance** | Technology Solutions Intern | Daytona Beach, FL | — | **[Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Daytona-Beach-FL-USA/Technology-Solutions-Intern_R26_0000003183)** |
-| **Brunswick** | Mercury Marine: Software Controls Engineering Intern | Fond du Lac, WI | — | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Software-Controls-Engineering-Intern_JR-051436)** |
 | **CACI** | Embedded Software Engineering Co-Op - Fall 2027 | Danbury, CT | — | **[Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Danbury-CT-US/Embedded-Software-Engineering-Co-Op---Fall-2027_331393)** |
 | **Cadence** | Software Engineering Intern - Circuit Simulation | Austin, TX | — | **[Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1)** |
 | **Cadence** | Software Engineering Intern - Circuit Simulation infrastructure | San Jose, CA | — | **[Apply](https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1)** |
@@ -121,7 +131,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12183)** |
 | **Clearwater Analytics** | Quant Developer Intern | New York City, NY | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12185)** |
 | **Clearwater Analytics** | Software Development Intern | Boise, ID | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12098)** |
-| **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187)** |
 | **Clearwater Analytics** | Software Development Intern | Chicago, IL | — | **[Apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186)** |
 | **Cmu** | Learning Engineering Intern | Pittsburgh, PA | — | **[Apply](https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/Learning-Engineering-Intern_2025286)** |
 | **CodeRabbit** | Software Engineer - Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a)** |
@@ -191,7 +200,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30488/job)** |
 | **Docusign** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30470/job)** |
 | **Docusign** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30470/software-engineer-intern/job)** |
-| **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job)** |
 | **Domino Data Lab** | Software Engineer - Intern - Campus Recruiting 2027<br><sub>🎓 Graduating Spring 2028 or later (stated) · 🎓 Current students (stated)</sub> | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560)** |
 | **Dover** | Intern, IT Leadership Development Program | Downers Grove, Illinois | — | **[Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548)** |
 | **Dow Chemical Company** | Local College Co-op: Research & Development | Freeport (TX, USA) | — | **[Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070433)** |
@@ -212,6 +220,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Electrical Power Products** | Quality Engineering Intern | USA, IA, Des Moines | — | **[Apply](https://flextronics.wd1.myworkdayjobs.com/EP2_Careers/job/USA-IA-Des-Moines/Quality-Engineering-Intern_WD232598-2)** |
 | **Electrical Power Products** | Quality Engineering Intern | USA, IA, Des Moines | — | **[Apply](https://flextronics.wd1.myworkdayjobs.com/EP2_Careers/job/USA-IA-Des-Moines/Quality-Engineering-Intern_WD232599)** |
 | **Element Biosciences** | Software Automation Test Intern | San Diego, CA | — | **[Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004)** |
+| **Energy Transfer Partners** | Intern - Supply & Trading | Newtown Square, Pennsylvania | — | **[Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Newtown-Square-Pennsylvania/Intern---Supply---Trading_JR101393-3)** |
 | **Engramme** | Back-End Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696)** |
 | **Engramme** | Full-Stack Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2)** |
 | **Ensign-Bickford Aerospace & Defense Company** | Analytical Engineer Intern | Simsbury, CT | — | **[Apply](https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Analytical-Engineer-Intern_REQ107843)** |
@@ -233,7 +242,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Entrust** | Mechanical Engineering Co-Op | United States - Shakopee, MN (GHQ) | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415)** |
 | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081)** |
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
-| **Eulerity** | Backend Developer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Everest** | 2027 Everest Design Engineering Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Everest-Design-Engineering-Internship-Program_R7401)** |
 | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896)** |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906)** |
@@ -373,7 +381,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2342-1)** |
 | **GPC** | Cloud Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133)** |
 | **GPC** | Cloud SRE Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134)** |
-| **GPC** | Software Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140)** |
 | **GPC** | Software Engineer - QA Analyst Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029236)** |
 | **GPC** | Software Engineer - QA Analyst Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235)** |
 | **GPC** | Web Developer Intern | Birmingham, AL | — | **[Apply](https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238)** |
@@ -503,12 +510,5 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Hypercubic** | Founding Software Engineer - Backend - Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f)** |
 | **i3 Corps** | Embedded Systems Reverse Engineer Intern | Washington, DC | — | **[Apply](https://careers-i3-corps.icims.com/jobs/5588/embedded-systems-reverse-engineer-intern/job)** |
 | **i3 Corps** | Software Engineering Internship | Huntsville, AL | — | **[Apply](https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job)** |
-| **IAT Insurance Group** | Tier 2 IT Support Internship | Naperville IL | — | **[Apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Naperville-IL/Tier-2-IT-Support-Internship_JR100400)** |
-| **IDeaS** | Software Development Intern | Bloomington, MN | — | **[Apply](https://ideas-sas.icims.com/jobs/42665/software-development-intern/job)** |
-| **IDEMIA** | Full Stack Software Engineering Internship | Eden Prairie, MN | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8707/full-stack-software-engineering-internship/job)** |
-| **IDEMIA** | Software Engineering Internship - Enrollment and Credentialing Services | Brentwood, TN | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8642/software-engineering-internship---enrollment-and-credentialing-services/job)** |
-| **IDEX** | Intern Manufacturing Engineer | Linthicum, Maryland | — | **[Apply](https://idexcorp.wd5.myworkdayjobs.com/idex_careers/job/Linthicum-Maryland/Intern-Manufacturing-Engineer_R-10485-1)** |
-| **iHeartMedia** | Business Analyst Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Business-Analyst-Intern_Req39770-3)** |
-| **iHeartMedia** | Digital Product Management Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

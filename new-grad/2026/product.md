@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **29 open roles** · newest first
+[← All listings](../../README.md) · **28 open roles** · newest first
 
-[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 609 &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -28,7 +28,6 @@
 | **ATEC Spine** | Product Manager | Carlsbad, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ad68c893dc655658d8e7626?utm_campaign=Product%20Management&utm_source=1103) |
 | **Clever Devices** | Associate (Product Management) | Woodbury, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9?utm_campaign=Product%20Management&utm_source=1103) |
 | **TheGuarantors** | Product Manager | New York, NY | Dec&nbsp;22 | **[Apply](https://ats.rippling.com/theguarantors-open-positions/jobs/1e9a62b8-1865-4bee-a773-46d59c645b66)** |
-| **MarginEdge** | Product Owner - Payments | Arlington County, Arlington, VA | Dec&nbsp;2 | **[Apply](https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor)** |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |
 | **ARCO a Family of Construction Companies** | Project Manager (New Grad 2026) | Fort Myers, FL | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4434892009)** |
 | **Trumid** | Integration - Product Management | New York City, NY | Sep&nbsp;18 | **[Apply](https://www.trumid.com/job/?gh_jid=7760382003)** |

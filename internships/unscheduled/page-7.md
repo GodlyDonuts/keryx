@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,923 open roles** · newest first
+[← All listings](../../README.md) · **3,926 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 339 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,439 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **IAT Insurance Group** | Tier 2 IT Support Internship | Naperville IL | — | **[Apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Naperville-IL/Tier-2-IT-Support-Internship_JR100400)** |
+| **IDeaS** | Software Development Intern | Bloomington, MN | — | **[Apply](https://ideas-sas.icims.com/jobs/42665/software-development-intern/job)** |
+| **IDEMIA** | Full Stack Software Engineering Internship | Eden Prairie, MN | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8707/full-stack-software-engineering-internship/job)** |
+| **IDEMIA** | Software Engineering Internship - Enrollment and Credentialing Services | Brentwood, TN | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8642/software-engineering-internship---enrollment-and-credentialing-services/job)** |
+| **IDEX** | Intern Manufacturing Engineer | Linthicum, Maryland | — | **[Apply](https://idexcorp.wd5.myworkdayjobs.com/idex_careers/job/Linthicum-Maryland/Intern-Manufacturing-Engineer_R-10485-1)** |
+| **iHeartMedia** | Business Analyst Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Business-Analyst-Intern_Req39770-3)** |
+| **iHeartMedia** | Digital Product Management Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3)** |
 | **iHeartMedia** | Research Intern | Virtual, FL | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Virtual-FL/Research-Intern_Req37325)** |
 | **iHeartMedia** | Sales Research Insights Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3)** |
 | **iHeartMedia** | UX Research Team Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3)** |
@@ -56,6 +63,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Integer Holdings Corporation** | Manufacturing Engineer Intern | Quakertown, PA | — | **[Apply](https://integer.wd1.myworkdayjobs.com/External/job/Quakertown-PA/Manufacturing-Engineer-Intern_R37464)** |
 | **Intel** | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140)** |
 | **Intel** | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136)** |
+| **Intel** | AI Software Engineering Summer Intern | Phoenix, AZ | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283)** |
 | **Intel** | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233)** |
 | **Intel** | Module Engineer PhD Intern New 2027 | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951)** |
 | **Intel** | Module Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | — | **[Apply](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287021)** |
@@ -502,13 +510,5 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **ODL, Inc** | Corporate Product Management Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251)** |
 | **ODL, Inc** | Quality Engineering Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Quality-Engineering-Intern_R004266)** |
 | **ONEOK** | Instrumentation & Electrical Technician Intern | Midland, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Midland-TX/Intern---Field--DOT---Unfilled-_R8354)** |
-| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426-1)** |
-| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439)** |
-| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439-1)** |
-| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426)** |
-| **Operio** | Software Engineering Intern | Palo Alto, CA | — | **[Apply](https://app.dover.io/apply/job/c0d270a6-eb23-4837-960f-eacb542a7434/)** |
-| **Origin Bank** | Enterprise Technology Intern | Ruston, LA | — | **[Apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Enterprise-Technology-Intern_R-2569-2)** |
-| **Orion Steel** | Inventory and Procurement Data Analytics Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Inventory-and-Procurement-Data-Analytics-Intern_R8164)** |
-| **Orion Steel** | Mechanical Engineering Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Mechanical-Engineering-Intern_R8423)** |
 
 Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) · [Older →](page-8.md)

@@ -1,14 +1,15 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **296 open roles** · newest first
+[← All listings](../../README.md) · **298 open roles** · newest first
 
-[All](../unscheduled.md) 2,951 &nbsp;·&nbsp; [💻 Software & IT](software.md) 850 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 565 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 676 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,971 &nbsp;·&nbsp; [💻 Software & IT](software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 570 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Applied Materials** | Product Line Management I, New College Grad- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;29 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Line-Management-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2630862-1)** |
+| **Ohio State University** | Research Administration Management Analyst - Cancer Trials | Columbus, OH | Dec&nbsp;29 | **[Apply](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Research-Administration-Management-Analyst---Cancer-Trials_R164937-2)** |
 | **Boehringer Ingelheim** | Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation | Remote in USA | Dec&nbsp;28 | **[Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors)** |
 | **Grupo Bimbo** | Marketing Analyst | Irving, TX | Dec&nbsp;28 | **[Apply](https://grupobimbo.eightfold.ai/careers/job/790319851002)** |
 | **Oak Ridge National Laboratory** | Metadata Analyst - Associate | Oak Ridge, TN | Dec&nbsp;28 | **[Apply](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors)** |
@@ -105,6 +106,7 @@
 | **National Laboratory of the Rockies** | Postdoctoral Researcher - Privacy-Preserving Federated Learning and Super Intelligent Systems Security | Golden, CO | Nov&nbsp;23 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Privacy-Preserving-Federated-Learning-and-SI-Security_R14628)** |
 | **Urban Science** | Analyst | Long Beach, CA | Nov&nbsp;23 | **[Apply](https://careers-urbanscience.icims.com/jobs/5237/job?mobile=true&needsRedirect=false)** |
 | **Vanasse Hangen Brustlin** | Entry Level Transportation Safety Analyst | Washington, DC; Raleigh, NC +1 more | Nov&nbsp;23 | **[Apply](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false)** |
+| **Further** | Graduate Program: Entry Level Analyst | Cleveland, OH | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002)** |
 | **Los Angeles Dodgers** | Analyst, International Baseball Strategy & Information | LA | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/LOS1000LADOD/JobBoard/5365ad6e-23ff-4703-bb77-1e9451fb855e/OpportunityDetail?opportunityId=20423a68-4102-4a60-929a-d562b37746ca)** |
 | **United States Cold Storage** | Customer Experience Analyst | Camden, NJ | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/uni1105uscs/JobBoard/f098a23a-c6d0-4336-8e06-18c0579c891d/OpportunityDetail?opportunityId=832aeda6-0c4c-4599-98ed-6b77ae57cbc1)** |
 | **Specialized** | Early Career Equipment Product & Launch Manager | Morgan Hill, CA | Nov&nbsp;19 | **[Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Equipment-Product---Launch-Manager_R0012128)** |

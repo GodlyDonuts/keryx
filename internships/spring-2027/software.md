@@ -1,19 +1,21 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **60 open roles** · newest first
+[← All listings](../../README.md) · **62 open roles** · newest first
 
-[All](../spring-2027.md) 336 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 44 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
+[All](../spring-2027.md) 341 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Kenworth Truck Co.** | Facilities MRO Information Systems Spring 2027 Intern | Columbus, MS | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afafa497d1820d918c25877?utm_campaign=1048&utm_source=git) |
+| **Teradyne** | Software Engineering Co-op | North Reading, MA | Dec&nbsp;29 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1461696400/?ats=successfactors)** |
+| **TSC** | Computer Engineer Intern | Plymouth, MA | Dec&nbsp;29 | **[Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2)** |
+| **Teradyne** | Software Engineering Co-Op, Spring 2027, | North Reading, MA 01864 | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3429a98c97ce6de29787cf?utm_campaign=1079&utm_source=git) |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Dec&nbsp;26 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)** |
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
-| **First Solar** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;14 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
-| **Hologic** | Co-op, Software Engineer<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
+| **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
 | **Veradigm** | Software Development Intern | Raleigh, NC | Dec&nbsp;11 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267)** |
 | **City of Eagan** | Geographic Information Systems Intern - GIS, Utilities | Eagan, MN | Dec&nbsp;8 | **[Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0)** |
 | **Uhaul** | Software Development Intern | Phoenix, AZ | Dec&nbsp;8 | **[Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023)** |
@@ -27,8 +29,9 @@
 | **Wabtec** | Software Engineering Co-op | Schenectady, NY | Oct&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016452226)** |
 | **Johnson & Johnson** | Technology IM R&D Co-op | Raritan, NJ | Oct&nbsp;15 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Technology-Off-Cycle-Co-Op_R-099204)** |
 | **Rivian** | Software Engineer Intern Co-op - Machine Learning Research - Perception | Palo Alto, CA | Oct&nbsp;15 | **[Apply](https://careers.rivian.com/jobs/33801?icims=1)** |
-| **Standard Aero** | Co-op, IT Analyst: Spring<br><sub>🎓 Current students (required)</sub> | Cincinnati, OH | Oct&nbsp;9 | **[Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10255)** |
+| **Standard Aero** | IT Analyst Co-op<br><sub>🎓 Current students (required)</sub> | Cincinnati, OH | Oct&nbsp;9 | **[Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10255)** |
 | **SoloPulse** | Software Engineer Intern/Co-op - Spring 2027<br><sub>🎓 Current students (required)</sub> | Peachtree Corners, GA | Oct&nbsp;8 | **[Apply](https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef)** |
+| **First Solar** | Software Engineer Intern (1st Shift) - Spring 2027<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **First Solar** | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Oct&nbsp;2 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163)** |
 | **Johnson & Johnson** | Software Engineer Co-op | Halethorpe, MD | Sep&nbsp;23 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Halethorpe-Maryland-United-States-of-America/Heart-Recovery-Software-R-D-Co-Op_R-101393)** |
 | **Rivian** | Software Engineer Co-op Intern - Enterprise Applications | Plymouth, MI | Sep&nbsp;22 | **[Apply](https://careers.rivian.com/jobs/33804?icims=1)** |
@@ -38,7 +41,6 @@
 | **SharkNinja** | Engineering & Technology Co-op Spring Opportunities (Jan-Jun 2027) | Needham, MA | Sep&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713854006)** |
 | **RTX** | Software Engineer Co-op - Winter/Spring 2027 | Cedar Rapids, IA | Sep&nbsp;16 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Co-op--Winter-Spring-2027-_01875464)** |
 | **Entegris** | IT Digital Operations & Supply Chain Data Co-op | Round Rock, TX | Sep&nbsp;9 | **[Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413)** |
-| **Pegasystems** | Software Engineer Intern, Platform Security - Spring 2027 | Waltham, MA | Sep&nbsp;5 | **[Apply](https://www.pega.com/about/careers/22704/software-engineer-intern-platform-security-spring-2027)** |
 | **The Exploration Company** | Software Intern - Software<br><sub>🎓 Current students (stated)</sub> | LA | Sep&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe/application?embed=true)** |
 | **Bosch** | Spring 2027 Key User - Supply Chain / Computer Science - Co-op | Summerville, SC | Aug&nbsp;25 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145511458)** |
 | **RTX** | Software Engineer Intern - Spring 2027 | Melbourne, FL | Aug&nbsp;17 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Software-Engineering-Intern--Spring-2027-_01864146)** |

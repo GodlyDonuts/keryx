@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **75 open roles** · newest first
 
-[All](../unscheduled.md) 2,951 &nbsp;·&nbsp; [💻 Software & IT](software.md) 850 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 565 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 676 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,971 &nbsp;·&nbsp; [💻 Software & IT](software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 570 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,7 +15,6 @@
 | **Identity Digital** | Associate Product Manager | Denver, CO | Dec&nbsp;26 | **[Apply](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply)** |
 | **Landis+Gyr** | Product Manager | Remote in USA | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/United-States-%28Remote%29-Product-Manager/1440735933/?ats=successfactors)** |
 | **Marketlab** | Product Management Specialist - New Product Development | Caledonia, MI | Dec&nbsp;26 | **[Apply](https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97)** |
-| **Hilco Vision** | Associate Product Manager | Mansfield, MA | Dec&nbsp;25 | **[Apply](https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad)** |
 | **HMSA** | Associate Technical Product Manager | Honolulu, HI | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406)** |
 | **IBM** | Entry Level Product Management | Poughkeepsie, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794)** |
 | **Duravant** | Technical Product Manager | Wood Dale, IL | Dec&nbsp;22 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1b9eb1b245fa27e0bb863025ec5d59f2/jobs/145652)** |
@@ -24,6 +23,7 @@
 | **Fifth Third Bank** | Digital Product Owner Associate | Cincinnati, OH | Dec&nbsp;18 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087)** |
 | **FieldPulse** | Associate Product Manager | Dallas, TX | Dec&nbsp;17 | **[Apply](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42)** |
 | **SciPlay** | Associate Product Manager | Austin, TX | Dec&nbsp;17 | **[Apply](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871)** |
+| **Anduril** | Product Manager New Grad | Washington, DC; Costa Mesa, CA | Dec&nbsp;16 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007)** |
 | **Cheiron** | Associate Product Manager - Technical | Los Altos, CA | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true)** |
 | **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | Dec&nbsp;16 | **[Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2)** |
 | **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | Dec&nbsp;16 | **[Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043)** |

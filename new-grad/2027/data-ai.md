@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🤖 Data & AI
 
-[← All listings](../../README.md) · **18 open roles** · newest first
+[← All listings](../../README.md) · **17 open roles** · newest first
 
-[All](../2027.md) 1,230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 921 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 84 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 49
+[All](../2027.md) 1,174 &nbsp;·&nbsp; [💻 Software & IT](software.md) 872 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,7 +17,6 @@
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Product Strategist Graduate (TikTok - Product - Business Analytics) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ae2781e829a3bada160552b?utm_campaign=Product%20Management&utm_source=1103) |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | Nov&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed)** |
-| **Further** | Graduate Program: Entry-Level AI/Data Engineer 2027 | Cleveland, Ohio | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002)** |
 | **Atlassian** | Machine Learning Engineer - 2027 Graduate | Seattle, WA | Sep&nbsp;24 | **[Apply](https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job)** |
 | **TikTok** | Machine Learning Engineer Graduate - Commerce Ads - 2027 Start | San Jose, CA | Aug&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7669711968024430853)** |
 | **TikTok** | Research Scientist - E-commerce Recommendation - LLM Applications - Global Frontier Tech Recruitment Program… | Seattle, WA | Jun&nbsp;15 | **[Apply](https://lifeattiktok.com/search/7629243930022267189)** |

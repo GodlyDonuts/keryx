@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,439 open roles** · newest first
+[← All listings](../../../README.md) · **1,448 open roles** · newest first
 
-[All](../../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 339 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,14 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Wabtec** | Transducer Manufacturing Engineering Co-Op | Waltham, MA | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015822086)** |
+| **AECOM** | Internship and Entry-Level Graduate Opportunities - ASCE Civil Engineering Career Fair | Philadelphia, PA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152725869)** |
+| **Base Power** | Mechanical Engineering Intern | Austin, TX | Sep&nbsp;30 | **[Apply](https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f)** |
+| **Burgess & Niple** | Roadway Design Civil Engineering Co-Op<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Sep&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4411468009)** |
+| **Northrop Grumman** | 2027 Mechanical Engineering Intern - Clearfield UT | United States-Utah-Clearfield | Sep&nbsp;30 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Clearfield/XMLNAME-2027-Mechanical-Engineering-Intern---Clearfield-UT_R10253458)** |
+| **RTX** | Systems Engineer - Intern- Onsite | US-MA-TEWKSBURY-TB3 | Sep&nbsp;30 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer---Intern--Onsite_01879053)** |
+| **Wabtec** | Controls Engineering Intern | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802916)** |
+| **Wabtec** | Mechanical Engineer Intern - New Product Development | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802516)** |
 | **Wabtec** | Mechanical Engineer Intern - Production Operations | Oak Creek, WI | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015802856)** |
 | **AECOM** | Civil Engineering Intern | Buffalo, NY | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152529489)** |
 | **AECOM** | Digital Engineering Intern - BIM – AECOM Hunt | Dallas, TX | Sep&nbsp;29 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152538940)** |
@@ -159,6 +167,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Wade Trim** | Engineer Summer Intern - #3020.04<br><sub>🎓 Current students (required)</sub> | Detroit, MI | Sep&nbsp;3 | **[Apply](https://jobs.lever.co/wadetrim/1168e521-7bca-4b02-8e83-a2d0c8c0497b)** |
 | **Wade Trim** | Engineer Summer Intern - #3022.34<br><sub>🎓 Current students (required)</sub> | Cleveland, OH | Sep&nbsp;3 | **[Apply](https://jobs.lever.co/wadetrim/bf9a1d71-a390-42f1-b13b-a1e7ccc3f181)** |
 | **Bosch** | Intern- Plastics Process Engineer | Albion, IN | Sep&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000147075639)** |
+| **Hermeus** | Structures/Mechanical Engineering Intern - Fall 2027<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000147092239)** |
 | **Intuitive Surgical** | Mechanical Engineering Intern | Sunnyvale, CA | Sep&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000147091674)** |
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
@@ -501,14 +510,5 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Global Infrastructure** | Transportation Engineering Intern | US / NY / New York - 322 Eighth Avenue | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Transportation-Engineering-Intern_6819)** |
 | **Global Infrastructure** | Transportation/Traffic Engineering Intern | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Transportation-Traffic-Engineering-Intern_6766)** |
 | **Globus Medical** | 2027 Co-Op & Internship, Project Engineer | Audubon, PA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/XMLNAME-2027-Co-Op---Internship--Project-Engineer_JR108109)** |
-| **Globus Medical** | Mechanical Engineering Co-op | Methuen, MA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Methuen-MA/Mechanical-Engineering-Co-op_JR108269)** |
-| **Globus Medical** | Project Engineer Co-op | Audubon, PA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Project-Engineer-Co-op_JR108097)** |
-| **Gorbel** | Manufacturing Engineer Co-Op | USA, Alabama, Pell City | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1)** |
-| **Gorbel** | Manufacturing Engineer Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1)** |
-| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2344-1)** |
-| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2343-1)** |
-| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2342-1)** |
-| **Graco** | Application Engineering Intern | Dexter, Michigan | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dexter-Michigan-USA/Application-Engineering-Intern_R0023513)** |
-| **Graco** | Engineering Technician Intern | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

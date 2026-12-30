@@ -1,19 +1,20 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **55 open roles** · newest first
+[← All listings](../../README.md) · **56 open roles** · newest first
 
-[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 609 &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **NIKSUN** | Junior Engineer, Product Mangement | Princeton, NJ | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103) |
 | **QuidelOrtho** | Informatics Solution Engineer | Texas | Dec&nbsp;29 | **[Apply](https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196)** |
+| **Supermicro** | Application Engineer | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2a00a78adab3bec5619a97?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Wyetech, LLC** | SWE2-Test Engineer | Annapolis Junction, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b0f0717b92357529f9201ca?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Clera** | Product Engineer | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b334e978e18639b54389687?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1fb3775db7d5b781939710?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **IBM** | Solution Engineer - Confluent | Lisle, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f2b3253dbcd7bb02c6ba?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **NIKSUN** | Junior Engineer, Product Mangement | Princeton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103) |
 | **Shield** | Engineer II, Integration - New Grad - 6202 | Arlington, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b337fb5266ae79a6dd7fe25?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Ballast Research** | Engineer | Washington, DC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3233fd4eb7c84abddac9c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27?utm_campaign=Software%20Engineering&utm_source=1103) |

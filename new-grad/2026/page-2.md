@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **615 open roles** · newest first
+[← All listings](../../README.md) · **609 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Wise** | Graduate Data Scientist | Austin, Texas | Nov&nbsp;10 | **[Apply](https://wise.jobs/job/graduate-data-scientist-in-austin-jid-4490)** |
-| **Johnson & Johnson** | Software Test Engineering Co-op (RLM) | Danvers, MA | Nov&nbsp;8 | **[Apply](https://www.careers.jnj.com/en/jobs/r-098669/software-test-engineering-co-op-rlm/)** |
-| **OnPay** | QA Analyst I | United States | Nov&nbsp;5 | **[Apply](https://careers.onpay.com/jobs/8674026-qa-analyst-i)** |
-| **Peraton** | Cloud Software Engineer 1 | Fort Meade, MD | Nov&nbsp;5 | **[Apply](https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false)** |
-| **Science and Technology Corporation (STC)** | Software Engineer | VA | Nov&nbsp;5 | **[Apply](https://stcnet.hua.hrsmart.com/hr/ats/Posting/view/446)** |
-| **Shield AI** | Electrical Engineer I, X-BAT (New Grad)<br><sub>🎓 Expected 2026 graduation (required)</sub> | Seattle, WA | Nov&nbsp;5 | **[Apply](https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6)** |
 | **Science and Technology Corporation (STC)** | Business Analyst | VA | Nov&nbsp;4 | **[Apply](https://stcnet.hua.hrsmart.com/hr/ats/Posting/view/430)** |
 | **Third Wave Systems** | Applications Engineer I | Eden Prairie, MN | Nov&nbsp;4 | **[Apply](https://apply.workable.com/third-wave-systems/j/D1853DED25)** |
 | **Columbia Technology Partners** | Software Engineer 1 | Alexandria, VA | Nov&nbsp;3 | **[Apply](https://ctpweb.isolvedhire.com/jobs/1897609)** |
@@ -27,6 +21,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Mfinite Consulting LLC** | Software Developer / Programmer – Contract (Raleigh, NC) | Raleigh, NC | Oct&nbsp;30 | **[Apply](https://mfinite-consulting-llc.careers-page.com/jobs/0319ea8b-c3db-411a-acc6-1d76563c5d1b)** |
 | **UtiliSave** | Forensic Regulatory Data Analyst | Remote in USA | Oct&nbsp;29 | **[Apply](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply)** |
 | **The Cadmus Group** | Jr. Full Stack Developer | United States | Oct&nbsp;28 | **[Apply](https://cadmusgroup.com/job/?job_id=2026-3255)** |
+| **SambaNova Systems** | Design Verification Engineer New Grad | San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004)** |
 | **SambaNova Systems** | Runtime Engineer New Grad | Austin, TX; San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004)** |
 | **Axle** | Data Scientist Fellow — Multi-Omics Analysis | Bethesda, MD | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/axle/jobs/5274583007)** |
 | **Axle** | Data Scientist Fellow, Bioinformatics and Image Analysis | Bethesda, MD | Oct&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/axle/jobs/5274579007)** |
@@ -58,7 +53,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Veterans in Healthcare** | Clinical Research Assistant I- IT | Boston, MA | Sep&nbsp;24 | **[Apply](https://www.veteransinhealthcare.com/job/clinical-research-assistant-i-it/)** |
 | **Freeform** | Manufacturing Engineer, CNC Machining (New Grad December 2026) | Los Angeles, CA (On-site) | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004026003)** |
 | **Mach Industries** | Dec 2026 New Graduate Engineer, Electrical / Avionics<br><sub>🎓 Graduating By Dec 2026 (required)</sub> | Huntington Beach, California | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4413291009)** |
-| **ZS** | Business Technology Solutions Associate | Chicago, IL; Princeton, NJ | Sep&nbsp;22 | **[Apply](https://jobs.zs.com/jobs/67648?icims=1)** |
 | **Trumid** | Integration - Product Management | New York City, NY | Sep&nbsp;18 | **[Apply](https://www.trumid.com/job/?gh_jid=7760382003)** |
 | **Motion Control** | Software Engineer I | Bellevue, WA | Sep&nbsp;17 | **[Apply](https://www.automate.org/career-center/job/uipath-srl-software-engineer-i-2)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000150223949-embedded-software-engineer-ii)** |
@@ -115,8 +109,8 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Litera** | Associate Software Engineer | Denver, CO | Aug&nbsp;6 | **[Apply](https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347)** |
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral)<br><sub>🎓 Expected Fall 2025 graduation (required)</sub> | Cape Canaveral, FL | Jul&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002)** |
-| **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;7 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
 | **BAE Systems** | Entry Level Software Engineer<br><sub>🇺🇸 US citizens only</sub> | Totowa, NJ | May&nbsp;4 | **[Apply](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer)** |
+| **Sigma Computing** | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | Apr&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003)** |
 | **Verkada** | Technical Support Engineer - University Graduate 2026 | San Mateo, CA United States | Aug&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007)** |
 | **Acclaim Technical Services** | Software Tester - 2026-0232 | Chantilly, VA | — | **[Apply](https://acclaimtechnicalservices.applytojob.com/apply/dUJebcOTwM/Software-Tester-20260232)** |
 | **GlobalFoundries** | 3D Heterogeneous Integration Engineer (2026 New College Graduate) | USA - New York - Malta | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/XMLNAME-3D-Heterogeneous-Integration-Design-Enablement-Engineer--2025-New-College-Graduate-_JR-2501678)** |

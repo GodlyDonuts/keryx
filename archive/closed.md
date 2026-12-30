@@ -1,6 +1,6 @@
 # Recently closed roles
 
-[← All listings](../README.md) · **9,177 closed roles**
+[← All listings](../README.md) · **9,012 closed roles**
 
 Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/jobs.json) and the monthly files in [closed](closed).
 
@@ -8,8 +8,50 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amazon** | Hardware Development Engineer Intern, Summer 2027 | Sunnyvale, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6acec8c2680c80c8753beb84?utm_campaign=1048&utm_source=git) |
+| **Architecture49 Inc.** | Geological Engineering Intern - Summer 2027 | Lakewood, CO | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6aa4c30b2ed333b4ea5c3eae?utm_campaign=1048&utm_source=git) |
+| **Atwell, LLC** | Civil Engineering Internship - Summer 2027 | Chicago, IL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b172d1dde7588c096cb0888?utm_campaign=1048&utm_source=git) |
+| **Avynera Studios** | Reliability Engineering Intern | Rochester, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33becf8a2fac6e2201af3e?utm_campaign=1048&utm_source=git) |
+| **Burns & McDonnell** | Electrical Engineering Intern - Transmission & Distribution, Substation (Vancouver) | Vancouver, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33b5808c97ce6de297612a?utm_campaign=1048&utm_source=git) |
+| **CareSource** | 2027 Summer Internship Program - IT Encounter modernization and Automation | United States | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3268194eb7c84abddacdf4?utm_campaign=1048&utm_source=git) |
+| **Cintas** | IT Intern - SAP OTC | Mason, OH | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b05529042f2a3d16e7bfd35?utm_campaign=1048&utm_source=git) |
+| **Complication** | AI Training Intern — Spring 2027 | Berkeley, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33c3558c97ce6de29763fa?utm_campaign=1048&utm_source=git) |
+| **Costa Farms** | 2027 Summer Internship - Analyst | Miami, FL 33170 | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6aa3bb8d4238ea18d430dcc2?utm_campaign=1067&utm_source=git) |
+| **Ericsson** | Digital Representation Research Intern | Santa Clara, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b296a988adab3bec56157bd?utm_campaign=1048&utm_source=git) |
+| **Freeleaps** | Software Developer Intern | United States | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33a8becf95b79b8de62e9b?utm_campaign=1079&utm_source=git) |
+| **HiArc** | Mechanical Engineering Intern-Summer 2027 | Merrimack, NH | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1b78a2b035ba90303872d4?utm_campaign=1048&utm_source=git) |
+| **Hitachi Energy** | 2027 Summer Engineering Intern - Raleigh | Raleigh, NC | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a892f6225fc4e7ae3db31a9?utm_campaign=1048&utm_source=git) |
+| **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b16e2399f42096f7bd8ff15?utm_campaign=1048&utm_source=git) |
+| **iCapital** | Platform Infrastructure - Summer 2027 Intern | New York, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b17237fbacfefb9f725ccab?utm_campaign=1048&utm_source=git) |
+| **ID Logistics US** | Intern, Industrial Engineering | West Jefferson, OH | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6ae3aa5ad45dc30fb7d2b7e6?utm_campaign=1048&utm_source=git) |
+| **InterDigital, Inc.** | Ph.D. Intern, 6G RAN Research | Melville, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2975218c05d77f41271992?utm_campaign=1048&utm_source=git) |
+| **KLA** | Electrical Engineering Intern | Milpitas, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1747aa846376c5e53ca51c?utm_campaign=1048&utm_source=git) |
+| **Marmon Foodservice Technologies** | M365 SharePoint Engineer-Intern | Chicago, IL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b172ccfcdbb1ec8fa4ac558?utm_campaign=1048&utm_source=git) |
+| **Meijer** | Data Science Intern - Summer 2027 | Grand Rapids, MI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2da5141ed0bb0535071d54?utm_campaign=1066&utm_source=git) |
+| **Meta** | Research Scientist Intern, Feed Recommendations (PhD) | Bellevue, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6ada88ab03d2da7528916613?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Intelligent Camera Systems (PhD) | Redmond, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afb62097f9ead6668ea1bc2?utm_campaign=1048&utm_source=git) |
+| **Nexiora Holdings** | Entry Level Engineering Intern | New York City metropolitan area | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33be3d7705faf5cbe8af84?utm_campaign=1048&utm_source=git) |
+| **Nexora Solutions** | Manufacturing Engineering Intern | Franklin, MA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33b60b266ae79a6dd8058e?utm_campaign=1048&utm_source=git) |
+| **Novo Nordisk** | Structural Engineering Internship - 2027 | Los Angeles, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b16e2450e5f00f17d06872d?utm_campaign=1048&utm_source=git) |
+| **Parker Hannifin** | Fall 2026: Manufacturing Engineer Internship (Parker HAF - Triad Dr) | Greensboro, NC | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afdb878f3e7976cc6108118?utm_campaign=1048&utm_source=git) |
+| **Parker Hannifin** | Fall 2026: Manufacturing Engineer Internship (Parker HAFD - Triad Dr) | Greensboro, NC | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6af1d9151116f6f0a0762efa?utm_campaign=1048&utm_source=git) |
+| **Parker Hannifin** | Intern Product Development | Fort Worth, TX | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6adf6673065c4e77efaf724e?utm_campaign=1048&utm_source=git) |
+| **Parker Hannifin** | Manufacturing Engineer Internship | Glendale, AZ | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b173473b9f85466568f442b?utm_campaign=1048&utm_source=git) |
+| **Precision Castparts** | Spring 2027 Mechanical Engineering Co-op Assignment | Douglas, GA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33a0d7cf95b79b8de62e14?utm_campaign=1048&utm_source=git) |
+| **Snohomish County PUD** | Summer Engineer Intern | Everett, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1c60952e69ff207dfbb69a?utm_campaign=1048&utm_source=git) |
+| **StructaLink Group** | Firmware & Software Test Intern | Mequon, WI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33a1cecf95b79b8de62e1a?utm_campaign=1079&utm_source=git) |
+| **Torentify** | Software Engineer (Desktop/Web) | Canoga Park, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33bcd48a2fac6e2201aec2?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **TowneBank** | Summer Intern - Technology Systems Engineering | Suffolk, Virginia | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b16ccea0e5f00f17d0678fa?utm_campaign=1048&utm_source=git) |
+| **TTM Technologies** | Mechanical Engineering Intern - Summer 2027 | Santa Ana, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1b25b48bc4b81ca059f624?utm_campaign=1048&utm_source=git) |
+| **TTM Technologies** | Mechanical Engineering Intern - Summer 2027 | Syracuse, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b32bff6241a73c892d4ceca?utm_campaign=1048&utm_source=git) |
+| **UPS** | 2027 Summer Engineering Intern | Orlando, FL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afc53d1755d7cdf657ffc8b?utm_campaign=1048&utm_source=git) |
+| **UPS** | 2027 Summer Engineering Intern | Earth City, MO | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afc5fe740b855eb290ca580?utm_campaign=1048&utm_source=git) |
+| **UPS** | 2027 Summer Engineering Intern | Little Rock, AR | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afc447f7df9c4ceafeb8f63?utm_campaign=1048&utm_source=git) |
+| **Vexra Engineering** | Remote Support Engineer Intern | Mayfield Heights, OH | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33c5968a2fac6e2201b18c?utm_campaign=1048&utm_source=git) |
+| **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b175287846376c5e53cac11?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Structural Engineering Intern- Summer 2027 | Raleigh, NC | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6af23db662fb9f5fcd8960bd?utm_campaign=1048&utm_source=git) |
+| **Zotec Partners** | Information Security Intern - Summer 2027 | Carmel, IN | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33c1d58c97ce6de29763b4?utm_campaign=1048&utm_source=git) |
 | **Acorn Product Development** | Mechanical Engineer Co-Op - Waltham, MA (Jan-June) | Waltham, MA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1c2816c556152b40920cac?utm_campaign=1048&utm_source=git) |
-| **AE2S (Advanced Engineering and Environmental Services, LLC)** | Civil Engineering Internship - Summer 2027 | Bismarck, ND | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a95a752f28891320e85cf02?utm_campaign=1048&utm_source=git) |
 | **AE2S (Advanced Engineering and Environmental Services, LLC)** | Process Engineering Technician Internship | Maple Grove, Minnesota | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ad6b4023dc655658d8e88d7?utm_campaign=1048&utm_source=git) |
 | **Akona Process Solutions** | Engineering Intern/Quality | Monroe, NC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ba5a253dbcd7bb02b411?utm_campaign=1048&utm_source=git) |
 | **AMH** | IT Security Intern | Las Vegas, NV | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f218253dbcd7bb02c660?utm_campaign=1048&utm_source=git) |
@@ -32,6 +74,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **ByteDance** | Applied Research Intern - AI Safety Security - Global Frontier Tech Recruitment Program - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1fe4048c0267a494461c2c?utm_campaign=1048&utm_source=git) |
 | **ByteDance** | Research Intern (AI Infra Compute) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b1fc7de4ae9a950287ba9b1?utm_campaign=1048&utm_source=git) |
 | **CalPortland** | Reliability Engineer Intern | Rillito, AZ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3303c64eb7c84abddb39bc?utm_campaign=1048&utm_source=git) |
+| **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Dec&nbsp;28 | **[Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786)** |
 | **Chartway Credit Union** | Summer Internship - Core Developer | Virginia Beach, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7af21edfd7030e5f454e?utm_campaign=1048&utm_source=git) |
 | **Chartway Credit Union** | Summer Internship - IT System Administrator | South Jordan, UT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7af4baa602310700ce3d?utm_campaign=1048&utm_source=git) |
 | **City of Marion, Iowa** | Engineering Tech Intern (2027) | Marion, IA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ae95a1c613142a3bb811?utm_campaign=1048&utm_source=git) |
@@ -88,6 +131,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Legrand** | Mechanical Engineering Intern | West Hartford, CT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6af2207a0cb834dad9323fa4?utm_campaign=1048&utm_source=git) |
 | **LJC** | Commissiong Engineer Intern | St. Louis, MO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32df1b4eb7c84abddb2f0e?utm_campaign=1048&utm_source=git) |
 | **LJC** | Quality Engineer Intern | St. Louis, MO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32df1e2b2cc6cccfe7ea2c?utm_campaign=1048&utm_source=git) |
+| **Meow** | Software Engineer - December 2026 Graduates | New York City, NY | Dec&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f)** |
 | **Meta** | Research Scientist Intern, AI Core Machine Learning (PhD) | Sunnyvale, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6af29806d622b1b75451a77d?utm_campaign=1048&utm_source=git) |
 | **Meta** | Research Scientist Intern, AI Core Machine Learning (PhD) | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b0df359c5b0bc4826240286?utm_campaign=1048&utm_source=git) |
 | **Meta** | Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD) | Bellevue, WA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adbbe0bc5c64fa3d9cb0f08?utm_campaign=1048&utm_source=git) |
@@ -99,6 +143,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **North Carolina Department of Agriculture and Consumer Services** | Summer Engineering Internship - White Bear Lake | White Bear Lake, MN | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32ffb5241a73c892d4e2dc?utm_campaign=1048&utm_source=git) |
 | **Oak Ridge National Laboratory** | R&D Associate - Robotics and Navigation | Oak Ridge, TN | Dec&nbsp;28 | **[Apply](https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors)** |
 | **Oceaneering** | Electrical Engineer 1 | Houston, TX | Dec&nbsp;28 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218)** |
+| **OptimusFox** | Data Scientist | United States | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b328c36253dbcd7bb028cde?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Palmer Foundry** | Industrial/Process Engineering Intern | Palmer, MA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3267624eb7c84abddacdc8?utm_campaign=1048&utm_source=git) |
 | **Parallax Space** | Summer Engineer Intern | Denver, CO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33431a8e18639b5438951e?utm_campaign=1048&utm_source=git) |
 | **Path Forward IT** | Support Engineer I Intern | Columbus, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b323822253dbcd7bb025b5f?utm_campaign=1048&utm_source=git) |
@@ -166,8 +211,10 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **ATI** | Summer 2027 Intern - Process Engineer (Coil Product) | Vandergrift, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad11a08a4f99fef81941da0?utm_campaign=1048&utm_source=git) |
 | **ATI** | Summer 2027 Intern - Process Engineer (Melt) | Lockport, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adba7dd46a8cabdc1ff40e5?utm_campaign=1048&utm_source=git) |
 | **ATI** | Summer 2027 Intern - Product Engineer (Coil Product) | Natrona Heights, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adba7dc9e3e874dbfba1100?utm_campaign=1048&utm_source=git) |
+| **BAE Systems** | Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems | Iowa | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa15bf92f936e4a53dab61d?utm_campaign=1079&utm_source=git) |
 | **Burns & McDonnell** | Energy & Utility Analyst Intern - 1898 & Co. (Kansas City) | Kansas City, MO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3137f0a1c613142a3b512f?utm_campaign=1048&utm_source=git) |
 | **ByteDance** | AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2d511cfd1407e7fe130b?utm_campaign=1079&utm_source=git) |
+| **ByteDance** | AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer | Seattle, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3123bea1c613142a3b4feb?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | GPU/AI Application Platform Engineer Intern (Server Platform) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6affeb9ae0dc96195927ed58?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Research Intern (AI-Native Databases) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b112b3e277b2b5c22f4b065?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Research Intern (ByteBrain-AIOps) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aea0ebd913589212b1f2be9?utm_campaign=1079&utm_source=git) |
@@ -178,7 +225,6 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Celestica** | Student Intern, Software & Hardware Engineer | Austin, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afac817948d1faa554e0d40?utm_campaign=1048&utm_source=git) |
 | **Charter Steel** | Controls Engineer Intern (Summer 2027) | Shawano, WI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac0448b8ff3fb9b3bc7b7bc?utm_campaign=1048&utm_source=git) |
 | **Diversified Energy Company** | 2027 Summer Intern- Engineer (Appalachia) | Charleston, WV | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad2db25f04335fc70ed7e2e?utm_campaign=1048&utm_source=git) |
-| **Duolingo** | Data Scientist, Intern (PhD) | Pittsburgh, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad13241256e49282e6535a7?utm_campaign=1066&utm_source=git) |
 | **Enervexa PowerLabs** | Electrical Engineering Intern | Milpitas, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b312fe42b2cc6cccfe7737f?utm_campaign=1048&utm_source=git) |
 | **Garver** | Electrical Engineering Intern | Harlingen, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a6915ce5d01972698ee6603?utm_campaign=1048&utm_source=git) |
 | **General Motors** | 2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD) | Sunnyvale, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abf25828ff3fb9b3bc77715?utm_campaign=1048&utm_source=git) |
@@ -227,8 +273,11 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Novalyft Media** | Associate Product Analyst | Austin, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3151fd241a73c892d465c0?utm_campaign=Product%20Management&utm_source=1103) |
 | **NVIDIA** | NVIDIA 2027 Internships: Computer Architecture | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b073a622c2b1d2eebe13576?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Verification | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b073a3d2c2b1d2eebe1354f?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | NVIDIA 2027 Summer Internships: Ph.D. Engineering | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b124ded085aa0770a9335e4?utm_campaign=1079&utm_source=git) |
 | **NVIDIA** | PhD Research Intern, Embodied and Agentic AI - 2027 | Santa Clara, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b0770b008b131a5c657a938?utm_campaign=1048&utm_source=git) |
+| **OceanFirst Bank** | Department Intern - Data and Engineering | Red Bank, NJ | Dec&nbsp;27 | **[Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700)** |
 | **Palantir Technologies** | Software Engineer, Internship - Defense Tech | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a51c8bfae4052672fe9acff?utm_campaign=1079&utm_source=git) |
+| **Palantir Technologies** | Software Engineer, Internship - Infrastructure | Palo Alto, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a4b615b6189f64e437eec95?utm_campaign=1079&utm_source=git) |
 | **Powell** | Electrical Engineering Intern | Houston, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31a8d94eb7c84abddabfbc?utm_campaign=1048&utm_source=git) |
 | **Powell** | Manufacturing Engineering Intern | Northlake, IL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31a8db4eb7c84abddabfbd?utm_campaign=1048&utm_source=git) |
 | **Powell** | Mechanical Engineering Intern | Houston, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b31a8db2b2cc6cccfe77b56?utm_campaign=1048&utm_source=git) |
@@ -238,8 +287,6 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Precision Castparts** | Spring 2027 Engineering Co-op | Wickliffe, OH | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1b998933da2cbc90ec8afe?utm_campaign=1048&utm_source=git) |
 | **Qualcomm** | Multiple roles in Machine Learning & Deep Learning NeurIPS 2026 | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af620ef80054650a5e7c45e?utm_campaign=1048&utm_source=git) |
 | **Rivian** | Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op) | Palo Alto, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abd3f4d372c01f6cd71f251?utm_campaign=1079&utm_source=git) |
-| **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b30f12ca1c613142a3b4d44?utm_campaign=1079&utm_source=git) |
-| **SambaNova** | AI Performance Engineer Intern | Austin, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b070e976c5083822fdc647c?utm_campaign=1048&utm_source=git) |
 | **Serco** | Summer and Winter 2027 Naval Engineering Intern - U.S. Navy Programs | Washington, DC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b1a2cc54d6c2f815f48b030?utm_campaign=1048&utm_source=git) |
 | **Shield** | 2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541) | San Diego, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63d51465de0d45f8618a?utm_campaign=1048&utm_source=git) |
 | **Shield** | June 2027 Co-Op - Electrical Engineering Inter | Dallas, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afa63d85c0a9086f3616887?utm_campaign=1048&utm_source=git) |
@@ -268,6 +315,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Thornton Tomasetti** | Structural Engineer Intern | Philadelphia, PA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abe79b34ac55253f5d60be4?utm_campaign=1048&utm_source=git) |
 | **TikTok USDS Joint Venture** | Machine Learning Engineer Intern (Recommendations and Search) - 2027 Summer | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abedefd372c01f6cd726416?utm_campaign=1048&utm_source=git) |
 | **TikTok USDS Joint Venture** | Machine Learning Engineer Intern (Recommendations and Search) - 2027 Summer | Seattle, WA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abedefd8ff3fb9b3bc7664b?utm_campaign=1048&utm_source=git) |
+| **Tractian** | Software Engineering Intern | Atlanta, GA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a84efe2e12474455273d2e5?utm_campaign=1079&utm_source=git) |
 | **TruStage** | Information Technology - Application Development Internship (hybrid) | Madison, WI | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa18b2d0ffb3d4fea6b549f?utm_campaign=1079&utm_source=git) |
 | **UCAR - The University Corporation for Atmospheric Research** | 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship | Boulder, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b0e056339539c788e6de5a8?utm_campaign=1048&utm_source=git) |
 | **Ulteig** | Summer 2027 Civil Engineer Intern- Renewables | Greenwood Village, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa1b19d2f936e4a53dad841?utm_campaign=1048&utm_source=git) |
@@ -338,6 +386,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Gridmatic** | Energy Systems Research Engineer Intern | Cupertino, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af661ba79862a378dcf34e5?utm_campaign=1048&utm_source=git) |
 | **Haag, a Salas O'Brien Company** | Electrical Engineering Intern (Summer 2027) | Newton, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1aa92ef23570cae245831?utm_campaign=1048&utm_source=git) |
 | **Haag, a Salas O'Brien Company** | Mechanical Engineering Intern (Spring 2027) | Uniontown, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af5ee088cc703bba47ae25d?utm_campaign=1048&utm_source=git) |
+| **Hach** | Firmware Engineer | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **HDR** | Electrical Engineering Intern | Atlanta, GA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad46a0425289a0b3bf5cf3f?utm_campaign=1048&utm_source=git) |
 | **HDR** | Engineering Intern | Lander, WY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ab5a1534873fd3fd852b327?utm_campaign=1048&utm_source=git) |
 | **HDR** | Engineering Intern | Bismarck, ND | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa856222ed333b4ea5ceb74?utm_campaign=1048&utm_source=git) |
@@ -345,6 +394,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **HDR** | Engineering Intern | Gillette, WY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa8562482e82a31997c5364?utm_campaign=1048&utm_source=git) |
 | **HDR** | Engineering Intern | Rapid City, SD | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa85624654b2a9424cfc174?utm_campaign=1048&utm_source=git) |
 | **Horizon Lane** | Reliability Engineering Intern | Rochester, New York Metropolitan Area | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b303f96253dbcd7bb023c1d?utm_campaign=1048&utm_source=git) |
+| **Huntington Ingalls Industries** | Software Engineer Intern | Columbia, MD | Dec&nbsp;26 | **[Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-%28Multiple-Levels%29-30069-Mary/1425423000/?ats=successfactors)** |
 | **Hydromenta Systems** | Facilities Engineering Intern | Andover, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2fdbbb76ff64cd1eb499a8?utm_campaign=1048&utm_source=git) |
 | **IBM** | AI Native Systems Research Scientist Intern 2027 | Yorktown Heights, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aea45d1440b469a1c0ac613?utm_campaign=1048&utm_source=git) |
 | **IBM** | AI Software Engineer Intern 2027 | Poughkeepsie, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ae4c71977c09cb3bd4ae936?utm_campaign=1048&utm_source=git) |
@@ -381,6 +431,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Midrex Technologies, Inc.** | Intern - Engineering: Mechanical Engineering | Charlotte, North Carolina | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af7233882422864006420ce?utm_campaign=1048&utm_source=git) |
 | **Mission Technologies, a division of HII** | Engineering Intern | Syracuse, New York | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1c96c2f936e4a53dae1cd?utm_campaign=1048&utm_source=git) |
 | **Mission Technologies, a division of HII** | Software Engineer Intern (Multiple Levels) - 30069 | Columbia, Maryland | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1247e0cb4e76ecee63ee1b?utm_campaign=1079&utm_source=git) |
+| **Mission Technologies, a division of HII** | Software Test Engineer, Associate (Engineer Software Quality 1) - 29972 | Columbia, Maryland | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af861c2cb5a5d4a77fcbbc3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Emerging Trends & Technology) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168ba500b01124c77c7bc?utm_campaign=1048&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Information Security Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1631b0ffb3d4fea6b481d?utm_campaign=1048&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Payments AI Engineer) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168692f936e4a53dab860?utm_campaign=1048&utm_source=git) |
@@ -392,6 +443,7 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **Navy Federal Credit Union** | Summer Associate Internship (Technical Risk Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1684fef23570cae243acc?utm_campaign=1048&utm_source=git) |
 | **Navy Federal Credit Union** | Summer Associate Internship (Technology Operations Analyst) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa168bfef23570cae243adc?utm_campaign=1048&utm_source=git) |
 | **Nortek Data Center Cooling** | Engineering Intern | Oklahoma City, OK | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1c7dc2f936e4a53dae10d?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027 | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1239dfd9699dd7c0d9286a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware ASIC Design | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a246c5083822fdc8022?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Design for Test (DFT) | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a4afbcb892eea5e19cf?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | NVIDIA 2027 Internships: Hardware Engineering | Santa Clara, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b073a6f20135524ca72b10f?utm_campaign=1048&utm_source=git) |
@@ -456,55 +508,3 @@ Showing the 500 most recently posted. The rest are in [data/jobs.json](../data/j
 | **WSP in the U.S.** | Civil Engineering Intern- Summer 2027 | Onalaska, WI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aff71de6f4ca73dfeb442ee?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Civil Engineering Intern- Summer 2027 | Worcester, MA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abc281fb23c6fb2b81a5925?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Civil/Structural Engineering (Substation) Intern - Summer 2027 | Billings, MT | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa86db82ed333b4ea5cf650?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering (Generation) Intern - Summer 2027 | Overland Park, KS | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa18181500b01124c77cebb?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Electrical Engineering Intern - Summer 2027 | Arlington, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1dd98500b01124c77f6c1?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Structural Engineering (Substation) Intern - Summer 2027 | Lake Oswego, OR | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ac6967f372c01f6cd73e0ef?utm_campaign=1048&utm_source=git) |
-| **WSP in the U.S.** | Structural Engineering Intern - Summer 2027 | San Diego, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aff38b897dcc4fc8dca9f06?utm_campaign=1048&utm_source=git) |
-| **X, The Moonshot Factory** | 2027 PhD Residency - Process Modeling Engineer (Early Stage Project) | Mountain View, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1c75425ce7b69084d9df2f?utm_campaign=1048&utm_source=git) |
-| **Yazaki North America** | Cyber Security Intern | Canton, MI | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b135e018871bada0e282334?utm_campaign=1048&utm_source=git) |
-| **Zekelman Industries** | Intern, Quality Systems & Assurance | Chandler, AZ | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6abee6a9d9621c5b28392471?utm_campaign=1048&utm_source=git) |
-| **Aether Field** | Master Data Management Intern | Boston, MA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e71c64eb7c84abdda8428?utm_campaign=1048&utm_source=git) |
-| **Allen Institute** | Summer Intern – Brain Science: From Cell Types to Circuits: AI and Computational Connectomics | Seattle, WA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2eb2a8253dbcd7bb021d01?utm_campaign=1048&utm_source=git) |
-| **Allen Institute** | Summer Intern – Brain Science: From Genes to Cell Types: AI and Computational Genomics | Seattle, WA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2eb2a7253dbcd7bb021d00?utm_campaign=1048&utm_source=git) |
-| **American Honda Motor Company, Inc.** | Information Technology/Data Analytics Co-op/Intern - Fall 2027 | Marysville, OH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2f32f0a1c613142a3b2c8c?utm_campaign=1048&utm_source=git) |
-| **American Industrial Transport - AITX** | Technology - Software Development & QA Internship | St. Charles, MO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126a2fcb4e76ecee63f9f9?utm_campaign=1079&utm_source=git) |
-| **American Industrial Transport - AITX** | Technology- Data & Analytics Internship | St. Charles, MO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126a30085aa0770a933eff?utm_campaign=1066&utm_source=git) |
-| **Applied Materials** | 2027 Summer Electrical Engineer Intern- Master's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ae8e64503f4a1104b2578d7?utm_campaign=1048&utm_source=git) |
-| **Arcadis** | Water Engineer Intern | Syracuse, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a9f15672c964816f65ef3a0?utm_campaign=1048&utm_source=git) |
-| **Arcadis** | Water Engineer Intern | Phoenix, AZ | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ada621c4c3adc437cecc468?utm_campaign=1048&utm_source=git) |
-| **Arcadis** | Water Engineer Intern | Wakefield, MA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2979f86b78cb6383711ee7?utm_campaign=1048&utm_source=git) |
-| **Arcadis** | Water Engineer Intern | Guaynabo, PR | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b25be1b14df4cb6e63c71a8?utm_campaign=1048&utm_source=git) |
-| **Arch Insurance Group Inc.** | Data and Analytics Intern | Farmington, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1d365cbe37db81c2bc9e3e?utm_campaign=1066&utm_source=git) |
-| **Areté** | Science & Software Development Intern | Falls Church, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e5d1c4eb7c84abdda8291?utm_campaign=1048&utm_source=git) |
-| **Arkansas Blue Cross and Blue Shield** | Data Engineer Intern | Little Rock, AR | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11e1edd9699dd7c0d8fb5f?utm_campaign=1048&utm_source=git) |
-| **Arm** | Intern, Research Scientist, AI | Seattle, Washington | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af5ee1680054650a5e7a347?utm_campaign=1048&utm_source=git) |
-| **ASML** | Internship - Engineer (Mechanical/Industrial) | Wilton, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0defee621caf01dbda003a?utm_campaign=1048&utm_source=git) |
-| **ASML** | Internship - Mechanical Engineer | Wilton Center, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2ea8864eb7c84abdda89c2?utm_campaign=1048&utm_source=git) |
-| **ASML** | Internship-Operational Efficiency Engineer | San Diego, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b0f82eba4a88ed18814d05e?utm_campaign=1048&utm_source=git) |
-| **Astera Labs** | Product Applications Engineer Intern (Custom Silicon) | San Jose, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2ed02d2b2cc6cccfe748af?utm_campaign=1048&utm_source=git) |
-| **ATCS** | Transportation Design Engineering Intern - Summer 2027 | Herndon, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b16bee41b008128d0cd2283?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Continuous Improvement Engineering Intern III (Summer 2027) Merrimac, NH | Merrimac, NH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afe298af3e7976cc610ca55?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Cryogenics Engineering Intern, Summer 2027 | Broomfield, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09d308aaf0c31c7c9702a0?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Manufacturing Engineering Intern II, Summer 2027 | Austin, TX | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afe296af3e7976cc610c9fe?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Mechanical Design Engineering Intern, Summer 2027 | Boulder, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09cb675f0c27a3a3ceccd7?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Optics Engineering - Payload Assembly Integration and Test Engineering Intern, Summer 2027 | Broomfield, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09c196b80cc2b409d858c7?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Satellite Communications (RF) Engineering Intern, Summer 2027 | Broomfield, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b09c15d62c6023db3022733?utm_campaign=1048&utm_source=git) |
-| **BAE Systems** | Systems Engineering Internship - Summer 2027 | Hudson, NH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af5d09180054650a5e791a4?utm_campaign=1048&utm_source=git) |
-| **Benesch** | Structural Bridge Engineering Internship | Cincinnati, OH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a7f3a4fe2030208f276c8ed?utm_campaign=1048&utm_source=git) |
-| **Benesch** | Structural Bridge Engineering Internship | Omaha, NE | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b12624e085aa0770a933a5f?utm_campaign=1048&utm_source=git) |
-| **Black & Veatch** | Civil Engineer Intern - Water (South Central Region) | Kansas City, MO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afb70b7c96cba79575bef94?utm_campaign=1048&utm_source=git) |
-| **Bloom Energy** | Manufacturing Engineering Intern | Newark, DE | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11e7f9cb4e76ecee63c234?utm_campaign=1048&utm_source=git) |
-| **Blue Ventis** | Manufacturing Process Engineering Intern | Decatur, AL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e73ffa1c613142a3b1dbc?utm_campaign=1048&utm_source=git) |
-| **Bray International, Inc.** | Engineering Intern | Houston, TX | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a9edc3b352f093fc756cf9e?utm_campaign=1048&utm_source=git) |
-| **Burns & McDonnell** | Civil Engineering Intern - Transmission & Distribution, Distribution Modernization (Denver) | Denver, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e993f253dbcd7bb021a67?utm_campaign=1048&utm_source=git) |
-| **Burns & McDonnell** | Civil Engineering Intern - Transmission & Distribution, Transmission (Denver) | Denver, CO | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e99412b2cc6cccfe744a3?utm_campaign=1048&utm_source=git) |
-| **Burns & McDonnell** | Civil/Structural Engineering Intern - Transmission & Distribution, Substation (Phoenix) | Phoenix, AZ | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e993e76ff64cd1eb48086?utm_campaign=1048&utm_source=git) |
-| **Burns & McDonnell** | Civil/Structural Engineering Intern - Transmission & Distribution, Transmission (Orlando) | Orlando, FL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e993f2b2cc6cccfe744a2?utm_campaign=1048&utm_source=git) |
-| **ByteDance** | Backend Development Engineer Intern (Infrastructure Platform Delivery) - 2027 Summer | San Jose, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2778968adab3bec560fccf?utm_campaign=1079&utm_source=git) |
-| **ByteDance** | GPU/AI Application System Software Engineer Intern (System Technologies and Engineering) - 2027 Summer | San Jose, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b1b27e44bab701e690cc277?utm_campaign=1079&utm_source=git) |
-| **ByteDance** | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | Seattle, WA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b250de4b389ac6326abebf7?utm_campaign=1079&utm_source=git) |
-| **Cair Health** | Software Engineering Intern | United States | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e3ad72b2cc6cccfe73c7e?utm_campaign=1079&utm_source=git) |
-| **Celestica** | Student Intern, Software Testing | Austin, TX | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afac8249f4a6de7cc397e33?utm_campaign=1079&utm_source=git) |
-| **City of New York** | Bureau of Bridges - Civil Engineer Intern | New York, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e53bb241a73c892d42ef6?utm_campaign=1048&utm_source=git) |
-| **CliquePrize - Local Giveaway Marketing for Small Businesses** | Backend Software Engineer Intern – AutoDialer, API & Systems Integration | United States | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2ee82576ff64cd1eb48763?utm_campaign=1079&utm_source=git) |

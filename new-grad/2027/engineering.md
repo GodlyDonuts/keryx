@@ -1,8 +1,8 @@
 # 2027 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **111 open roles** · newest first
+[← All listings](../../README.md) · **110 open roles** · newest first
 
-[All](../2027.md) 1,230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 921 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 84 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 49
+[All](../2027.md) 1,174 &nbsp;·&nbsp; [💻 Software & IT](software.md) 872 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 48
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,7 +13,6 @@
 | **TikTok** | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83c46c9b859b2277670aa6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **TikTok** | Solutions Engineer Graduate (Advertisement Team) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83a8493eeac101cfaa1199?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
-| **Anduril** | 2027 New Grad Optical Engineer | Waltham, Massachusetts | Nov&nbsp;30 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |
 | **Relativity Space** | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California | Nov&nbsp;24 | **[Apply](https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002)** |

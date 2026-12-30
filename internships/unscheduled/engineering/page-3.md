@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,439 open roles** · newest first
+[← All listings](../../../README.md) · **1,448 open roles** · newest first
 
-[All](../../unscheduled.md) 3,923 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 401 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 339 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 31 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 809
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,15 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Globus Medical** | Mechanical Engineering Co-op | Methuen, MA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Methuen-MA/Mechanical-Engineering-Co-op_JR108269)** |
+| **Globus Medical** | Project Engineer Co-op | Audubon, PA | — | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Project-Engineer-Co-op_JR108097)** |
+| **Gorbel** | Manufacturing Engineer Co-Op | USA, Alabama, Pell City | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-Alabama-Pell-City/Manufacturing-Engineer-Co-Op_REQ-2026-2372-1)** |
+| **Gorbel** | Manufacturing Engineer Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Manufacturing-Engineer-Co-Op_REQ-2026-2371-1)** |
+| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2344-1)** |
+| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2343-1)** |
+| **Gorbel** | Mechanical Engineering Co-Op | USA, New York, Victor | — | **[Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2342-1)** |
+| **Graco** | Application Engineering Intern | Dexter, Michigan | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dexter-Michigan-USA/Application-Engineering-Intern_R0023513)** |
+| **Graco** | Engineering Technician Intern | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Rogers, Minnesota, USA (David Koch Center) | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611)** |
 | **Graco** | Manufacturing Engineering Co-op (January - August 2027) | Dayton, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612)** |
 | **Graco** | Manufacturing Engineering Co-Op (January - August 2027) | Anoka, Minnesota | — | **[Apply](https://graco.wd501.myworkdayjobs.com/graco_careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507)** |

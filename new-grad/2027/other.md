@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔬 Research & business
 
-[← All listings](../../README.md) · **49 open roles** · newest first
+[← All listings](../../README.md) · **48 open roles** · newest first
 
-[All](../2027.md) 1,230 &nbsp;·&nbsp; [💻 Software & IT](software.md) 921 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 84 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2027.md) 1,174 &nbsp;·&nbsp; [💻 Software & IT](software.md) 872 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -19,7 +19,6 @@
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Massachusetts - Boston | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec)** |
 | **Veeva Systems** | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Wisconsin - Madison | Dec&nbsp;11 | **[Apply](https://jobs.lever.co/veeva/cba5ee70-2c9c-47d3-9604-0fefe7d557b1)** |
 | **Base Power** | Member Experience (New Grad)<br><sub>🎓 Graduating 2025–2027 (stated)</sub> | Austin, TX | Dec&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a)** |
-| **Further** | Graduate Program: Entry Level Analyst 2027 | Cleveland, Ohio | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002)** |
 | **Affirm** | Capital Markets Specialist I, Early Career<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York, New York | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003)** |
 | **Affirm** | Internal Auditor I, Early Career<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York, New York | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003)** |
 | **Momentum** | 2027 Launch Graduate Program: Associate Recruiting Coordinator<br><sub>🎓 Graduating Winter 2026–Spring 2027 (stated)</sub> | Dallas, Texas | Nov&nbsp;17 | **[Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8947897002)** |

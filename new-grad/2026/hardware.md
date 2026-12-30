@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **26 open roles** · newest first
+[← All listings](../../README.md) · **27 open roles** · newest first
 
-[All](../2026.md) 615 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 136 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 5 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 152
+[All](../2026.md) 609 &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,7 +14,6 @@
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **SpaceX** | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Dec&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9001001002)** |
 | **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Hach** | Firmware Engineer | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Apogee Research, LLC** | Embedded Software Engineer | Arlington, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126da716fb26a9adf310de?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **John Deere** | Part-Time Student - Software Engineer, Embedded OS - Cary, NC | Cary, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b128e25ceef8eadd2d753fe?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **General Atomics** | Embedded Software Developer, Avionics | Poway, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -22,10 +21,12 @@
 | **MatX** | Firmware Engineer - Platform & Board Management | Mountain View, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | Dec&nbsp;23 | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply)** |
 | **Symetra** | Associate Electronic Data Exchange Analyst | United States | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c59138933287d37339a05?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Motorola Solutions** | Embedded Software Engineer | Schaumburg, IL | Dec&nbsp;15 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727)** |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
 | **Yaskawa America, Inc. - Drives & Motion Division** | Embedded Software Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/8a2317d2-a61e-4259-a857-722d164a211c/OpportunityDetail?opportunityId=0a0e8f3a-fbce-46b0-914a-29ed393f4e4c)** |
 | **Shield AI** | Electrical Engineer I, X-BAT (New Grad)<br><sub>🎓 Expected 2026 graduation (required)</sub> | Seattle, WA | Nov&nbsp;5 | **[Apply](https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6)** |
+| **SambaNova Systems** | Design Verification Engineer New Grad | San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004)** |
 | **Canon Medical Research USA, Inc. (CMRU)** | Embedded Software Engineer | Vernon Hills, IL | Oct&nbsp;2 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=941f165b-9d12-4257-bdfb-e4241f494540&ccId=19000101_000001&source=CC2&lang=en_US&selectedMenuKey=CareerCenter&jobId=543206)** |
 | **Mach Industries** | Dec 2026 New Graduate Engineer, Electrical / Avionics<br><sub>🎓 Graduating By Dec 2026 (required)</sub> | Huntington Beach, California | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4413291009)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000150223949-embedded-software-engineer-ii)** |

@@ -1,20 +1,21 @@
 # Spring 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **44 open roles** · newest first
+[← All listings](../../README.md) · **45 open roles** · newest first
 
-[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 60 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 53
+[All](../spring-2027.md) 341 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **TSC** | Hardware Engineering Spring Intern | Plymouth, MA | Dec&nbsp;29 | **[Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2)** |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Dec&nbsp;28 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44)** |
 | **STMicroelectronics** | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238)** |
 | **STMicroelectronics** | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Dec&nbsp;26 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239)** |
 | **Siemens** | Research Intern - Machine Learning for Electronics Design Automation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520)** |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027)<br><sub>🎓 Current students (stated)</sub> | United States | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044)** |
 | **WSP** | Electrical Engineering Intern - Winter / Spring 2027<br><sub>🎓 Graduating Apr 2027 or later (required) · 🎓 Current students (stated)</sub> | Oradell, NJ | Dec&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97688)** |
-| **Ralliant** | Firmware Engineer Co-op | Solon, OH | Dec&nbsp;14 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |
+| **Ralliant** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH | Dec&nbsp;14 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027<br><sub>🎓 Current students (required)</sub> | Atlanta, GA | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246)** |
 | **Legrand** | Electrical Engineering Intern (Part Time, Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Syracuse, NY | Dec&nbsp;10 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2139)** |
 | **UntilLabs** | Robotics & Software Intern | United States | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply)** |

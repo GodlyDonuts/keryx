@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **676 open roles** · newest first
+[← All listings](../../../README.md) · **678 open roles** · newest first
 
-[All](../../unscheduled.md) 2,951 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 850 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 565 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 456 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
+[All](../../unscheduled.md) 2,971 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 570 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 455 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **endeavorai.com** | Forward Deployed Engineer | Chicago, IL | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true)** |
+| **NVIDIA** | RTL Power Optimization Engineer New Grad | Santa Clara, CA | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Miami, Florida | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Chicago, IL; Indianapolis, IN +1 more | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009)** |
 | **Forterra** | Engineering Technician | Clarksburg, MD | Jul&nbsp;14 | **[Apply](https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4)** |
@@ -181,8 +183,8 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chattanooga, TN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-25851)** |
 | **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear_JR-2026-25685)** |
 | **Specialized** | Early Career Mechanical Design Engineer | United States, CA, Morgan Hill (Office) | — | **[Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Mechanical-Design-Engineer_R0012115)** |
-| **Symbotic** | New Grad- Field Services Engineer | USA Remote & Travel | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762)** |
-| **Symbotic** | New Grad- Quality Engineer | USA Remote & Travel - MI | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Remote--Travel---MI/New-Grad--Quality-Engineer_R8418)** |
+| **Symbotic** | New Grad- Field Services Engineer | USA Remote & Travel | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762)** |
+| **Symbotic** | New Grad- Quality Engineer | USA Remote & Travel - MI | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel---MI/New-Grad--Quality-Engineer_R8418)** |
 | **Teledyne** | Technical Sales Engineer – Early Career/Development Program | US - Chestnut Ridge, NY | — | **[Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Chestnut-Ridge-NY/Technical-Sales-Engineer---Early-Career-Development-Program_REQ32619)** |
 | **The Boeing Company** | Spacecraft Propulsion Engineer (Entry-Level) - Millennium Space Systems | USA - El Segundo, CA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Spacecraft-Propulsion-Engineer--Entry-Level----Millennium-Space-Systems_JR2026523225)** |
 | **The Boeing Company** | Spacecraft Thermal Engineer (Early Career) - Millennium Space Systems | USA - El Segundo, CA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Spacecraft-Thermal-Engineer--Early-Career----Millennium-Space-Systems_JR2026527322)** |
