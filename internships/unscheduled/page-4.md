@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,938 open roles** · newest first
+[← All listings](../../README.md) · **3,945 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 815
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AECOM** | Traffic Engineering Intern - Hiring Event with AECOM - Raleigh | Greenville, SC | Oct&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000155018677)** |
+| **Arcesium** | Product Management Intern<br><sub>🎓 Current students (stated)</sub> | New York | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007)** |
+| **Astera Labs** | CyberSecurity Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005)** |
+| **Bosch** | Information Security and Privacy Intern | Farmington Hills, MI | Oct&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000155120934)** |
 | **Bosch** | Robotics Research Intern | Sunnyvale, CA | Oct&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000154911489)** |
 | **Carlisle Companies** | Marketing Intern - AI Content Strategy/Operations | Carlisle, Pennsylvania | Oct&nbsp;12 | **[Apply](https://jobs.smartrecruiters.com/Carlisle/3743990016056087)** |
 | **Moog** | Intern, Product Engineering | Torrance, CA | Oct&nbsp;12 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Product-Engineering_R-26-19984)** |
@@ -73,6 +77,7 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Barge Design Solutions** | Digital IT Intern | Nashville, TN | Oct&nbsp;5 | **[Apply](https://www.bargedesign.com/jobs/digital-it-intern-1700)** |
 | **Bedrock Robotics** | 2027 Internship Test Operations Engineer<br><sub>🎓 Current students (required)</sub> | Lockhart, TX | Oct&nbsp;5 | **[Apply](https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a)** |
 | **Found Energy** | Data Engineer Co-op | Cambridge, MA | Oct&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/foundenergy/jobs/4719227006)** |
+| **Hudson River Trading** | Data Scientist Intern - 2027 | New York, NY | Oct&nbsp;5 | **[Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369)** |
 | **Micron Technology** | Intern - SMAI TD AI Engineering Team | Boise, ID - Main Site | Oct&nbsp;5 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-TD-AI-Engineering-Team_JR112991)** |
 | **RosaicLabs** | CPU Architecture & Performance Engineer - Intern | Santa Clara, CA | Oct&nbsp;5 | **[Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab)** |
 | **RosaicLabs** | CPU Design Verification Engineer - Intern | Santa Clara, CA | Oct&nbsp;5 | **[Apply](https://jobs.lever.co/rosaiclabs/11a93b50-2472-4ec9-85d9-c99a3a17405e)** |
@@ -189,7 +194,6 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Smiths Detection Group** | Engineering Intern | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151387389)** |
 | **Smiths Detection Group** | Engineering Intern – Braid Design | 603 Hendee Street, Springfield, MA | Sep&nbsp;23 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000151383182)** |
 | **Zachry Group** | Engineering Summer Intern<br><sub>🎓 Current students (required)</sub> | Omaha, NE | Sep&nbsp;23 | **[Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15799)** |
-| **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |
 | **Dunham Associates, Inc.** | Electrical Internship | Minneapolis, MN | Sep&nbsp;22 | **[Apply](https://www.dunhameng.com/job/electrical-internship/)** |
 | **Esri** | Enterprise Business Intelligence Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246028007)** |
 | **Esri** | Events Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246047007)** |
@@ -501,14 +505,10 @@ Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Altera Corporation** | Graduate Intern - Engineering Infrastructure | San Jose, California | Sep&nbsp;1 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Graduate-Intern---Engineering-Infrastructure_R03066)** |
 | **digest.pro** | Intern .NET+Angular Developer | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-netangular-developer/)** |
 | **digest.pro** | Intern Front-End Developer (Angular) | Enterprise, NV | Sep&nbsp;1 | **[Apply](https://www.digest.pro/vacancy/intern-front-end-developer-angular/)** |
+| **Eulerity** | Backend Developer Intern | New York, New York | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Honeywell Aerospace** | Honeywell Aerospace IT Intern / Co-Op<br><sub>🎓 Current students (required)</sub> | United States | Sep&nbsp;1 | **[Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380)** |
 | **Intuitive Surgical** | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769634)** |
 | **Intuitive Surgical** | Mechanical Engineering Intern | Sunnyvale, CA | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769559)** |
 | **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
-| **Syngenta Group** | Engineering Internship with Seed Quality | Nampa, Idaho | Sep&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146751758)** |
-| **Tencent** | AI Business Analyst Intern | US-California-Palo Alto | Sep&nbsp;1 | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Business-Analyst-Intern_R108039-1)** |
-| **Bosch** | Calibration Process Data Science Intern (8 months/40 hours per week) | Farmington Hills, MI | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000146546699)** |
-| **Bosch** | Mechanical Design Engineering Intern | Fort Lauderdale, FL | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000146471610)** |
-| **Crest Industries** | DIS-TRAN Steel 2027 Internship | Pineville, Louisiana | Aug&nbsp;31 | **[Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16)** |
 
 Page 4 of 8 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-5.md)

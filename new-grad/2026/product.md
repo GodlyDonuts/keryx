@@ -1,13 +1,14 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **28 open roles** · newest first
+[← All listings](../../README.md) · **27 open roles** · newest first
 
-[All](../2026.md) 601 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 130 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
+[All](../2026.md) 551 &nbsp;·&nbsp; [💻 Software & IT](software.md) 204 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 82 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 155
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Shorr Packaging Corp.** | National Accounts Corrugated Product Manager I | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6adfcf735dc7953215a4324d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Capital One** | Senior Associate, Product Manager- Global Payment Network | McLean, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ac139ff372c01f6cd72d1df?utm_campaign=Product%20Management&utm_source=1103) |
 | **NJM Insurance Group** | Insurance Product Management Analyst, Associate - HYBRID | Trenton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c?utm_campaign=Product%20Management&utm_source=1103) |
 | **WhiteOptics LLC** | BUILD Program - Business Analyst / Tech Product Management Specialist | Atlanta, GA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6af861a542ae65e2c8f3cb7b?utm_campaign=Product%20Management&utm_source=1103) |
@@ -21,15 +22,13 @@
 | **Kiss Beauty Group** | Assistant Product Manager, Nail | Port Washington, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Alarm.com** | Product Manager | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df?utm_campaign=Product%20Management&utm_source=1103) |
 | **Bevi** | Associate Product Manager - Hardware | Boston, MA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103) |
-| **DuPont™ Spectrum™** | Jr Product Manager | Alpharetta, GA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2ac62990afa188b0bce218?utm_campaign=Product%20Management&utm_source=1103) |
 | **IXL Learning** | IXL Associate Product Manager | San Mateo, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867?utm_campaign=Product%20Management&utm_source=1103) |
 | **Optimum Financial Group** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5?utm_campaign=Product%20Management&utm_source=1103) |
 | **Tyler Technologies** | Associate Product Manager | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103) |
-| **ATEC Spine** | Product Manager | Carlsbad, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ad68c893dc655658d8e7626?utm_campaign=Product%20Management&utm_source=1103) |
-| **Clever Devices** | Associate (Product Management) | Woodbury, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9?utm_campaign=Product%20Management&utm_source=1103) |
 | **TheGuarantors** | Product Manager | New York, NY | Dec&nbsp;22 | **[Apply](https://ats.rippling.com/theguarantors-open-positions/jobs/1e9a62b8-1865-4bee-a773-46d59c645b66)** |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;12 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |
 | **ARCO a Family of Construction Companies** | Project Manager (New Grad 2026) | Fort Myers, FL | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4434892009)** |
+| **impact.com** | Associate Product Manager - Contracting/Action Processing | Seattle, WA; Santa Barbara, CA | Oct&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/impact/jobs/8871230002)** |
 | **Trumid** | Integration - Product Management | New York City, NY | Sep&nbsp;18 | **[Apply](https://www.trumid.com/job/?gh_jid=7760382003)** |
 | **Halma plc** | Associate Product Manager | Garden Grove, CA | Sep&nbsp;13 | **[Apply](https://www.halma.com/careers/sensorex/associate-product-manager-jr26-000959)** |
 | **insightsoftware** | Product Owner, Batch Processing - Equity | United States | Sep&nbsp;8 | **[Apply](https://magnitudesoftware.wd1.myworkdayjobs.com/en-US/External/job/USA---Remote/Product-Owner--Batch-Processing---Equity_REQ000629)** |

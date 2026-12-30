@@ -1,21 +1,14 @@
 # 2027 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **29 open roles** · newest first
+[← All listings](../../README.md) · **22 open roles** · newest first
 
-[All](../2027.md) 1,181 &nbsp;·&nbsp; [💻 Software & IT](software.md) 874 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 110 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
+[All](../2027.md) 1,129 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Jefferies** | 2027 Technology Analyst - IB Tech Product Manager | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | Creative Product Manager Graduate (Creative and Brand Innovation) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7d10c9d77e8156a8e35ba8?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | Logistics Product Manager Graduate (Supply Chain and Logistics) - 2027 Start (MBA) | Seattle, WA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6afcf27494232f5ac42d3831?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a9d5d7568f82b40367379af?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7e7e42b56bea5779c063a7?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | Product Manager Graduate (Signal and Identity Product) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103) |
-| **TikTok** | Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27cac58adab3bec5610456?utm_campaign=Product%20Management&utm_source=1103) |
 | **Anduril** | 2027 Early Career Technical Program Manager | Costa Mesa, California; Seattle, Washington +1 more | Oct&nbsp;19 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268883007?gh_jid=5268883007)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | King of Prussia, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381585009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2027) | Pittsburgh, PA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381588009)** |

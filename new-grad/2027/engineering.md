@@ -1,17 +1,14 @@
 # 2027 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **110 open roles** · newest first
+[← All listings](../../README.md) · **107 open roles** · newest first
 
-[All](../2027.md) 1,181 &nbsp;·&nbsp; [💻 Software & IT](software.md) 874 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 22 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 47
+[All](../2027.md) 1,129 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 81 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **C3 AI** | Forward Deployed Engineer - Federal, New Grad 2027 | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Research Engineer Graduate (Realtime Codec Optimizations-Video Codec) - 2027 Start (PhD) | San Diego, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6acfcb2378d51ae69ce082be?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83c46c9b859b2277670aa6?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Solutions Engineer Graduate (Advertisement Team) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a83a8493eeac101cfaa1199?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |

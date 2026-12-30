@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,060 open roles** · newest first
+[← All listings](../../../README.md) · **1,057 open roles** · newest first
 
-[All](../../summer-2027.md) 4,991 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,520 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 970 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 456 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 703
+[All](../../summer-2027.md) 5,008 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,522 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 973 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 463 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 189 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 709
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Shaw Industries** | Engineering Internship/Co-op Summer 2027 | Shaw Plant 7C; 2208 S Hamilton Street +2 more | — | **[Apply](https://shawinc.wd1.myworkdayjobs.com/External/job/Shaw-Plant-7C-2208-S-Hamilton-Street-Dalton-GA-30721-USA/Engineering-Internship-Co-op-Summer-2027_R-156325)** |
-| **Sierra Nevada Corporation** | Systems Engineering Intern - Summer 2027 (For SNC Summer 2026 Interns Only) | Lone Tree, CO | — | **[Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Systems-Engineering-Intern---Summer-2027--For-SNC-Summer-2026-Interns-Only-_R0031097)** |
-| **Sierra Space** | 2027 Summer Internship - Industrial Engineering | Louisville, CO | — | **[Apply](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Industrial-Engineering_R26633-1)** |
 | **Sierra Space** | Summer 2027 Manufacturing Engineer Intern | Broomfield, CO | — | **[Apply](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/Summer-2027-Manufacturing-Engineer-Intern_R26389)** |
 | **Stanley Black & Decker** | Design-To-Value Engineering Intern - Summer 2027 | Towson, MD | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Design-To-Value-Engineering-Intern---Summer-2027_REQ-1000052535)** |
 | **Stanley Black & Decker** | Engineering Co-Op; Summer and Fall 2027 | Valley City, OH | — | **[Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850)** |

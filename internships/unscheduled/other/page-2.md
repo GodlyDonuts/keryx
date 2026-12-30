@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **815 open roles** · newest first
+[← All listings](../../../README.md) · **812 open roles** · newest first
 
-[All](../../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Base Power** | Design Intern | Austin, TX | Sep&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd)** |
-| **Bellingham at West Chester** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BellinghamatWestChester/job/39985)** |
-| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
-| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
 | **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;15 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
 | **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
 | **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
@@ -298,6 +294,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Signet Jewelers** | Infrastructure Intern - Hybrid/Charlotte North Carolina | Support Center - Akron, OH | — | **[Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Infrastructure-Intern---Hybrid-Charlotte-North-Carolina_REQ_85255)** |
 | **Snap** | 2027 Generative Media Research Intern | Los Angeles, California | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179)** |
 | **Snap** | Research Intern 2027 | Bellevue, Washington | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)** |
+| **State of North Carolina** | Bentonville Battlefield Research Library Intern | Johnston County, NC | — | **[Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Bentonville-Battlefield-Research-Library-Intern_JR-129696)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-3)** |
 | **Swivel** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |

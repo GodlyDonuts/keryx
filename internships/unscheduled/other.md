@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **815 open roles** · newest first
+[← All listings](../../README.md) · **812 open roles** · newest first
 
-[All](../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,17 +10,17 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **DC Water** | 813000-359:Summer Intern, Water Infrastructure<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407)** |
+| **BillionToOne** | Research Associate Intern | Menlo Park, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6adfce33065c4e77efafbba5?utm_campaign=1048&utm_source=git) |
+| **Boehringer Ingelheim** | Intern - HP Quality Systems & Compliance | Columbus, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35136f4aff1da020ca31e1?utm_campaign=1048&utm_source=git) |
+| **DC Water** | 300018-012:Summer Intern, ERP Systems and Controls<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2398)** |
+| **DC Water** | 300018-017:Summer Intern, ERP Systems and Controls<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2397)** |
+| **DC Water** | 805000-090:Summer Intern, GeoAI Infrastructure Resilience<br><sub>🎓 Current students (stated)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411)** |
+| **DC Water** | 810600-052:Summer Intern, Wastewater Research<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2410)** |
+| **DC Water** | 813012-116:Summer Intern, Research<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2373)** |
+| **International Health Alliance** | Clinical & Global Health Research Internship (Remote) | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b351fca23c9935090aeb0a0?utm_campaign=1066&utm_source=git) |
+| **Marvell Technology** | Ph.D. Intern - Architecture, DSP & Systems Architecture | Santa Clara, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6aa3b16d4238ea18d430d7d6?utm_campaign=1048&utm_source=git) |
 | **Ascend Learning** | Internship - Research & Applied Psychometrics | United States | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b34a0107705faf5cbe8ebb5?utm_campaign=1066&utm_source=git) |
 | **Cowboy Space** | Supply Chain Intern | Kent, Washington | Dec&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/25fc1ea3-4811-4a81-9c31-57b2ed2652d3)** |
-| **DC Water** | 300018-012:Summer Intern, ERP Systems and Controls<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2398)** |
-| **DC Water** | 300018-017:Summer Intern, ERP Systems and Controls<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2397)** |
-| **DC Water** | 805000-090:Summer Intern, GeoAI Infrastructure Resilience<br><sub>🎓 Current students (stated)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411)** |
-| **DC Water** | 810600-052:Summer Intern, Wastewater Research<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2410)** |
-| **DC Water** | 813000-358:Summer Intern, Water Infrastructure<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405)** |
-| **DC Water** | 813000-359:Summer Intern, Water Infrastructure<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406)** |
-| **DC Water** | 813012-116:Summer Intern, Research<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2373)** |
-| **DC Water** | 813015-085:Summer Intern, Water Infrastructure<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;29 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404)** |
 | **Ededge Learning** | Business Analyst Intern | United States | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b338cfecf95b79b8de62bd5?utm_campaign=1066&utm_source=git) |
 | **Marmon Foodservice Technologies** | Business Analyst Intern | Chicago, IL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b172cd5b9f85466568f3eb5?utm_campaign=1067&utm_source=git) |
 | **McCormick & Company** | Product Development / Food BU Intern | Geneva, IL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b175265b9f85466568f58cc?utm_campaign=1047&utm_source=git) |
@@ -28,9 +28,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Nwabufo Research Group** | Research Internship in Bioinformatics | Tempe, AZ | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b340bac8c97ce6de2977e2a?utm_campaign=1066&utm_source=git) |
 | **Proofpoint** | Professional Services Operations Business Analyst Intern | Sunnyvale, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b175478d3076a5cf9a9bd48?utm_campaign=1067&utm_source=git) |
 | **Sandhills Global** | Business Analyst Intern | Lincoln, NE | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b331b05241a73c892d4e8dd?utm_campaign=1067&utm_source=git) |
-| **TAIRC** | GPU Infrastructure Specialist | Indiana | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b342b54266ae79a6dd82c35?utm_campaign=1048&utm_source=git) |
 | **University of Miami** | Research Assistant Intern (temporary) | Miami, FL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b333da1c9f6180057495a2a?utm_campaign=1066&utm_source=git) |
-| **WWF Mesoamérica** | Agri-Environmental Indicators Research Intern | Washington, DC | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b341d3b29124bfbce9bcd1c?utm_campaign=1048&utm_source=git) |
 | **AAR** | Product Line Intern - Business & General Aviation | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6afb5bf87f9ead6668ea13d2?utm_campaign=1047&utm_source=git) |
 | **Chobani** | Intern: Product Strategy | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33e86d7705faf5cbe8bcfc?utm_campaign=1047&utm_source=git) |
 | **Clera** | Operations Intern | United States (Remote) | Dec&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0)** |
@@ -39,7 +37,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Diamond Foundry** | Summer R&D Intern | Bay Area, California | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff)** |
 | **FC Cincinnati** | Performance Analyst Intern | Cincinnati, OH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3289c0253dbcd7bb028359?utm_campaign=1066&utm_source=git) |
 | **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst Intern<br><sub>🎓 Current students (stated)</sub> | Cincinnati, OH | Dec&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003)** |
-| **Tractian** | Research and Development Intern, PhD Track | Atlanta, GA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6abed9e48ff3fb9b3bc7649f?utm_campaign=1079&utm_source=git) |
 | **VAST** | Space Food Systems Intern<br><sub>🎓 Current students (required)</sub> | Long Beach, California | Dec&nbsp;28 | **[Apply](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006)** |
 | **Xpansiv** | People & Culture Intern (February- April 2027)<br><sub>🎓 Current students (required)</sub> | New York | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/Xpansiv%20/bb29dc0b-a9b9-4fe5-932f-0db110b0ce76)** |
 | **AriensCo** | Business Analyst Intern | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b32cd82253dbcd7bb02ba60?utm_campaign=1067&utm_source=git) |
@@ -53,12 +50,12 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **CLEAR** | Product Intern, C1 | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507034)** |
 | **CLEAR** | Product Intern, Travel | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507148)** |
 | **Distinct Engineering Solutions, Inc.** | Business Analyst Intern | Woodbridge, NJ | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b2fff9f253dbcd7bb0238dc?utm_campaign=1067&utm_source=git) |
-| **Navy Federal Credit Union** | Summer Associate Internship (Product Strategist - Student Loans) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa1631f3272060a8e3ef868?utm_campaign=1047&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Product Strategist - Student Loans) | Vienna, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa16833500b01124c77c792?utm_campaign=1047&utm_source=git) |
 | **New York State Office of Mental Health** | Graduate Intern Research Analyst | Albany, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1306c527e95e21ac71633e?utm_campaign=1066&utm_source=git) |
 | **Resolution Economics** | Research Assistant - Intern | Chicago, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a978b67d13b4819f39e13f0?utm_campaign=1066&utm_source=git) |
 | **Veradigm** | Business Analyst Intern | Raleigh, NC | Dec&nbsp;26 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Business-Analyst-Intern_JR11269)** |
 | **AAR** | Product Line Representative Intern - Defense Distribution | Chicago, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af5f99979862a378dcef5ac?utm_campaign=1047&utm_source=git) |
-| **Navy Federal Credit Union** | Summer Associate Internship (Product Strategist/Business Analyst) | Pensacola, FL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa16336dbc0e60e37e110f9?utm_campaign=1047&utm_source=git) |
+| **Navy Federal Credit Union** | Summer Associate Internship (Product Strategist/Business Analyst) | Pensacola, FL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aa168470ffb3d4fea6b4906?utm_campaign=1047&utm_source=git) |
 | **Solar Turbines** | 2027 Business Analyst Intern | San Diego, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a8fa9f90bd89e205d247619?utm_campaign=1067&utm_source=git) |
 | **Concordia Plan Services** | Product Solutions Intern | St. Louis, MO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6aba9c4ad2914e9273eec400?utm_campaign=1047&utm_source=git) |
 | **Crocs, Inc.** | Product Development Intern | Broomfield, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b104fb09889c880105189f6?utm_campaign=1047&utm_source=git) |
@@ -75,7 +72,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Sartorius** | Research Intern (Downstream Processing) - Marlborough, MA | Marlborough, MA | Dec&nbsp;24 | **[Apply](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Marlborough-MA-United-States-of-America/Research-Intern--Downstream-Processing----Onsite-Marlborough--MA_R40595)** |
 | **AppLovin** | Creator Operations Intern<br><sub>🎓 Graduating Dec 2027–2028 (stated) · 🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;23 | **[Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006)** |
 | **Detroit Lions** | Summer Video Intern | Allen Park, MI 48101 | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/detroitlions/jobs/4765085005)** |
-| **Greystar** | Business Systems Intern | South Carolina | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ab553e19d4843569fe491c4?utm_campaign=1067&utm_source=git) |
 | **OceanX** | Missions Intern<br><sub>🎓 Current students (stated)</sub> | New York City, NY | Dec&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/oceanx/jobs/6304812004)** |
 | **Penta Group** | Media Intelligence Internship<br><sub>🎓 Current students (stated)</sub> | Washington; D.C +2 more | Dec&nbsp;23 | **[Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a)** |
 | **TikTok** | Business Analyst - Intern (GBS) - 2027 Start | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b27e5b18c05d77f4126c94f?utm_campaign=1067&utm_source=git) |
@@ -510,5 +506,9 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Esri** | Technical Support Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA; Charlotte, NC | Sep&nbsp;16 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217857007)** |
 | **Kitware** | Physics-Based Modeling Research Internship | Carrboro, North Carolina | Sep&nbsp;16 | **[Apply](https://jobs.lever.co/kitware/db050983-7500-4b6d-96f5-19b75d5d7515)** |
 | **Base Power** | Deployments Operations Intern | Austin, TX | Sep&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2)** |
+| **Base Power** | Design Intern | Austin, TX | Sep&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd)** |
+| **Bellingham at West Chester** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BellinghamatWestChester/job/39985)** |
+| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
+| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
 
 Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)

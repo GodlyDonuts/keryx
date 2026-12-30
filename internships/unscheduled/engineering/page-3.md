@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,457 open roles** · newest first
+[← All listings](../../../README.md) · **1,459 open roles** · newest first
 
-[All](../../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 815
+[All](../../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 812
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
 | **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |
@@ -240,7 +241,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **Moog** | Intern, Product Engineering | Buffalo, NY | — | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961)** |
 | **Moog** | Intern, Systems Engineering | Torrance, CA | — | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Systems-Engineering_R-26-19820-1)** |
 | **Multimatic** | Engineering Internship – General Interest | Fort Wayne, Indiana | — | **[Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/Fort-Wayne-Indiana/Engineering-Internship---General-Interest_JR103710)** |
-| **Multimatic** | Manufacturing Engineer Co-op | Jackson, Michigan | — | **[Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/Jackson-Michigan/Manufacturing-Engineer-Co-op_JR103391-4)** |
 | **National Laboratory of the Rockies** | Graduate Intern (Year-Round) – Engineered Wood, Roll-to-Roll Processing, and Latex Report Writing – Chemist/M… | Golden, CO | — | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Year-Round----Engineered-Wood--Roll-to-Roll-Processing--and-Latex-Report-Writing---Chemist-Mechanical-Engineer-Civil-Engineer_R14650)** |
 | **National Laboratory of the Rockies** | Post-Undergraduate Intern (Year-Round) Chemical Engineering | Golden, CO | — | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707)** |
 | **National Laboratory of the Rockies** | Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organ… | Golden, CO | — | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725)** |
@@ -313,7 +313,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **Powers & Sons Construction** | Project Engineer Internship | Indianapolis, Indiana | — | **[Apply](https://powersandsons.bamboohr.com/careers/91/)** |
 | **ProMach** | Controls Engineer -Summer Intern | US NY Bay Shore | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-NY-Bay-Shore/Controls-Engineer--Summer-Intern_JR101944)** |
 | **ProMach** | Controls Engineering Intern | Forest, VA | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Forest-VA-USA/Controls-Engineering-Intern_JR101984)** |
-| **ProMach** | Mechanical Design Engineer Intern | Holland, MI | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Holland-MI-USA/Mechanical-Design-Engineer-Intern_JR101915)** |
 | **ProMach** | Mechanical Engineer Summer Intern | US NY Bay Shore | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-NY-Bay-Shore/Mechanical-Engineer-Summer-Intern_JR101932)** |
 | **ProMach** | Mechanical Engineering Intern | Forest, VA | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Forest-VA-USA/Mechanical-Engineering-Interns-1_JR101987)** |
 | **Prysmian** | Engineering Intern (Jackson, TN) | Jackson, TN | — | **[Apply](https://prysmiangroup.wd3.myworkdayjobs.com/Careers/job/Jackson-TN/Engineering-Intern_R-38214-2)** |
@@ -418,6 +417,9 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **This is CNY** | Engineering Intern, Plating, Bond & Grind | Marcy, New York | — | **[Apply](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Engineering-Intern--Plating--Bond---Grind_26-983)** |
 | **This is CNY** | Photolithography Engineering Intern | Marcy, New York | — | **[Apply](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Photolithography-Engineering-Intern_26-947)** |
 | **This is CNY** | Thin Films Engineering Intern | Marcy, New York | — | **[Apply](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Thin-Films-Engineering-Intern_26-1009)** |
+| **Torch Technologies** | Signal Injection Engineering Intern | Redstone Arsenal, AL | — | **[Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2348-1)** |
+| **Torch Technologies** | Signal Injection Engineering Intern | Redstone Arsenal, AL | — | **[Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2349)** |
+| **Torch Technologies** | Signal Injection Engineering Intern | Redstone Arsenal, AL | — | **[Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2345)** |
 | **Trane Technologies** | 2027 Energy Engineering Intern | Chesapeake, Virginia | — | **[Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Chesapeake-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15161-1)** |
 | **Trane Technologies** | 2027 Energy Engineering Intern | Ashland, Virginia | — | **[Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Ashland-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15159-1)** |
 | **Trane Technologies** | Acoustic Engineer (Intern) | La Crosse, Wisconsin | — | **[Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Acoustic-Engineer--Intern-_JR-19717)** |

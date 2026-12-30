@@ -1,13 +1,15 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **56 open roles** · newest first
+[← All listings](../../README.md) · **55 open roles** · newest first
 
-[All](../2026.md) 601 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 130 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
+[All](../2026.md) 551 &nbsp;·&nbsp; [💻 Software & IT](software.md) 204 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 82 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 155
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Augury** | Application Engineer | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2cc062673928271bcaad?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Relativity Space** | Infrastructure Engineer I | Stennis Space Center, MS | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b182d7937079c74d558ac74?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **NIKSUN** | Junior Engineer, Product Mangement | Princeton, NJ | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103) |
 | **QuidelOrtho** | Informatics Solution Engineer | Texas | Dec&nbsp;29 | **[Apply](https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196)** |
 | **Supermicro** | Application Engineer | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2a00a78adab3bec5619a97?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -37,9 +39,7 @@
 | **Just Appraised** | GTM Engineer | Greater Seattle Metropolitan Area | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b0f9e2aa4a88ed18814dd0d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **L3Harris Technologies** | Associate, Integration / Test Engineer 1 | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Artos AI** | Forward Deployed Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **RA Capital Management** | Quality Assurance Engineer | Boston, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b103d560e58d1ef57a40046?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Sigma** | GTM Engineer | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **TikTok** | Technical Sourcer - Engineering - San Jose (Third-Party Associate) | San Jose, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a4f24149469c0662034d7f6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Winthrop & Weinstine, P.A.** | Application Engineer | Minneapolis, MN | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2bfc7c3e6a59afa76ca987?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Cowboy Space** | Tooling Design Engineer (Early Career I) | Kent, Washington | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)** |
 | **Cowboy Space** | Turbomachinery Engineer - Early Career | Kent, Washington | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48)** |
@@ -48,7 +48,6 @@
 | **SpaceX** | New Graduate Engineer, Propulsion (Raptor)<br><sub>🎓 Expected Spring 2026 graduation (required)</sub> | Hawthorne, CA | Nov&nbsp;20 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002)** |
 | **Reflex** | Design Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://www.ycombinator.com/companies/reflex/jobs/ZcB66Cg-design-engineer)** |
 | **Third Wave Systems** | Applications Engineer I | Eden Prairie, MN | Nov&nbsp;4 | **[Apply](https://apply.workable.com/third-wave-systems/j/D1853DED25)** |
-| **SambaNova Systems** | Runtime Engineer New Grad | Austin, TX; San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004)** |
 | **Vermont Mutual Insurance Group** | Quality Assurance Engineer I | Montpelier, VT | Oct&nbsp;19 | **[Apply](https://www.vermontmutual.com/career-opportunities/quality-assurance-engineer-ii/)** |
 | **Freeform** | Manufacturing Engineer, CNC Machining (New Grad December 2026) | Los Angeles, CA (On-site) | Sep&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004026003)** |
 | **AMT Engineering** | Entry Level Transportation Engineer - December 2026<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Richmond, Virginia | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/amtengineering/16add832-77b3-4e48-a1dd-c5a7a9555104)** |

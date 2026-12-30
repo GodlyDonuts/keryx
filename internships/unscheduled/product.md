@@ -1,15 +1,17 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **76 open roles** · newest first
+[← All listings](../../README.md) · **78 open roles** · newest first
 
-[All](../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 815
+[All](../unscheduled.md) 3,945 &nbsp;·&nbsp; [💻 Software & IT](software.md) 830 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **DC Water** | 601012-087:Summer Intern, IT-Project Management<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2385)** |
-| **DC Water** | 815003-105:Summer Intern, Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
+| **Nexiora Holdings** | Product Management Intern | Santa Clara County, California | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b350bc24c09c305ccd90e78?utm_campaign=1047&utm_source=git) |
+| **Samsung Semiconductor** | Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics) | Mountain View, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6afbd05007bef169f5ffdf09?utm_campaign=1047&utm_source=git) |
+| **TAIRC** | Technical Product Owner | Indiana | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b34ebae2509c7c268dd7023?utm_campaign=1047&utm_source=git) |
 | **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
 | **Cologix** | Summer Internship - IT Project Management / Analyst<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5)** |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3334564eb7c84abddb41b0?utm_campaign=1047&utm_source=git) |
