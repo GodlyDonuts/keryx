@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **809 open roles** · newest first
+[← All listings](../../../README.md) · **815 open roles** · newest first
 
-[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 73 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Base Power** | Design Intern | Austin, TX | Sep&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd)** |
+| **Bellingham at West Chester** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BellinghamatWestChester/job/39985)** |
+| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
+| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
+| **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;15 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
+| **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
+| **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLakesideVillage/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatHighlandsRanch/job/39985)** |
@@ -74,7 +81,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Dynamic Catholic** | Internship - Mission Team | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/b03f27e4-a338-4e74-8ebc-af2503c51726)** |
 | **Dynamic Catholic** | Internship - Videographer | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2)** |
 | **Dynamic Catholic** | Internship - Writer | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/e68a1cce-60c3-4820-a512-a2b4dc627484)** |
-| **Hermeus** | Environmental, Health, and Safety (EHS) Intern - 2027 | Los Angeles, CA | Sep&nbsp;1 | **[Apply](https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652)** |
 | **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
 | **Crest Industries** | DIS-TRAN Steel 2027 Internship | Pineville, Louisiana | Aug&nbsp;31 | **[Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16)** |
 | **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406116008)** |

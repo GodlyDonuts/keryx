@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,971 open roles** · newest first
+[← All listings](../README.md) · **2,956 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 570 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 676 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,6 +11,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **IBM** | Associate Data Engineer - AI & Analytics | Monroe, LA | Dec&nbsp;30 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114)** |
+| **Qualis** | Early Career Electrical Design Engineer | Huntsville, AL | Dec&nbsp;30 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98)** |
 | **Applied Materials** | Product Line Management I, New College Grad- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;29 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Line-Management-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2630862-1)** |
 | **BAE Systems** | Components Engineer 1 | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113)** |
 | **BAE Systems** | Electrical Engineer 1 | Cedar Rapids, IA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306369)** |
@@ -31,7 +32,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **BAE Systems** | Systems Engineer 1 | Nashua, NH | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823)** |
 | **BAE Systems** | Test Engineer 2 | Fort Wayne, IN | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669)** |
 | **Bealls** | AI Specialist | Bradenton, FL | Dec&nbsp;29 | **[Apply](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT)** |
-| **Bitdeer** | Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX; San Jose, CA | Dec&nbsp;29 | **[Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply)** |
 | **General Atomics** | Engineer 2 | Poway, CA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229212)** |
 | **General Atomics** | Machine Learning Engineer 1 | Poway, CA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877)** |
 | **General Atomics** | Software Developer 1 | Poway, CA | Dec&nbsp;29 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239106)** |
@@ -262,7 +262,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Decision Technologies** | Junior Software Engineer | Washington, DC | Dec&nbsp;24 | **[Apply](https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca)** |
 | **Derex Technologies** | Hyland OnBase Developer | Erie, PA | Dec&nbsp;24 | **[Apply](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502)** |
 | **Emerson Electric** | Software Developer - C#/.NET | Round Rock, TX | Dec&nbsp;24 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844)** |
-| **FedWriters** | Data Engineer | Arlington County, Arlington, VA | Dec&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009)** |
 | **Gainwell Technologies** | Associate Professional Programmer Analyst | Texas | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors)** |
 | **Gainwell Technologies** | Associate Software Developer | Remote in USA | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors)** |
 | **Gainwell Technologies** | Early Career Business Analyst | Remote in USA | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors)** |
@@ -270,7 +269,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Lilac Solutions** | Applied AI Engineer | Berkeley, CA | Dec&nbsp;24 | **[Apply](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56)** |
 | **SAIC** | Electrical Engineer | Middletown, RI | Dec&nbsp;24 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291)** |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219<br><sub>🎓 Graduating Dec 2026–Aug 2027 (stated)</sub> | San Diego, CA | Dec&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6)** |
-| **United Mailing Services** | Entry-Level Data Analyst | Brookfield, WI | Dec&nbsp;24 | **[Apply](https://unitedmailingservices.bamboohr.com/careers/48/)** |
+| **United Mailing Services** | Entry-Level Data Analyst | Brookfield, Wisconsin | Dec&nbsp;24 | **[Apply](https://unitedmailingservices.bamboohr.com/careers/48/)** |
 | **AFL** | Business Intelligence Developer | Duncan, SC | Dec&nbsp;23 | **[Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c)** |
 | **Aflac** | IT Data Engineer 1 - AI/LLM | Remote in USA | Dec&nbsp;23 | **[Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/?ats=successfactors)** |
 | **Analog Devices** | Systems Integration Engineer | Wilmington, MA | Dec&nbsp;23 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineer_R266634)** |
@@ -347,6 +346,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **SAIC** | Engineering Technician | Middletown, RI | Dec&nbsp;21 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620202)** |
 | **Skysong Innovations** | Student Marketing Analyst | Scottsdale, AZ | Dec&nbsp;21 | **[Apply](https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615)** |
 | **SpaceX** | Starlink Production Technician - Entry Level | Redmond, WA | Dec&nbsp;21 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002)** |
+| **Symbotic** | Software Engineer New Grad - Platform | Wilmington, MA | Dec&nbsp;21 | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826)** |
 | **Trane Technologies** | Accelerated Development Program - AI & Analytics | Davidson, NC | Dec&nbsp;21 | **[Apply](https://careers.tranetechnologies.com/global/en/job/JR-7594)** |
 | **Vicor** | Associate Electrical Design Product Engineer | Andover, MA | Dec&nbsp;21 | **[Apply](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors)** |
 | **Weekday AI** | Associate Forward Deployed Engineer | Remote in USA | Dec&nbsp;21 | **[Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply)** |
@@ -354,7 +354,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Gartner** | Associate Data Analyst | Stamford, CT; Irving, TX | Dec&nbsp;20 | **[Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838)** |
 | **Oracle** | Core Infrastructure Engineer 2 | Nashville, TN | Dec&nbsp;20 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950)** |
 | **Oracle** | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN | Dec&nbsp;20 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594)** |
-| **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington, MA - HQ | Dec&nbsp;20 | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807)** |
+| **Symbotic** | Robotics Controls Engineer New Grad | Wilmington, MA | Dec&nbsp;20 | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807)** |
 | **Tutor Intelligence** | Electrical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1)** |
 | **Tutor Intelligence** | Mechanical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/e735c679-a9da-4b3b-acf1-59e92e30a6d8)** |
 | **Apple** | Systems Software Engineer | San Diego, CA | Dec&nbsp;19 | **[Apply](https://jobs.apple.com/en-us/details/200700499)** |
@@ -452,7 +452,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Pacific Northwest National Laboratory** | Post Masters Research Associate - Electrical Engineer | Richland, WA | Dec&nbsp;17 | **[Apply](https://careers.pnnl.gov/jobs/16422?icims=1&lang=en-us)** |
 | **RBC Bearings** | Business Intelligence Analyst | Tucson, AZ | Dec&nbsp;17 | **[Apply](https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475)** |
 | **Saab** | Associate Integration & Test Engineer | East Syracuse, NY; Grayling, MI | Dec&nbsp;17 | **[Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/Grayling-MI/Associate-Integration---Test-Engineer_R-03529-1)** |
-| **SciPlay** | Associate Product Manager | Austin, TX | Dec&nbsp;17 | **[Apply](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871)** |
 | **Smiths Detection Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | Dec&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000167764269)** |
 | **SMS InfoComm** | Technology Server Repair Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664616)** |
 | **SMS InfoComm** | Technology Server Repair Technician 1 - Department 3 | Grapevine, TX | Dec&nbsp;17 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/676037)** |
@@ -510,5 +509,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Analog Devices** | Design Evaluation Engineer - ATE Products | Wilmington, MA | Dec&nbsp;15 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362)** |
 | **Apple** | Embedded Systems Engineer | Austin, TX | Dec&nbsp;15 | **[Apply](https://jobs.apple.com/en-us/details/200698884)** |
 | **Applied Materials** | Engineering Technician | Austin, TX | Dec&nbsp;15 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633441)** |
+| **Austin Capital Bank** | Product Manager | Austin, TX | Dec&nbsp;15 | **[Apply](https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

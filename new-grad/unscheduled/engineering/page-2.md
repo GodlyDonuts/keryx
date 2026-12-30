@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **678 open roles** · newest first
+[← All listings](../../../README.md) · **676 open roles** · newest first
 
-[All](../../unscheduled.md) 2,971 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 861 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 570 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 455 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,956 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 860 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 560 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 455 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **endeavorai.com** | Forward Deployed Engineer | Chicago, IL | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true)** |
 | **NVIDIA** | RTL Power Optimization Engineer New Grad | Santa Clara, CA | Jul&nbsp;21 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Miami, Florida | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Chicago, IL; Indianapolis, IN +1 more | Jul&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009)** |
@@ -18,7 +17,6 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Micron Technology** | New College Grad - Design Engineer - Hbm | Richardson, TX | Jul&nbsp;13 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Design-Engineer--HBM_JR106212)** |
 | **Micron Technology** | Design Engineer New Grad | San Jose, CA | Jul&nbsp;12 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Senior-Design-Engineer_JR105872)** |
 | **Micron Technology** | Design Engineer New Grad - Design Engineer - Non-Volatile Engineering Group | San Jose, CA | Jul&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Principal-Design-Engineer--NVEG_JR88223)** |
-| **Altera Corporation** | Physical Design Engineer | San Jose, CA | Jul&nbsp;9 | **[Apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Physical-Design-Engineer_R02760)** |
 | **Tesla** | Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;6 | **[Apply](https://www.tesla.com/careers/search/job/276000)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Albany, New York | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304038009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Environmental Engineer | Chicago, IL | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4303066009)** |

@@ -1,16 +1,18 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **27 open roles** · newest first
+[← All listings](../../README.md) · **28 open roles** · newest first
 
-[All](../2026.md) 609 &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
+[All](../2026.md) 601 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 130 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **BAE Systems** | Engineering Leadership Development Program - Embedded Software | Sterling Heights, MI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b338fec8c97ce6de2975c4b?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Dec&nbsp;29 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451)** |
 | **Oratomic** | Embedded Hardware & Software Engineer | Pasadena, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6ac6d8ec0e027c0f3b3b4ab3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Stanley Black & Decker, Inc.** | Stanley Leadership Program Engineering, Embedded Software | Towson, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6ad90e5239284cd524283b61?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **TSC** | Embedded Software Engineer | Huntsville, AL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b34a0758c97ce6de2979ef9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **SpaceX** | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Dec&nbsp;28 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9001001002)** |
 | **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -20,8 +22,6 @@
 | **Qualcomm** | #Embedded Firmware Engineer | Santa Clara, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b0fabf5a4a88ed18814df1a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **MatX** | Firmware Engineer - Platform & Board Management | Mountain View, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6a8e85edc137ff2317e693ee?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | Dec&nbsp;23 | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply)** |
-| **Symetra** | Associate Electronic Data Exchange Analyst | United States | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c59138933287d37339a05?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Motorola Solutions** | Embedded Software Engineer | Schaumburg, IL | Dec&nbsp;15 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727)** |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
 | **Yaskawa America, Inc. - Drives & Motion Division** | Embedded Software Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/8a2317d2-a61e-4259-a857-722d164a211c/OpportunityDetail?opportunityId=0a0e8f3a-fbce-46b0-914a-29ed393f4e4c)** |
@@ -34,4 +34,5 @@
 | **DornerWorks** | Embedded Engineer (New Graduate Opportunities) (based in Grand Rapids, MI) | Grand Rapids, MI | Sep&nbsp;3 | **[Apply](https://dornerworks.com/company/careers/apply/?gnk=job&gni=8a7885a8a03fc26101a058218357300e)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000147364844-embedded-software-engineer-ii)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Aug&nbsp;26 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000145820426-embedded-software-engineer-ii)** |
+| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **GlobalFoundries** | Semiconductor Manufacturing Engineer (2026 New College Graduate) | USA - Vermont - Essex Junction | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Semiconductor-Manufacturing-Engineer--2026-New-College-Graduate-_JR-2502954)** |

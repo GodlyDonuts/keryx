@@ -2,16 +2,18 @@
 
 [← All listings](../../README.md) · **153 open roles** · newest first
 
-[All](../2026.md) 609 &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2026.md) 601 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 130 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Boston Children's Hospital** | Clinical Research Assistant | Brookline, MA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3437c0cf95b79b8de65cb7?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Brown University Health** | Applications Analyst | Providence, RI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b34a46a29124bfbce9be96b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Buywander** | Product Grading Associate | Denver, CO | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33faf38a2fac6e2201c4db?utm_campaign=Product%20Management&utm_source=1103) |
 | **CGI** | Business Analyst | Arlington, VA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **General Atomics** | Business Process Analyst | Poway, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b21e670232bf49fe2e7687e?utm_campaign=Business%20Analyst&utm_source=1103) |
+| **General Atomics Aeronautical Systems** | Business Process Analyst | Poway, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b21e6727f1a1669054d4312?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Kiss Beauty Group** | Associate, Product Development | Port Washington, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6adf98219a8c91d5c3587037?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Product Associate Product Development/Management | Port Washington, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6adf982b9a8c91d5c358703d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Milliman** | Product Analyst - Milwaukee Mortgage Solutions (Hybrid) | Brookfield, WI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3427facf95b79b8de65731?utm_campaign=Product%20Management&utm_source=1103) |
@@ -33,10 +35,10 @@
 | **Lithia & Driveway** | Business Analyst I | Tigard, OR | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b344e007705faf5cbe8debd?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **lululemon** | Seasonal Night Product Operations Lead / Richmond, Short Pump | Richmond, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ade868a5dc7953215a3ba36?utm_campaign=Product%20Management&utm_source=1103) |
 | **Northwestern University** | Associate Research Administrator | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b0189a6df73191d2e6b1641?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Rosendin** | Pursuits Analyst | Anaheim, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32e36876ff64cd1eb52821?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Stantec** | Geospatial Analyst | Richmond, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ae52a9bd7424a2a828ec12a?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **State of Wyoming** | STIP Analyst 2026-02946 | Cheyenne, WY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3473e6266ae79a6dd83bf6?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **University of Utah** | Hourly Research Assistant | Salt Lake City, UT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f11b241a73c892d4df1c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Urban Institute** | Research Assistant – Quantitative (Health, Income, and Benefits Policy Division) | Washington, DC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adbab5a389e06bb41ad33c4?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Urban Institute** | Research Assistant – Quantitative (Health, Income, and Benefits Policy Division) | Washington, DC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b34a1a815592f2f616f6b7f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **California Governor's Office of Emergency Services** | ANALYST I | Sacramento County, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b33ee6acf95b79b8de642df?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Deloitte** | Project Analyst, All-Source Intelligence | Fairfax, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa601412ed333b4ea5c9423?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Deloitte** | Project Analyst, All-Source Intelligence Investigations | El Segundo, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b2c7f35b9c5ea21ace0db76?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -44,7 +46,7 @@
 | **Kiss Beauty Group** | Product Associate | Port Washington, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6adf9b3bc5c64fa3d9cbd7df?utm_campaign=Product%20Management&utm_source=1103) |
 | **Mass General Brigham** | Clinical Research Coordinator I | Boston, MA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b32bedf76ff64cd1eb51b52?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Massachusetts General Hospital** | Clinical Research Coordinator I | Boston, MA 02114 | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b32cb964eb7c84abddb287b?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2c064da25272dfed3c?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Northwestern University** | Empirical Research Fellows | Evanston, IL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Qosina** | Analyst, Business Systems | Ronkonkoma, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b320ea7241a73c892d47345?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **SHI International Corp.** | PubSec Contract Reporting Analyst | Somerset, NJ | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -56,7 +58,7 @@
 | **Gartner** | Product Demo (Portuguese Speaker) - Recent College Grads | Fort Myers, FL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e1e0e241a73c892d42a44?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kikoff** | Product Operations Specialist | San Francisco, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b07589b20135524ca72be89?utm_campaign=Product%20Management&utm_source=1103) |
 | **lululemon** | Product Operations Lead / Boston Prudential Center | Boston, MA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6abc205cd6acfd3dd29fc308?utm_campaign=Product%20Management&utm_source=1103) |
-| **MAT Holdings, Inc.** | Forecast Analyst | Long Grove, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6afccb1594232f5ac42d1e52?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **MAT Holdings, Inc.** | Forecast Analyst | Long Grove, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6aff76476f4ca73dfeb44605?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Medline** | Assoc Analyst Business Operations | Northfield, IL | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11a05c1ea92104b5f82d83?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Yale University** | Research Assistant 1, HSS | New Haven, CT | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b06da3ee9f77ff31f6cf2a2?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **California Correctional Health Care Services** | ANALYST II | Redding, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6ac3a09435ffa5772a6b?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -85,17 +87,15 @@
 | **Nemean Solutions, LLC** | Junior Analyst (C) - CNIC | United States | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c1bc4b9c5ea21ace0b22f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Omnicom** | Research Associate | New York, NY | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c75cfb9c5ea21ace0d9df?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Peraton** | Geospatial Analyst | Washington, DC | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b0f2539f9455b0083abece0?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **PRISM** | Reporting Analyst | Folsom, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2431d2426e365208324c99?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **PRISM** | Reporting Analyst | Folsom, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b24322b4f423626a864d3ef?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | US Ecosystem Analyst Graduate (TikTok LIVE) - 2026 Start | Los Angeles | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6ab33b911e4847ddae918b0e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **United Airlines** | Analyst – Forecast Modeling | Chicago, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2b1c0d0f76006e96e0f0c8?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Analog Devices** | Product Applications | San Jose, CA | Dec&nbsp;22 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643)** |
 | **City of Milwaukee** | GIS ANALYST | Milwaukee, WI | Dec&nbsp;22 | **[Apply](https://jobapscloud.com/MIL/sup/bulpreview.asp?R1=2612&R2=0177dc&R3=001)** |
-| **Massachusetts General Hospital** | Clinical Research Coordinator - Epidemiology and Implementation Pillar | Boston, MA 02114 | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c336aa09435ffa5771426?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **MetroStar** | Associate Business Analyst (6930) | Reston, VA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b185f1f9ba6f7c1231d4aa6?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **MUFG** | GMDA Business Analyst - ITD Planning Team | New York, NY | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2c4a81a09435ffa5771c4b?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Navy Federal Credit Union** | Business Transform Analyst I | Winchester, VA | Dec&nbsp;22 | [View on Jobright](https://jobright.ai/jobs/info/6b2aed9afa9450e2fd07d39c?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Embrava** | Technical Business Analyst | New York, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b292a4c095adb918528f569?utm_campaign=Business%20Analyst&utm_source=1103) |
-| **G-III Apparel Group** | Retail Business Analyst | New York City, NY | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2933b48adab3bec5613a5d?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Guardian Recovery** | BUSINESS ANALYST | Delray Beach, FL | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b171a8e846376c5e53c857a?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Guidehouse** | DHS Business Analyst | Washington, DC | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6ac53c90064da25272e15978?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Invesco** | Business Analyst, ETFs & Index Investments | Downers Grove, IL | Dec&nbsp;21 | [View on Jobright](https://jobright.ai/jobs/info/6b2b4379154a8943532bb84e?utm_campaign=Business%20Analyst&utm_source=1103) |
@@ -114,7 +114,7 @@
 | **MongoDB** | Business Operations Analyst | New York, NY | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b2413ce4f423626a864c346?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **National Basketball Association (NBA)** | Business Analyst, Team Ticketing, Premium & Game Experience | New York, NY | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b25e43214df4cb6e63c7d57?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Old National Bank** | Business Analyst | Lake Elmo, MN | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b04c23058147eafa2995f60?utm_campaign=Business%20Analyst&utm_source=1103) |
-| **The University of Alabama** | ERA Business Analyst I | Alabama | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b25a3f08c05d77f41266b64?utm_campaign=Business%20Analyst&utm_source=1103) |
+| **The University of Alabama** | ERA Business Analyst I | Alabama | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b259c1f6b78cb6383706981?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Worldgate, llc** | Business Analyst | Philadelphia, PA | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b11bb1d3e3468f6f3dba95e?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Ameriprise Financial Services, LLC** | Business Systems Analyst I | Minneapolis, MN | Dec&nbsp;16 | [View on Jobright](https://jobright.ai/jobs/info/6b1cd7734818b9566e31b330?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Corebridge Financial** | Business Analyst/Assistant - Supporting Asia Market | Jersey City, NJ | Dec&nbsp;16 | [View on Jobright](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103) |

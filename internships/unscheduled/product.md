@@ -1,17 +1,20 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **73 open roles** · newest first
+[← All listings](../../README.md) · **76 open roles** · newest first
 
-[All](../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+[All](../unscheduled.md) 3,938 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 815
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **DC Water** | 601012-087:Summer Intern, IT-Project Management<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2385)** |
+| **DC Water** | 815003-105:Summer Intern, Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
 | **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
 | **Cologix** | Summer Internship - IT Project Management / Analyst<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;28 | **[Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5)** |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b3334564eb7c84abddb41b0?utm_campaign=1047&utm_source=git) |
 | **Trace3** | Program Management Intern | Colorado Springs, CO | Dec&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788)** |
+| **Complication** | Product Management & User Research Intern | Berkeley, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b34715c8c97ce6de2979807?utm_campaign=1047&utm_source=git) |
 | **ByteDance** | Product Management Project Intern (Global Payment) - 2027 Start | San Jose, CA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b22870d714c4b0694cec225?utm_campaign=1047&utm_source=git) |
 | **Koch Engineered Solutions** | Molex Product Management Internship 2027 - Aerospace & Defense Solutions | Georgetown, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6afbdba607bef169f5ffe441?utm_campaign=1047&utm_source=git) |
 | **Molex** | Molex Product Management Internship 2027 - Aerospace & Defense Solutions | Georgetown, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af7b168c7349029d709838b?utm_campaign=1047&utm_source=git) |

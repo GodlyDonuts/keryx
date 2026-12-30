@@ -1,39 +1,15 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,015 open roles** · newest first
+[← All listings](../../README.md) · **4,991 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,520 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 976 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 461 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](product.md) 188 &nbsp;·&nbsp; [🔬 Research & business](other.md) 708
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,520 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 970 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,060 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 96 &nbsp;·&nbsp; [🧭 Product & program](product.md) 186 &nbsp;·&nbsp; [🔬 Research & business](other.md) 703
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
-Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10** [11](page-11.md) · [Older →](page-11.md)
+Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Conning** | Insurance Research Intern (Summer 2027) | Hartford, CT | — | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141)** |
-| **Cubist Systematic Strategies** | Quantitative Developer Intern | New York, NY | — | **[Apply](https://job-boards.greenhouse.io/point72/jobs/7297613002)** |
-| **D. E. Shaw** | Systems Engineering Intern | New York, NY | — | **[Apply](https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916)** |
-| **Danaher** | Product Management & Marketing Intern (Summer 2027 Intern) | Logan, Utah | — | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692)** |
-| **DimeHealth AI** | Forward Deployed Engineering Intern ⏳ | New York, NY | — | **[Apply](https://www.workatastartup.com/jobs/94211)** |
-| **DMA** | Business Development Research Support Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/Business-Development-Research-Support-Intern---Summer-2027_REQ755)** |
-| **DMA** | IT Quality Assurance Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/IT-Quality-Assurance-Intern---Summer-2027_REQ657)** |
-| **DMA** | IT Support Intern - Summer 2027 | Indianapolis, IN | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Indianapolis-IN/IT-Support-Intern---Summer-2027_REQ638-1)** |
-| **Draper** | Cyber Effects Engineering Intern (Summer 2027) | Cambridge, MA | — | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189)** |
-| **Draper** | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | — | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210)** |
-| **Draper** | Systems Concepts and Design Intern (Summer 2027) | Cambridge, MA | — | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219)** |
-| **Draslovka** | 2027 Summer Engineering Internship | Memphis, Tennessee | — | **[Apply](https://draslovka.bamboohr.com/careers/372/)** |
-| **DriveTime** | Human Resources Systems Intern (Summer 2027) | 1720 W Rio Salado Pkwy Tempe, AZ 85281 | — | **[Apply](https://drivetime.wd1.myworkdayjobs.com/drivetime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/HUman-Resources-Systems-Intern--Summer-2027-_R16795)** |
-| **Elanco** | Engineering Intern – Elwood, Kansas (Summer 2027) | Elwood, KS | — | **[Apply](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Elwood-KS/Engineering-Intern---Elwood--Kansas--Summer-2027-_R0026898)** |
-| **Election Systems & Software** | Summer Internship 2027 - DevOps | Omaha, NE | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553481)** |
-| **Elevance Health** | CarelonRx Business & Data Services Intern – Summer 2027 | FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000 | — | **[Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/CarelonRx-Intern---Summer-2027_JR211120-1)** |
-| **Entegris** | Manufacturing Engineering Intern - Summer 2027 | Aurora, IL | — | **[Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1)** |
-| **Entegris** | Research Associate Intern - Summer 2027 | Aurora, IL | — | **[Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864)** |
-| **Enterprise** | Intern - Software Analyst - EFM IT - Summer 2027 | St. Louis, MO | — | **[Apply](https://us-erac.icims.com/jobs/569085/intern---software-analyst-%28efm-it%29%2c-summer-2027/job)** |
-| **Enterprise** | Intern - Software Engineer - Summer 2027 | St. Louis, MO | — | **[Apply](https://us-erac.icims.com/jobs/566721/intern---software-engineer%2c-summer-2027/job)** |
-| **Epic** | Software Developer Intern ⏳ | Verona, WI | — | **[Apply](https://careers.epic.com/jobs/intern/)** |
-| **Everest** | 2027 Technology Summer Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Technology-Internship-Program_R7404)** |
-| **Eversource Energy** | 2027 Summer P&C Engineering Intern (CT) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Summer-P-C-Engineering-Intern--CT-_R-032773)** |
-| **Eversource Energy** | 2027 Summer: Distribution Engineering Intern (Springfield, MA-Hybrid Schedule) | East Springfield, MA | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Springfield--MA-Hybrid-Schedule-_R-032401)** |
 | **Eversource Energy** | 2027 Summer: Distribution Engineering Intern (Waltham, MA-Hybrid Schedule) | Waltham, MA | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412)** |
 | **Eversource Energy** | 2027 Summer: Engineering Intern, Asset Management | Hartford, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hartford-CT/XMLNAME-2027-Summer--Engineering-Intern--Asset-Management_R-032637)** |
 | **Eversource Energy** | 2027 Summer: Engineering Intern, Protection & Controls (NH) | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--Engineering-Intern--Protection---Controls--NH-_R-032769)** |
@@ -135,7 +111,7 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Lunar Outpost** | Business Development Engineering Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/397/)** |
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/419/)** |
 | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/420/)** |
-| **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/399/)** |
+| **Lyft** | PhD Machine Learning Software Engineer Intern - Summer 2027<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002)** |
 | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | — | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-High-School-Technology-Internship-Program_R92856)** |
 | **Marathon Petroleum** | Intern/Co-op - Midstream Logistics and Storage Engineering (L&SE) Project Controls (Summer 2027) | Findlay, Ohio | — | **[Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Intern-Co-op---Logistics-and-Storage-Engineering--L-SE--Project-Controls--Summer-2027-_00024212)** |
 | **Marmon Holdings** | Mechanical Engineer Co-op (Summer 2027) | Mt. Juliet, TN | — | **[Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210)** |
@@ -510,5 +486,20 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Watts Water** | Quality Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Quality-Engineer-Intern--Summer-2027_10017593)** |
 | **Watts Water** | Research & Development Engineering Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Research---Development-Engineering-Intern--Summer-2027_10017515)** |
 | **Waymo** | 2027 Summer Intern - BS/MS - Software Engineer - Multiverse<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13787)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13791)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13788)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13790)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13789)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13793)** |
+| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13795)** |
+| **Western Digital** | Summer 2027 Intern - Software Engineering | San Jose, CA | — | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160975819-summer-2027-intern-software-engineering?oga=true)** |
+| **WoodmenLife** | 2027 Summer Software Engineer Intern | Omaha, NE | — | **[Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/3007)** |
+| **X-energy** | Civil Engineering Internship - Summer 2027 | Gaithersburg, MD | — | **[Apply](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Civil-Engineering-Internship---Summer-2027_R101321)** |
+| **Zayo Group** | Summer 2027 Internship – Engineering, Technology & Operations | CO - Denver | — | **[Apply](https://zayo.wd1.myworkdayjobs.com/Zayo_Careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1)** |
+| **Zipline** | Firmware Engineer Intern - Summer 2027 | South San Francisco, CA | — | **[Apply](https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003)** |
+| **Zurn Elkay Water Solutions** | Industrial Engineering Intern (Summer 2027) | Freeport, IL | — | **[Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Freeport-IL/Industrial-Engineering-Intern--Summer-2027-_REQ-020073)** |
 
-Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10** [11](page-11.md) · [Older →](page-11.md)
+Page 10 of 10 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10**

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,926 open roles** · newest first
+[← All listings](../../README.md) · **3,938 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 338 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 73 &nbsp;·&nbsp; [🔬 Research & business](other.md) 809
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 405 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 32 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 815
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,16 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Bloom Energy** | Manufacturing Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788)** |
+| **Bloom Energy** | Manufacturing Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789)** |
+| **Bloom Energy** | Manufacturing Industrial Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783)** |
+| **Bloom Energy** | Mechanical Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813)** |
+| **Bloom Energy** | MLOps Software Engineering Intern - MS/PhD | San Jose, CA | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612)** |
+| **Bloom Energy** | Stack Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866)** |
+| **Bloom Energy** | System Test Engineering Intern | Fremont, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945)** |
+| **Bloomberg Industry Group** | Engineering Intern | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703)** |
+| **Bloomberg Industry Group** | Engineering Intern | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145704)** |
+| **Bloomberg Industry Group** | Engineering Intern - AI Enablement | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846)** |
 | **Bloomberg Industry Group** | Engineering Intern - News Automation | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017)** |
 | **BlueScope** | Electrical Engineering Co-Op | OH-Delta | — | **[Apply](https://bluescopenac.wd5.myworkdayjobs.com/BNACareers/job/OH-Delta/Electrical-Engineering-Co-Op_REQ-2346)** |
 | **Booz Allen** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911)** |
@@ -242,6 +252,7 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Entrust** | Mechanical Engineering Co-Op | United States - Shakopee, MN (GHQ) | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415)** |
 | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081)** |
 | **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
+| **Eulerity** | Backend Developer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/eulerity/jobs/4709040006)** |
 | **Everest** | 2027 Everest Design Engineering Internship Program | Warren, NJ | — | **[Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Everest-Design-Engineering-Internship-Program_R7401)** |
 | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896)** |
 | **Eversource Energy** | 2027 Telecommunications Engineering Intern | Manchester, NH | — | **[Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906)** |
@@ -448,7 +459,6 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Health Care Service** | Early Careers - Security Program Management Senior Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515)** |
 | **Health Care Service** | Early Careers – Technology Delivery Analyst Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Technology-Delivery-Analyst-Intern_R0059494)** |
 | **Healthpeak Properties** | Forward Deployed Software Engineer Internship | New York City, NY | — | **[Apply](https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship)** |
-| **Hearst** | Software Engineering Intern | Carmel, IN | — | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4466334009)** |
 | **Heidelberg Materials** | Electrical Engineer Intern | Mitchell, IN | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mitchell-IN/Electrical-Engineer-Intern_JR10018450)** |
 | **Heidelberg Materials** | IT Intern | Irving, TX | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Irving-TX/IT-Intern_JR10019234)** |
 | **Heidelberg Materials** | Mining Engineer Intern | Mccook, IL | — | **[Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mccook-IL/Mining-Engineer-Intern_JR10018751)** |
@@ -500,15 +510,5 @@ Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **HP** | Software Engineering Intern - Product & Developer Productivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803)** |
 | **HP** | Software Engineering Intern - Product & Developer Productivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1)** |
 | **HP** | Software Product Security Intern - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2)** |
-| **HP** | Software Product Security Intern - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1)** |
-| **HP Inc** | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon | — | **[Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142)** |
-| **HUB International** | AI Product Analyst Intern | Chicago, IL | — | **[Apply](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542)** |
-| **Humble Robotics** | Embedded Software Engineer - 2027 Internship | San Francisco, CA | — | **[Apply](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3)** |
-| **Huntsman Corporation** | Electrical Engineering Intern | USA - Texas - Houston - The Woodlands - Corpora… | — | **[Apply](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---Texas---Houston---The-Woodlands---Corporate-Office/Electrical-Engineering-Intern_J-020027)** |
-| **Huntsman Corporation** | Mechanical Engineering Intern | USA - Texas - Houston - The Woodlands - Corpora… | — | **[Apply](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---Texas---Houston---The-Woodlands---Corporate-Office/Mechanical-Engineering-Intern_J-020026)** |
-| **Huntsman Corporation** | Process Development Engineering Intern | USA - South Carolina - Rock Hill | — | **[Apply](https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---South-Carolina---Rock-Hill/Process-Development-Engineering-Intern_J-020472)** |
-| **Hypercubic** | Founding Software Engineer - Backend - Intern | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f)** |
-| **i3 Corps** | Embedded Systems Reverse Engineer Intern | Washington, DC | — | **[Apply](https://careers-i3-corps.icims.com/jobs/5588/embedded-systems-reverse-engineer-intern/job)** |
-| **i3 Corps** | Software Engineering Internship | Huntsville, AL | — | **[Apply](https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job)** |
 
 Page 6 of 8 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) **6** [7](page-7.md) [8](page-8.md) · [Older →](page-7.md)

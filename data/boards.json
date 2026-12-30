@@ -11212,6 +11212,14 @@
     },
     {
       "ats": "oracle",
+      "company": "DC Water",
+      "host": "elxb.fa.us2.oraclecloud.com",
+      "key": "oracle:elxb.fa.us2.oraclecloud.com:cx",
+      "site": "CX",
+      "slug": "elxb"
+    },
+    {
+      "ats": "oracle",
       "company": "WM",
       "host": "emcm.fa.us2.oraclecloud.com",
       "key": "oracle:emcm.fa.us2.oraclecloud.com:cx_4001",
@@ -21342,10 +21350,10 @@
     },
     {
       "ats": "workday",
-      "company": "Iowa State University",
+      "company": "Illinois State University",
       "host": "isu.wd1.myworkdayjobs.com",
       "key": "workday:isu.wd1.myworkdayjobs.com:isu:iowastatejobs",
-      "site": "IowaStateJobs",
+      "site": "iowastatejobs",
       "slug": "isu",
       "wd": "wd1"
     },

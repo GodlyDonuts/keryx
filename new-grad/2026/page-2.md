@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **609 open roles** · newest first
+[← All listings](../../README.md) · **601 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 207 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 135 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 27 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 130 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 28 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 56 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 28 &nbsp;·&nbsp; [🔬 Research & business](other.md) 153
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,16 +10,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Science and Technology Corporation (STC)** | Business Analyst | VA | Nov&nbsp;4 | **[Apply](https://stcnet.hua.hrsmart.com/hr/ats/Posting/view/430)** |
-| **Third Wave Systems** | Applications Engineer I | Eden Prairie, MN | Nov&nbsp;4 | **[Apply](https://apply.workable.com/third-wave-systems/j/D1853DED25)** |
-| **Columbia Technology Partners** | Software Engineer 1 | Alexandria, VA | Nov&nbsp;3 | **[Apply](https://ctpweb.isolvedhire.com/jobs/1897609)** |
-| **AECOM** | Entry-Level Digital Solutions Business Analyst | Germantown, MD | Nov&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000159214369)** |
-| **AMEWAS** | Software Developer-Junior | Patuxent River, MD | Nov&nbsp;2 | **[Apply](https://amewas.applicantstack.com/x/detail/a2hcrhchb3r1)** |
-| **AXQ Capital** | Quantitative Developer | New York | Nov&nbsp;1 | **[Apply](https://www.axqcap.com/careers/5575451004.html)** |
-| **Mfinite Consulting LLC** | IT Business Analyst – Contract (Raleigh, NC) | Raleigh, NC | Oct&nbsp;30 | **[Apply](https://mfinite-consulting-llc.careers-page.com/jobs/54539728-9407-464b-8063-7cd1cb128167)** |
-| **Mfinite Consulting LLC** | QA Tester / Quality Assurance Analyst – Contract (Raleigh, NC) | Raleigh, NC | Oct&nbsp;30 | **[Apply](https://mfinite-consulting-llc.careers-page.com/jobs/e3c096b3-3db5-4a39-abbd-ec737163db70)** |
-| **Mfinite Consulting LLC** | Software Developer / Programmer – Contract (Raleigh, NC) | Raleigh, NC | Oct&nbsp;30 | **[Apply](https://mfinite-consulting-llc.careers-page.com/jobs/0319ea8b-c3db-411a-acc6-1d76563c5d1b)** |
-| **UtiliSave** | Forensic Regulatory Data Analyst | Remote in USA | Oct&nbsp;29 | **[Apply](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply)** |
 | **The Cadmus Group** | Jr. Full Stack Developer | United States | Oct&nbsp;28 | **[Apply](https://cadmusgroup.com/job/?job_id=2026-3255)** |
 | **SambaNova Systems** | Design Verification Engineer New Grad | San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004)** |
 | **SambaNova Systems** | Runtime Engineer New Grad | Austin, TX; San Jose, CA | Oct&nbsp;27 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004)** |
@@ -102,10 +92,12 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Kearney** | Kearney Activate - Data Scientist | Washington, DC | Aug&nbsp;9 | **[Apply](https://kearney.recsolu.com/jobs/Y0XvpURaJo08rkCaFWFOxA?job_board_id=EPd41qlA4_03IncZMnWyRQ)** |
 | **Zoomph** | Associate Data Analyst | United States | Aug&nbsp;8 | **[Apply](https://www.teamworkonline.com/sports-technology-jobs/zoomph-jobs/zoomph-jobs-page/associate-data-analyst-2184335)** |
 | **Freeform** | Additive Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826912003)** |
+| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Freeform** | Manufacturing Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826918003)** |
 | **Freeform** | Materials Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827091003)** |
 | **Freeform** | Mechanical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826615003)** |
 | **Freeform** | Process Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003)** |
+| **Freeform** | Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **Litera** | Associate Software Engineer | Denver, CO | Aug&nbsp;6 | **[Apply](https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347)** |
 | **Olsson** | Entry-Level Bridge Engineer<br><sub>🎓 Expected Dec 2026 graduation (stated)</sub> | Overland Park, KS | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008)** |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral)<br><sub>🎓 Expected Fall 2025 graduation (required)</sub> | Cape Canaveral, FL | Jul&nbsp;7 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002)** |
