@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **301 open roles** · newest first
+[← All listings](../../README.md) · **299 open roles** · newest first
 
-[All](../unscheduled.md) 2,965 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,947 &nbsp;·&nbsp; [💻 Software & IT](software.md) 857 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -137,7 +137,6 @@
 | **The Aerospace Corporation** | Enterprise Kill Chain Modeling & Simulation Staff Analyst | Colorado Springs, CO; Chantilly, VA +1 more | Oct&nbsp;29 | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Enterprise-Kill-Chain-M-S-Staff-Analyst_R017066)** |
 | **Dandy** | Business Development Representative (UT - Entry Level) | USA - Lehi UT | Oct&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/dandy/a2c25144-1357-47ac-9b27-07c50e42134e)** |
 | **Verkada** | MBA Full-Time Hire - Product | San Mateo, CA | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5275090007)** |
-| **Invenergy** | Analyst – Geospatial - GIS | Denver, CO | Oct&nbsp;26 | **[Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Denver-CO/Analyst--Geospatial--GIS-_R11267-1)** |
 | **Kiss Products** | Product Associate Product Development/Management | Port Washington, NY | Oct&nbsp;26 | **[Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Product-Associate-Product-Development-Management_R4320)** |
 | **University of Arkansas** | Research Analyst | Morrilton, AR | Oct&nbsp;24 | **[Apply](https://uasys.wd5.myworkdayjobs.com/uasys/job/Morrilton/Research-Analyst_R0093136)** |
 | **ByteDance** | Research Scientist New Grad - Video and Edge - Multimedia Lab | San Jose, CA | Oct&nbsp;23 | **[Apply](https://jobs.bytedance.com/en/position/7670374385110599989/detail)** |
@@ -214,7 +213,6 @@
 | **SpaceX** | Entry-Level Production Technician, PCBA | Redmond, WA | Jul&nbsp;30 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002)** |
 | **Flexport** | Sales Development Representative - New Grad | Chicago, Illinois | Jul&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/flexport/jobs/8084127)** |
 | **LP Analyst** | LP Analyst | Dallas, TX | Jul&nbsp;23 | **[Apply](https://lpanalyst.applytojob.com/apply/kVHwf3zDyN/Private-Equity-Data-Operations-Analyst)** |
-| **International Monetary Fund** | Research Analyst - Rap | Washington, DC | Jul&nbsp;4 | **[Apply](https://imf.wd5.myworkdayjobs.com/IMF/job/USA-Washington-DC/Research-Analyst-under-the-Research-Analyst-Program--RAP-_26-R8967)** |
 | **Pennsylvania State University** | Research Assistant - Analyst | University Park, State College, PA | Jul&nbsp;4 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time---Axson-Nursing-Lab---Analyst_REQ_0000054009-1)** |
 | **Prime Healthcare** | Business Analyst 1 | Ontario, CA | Jun&nbsp;27 | **[Apply](https://careers-primehealthcare.icims.com/jobs/249171/job?mobile=true&needsRedirect=false)** |
 | **Notion** | Head of Early Career Recruiting | San Francisco, California | Jun&nbsp;22 | **[Apply](https://jobs.ashbyhq.com/notion/076371b1-e9b0-4ad7-b67b-ae9e4572f65a)** |

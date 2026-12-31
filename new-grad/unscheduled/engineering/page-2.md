@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **679 open roles** · newest first
+[← All listings](../../../README.md) · **681 open roles** · newest first
 
-[All](../../unscheduled.md) 2,965 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 463 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 301
+[All](../../unscheduled.md) 2,947 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 857 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 456 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
+| **Rantec Power Systems Inc** | PCB Design Engineer | Baywood-Los Osos, CA | Jul&nbsp;23 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/nMOXhYH0yo/PCB-Design-Engineer)** |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Jul&nbsp;22 | **[Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false)** |
 | **Dome Systems Inc** | Product Engineer | Redwood City, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/dome-systems-inc/573303b2-efe1-409d-bf58-968a6a2f82a0/application?embed=true)** |
 | **endeavorai.com** | Forward Deployed Engineer | Chicago, IL | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true)** |

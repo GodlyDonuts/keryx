@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **679 open roles** · newest first
+[← All listings](../../README.md) · **681 open roles** · newest first
 
-[All](../unscheduled.md) 2,965 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+[All](../unscheduled.md) 2,947 &nbsp;·&nbsp; [💻 Software & IT](software.md) 857 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **BAE Systems** | SCA Engineering Technician 1 | Patuxent River, MD | Dec&nbsp;31 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308690)** |
+| **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | Dec&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009)** |
 | **AECOM** | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Tampa, FL | Dec&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000169430219)** |
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;30 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59354)** |
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;30 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1)** |
@@ -255,7 +257,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Bask Health** | Junior Product Engineer - Interactive Experiences | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply)** |
 | **Bask Health** | Product Engineer New Grad | Remote in USA | Nov&nbsp;11 | **[Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply)** |
 | **Liquid AI** | Member of Technical Staff - Research Engineer - Omni | Boston, MA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true)** |
-| **SharkNinja** | Forward Deployed Engineer - Entry Level | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
+| **SharkNinja** | Forward Deployed Engineer - Entry Level - THE FIN | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006)** |
 | **Shield AI** | Engineer II, Integration - New Grad - 6202 | Arlington, VA | Nov&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989)** |
 | **Johns Hopkins Applied Physics Laboratory** | Algorithm Development Engineer | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/60916?icims=1&lang=en-us)** |
 | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst New Grad - ISRT and BMC2 Applications | Laurel, MD | Nov&nbsp;10 | **[Apply](https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us)** |
@@ -394,7 +396,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Boeing** | Entry Level Test & Evaluation Engineer | Heath, OH | Oct&nbsp;5 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Test---Evaluation-Engineer_JR2026516099)** |
 | **Olsson** | Entry Level Civil Engineer (Rail Terminal/Intermodal) | Loveland, CO; Omaha, NE | Oct&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5442585008)** |
 | **AECOM** | Entry-Level Civil Engineer - Drainage/Stormwater Transportation | Tampa, FL | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153001694)** |
-| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
+| **Bot Auto** | Planning & Control Engineer, Early Career | Houston, TX | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Fort Lauderdale, Florida | Oct&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009)** |
 | **AECOM** | Entry-Level Civil Engineer - Remediation - Hiring Event with AECOM - Raleigh | Raleigh, NC | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763569)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152727409)** |
@@ -508,7 +510,5 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Astera Labs** | Performance Engineer | San Jose, CA | Jul&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005)** |
 | **NVIDIA** | GPU Verification Engineer New Grad | Westford, MA | Jul&nbsp;24 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
 | **Appian** | Associate Application Engineer | McLean, VA | Jul&nbsp;23 | **[Apply](https://job-boards.greenhouse.io/appian/jobs/8035372)** |
-| **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
-| **Rantec Power Systems Inc** | PCB Design Engineer | Baywood-Los Osos, CA | Jul&nbsp;23 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/nMOXhYH0yo/PCB-Design-Engineer)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

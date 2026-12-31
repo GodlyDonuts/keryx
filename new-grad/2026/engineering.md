@@ -1,13 +1,14 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **54 open roles** · newest first
+[← All listings](../../README.md) · **52 open roles** · newest first
 
-[All](../2026.md) 827 &nbsp;·&nbsp; [💻 Software & IT](software.md) 202 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 123 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
+[All](../2026.md) 835 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 128 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 394
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amazon** | Quality Assurance Engineer, Prime Video Ads | Seattle, WA | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6aad9aa7de327d3e210d3717?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Tenstorrent** | Staff Engineer, CPU Formal Verification | Austin, TX | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6b232e3b665b591caac409d7?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Augury** | Application Engineer | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2cc062673928271bcaad?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Carollo Engineers** | Infrastructure Engineer (All levels Entry through Senior) | Walnut Creek, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3566794aff1da020ca4efa?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -37,9 +38,6 @@
 | **MatX** | Formal Verification Engineer | Mountain View, CA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6a8dbb62cc0cf27068524b7a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Westinghouse Electric Company** | Project Procurement Engineer | Cranberry Township, PA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b11b2741ea92104b5f84c03?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Yardi** | Associate Quality Assurance Engineer | Cleveland, OH | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6ad90717e4b94611ab851eab?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Duravant** | Applications Engineering Technician 1 | West Sacramento, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6aff7bd56f4ca73dfeb44d6b?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Just Appraised** | GTM Engineer | Greater Seattle Metropolitan Area | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b0f9e2aa4a88ed18814dd0d?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **L3Harris Technologies** | Associate, Integration / Test Engineer 1 | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Cowboy Space** | Tooling Design Engineer (Early Career I) | Kent, Washington | Dec&nbsp;16 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)** |
 | **Cowboy Space** | Turbomachinery Engineer - Early Career | Kent, Washington | Dec&nbsp;15 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48)** |
 | **Micron Technology** | New College Grad - Product Applications Engineer | Longmont-MAX- Office, CO | Dec&nbsp;11 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/New-College-Grad---Product-Applications-Engineer_JR115693-1)** |

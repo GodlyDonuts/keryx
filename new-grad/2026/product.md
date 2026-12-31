@@ -1,13 +1,17 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **27 open roles** · newest first
+[← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../2026.md) 827 &nbsp;·&nbsp; [💻 Software & IT](software.md) 202 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 123 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
+[All](../2026.md) 835 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 128 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 394
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amazon** | test-do-not-apply T3-08.2026, Product Manager, Alexa | Kent, WA | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6aff73b2b47661ae4a62ca41?utm_campaign=Product%20Management&utm_source=1103) |
+| **Bevi** | Associate Product Manager - Hardware | Boston, MA | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103) |
+| **MatX** | Technical Product Manager | United States | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14?utm_campaign=Product%20Management&utm_source=1103) |
+| **SPS Commerce** | Associate Product Manager | Rogers, AR | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc?utm_campaign=Product%20Management&utm_source=1103) |
 | **Shorr Packaging Corp.** | National Accounts Corrugated Product Manager I | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6adfcf735dc7953215a4324d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Capital One** | Senior Associate, Product Manager- Global Payment Network | McLean, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ac139ff372c01f6cd72d1df?utm_campaign=Product%20Management&utm_source=1103) |
 | **NJM Insurance Group** | Insurance Product Management Analyst, Associate - HYBRID | Trenton, NJ | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c?utm_campaign=Product%20Management&utm_source=1103) |
@@ -20,8 +24,6 @@
 | **Yaskawa America, Inc. - Drives & Motion Division** | Product Manager | Waukegan, IL | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b3006c84eb7c84abddaa772?utm_campaign=Product%20Management&utm_source=1103) |
 | **Altice USA** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Nail | Port Washington, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8?utm_campaign=Product%20Management&utm_source=1103) |
-| **Alarm.com** | Product Manager | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df?utm_campaign=Product%20Management&utm_source=1103) |
-| **IXL Learning** | IXL Associate Product Manager | San Mateo, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867?utm_campaign=Product%20Management&utm_source=1103) |
 | **Optimum Financial Group** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5?utm_campaign=Product%20Management&utm_source=1103) |
 | **Tyler Technologies** | Associate Product Manager | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103) |
 | **TheGuarantors** | Product Manager | New York, NY | Dec&nbsp;22 | **[Apply](https://ats.rippling.com/theguarantors-open-positions/jobs/1e9a62b8-1865-4bee-a773-46d59c645b66)** |

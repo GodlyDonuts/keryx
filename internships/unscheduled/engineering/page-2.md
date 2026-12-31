@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,451 open roles** · newest first
+[← All listings](../../../README.md) · **1,454 open roles** · newest first
 
-[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 814
+[All](../../unscheduled.md) 3,939 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 350 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 810
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **RosaicLabs** | CPU Architecture & Performance Engineer - Intern | Santa Clara, CA | Oct&nbsp;5 | **[Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab)** |
+| **North Dakota Office of Guardianship and Conservatorship** | Intern Engineer Dickinson | Dickinson County, KS | Oct&nbsp;4 | **[Apply](https://www.cnd.nd.gov/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&SiteId=11000&FOCUS=Applicant&JobOpeningId=3033607&PostingSeq=1)** |
+| **AECOM** | Roadway Engineering Intern - Networking Event with AECOM – Atlanta, GA | Atlanta, GA | Oct&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153336639)** |
+| **AECOM** | Structural Engineering Co-Op - Buildings | Boston, MA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153254989)** |
+| **AECOM** | Traffic/Safety Engineering Intern - Networking Event with AECOM – Atlanta, GA | Atlanta, GA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153228438)** |
 | **Wabtec** | Transducer Manufacturing Engineering Co-Op | Waltham, MA | Oct&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015874986)** |
 | **AECOM** | Engineering Intern - Hydraulics - Hiring Event with AECOM – Raleigh | Raleigh, NC | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152820560)** |
 | **AECOM** | Engineering Intern - Transit/Rail - Hiring Event with AECOM - Philadelphia | Newark, DE | Oct&nbsp;1 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152811128)** |
@@ -408,6 +413,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Cooper Standard** | Program Engineering Intern | New Philadelphia, Ohio | — | **[Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/New-Philadelphia-Ohio/Program-Engineering-Intern_R018593)** |
 | **Copart** | Database Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Database-Engineering-Intern_JR109636)** |
 | **Copart** | Field Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Field-Engineering-Intern_JR110512)** |
+| **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671)** |
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR111181-1)** |
 | **Copart** | Vulnerability Management Engineering Intern | Dallas, TX - Headquarters | — | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639)** |
 | **Crane Co** | Industrial Engineering Intern | Lynnwood, Washington | — | **[Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Industrial-Engineering-Intern_JR103166)** |
@@ -504,11 +510,5 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6683)** |
 | **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / San Diego - 7676 Hazard Center Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--San-Diego---7676-Hazard-Center-Drive/Intern-Engineering-Designer--Rail-and-Transit_6686)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
-| **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |
-| **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / MO / St. Louis - 6 South Old Orchard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--MO--St-Louis---6-South-Old-Orchard/Intern-Mechanical-Engineering-Designer_6611)** |
-| **Global Infrastructure** | Stagiaire – Concepteur en génie, Ponts / Intern Engineering Designer, Bridge | CA / QC / Montréal - 1010 De La Gauchetière Oue… | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--QC--Montral---1010-De-La-Gauchetire-Ouest/Stagiaire---Concepteur-en-gnie--Ponts---Intern-Engineering-Designer--Bridge_6855)** |
-| **Global Infrastructure** | Transportation Engineering Intern | US / NY / New York - 322 Eighth Avenue | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Transportation-Engineering-Intern_6749)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **36 open roles** · newest first
 
-[All](../fall-2026.md) 223 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 58 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 24
+[All](../fall-2026.md) 222 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 57 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 24
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -29,9 +29,9 @@
 | **Cadence Design Systems** | Product Engineering Intern - Electronics Hardware Design | Burlington, MA | Aug&nbsp;25 | **[Apply](https://cadence.wd1.myworkdayjobs.com/University_Talent/job/Burlington-MA/Product-Engineering-Internship--Electronics-Hardware-Design--Fall-2026-_R54158-1)** |
 | **Cadence Design Systems** | Product Engineering Intern - Electronics Hardware Design | Burlington, MA | Aug&nbsp;25 | **[Apply](https://cadence.wd1.myworkdayjobs.com/University_Talent_Intern/job/Burlington-MA/Product-Engineering-Internship--Electronics-Hardware-Design--Fall-2026-_R54158)** |
 | **Cadence Design Systems** | Product Engineering Intern - Electronics Hardware Design | Burlington, MA | Aug&nbsp;25 | **[Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Burlington-MA/Product-Engineering-Internship--Electronics-Hardware-Design--Fall-2026-_R54158-2)** |
+| **Atoms** | Robotics Software Engineer Intern<br><sub>🎓 Current students (stated)</sub> | LA, Pittsburgh, PA | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8695475002)** |
 | **RoboForce** | Robotics Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Milpitas, CA | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/roboforce/jobs/5181214008)** |
 | **Analog Devices** | Analog Design Engineer Intern | Wilmington, MA; Durham, NC | Aug&nbsp;21 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Analog-Design-Engineer-Intern_R265297)** |
-| **Atoms** | Robotics Software Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Pittsburgh, PA | Aug&nbsp;21 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8695475002)** |
 | **Micron Technology** | SoC RTL Design Engineer Intern - HBM | Folsom, CA | Aug&nbsp;20 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---HBM-SoC-RTL-Design-Engineer_JR109290)** |
 | **Normal Computing** | Thermodynamic Hardware Resident | Palo Alto, CA; Silicon Valley, CA | Aug&nbsp;19 | **[Apply](https://jobs.ashbyhq.com/normalcomputing/5d57d8b1-612d-4ee0-941e-78a032a1ada2/application?embed=true)** |
 | **Mill** | Electrical Engineering Intern, Fall/Winter 2026<br><sub>🎓 Current students (required)</sub> | San Bruno, California | Aug&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4724014005)** |
@@ -39,7 +39,7 @@
 | **University System of New Hampshire** | Robotics Intern | Durham, NH | Aug&nbsp;11 | **[Apply](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Research-Intern_JR8972)** |
 | **Micron Technology** | DRAM IP Circuits Design Engineer Intern - IP Development | Boise, ID | Aug&nbsp;10 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-IP-Circuits-Design-Engineer_JR108471)** |
 | **Sorting Robotics** | Robotics Engineer Co-op Intern | LA | Aug&nbsp;8 | **[Apply](https://apply.workable.com/sorting-robotics/j/05B01A3981/apply)** |
-| **Faraday Future** | Robotics Data Operator Intern<br><sub>🎓 Current students (required)</sub> | El Segundo, CA | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828531003)** |
+| **Faraday Future** | Robotics Data Operator Intern<br><sub>🎓 Current students (required)</sub> | El Segundo, California | Aug&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828531003)** |
 | **Terranova** | Embedded Systems Intern | Berkeley, CA | Jul&nbsp;21 | **[Apply](https://jobs.ashbyhq.com/terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da/application?embed=true)** |
 | **X Development** | PhD Residency Intern - Physical ML & Hardware-in-the-Loop - Future of Compute | Mountain View, CA | Jul&nbsp;2 | **[Apply](https://x.company/careers/8616839002?gh_jid=8616839002)** |
 | **Base Power** | Embedded Software Engineering Intern | Austin, TX | May&nbsp;27 | **[Apply](https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7)** |

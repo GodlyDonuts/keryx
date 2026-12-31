@@ -1,8 +1,8 @@
 # 2027 new-grad roles
 
-[← All listings](../../README.md) · **1,127 open roles** · newest first
+[← All listings](../../README.md) · **1,139 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 845 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 79 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 849 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,25 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Roblox** | Software Engineer - ROS Knowledge Discovery | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8262223?gh_jid=8262223)** |
+| **Rocket Lab** | Flight Software Engineer I | Littleton, CO | — | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003)** |
+| **Roku** | Software Engineer | San Jose, CA | — | **[Apply](https://www.weareroku.com/jobs/8223823?gh_jid=8223823)** |
+| **Root Source** | Software Engineer - entry level | Annapolis Junction, MD | — | **[Apply](https://jobs.gusto.com/postings/join-our-team-at-root-source-software-engineer-entry-level-1f98ff9c-93d9-484c-8424-4133126b58e9)** |
+| **RTC** | Applications Developer | Rolling Meadows, IL | — | **[Apply](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10)** |
+| **SambaNova Systems** | Cloud Platform Engineer - New Grad | Austin, TX +1 | — | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004)** |
+| **Samsung** | 2027 New Grad: Samsung Emerging Engineer Development Program | 1530 FM 973 Taylor, TX | — | **[Apply](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-New-Grad--SEED--Program_R119156-1)** |
+| **Sargent & Lundy** | Electrical Energy Consultant 1 (Entry-Level) - Summer 2027 | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Electrical-Energy-Consultant-1--Entry-Level----Summer-2027_JR-2026-26157)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Instrumentation---Controls-Engineer-1--Entry-Level----Energy---Industrial--Summer-2027-_JR-2026-26876-1)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Spring & Summer 2027) | Minneapolis, MN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Minneapolis-MN/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Spring---Summer-2027-_JR-2026-26644)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-29084)** |
+| **Sargent & Lundy** | Instrumentation & Controls Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Instrumentation---Controls-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-26772)** |
+| **Sargent & Lundy** | Mechanical Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Mechanical-Engineer-1--Entry-Level----Nuclear--Summer-2027-_JR-2026-27197)** |
+| **Sarnova** | Software Engineer - Digitech - Remote | Chappaqua, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/sarnova/candidateportal/jobs/1758)** |
 | **Sarnova** | Software Engineer - Digitech - Remote | USA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/sarnova/candidateportal/jobs/1909)** |
 | **SBT Global** | Cloud Administrator - Bilingual - Korean | Irvine, CA | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017659926-cloud-administrator-bilingual-korean-?oga=true)** |
 | **SBT Global** | Jr. AI Developer - Korean Bilingual MUST | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016165776-jr-ai-developer-korean-bilingual-must?oga=true)** |
 | **SBT Global** | Junior Full Stack Developer - Bilingual in Korean | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016892096-junior-full-stack-developer-bilingual-in-korean?oga=true)** |
+| **Scale AI** | Software Engineer - New Grad<br><sub>🎓 Graduating Fall 2026–Spring 2027 (stated)</sub> | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005)** |
 | **SeatGeek** | Software Engineer - New Grad | New York City, NY | — | **[Apply](https://seatgeek.com/jobs/8227548?gh_jid=8227548)** |
 | **SEI** | Software Engineer I | Chicago, IL +1 | — | **[Apply](https://seic.wd1.myworkdayjobs.com/en-US/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1)** |
 | **Sentinel Group** | Junior Fullstack Software Engineer | Wakefield, MA | — | **[Apply](https://sentinelgroup.applytojob.com/apply/Vjwkld3rI6/Junior-Fullstack-Software-Engineer)** |
@@ -57,7 +72,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Sub-Zero Group** | Application Developer/Analyst I | Madison, WI | — | **[Apply](https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628)** |
 | **Swivel** | Junior Software Engineer | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796)** |
@@ -81,8 +95,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **TriTech Enterprise Systems** | Part-Time Programmer / Application Developer - Levels I - II - III | USA | — | **[Apply](https://tritechenterprise.applytojob.com/apply/QNxUqfyGQu/PartTime-Programmer-Application-Developer-Levels-I-II-III)** |
 | **True Anomaly** | Software Engineer II - Spacecraft Simulation | Denver, CO +2 | — | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5252967007)** |
 | **Twitch** | Software Dev Engineer I - Security Platform | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8929545002)** |
-| **Twitch** | Software Engineer I - Commerce | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8934067002)** |
-| **Twitch** | Software Engineer I - Commerce | Seattle, WA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002)** |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002)** |
 | **Twitch** | Software Engineer I - Creator Monetization | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002)** |
 | **Twitch** | Software Engineer I - Product Engineering - Discovery & Recommendations | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002)** |

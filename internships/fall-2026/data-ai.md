@@ -1,15 +1,14 @@
 # Fall 2026 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **58 open roles** · newest first
+[← All listings](../../README.md) · **57 open roles** · newest first
 
-[All](../fall-2026.md) 223 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 36 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 24
+[All](../fall-2026.md) 222 &nbsp;·&nbsp; [💻 Software & IT](software.md) 66 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 36 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 35 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 2 &nbsp;·&nbsp; [🔬 Research & business](other.md) 24
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Apache Industrial** | AI Implementation Intern | Houston, TX | Nov&nbsp;9 | **[Apply](https://apacheip.wd1.myworkdayjobs.com/apache_careers/job/Houston-Headquarters/AI-Implementation-Intern_R115510)** |
-| **Mass General Brigham** | Postdoctoral Fellow in Artificial Intelligence/Machine Learning for Maternal and Perioperative Care | Boston, MA | Oct&nbsp;9 | **[Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Fellow-in-AI-ML-for-Maternal-and-Perioperative-Care_RQ4082480)** |
 | **Biogen** | Co-op, Machine Learning Engineering | Remote | Oct&nbsp;6 | **[Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Machine-Learning-Engineering_REQ24310)** |
 | **Regeneron Pharmaceuticals** | Data Analytics & Digital Tools Co-op | Rensselaer, NY | Oct&nbsp;2 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983-1)** |
 | **Moog** | Intern, Artificial Intelligence | Buffalo, NY | Sep&nbsp;29 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Artificial-Intelligence_R-26-20288)** |
@@ -31,6 +30,7 @@
 | **Johnson & Johnson** | Data Operations & Analytics Co-op | Somerset County, NJ; Hopewell Township, NJ | Aug&nbsp;24 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Somerset-New-Jersey-United-States-of-America/Data-Operations---Analytics-Spring-Co-op_R-091978)** |
 | **Micron Technology** | Yield Enhancement Intern - Data Analysis | Boise, ID | Aug&nbsp;21 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Yield-Enhancement--Data-Analysis_JR109076)** |
 | **Marmon Holdings** | Data & Process Automation Intern - Duty Drawback | Newark, NJ | Aug&nbsp;19 | **[Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Newark-NJ/Data---Process-Automation-Intern---Duty-Drawback_JR0000045184)** |
+| **Clinical Ink** | Data Management Intern | Horsham, PA | Aug&nbsp;18 | **[Apply](https://jobs.smartrecruiters.com/ClinicalInk/89163444)** |
 | **TikTok** | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA | Aug&nbsp;17 | **[Apply](https://lifeattiktok.com/search/7674029136531015941)** |
 | **Crowe** | Data Consultant Intern | Chicago, IL | Aug&nbsp;14 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Consultant-Intern_R-71042)** |
 | **onsemi** | Fall 2026 - Tax AI and Automation Intern<br><sub>🎓 Current students (stated)</sub> | Scottsdale, AZ | Aug&nbsp;14 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506307)** |
@@ -53,7 +53,7 @@
 | **Argmax** | On-device AI Frameworks Engineer Intern | Palo Alto, CA; Union City, NJ | Jul&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/argmax/jobs/4067268009)** |
 | **Amcor** | AI Innovation Engineer Intern | Atlanta, GA | Jul&nbsp;13 | **[Apply](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/ASC-Atlanta-HQ-GA/AI-Innovation-Engineer_REQ_93190)** |
 | **1X** | AI Residency Intern | San Carlos, CA | Jul&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application)** |
-| **Bot Auto** | Deep Learning Engineer Intern | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
+| **Bot Auto** | Intern, Deep Learning Engineer | Houston, TX | Jul&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
 | **NVIDIA** | Applied Research Intern, NLP - Fall 2026 | US, CA, Santa Clara | Jul&nbsp;1 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488)** |
 | **Tesla** | Machine Learning Intern - AI Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275331)** |
 | **Tesla** | RL Engineer Intern - RL Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;1 | **[Apply](https://www.tesla.com/careers/search/job/275494)** |
@@ -65,4 +65,3 @@
 | **Medpace, Inc** | AI Engineer Intern | Cincinnati, OH | May&nbsp;14 | **[Apply](https://careers.medpace.com/jobs/12729?lang=en-us&icims=1)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;21 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22741)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;21 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22741)** |
-| **Clinical Ink** | Data Management Intern | Horsham, PA | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/ClinicalInk/89163444)** |

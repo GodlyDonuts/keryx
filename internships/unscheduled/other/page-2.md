@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **814 open roles** · newest first
+[← All listings](../../../README.md) · **810 open roles** · newest first
 
-[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,451 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,939 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 350 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
-| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
-| **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;15 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
 | **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
 | **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
@@ -311,7 +308,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Tokio Marine HCC** | Associate Business Systems Analyst Intern | Massachusetts - Wakefield - 2 | — | **[Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Massachusetts---Wakefield---2/Associate-Business-Systems-Analyst-Intern_2026-1143-1)** |
 | **Tokio Marine North America Services** | Business Analyst Intern - Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA | — | **[Apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Business-Analyst-Intern---Hybrid--Bala-Cynwyd--PA_10001170)** |
 | **Trane Technologies** | Product Support Co-op | Columbia, South Carolina | — | **[Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Columbia-South-Carolina/Product-Support-Co-op_JR-8554)** |
-| **Twelve** | Product Intern, Retail Kitting | Brooklyn, New York | — | **[Apply](https://twelvenyc.bamboohr.com/careers/205/)** |
 | **University of Miami** | Research Assistant Intern (TEMP) | Miami, FL | — | **[Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-Intern--TEMP-_R100103717)** |
 | **University of Miami** | Research Assistant Intern- Petrucelli Lab | Miami, FL | — | **[Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-Intern--Petrucelli-Lab_R100097333)** |
 | **University of Pikeville** | WS - Spring Term - INTERNSHIP – UPIKE Center for Public Service Policy Analyst– IWS | Pikeville, Kentucky | — | **[Apply](https://upike.bamboohr.com/careers/642/)** |

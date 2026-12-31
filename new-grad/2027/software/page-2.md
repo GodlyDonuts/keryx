@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **845 open roles** · newest first
+[← All listings](../../../README.md) · **849 open roles** · newest first
 
-[All](../../2027.md) 1,127 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 79 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 43
+[All](../../2027.md) 1,139 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 82 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,18 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Esri** | Software Development Engineer in Test I - SDET - ArcGIS Enterprise | Redlands, CA | — | **[Apply](https://www.esri.com/careers/5269847007?gh_jid=5269847007)** |
+| **Etched** | Accelerator Software Engineer - Diagnostics and Debug | San Jose, CA +1 | — | **[Apply](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b)** |
+| **Experian** | Software Engineer - .NET | Schaumburg, IL | — | **[Apply](https://jobs.smartrecruiters.com/Experian/744000166327819-software-engineer-net?oga=true)** |
+| **Farmers Mutual Hail Insurance Company** | Database Developer | West Des Moines, IA | — | **[Apply](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4559854009)** |
+| **Faropoint** | Software Engineer | Hoboken, NJ | — | **[Apply](https://job-boards.greenhouse.io/faropoint/jobs/5309821007)** |
+| **Fidelity Investments** | Full Stack Engineer - backend API - AWS | Durham, NC | — | **[Apply](https://fmr.wd1.myworkdayjobs.com/en-US/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360)** |
+| **Financial Statement Services** | Software Engineer | Lincoln, RI +1 | — | **[Apply](https://apply.workable.com/fssi/j/A5198D6F63/)** |
+| **Finni** | Full-Stack Software Developer 2 | Remote - USA +1 | — | **[Apply](https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523)** |
 | **First American Bank** | Software System Engineer I | Elk Grove Village, IL | — | **[Apply](https://careers-firstambank.icims.com/jobs/3506/software-system-engineer-i/job)** |
 | **FIS** | Mainframe Software Engineer I - COBOL | Milwaukee, WI +1 | — | **[Apply](https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079)** |
 | **FlexCompute** | Rarefied Flow Solver Developer | Watertown, MA | — | **[Apply](https://apply.workable.com/flexcompute/j/9DB3D67B83/)** |
 | **Flexi** | Junior Full-Stack Software Engineer | Atlanta, GA | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589460)** |
-| **Ford Motor Company** | Full Stack Software Engineer | Dearborn, MI | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609)** |
 | **Ford Motor Company** | IT Category Manager- Software | Dearborn, MI | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75060)** |
 | **Forge Nano** | Software Engineer I | Thornton, CO | — | **[Apply](https://forge-nano.breezy.hr/p/66630c61f7e4-software-engineer-i)** |
 | **Formlabs** | Manufacturing Engineer - Software | Perrysburg, OH | — | **[Apply](https://careers.formlabs.com/job/8371375/apply/?gh_jid=8371375)** |
@@ -44,7 +51,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Gordon Food Service Canada** | Software Support Coordinator | Wyoming, MI | — | **[Apply](https://gfs.wd5.myworkdayjobs.com/en-US/usjobs-gen-gfs/job/Wyoming-Michigan/Software-Support-Coordinator_R-60363-1)** |
 | **Grit Marketing** | Developer | Lindon, UT | — | **[Apply](https://ats.rippling.com/grit-marketing/jobs/884e47ee-aa19-46db-96f6-0e269e23eb73)** |
 | **Guidehouse** | Financial Management Transformation Developer | Remote - Huntsville, AL | — | **[Apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---AL-Huntsville/Financial-Management-Transformation-Developer_44628)** |
-| **Guidehouse** | Jr. OneStream Developer | Arlington, VA | — | **[Apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---VA-Arlington/Jr-OneStream-Developer_44095-1)** |
 | **Guidehouse** | Junior Developer | Scott Air Force Base, IL | — | **[Apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---IL-Scott-Air-Force-Base/Junior-Developer_45430-1)** |
 | **Guidewire** | Software Engineer | Exton, PA | — | **[Apply](https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1)** |
 | **Guidewire** | Software Engineer | Exton, PA | — | **[Apply](https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1)** |
@@ -138,6 +144,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **MixRank** | Junior Software Engineer - Remote - Global - Full-Time | USA | — | **[Apply](https://app.dover.io/apply/job/52f862a9-5a5a-48b7-aabd-680524a42f51/)** |
 | **Modern Intelligence** | Junior Software Engineer | Austin, TX | — | **[Apply](https://jobs.lever.co/ModernIntelligence/9e12cdf2-72ad-4454-a72e-bb0c7d212401)** |
 | **Morningstar** | AI Associate Software Engineer - Central Tech AI - Partner Link | Chicago, IL | — | **[Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109)** |
+| **Morningstar** | Morningstar Development Program - MDP: Associate Software Engineer - Central Tech AI | Chicago, IL | — | **[Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108)** |
 | **Motorola Solutions** | Site Reliability Engineer | Chicago, IL +4 | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Site-Reliability-Engineer_R70510)** |
 | **MrBeast** | Software Engineer - Data | San Mateo, CA | — | **[Apply](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004)** |
 | **Multiply Labs** | Software Engineer - Planning | San Francisco, CA | — | **[Apply](https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198)** |
@@ -222,12 +229,12 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **RECAP** | Junior Full Stack Developer | Clifton, NJ +1 | — | **[Apply](https://app.dover.io/apply/job/5cde11c6-8609-48c7-841a-80017831517e/)** |
 | **Redhorse Corporation** | Cloud Software Engineer - Full-Stack and AI - Junior Level | Gainesville, VA | — | **[Apply](https://jobs.lever.co/redhorsecorp/be90f883-2ec0-460f-8d20-241e4c54951f)** |
 | **REI Systems** | Associate Java Developer | Sterling, VA | — | **[Apply](https://careers-reisystems.icims.com/jobs/3796/associate-java-developer/job)** |
+| **ResMed** | Associate Android Developer | San Diego, CA | — | **[Apply](https://resmed.wd3.myworkdayjobs.com/en-US/resmed_external_careers/job/San-Diego-CA-United-States/Associate-Android-Developer_JR_053888-1)** |
 | **Reyes Beverage Group** | Developer - IBM iSeries - RPG | Rosemont, IL | — | **[Apply](https://careers-reyesbeveragegroup.icims.com/jobs/42741/job)** |
 | **RingCentral** | Software Engineer - Full Time; Multiple Openings | Belmont, CA | — | **[Apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
 | **Robinhood** | Software Engineer | Bellevue, WA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242)** |
-| **Roblox** | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693)** |
 | **Roblox** | Software Engineer - Account Authentication | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704)** |
 | **Roblox** | Software Engineer - Continuous Integration | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356)** |
 | **Roblox** | Software Engineer - Data Access | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8168881?gh_jid=8168881)** |
@@ -240,13 +247,13 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Roku** | Software Engineer | San Jose, CA | — | **[Apply](https://www.weareroku.com/jobs/8223823?gh_jid=8223823)** |
 | **Root Source** | Software Engineer - entry level | Annapolis Junction, MD | — | **[Apply](https://jobs.gusto.com/postings/join-our-team-at-root-source-software-engineer-entry-level-1f98ff9c-93d9-484c-8424-4133126b58e9)** |
 | **RTC** | Applications Developer | Rolling Meadows, IL | — | **[Apply](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10)** |
-| **rubrik** | Software Engineer - Product Platform Security | Palo Alto, CA | — | **[Apply](https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737)** |
 | **SambaNova Systems** | Cloud Platform Engineer - New Grad | Austin, TX +1 | — | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004)** |
 | **Sarnova** | Software Engineer - Digitech - Remote | Chappaqua, NY | — | **[Apply](https://jobs.dayforcehcm.com/en-US/sarnova/candidateportal/jobs/1758)** |
 | **Sarnova** | Software Engineer - Digitech - Remote | USA | — | **[Apply](https://jobs.dayforcehcm.com/en-US/sarnova/candidateportal/jobs/1909)** |
 | **SBT Global** | Cloud Administrator - Bilingual - Korean | Irvine, CA | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017659926-cloud-administrator-bilingual-korean-?oga=true)** |
 | **SBT Global** | Jr. AI Developer - Korean Bilingual MUST | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016165776-jr-ai-developer-korean-bilingual-must?oga=true)** |
 | **SBT Global** | Junior Full Stack Developer - Bilingual in Korean | Plano, TX | — | **[Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016892096-junior-full-stack-developer-bilingual-in-korean?oga=true)** |
+| **Scale AI** | Software Engineer - New Grad<br><sub>🎓 Graduating Fall 2026–Spring 2027 (stated)</sub> | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005)** |
 | **SeatGeek** | Software Engineer - New Grad | New York City, NY | — | **[Apply](https://seatgeek.com/jobs/8227548?gh_jid=8227548)** |
 | **SEI** | Software Engineer I | Chicago, IL +1 | — | **[Apply](https://seic.wd1.myworkdayjobs.com/en-US/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1)** |
 | **Sentinel Group** | Junior Fullstack Software Engineer | Wakefield, MA | — | **[Apply](https://sentinelgroup.applytojob.com/apply/Vjwkld3rI6/Junior-Fullstack-Software-Engineer)** |
@@ -278,7 +285,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Sub-Zero Group** | Application Developer/Analyst I | Madison, WI | — | **[Apply](https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628)** |
 | **Swivel** | Junior Software Engineer | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796)** |
@@ -301,8 +307,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **TriTech Enterprise Systems** | Part-Time Programmer / Application Developer - Levels I - II - III | USA | — | **[Apply](https://tritechenterprise.applytojob.com/apply/QNxUqfyGQu/PartTime-Programmer-Application-Developer-Levels-I-II-III)** |
 | **True Anomaly** | Software Engineer II - Spacecraft Simulation | Denver, CO +2 | — | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5252967007)** |
 | **Twitch** | Software Dev Engineer I - Security Platform | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8929545002)** |
-| **Twitch** | Software Engineer I - Commerce | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8934067002)** |
-| **Twitch** | Software Engineer I - Commerce | Seattle, WA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002)** |
 | **Twitch** | Software Engineer I - Community Growth | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8879673002)** |
 | **Twitch** | Software Engineer I - Creator Monetization | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002)** |
 | **Twitch** | Software Engineer I - Product Engineering - Discovery & Recommendations | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002)** |

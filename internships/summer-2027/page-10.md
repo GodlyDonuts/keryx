@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,015 open roles** · newest first
+[← All listings](../../README.md) · **5,019 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,066 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](product.md) 179 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,514 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,064 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 723
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **D. E. Shaw** | Systems Engineering Intern | New York, NY | — | **[Apply](https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916)** |
+| **Danaher** | Product Management & Marketing Intern (Summer 2027 Intern) | Logan, Utah | — | **[Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692)** |
+| **DimeHealth AI** | Forward Deployed Engineering Intern ⏳ | New York, NY | — | **[Apply](https://www.workatastartup.com/jobs/94211)** |
+| **DMA** | Business Development Research Support Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/Business-Development-Research-Support-Intern---Summer-2027_REQ755)** |
 | **DMA** | IT Quality Assurance Intern - Summer 2027 | Lisle, IL | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Lisle-IL/IT-Quality-Assurance-Intern---Summer-2027_REQ657)** |
 | **DMA** | IT Support Intern - Summer 2027 | Indianapolis, IN | — | **[Apply](https://dmainc.wd5.myworkdayjobs.com/dma/job/Indianapolis-IN/IT-Support-Intern---Summer-2027_REQ638-1)** |
 | **Draper** | Cyber Effects Engineering Intern (Summer 2027) | Cambridge, MA | — | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189)** |
@@ -158,7 +162,6 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Motorola** | Public Safety Product Operations Intern - Summer 2027 Internship | Chicago, IL, More | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225)** |
 | **Motorola** | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839)** |
 | **Motorola Solutions** | Software Development Intern - Summer 2027 Internship | Remote - Utah | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446)** |
-| **Motorola Solutions** | Software System Technologist Intern - Summer 2027 Internship | Chicago, IL | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840)** |
 | **Naive** | Software Engineer Intern 🇺🇸 ⏳ | San Francisco, CA / Remote (US) | — | **[Apply](https://www.workatastartup.com/jobs/94647)** |
 | **Nash** | Full Stack Engineering Intern 🇺🇸 ⏳ | San Francisco, CA | — | **[Apply](https://www.workatastartup.com/jobs/94993)** |
 | **Newrez** | 2027 Summer Internship - Investor Reporting Data Systems | TX, Coppell | — | **[Apply](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Investor-Reporting-Data-Systems_R10352)** |
@@ -182,6 +185,7 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Nissan** | Robotics Programmer Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United States of America | — | **[Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Robotics-Programmer-Intern---Summer-2027---Smyrna--TN_R00214302)** |
 | **Nissan** | Supplier Management Engineering (SME) Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United States of America | — | **[Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Supplier-Management-Engineering--SME--Intern---Summer-2027---Smyrna--TN_R00214288)** |
 | **NVIDIA** | Developer Relations Intern - Physical AI - Summer 2027 | Santa Clara, CA | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603)** |
+| **NVIDIA** | Developer Relations Manager Intern - CSP Team - Summer 2027 | Santa Clara, CA | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048)** |
 | **NVIDIA** | Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027 | Santa Clara, CA | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332)** |
 | **Oshkosh** | Engineer Intern - Industrial (Summer 2027) | Murfreesboro, Tennessee | — | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Murfreesboro-Tennessee-United-States/Engineer-Intern---Industrial_R49877)** |
 | **Paragon** | Forward Deployed Engineer Intern 🇺🇸 | San Francisco, CA | — | **[Apply](https://www.workatastartup.com/jobs/93642)** |
@@ -506,9 +510,5 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Production-Engineer-Intern--Summer-2027_10017356)** |
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017592)** |
 | **Watts Water** | Production Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Production-Engineer-Intern--Summer-2027_10017591)** |
-| **Watts Water** | Quality Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Quality-Engineer-Intern--Summer-2027_10017593)** |
-| **Watts Water** | Research & Development Engineering Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Research---Development-Engineering-Intern--Summer-2027_10017515)** |
-| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
-| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
 
 Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10** [11](page-11.md) · [Older →](page-11.md)

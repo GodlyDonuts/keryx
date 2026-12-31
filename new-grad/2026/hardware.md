@@ -1,13 +1,15 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **23 open roles** · newest first
+[← All listings](../../README.md) · **26 open roles** · newest first
 
-[All](../2026.md) 827 &nbsp;·&nbsp; [💻 Software & IT](software.md) 202 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 123 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
+[All](../2026.md) 835 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 128 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 394
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amazon** | ASIC Formal Verification Engineer I, Annapurna Labs | Austin, TX | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6aece2ae3967d67f635a0923?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Amazon** | SDE, MLA hardware/software co-design, Annapurna Labs Machine Learning Acceleration | Cupertino, California | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/695c42e822c9dc0d3d54206a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Fish & Richardson P.C.** | Technology Specialist (Computer Science and Electrical Engineering) | Boston, MA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6ac5af5e4ac55253f5d77ec3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Engineering Leadership Development Program - Embedded Software | Sterling Heights, MI | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b338fec8c97ce6de2975c4b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Oratomic** | Embedded Hardware & Software Engineer | Pasadena, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6ac6d8ec0e027c0f3b3b4ab3?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -18,11 +20,11 @@
 | **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Apogee Research, LLC** | Embedded Software Engineer | Arlington, VA | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b126da716fb26a9adf310de?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **John Deere** | Part-Time Student - Software Engineer, Embedded OS - Cary, NC | Cary, NC | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b128e25ceef8eadd2d753fe?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **General Atomics** | Embedded Software Developer, Avionics | Poway, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;4 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;27 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |
 | **Yaskawa America, Inc. - Drives & Motion Division** | Embedded Software Engineer | San Francisco, CA | Nov&nbsp;19 | **[Apply](https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/8a2317d2-a61e-4259-a857-722d164a211c/OpportunityDetail?opportunityId=0a0e8f3a-fbce-46b0-914a-29ed393f4e4c)** |
 | **Shield AI** | Electrical Engineer I, X-BAT (New Grad)<br><sub>🎓 Expected 2026 graduation (required)</sub> | Seattle, WA | Nov&nbsp;5 | **[Apply](https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6)** |
+| **Amazon** | Robotics Embedded Software Development Engineer | North Reading, MA; Westborough, MA | Oct&nbsp;22 | **[Apply](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer)** |
 | **Canon Medical Research USA, Inc. (CMRU)** | Embedded Software Engineer | Vernon Hills, IL | Oct&nbsp;2 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=941f165b-9d12-4257-bdfb-e4241f494540&ccId=19000101_000001&source=CC2&lang=en_US&selectedMenuKey=CareerCenter&jobId=543206)** |
 | **Mach Industries** | Dec 2026 New Graduate Engineer, Electrical / Avionics<br><sub>🎓 Graduating By Dec 2026 (required)</sub> | Huntington Beach, California | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4413291009)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000150223949-embedded-software-engineer-ii)** |
@@ -30,4 +32,5 @@
 | **DornerWorks** | Embedded Engineer (New Graduate Opportunities) (based in Grand Rapids, MI) | Grand Rapids, MI | Sep&nbsp;3 | **[Apply](https://dornerworks.com/company/careers/apply/?gnk=job&gni=8a7885a8a03fc26101a058218357300e)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Sep&nbsp;3 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000147364844-embedded-software-engineer-ii)** |
 | **SEAKR** | Embedded Software Engineer II | Centennial, CO | Aug&nbsp;26 | **[Apply](https://jobs.smartrecruiters.com/SEAKREngineering/744000145820426-embedded-software-engineer-ii)** |
+| **Freeform** | Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **GlobalFoundries** | Semiconductor Manufacturing Engineer (2026 New College Graduate) | USA - Vermont - Essex Junction | — | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Semiconductor-Manufacturing-Engineer--2026-New-College-Graduate-_JR-2502954)** |

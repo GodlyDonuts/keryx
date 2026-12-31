@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,015 open roles** · newest first
+[← All listings](../../README.md) · **5,019 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,066 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](product.md) 179 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,514 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,064 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 723
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 11 of 11 · [← Newer](page-10.md) · [1](../summer-2027.md) [2](page-2.md
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Watts Water** | Quality Engineer Intern, Summer 2027 | Fort Worth, TX | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Quality-Engineer-Intern--Summer-2027_10017593)** |
+| **Watts Water** | Research & Development Engineering Intern, Summer 2027 | Blauvelt, NY | — | **[Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Blauvelt-NY/Research---Development-Engineering-Intern--Summer-2027_10017515)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
+| **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13787)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13791)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13788)** |

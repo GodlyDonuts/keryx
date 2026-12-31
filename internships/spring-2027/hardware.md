@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **43 open roles** · newest first
+[← All listings](../../README.md) · **42 open roles** · newest first
 
-[All](../spring-2027.md) 344 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 342 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -21,14 +21,13 @@
 | **Advanced Energy** | Firmware Engineer Intern | Fort Collins, CO | Dec&nbsp;4 | **[Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)** |
 | **Advanced Energy** | Firmware Engineer Intern | Eden Prairie, MN | Dec&nbsp;2 | **[Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors)** |
 | **Rivian** | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Dec&nbsp;1 | **[Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us)** |
-| **Advanced Energy** | Firmware Engineer Intern | Fort Collins, CO | Nov&nbsp;25 | **[Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors)** |
 | **Commonwealth Fusion Systems** | Intern - Electrical Engineer - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Devens, MA | Nov&nbsp;20 | **[Apply](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747)** |
 | **Commonwealth Fusion Systems** | Intern - Electrical Engineer, RF Heating Systems - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Devens, MA | Nov&nbsp;20 | **[Apply](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0)** |
 | **Samsung Research America** | 2027 Spring Intern, Memory Subsystem, SoC Architecture<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Nov&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8949357002)** |
 | **Exowatt** | Robotics & Physical AI Spring Intern (Miami)<br><sub>🎓 Current students (stated)</sub> | Miami, FL | Nov&nbsp;17 | **[Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c)** |
 | **Tesla** | Electrical Engineer Intern - High Speed Hardware Design | Palo Alto, CA | Nov&nbsp;14 | **[Apply](https://www.tesla.com/careers/search/job/289951)** |
 | **RTX** | Digital Hardware Design Engineer Co-op | Cedar Rapids, IA | Nov&nbsp;9 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Digital-Hardware-Design-Engineer-Co-op--Winter-Spring--Onsite-_01871518)** |
-| **Samsung Research America** | Robotics Lab Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
+| **Samsung Research America** | 2027 Spring Intern, Robotics Lab<br><sub>🎓 Current students (stated)</sub> | 665 Clyde Avenue, Mountain View, CA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002)** |
 | **RTX** | Electrical Engineer Co-op - Winter/Spring 2027 | Cedar Rapids, IA | Oct&nbsp;30 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Electrical-Engineering-Co-op--Winter-Spring-2027-_01885823)** |
 | **RTX** | Hardware Electrical Engineering Co-op | Cambridge, MA | Oct&nbsp;28 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598)** |
 | **Rivian** | Electronics Design Engineering Intern - Low Voltage Electronics | Champaign, IL | Oct&nbsp;13 | **[Apply](https://careers.rivian.com/jobs/34370?icims=1)** |
@@ -43,7 +42,7 @@
 | **WSP** | Electrical Engineering Intern- Spring 2027<br><sub>🎓 Graduating May 2027 or later (required) · 🎓 Current students (stated)</sub> | Baltimore, MD | Sep&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95553)** |
 | **Ephemeris Net** | 2027 Spring Electrical Engineering Internship | Oakland, CA | Sep&nbsp;3 | **[Apply](https://ats.rippling.com/ephemeris-net/jobs/4609d054-c00a-4c51-b07f-a2dce2b3872e)** |
 | **CACI** | Embedded Software Engineer Co-op | Danbury, CT | Sep&nbsp;1 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368)** |
-| **Freeform** | Electrical Engineer Intern<br><sub>🎓 Current students (required)</sub> | LA | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7982398003)** |
+| **Freeform** | Electrical Engineering Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7982398003)** |
 | **Tesla** | AI Hardware Physical Design Engineer Intern - AI Hardware | Palo Alto, CA; Austin, TX +1 more | Aug&nbsp;26 | **[Apply](https://www.tesla.com/careers/search/job/281233)** |
 | **SpaceX** | Silicon Engineer Intern/Co-op | Palo Alto, CA; Irvine, CA +1 more | Aug&nbsp;3 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8636134002)** |
 | **Midmark** | Firmware Engineering Co-op (Spring 2027) | Versailles, OH | Jun&nbsp;22 | **[Apply](https://hcor.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4333)** |

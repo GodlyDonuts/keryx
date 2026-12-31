@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **54 open roles** · newest first
 
-[All](../spring-2027.md) 344 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 43 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../spring-2027.md) 342 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 60 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 42 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -37,7 +37,7 @@
 | **SharkNinja** | Spring 2027: Control Systems & Algorithms Co-op (January to June)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721611006)** |
 | **Hearst** | WGAL News Intern - 2027 Spring<br><sub>🎓 Current students (required)</sub> | Lancaster, PA | Nov&nbsp;5 | **[Apply](https://job-boards.greenhouse.io/hearst/jobs/4472833009)** |
 | **Center for Strategic and International Studies** | Spring Intern, Americas Program | Washington, D.C | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009)** |
-| **SharkNinja** | Spring 2027: Product Development Co-op, Shark (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
+| **SharkNinja** | Product Development Co-op | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006)** |
 | **SharkNinja** | Spring 2027: Product Integrity Co-op (January through June) | Needham, MA | Nov&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006)** |
 | **FGS Global** | Intern, Social Media & Digital Strategy | Washington, District of Columbia | Nov&nbsp;2 | **[Apply](https://job-boards.greenhouse.io/fgsglobal/jobs/5281319007)** |
 | **SharkNinja** | Spring 2027: HW UX/UI Design Co-op (January through June) | Needham, MA | Oct&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006)** |

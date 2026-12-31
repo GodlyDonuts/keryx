@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,965 open roles** · newest first
+[← All listings](../README.md) · **2,947 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 301
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 857 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,18 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Avera** | Data Scientist | Sioux Falls, SD | Dec&nbsp;31 | **[Apply](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151)** |
+| **BAE Systems** | SCA Engineering Technician 1 | Patuxent River, MD | Dec&nbsp;31 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308690)** |
 | **Clever Devices** | Associate – Product Management | Woodbury, NY | Dec&nbsp;31 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8470f6a-8e49-4f4f-816d-03db54cb3eac&jobId=9201324960337_6&requisitionId=9201324960337_6)** |
+| **Google** | Silicon Digital Design Engineer | San Jose, CA; Sunnyvale, CA | Dec&nbsp;31 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/139167400032379590)** |
+| **Manulife Financial** | Associate Data Scientist | Boston, MA; Toronto, ON | Dec&nbsp;31 | **[Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2)** |
+| **Red Hawk Technologies** | Entry Level AI Engineer | Cincinnati, OH | Dec&nbsp;31 | **[Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer)** |
 | **SpaceX** | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA | Dec&nbsp;31 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9003982002)** |
 | **Tutor Intelligence** | Electrical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611)** |
-| **Tutor Intelligence** | Electrical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/5cbfdcc5-059b-4b90-acca-91c212b61405)** |
 | **Tutor Intelligence** | Mechanical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2)** |
-| **Tutor Intelligence** | Mechanical Engineer, Robotics (Early Career) | Watertown, MA | Dec&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/72e5615b-fdad-4041-817f-1eff948fdda3)** |
+| **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | Dec&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009)** |
 | **AECOM** | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Tampa, FL | Dec&nbsp;30 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000169430219)** |
+| **Agiliti** | Associate Software Engineer | Eden Prairie, MN | Dec&nbsp;30 | **[Apply](https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1)** |
 | **Battelle** | Laboratory Data Processing Technician | Columbus, OH | Dec&nbsp;30 | **[Apply](https://jobs.battelle.org/us/en/job/76668)** |
 | **Benecard** | Business Intelligence Analyst | Nashville, TN; Clifton, NJ +2 more | Dec&nbsp;30 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a72298ea-3808-4935-a1ac-07d4d323bbbc&jobId=9205807884963_3&requisitionId=9205807884963_3)** |
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;30 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59354)** |
@@ -213,7 +218,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Britebound** | Junior Software Engineer | Boston, MA | Dec&nbsp;25 | **[Apply](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627)** |
 | **Hidden Level** | Electrical Engineer - Digital Hardware | Syracuse, NY | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201484147374_1&requisitionId=9201484147374_1)** |
 | **HMSA** | Associate Technical Product Manager | Honolulu, HI | Dec&nbsp;25 | **[Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406)** |
-| **IBM** | Associate Application Developer IBM Tech & Red Hat | Baton Rouge, LA | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806)** |
 | **IBM** | Associate Data Engineer - AI & Analytics | Buffalo, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429)** |
 | **IBM** | Data Scientist & AI | Durham, NC | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132703)** |
 | **IBM** | Entry Level Back End Developer | Poughkeepsie, NY | Dec&nbsp;25 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787)** |
@@ -296,7 +300,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Gainwell Technologies** | Associate Professional Programmer Analyst | Texas | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors)** |
 | **Gainwell Technologies** | Early Career Business Analyst | Remote in USA | Dec&nbsp;24 | **[Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors)** |
 | **GlobalFoundries** | Data Systems and Automation Analyst | Austin, TX | Dec&nbsp;24 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457)** |
-| **SAIC** | Electrical Engineer | Middletown, RI | Dec&nbsp;24 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620291)** |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219<br><sub>🎓 Graduating Dec 2026–Aug 2027 (stated)</sub> | San Diego, CA | Dec&nbsp;24 | **[Apply](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6)** |
 | **United Mailing Services** | Entry-Level Data Analyst | Brookfield, WI | Dec&nbsp;24 | **[Apply](https://unitedmailingservices.bamboohr.com/careers/48/)** |
 | **AFL** | Business Intelligence Developer | Duncan, SC | Dec&nbsp;23 | **[Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c)** |
@@ -382,7 +385,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Oracle** | Core Infrastructure Engineer 2 | Nashville, TN | Dec&nbsp;20 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950)** |
 | **Oracle** | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN | Dec&nbsp;20 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594)** |
 | **Symbotic** | Robotics Controls Engineer New Grad | Wilmington, MA | Dec&nbsp;20 | **[Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807)** |
-| **Tutor Intelligence** | Electrical Engineer – Early Career - Robotics | Watertown, MA | Dec&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true)** |
 | **Apple** | Systems Software Engineer | San Diego, CA | Dec&nbsp;19 | **[Apply](https://jobs.apple.com/en-us/details/200700499)** |
 | **Boeing** | Associate/Entry Level Design, Analysis and Test Engineer | St Charles, MO; Berkeley, MO +2 more | Dec&nbsp;19 | **[Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330)** |
 | **General Dynamics Information Technology** | AI Engineer Associate | Falls Church, VA | Dec&nbsp;19 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1)** |
@@ -508,7 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **NVIDIA** | Research Scientist - Robotics Research | Seattle, WA | Dec&nbsp;16 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792)** |
 | **Red Cat Holdings** | Junior Autonomy and Applied AI Software Engineer | Fort Pierce, FL | Dec&nbsp;16 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464)** |
 | **Red Hawk Technologies** | AI Engineer Entry Level | Remote in USA | Dec&nbsp;16 | **[Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level)** |
-| **RTX** | Embedded Software Engineer | Cedar Rapids, IA | Dec&nbsp;16 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095)** |
-| **SAIC** | Software Engineer | Chantilly, VA | Dec&nbsp;16 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

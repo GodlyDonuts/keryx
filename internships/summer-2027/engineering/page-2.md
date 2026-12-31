@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,066 open roles** · newest first
+[← All listings](../../../README.md) · **1,064 open roles** · newest first
 
-[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 179 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 721
+[All](../../summer-2027.md) 5,019 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,514 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 723
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Ralliant** | Manufacturing Engineering Intern - Summer 2027<br><sub>🎓 Graduating Winter 2026–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Boxborough, MA | Sep&nbsp;29 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680)** |
-| **RTX** | Display Systems Engineering Co-op | Cedar Rapids, IA | Sep&nbsp;29 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Sep&nbsp;29 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96526)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Houston, TX | Sep&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4419508009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | New York, NY | Sep&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421070009)** |
@@ -23,8 +21,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Traffic Engineering (Summer 2027) | Austin, TX | Sep&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4417717009)** |
 | **Mach Industries** | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, California; Victorville, California | Sep&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420631009)** |
 | **Mach Industries** | Summer 2027 Engineering Internship, Mechanical | Huntington Beach, California; San Francisco, California +2 more | Sep&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420611009)** |
+| **onsemi** | Summer 2027 - Validation Engineering Intern<br><sub>🎓 Current students (required)</sub> | Nampa, ID | Sep&nbsp;25 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606)** |
 | **onsemi** | Test Engineer Intern - Intelligent Sensor Group - Test Engineering<br><sub>🎓 Current students (required)</sub> | Nampa, ID | Sep&nbsp;25 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506604)** |
-| **onsemi** | Validation Engineer Intern<br><sub>🎓 Current students (required)</sub> | Nampa, ID | Sep&nbsp;25 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606)** |
 | **onsemi** | Validation Engineer Intern<br><sub>🎓 Current students (required)</sub> | Nampa, ID | Sep&nbsp;25 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611)** |
 | **Stantec** | Civil Engineering Intern - Water (Summer 2027) | Charleston, SC | Sep&nbsp;25 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008016)** |
 | **WSP** | Structural Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Worcester, MA | Sep&nbsp;25 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96292)** |
@@ -98,7 +96,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Pittsburgh, PA; United States of America | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Orlando, Florida | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375460009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | New York, NY | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355699009)** |
-| **Lunar Outpost** | Simulation Engineering Intern | Golden, CO | Sep&nbsp;15 | **[Apply](https://lunaroutpost.bamboohr.com/careers/390/)** |
+| **Lunar Outpost** | Simulation Engineering Intern - Summer 2027 | Golden, Colorado | Sep&nbsp;15 | **[Apply](https://lunaroutpost.bamboohr.com/careers/390/)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027<br><sub>🎓 Current students (required)</sub> | Houston, TX | Sep&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/309887)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027<br><sub>🎓 Current students (required)</sub> | Houston, TX | Sep&nbsp;15 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309887)** |
 | **RTX** | Test Engineering Intern | Burnsville, MN | Sep&nbsp;15 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MN-BURNSVILLE-WEST--14300-Judicial-Rd--WEST-BLDG/Test-Engineering-Intern--Summer-2027-_01872154)** |
@@ -122,7 +120,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Arlington, VA | Sep&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402526009)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027 (Bridge, Roadway, Drainage)<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;11 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309882)** |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027 (Bridge, Roadway, Drainage)<br><sub>🎓 Current students (required)</sub> | Salt Lake City, UT | Sep&nbsp;11 | **[Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4004/job/309882)** |
-| **Veeam Software** | Policy Engineering Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101)** |
+| **Veeam Software** | Policy Engineering Intern- Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;11 | **[Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101)** |
 | **Western Digital** | Channel Integration Engineer Co-op | Rochester, MN | Sep&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000149106240)** |
 | **WSP** | Geological Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Lakewood, CO | Sep&nbsp;11 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95132)** |
 | **WSP** | Structural Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2028 or later (required) · 🎓 Current students (stated)</sub> | Lawrenceville, NJ | Sep&nbsp;11 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95114)** |
@@ -228,7 +226,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Aug&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382459009)** |
 | **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
 | **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
-| **Esri** | GIS Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
+| **Esri** | GIS Engineering Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;25 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155524)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern (US Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;25 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155526)** |
@@ -510,5 +508,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26994-1)** |
 | **Schreiber Foods** | Controls Engineer Intern - Summer 2027 - Logan, UT | Logan, UT | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Logan-UT/Controls-Engineer-Intern---Summer-2027---Logan--UT_R0037596)** |
 | **Schreiber Foods** | Manufacturing Engineer Intern (Summer 2027) | Grand Rapids, MI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026)** |
+| **Schreiber Foods** | Process Engineer Intern (Summer 2027) | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Process-Engineer-Intern--Summer-2027-_R0037592)** |
+| **Schreiber Foods** | Project Engineer Intern - Stephenville, TX - Summer 2027 | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Project-Engineer-Intern---Stephenville--TX---Summer-2027_R0038243)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

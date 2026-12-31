@@ -6465,6 +6465,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Karman Space & Defense",
+      "key": "greenhouse:karmanspacedefense",
+      "slug": "karmanspacedefense"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Katalyst Space Technologies",
       "key": "greenhouse:katalyst",
       "slug": "katalyst"
@@ -14927,6 +14933,15 @@
     },
     {
       "ats": "workday",
+      "company": "ACCIONA",
+      "host": "acciona.wd3.myworkdayjobs.com",
+      "key": "workday:acciona.wd3.myworkdayjobs.com:acciona:acciona_employment_channel",
+      "site": "ACCIONA_Employment_Channel",
+      "slug": "acciona",
+      "wd": "wd3"
+    },
+    {
+      "ats": "workday",
       "company": "Accuray",
       "host": "accuray.wd5.myworkdayjobs.com",
       "key": "workday:accuray.wd5.myworkdayjobs.com:accuray:external",
@@ -15167,6 +15182,15 @@
       "site": "LMC",
       "slug": "agilitas",
       "wd": "wd503"
+    },
+    {
+      "ats": "workday",
+      "company": "Agiliti",
+      "host": "agiliti.wd5.myworkdayjobs.com",
+      "key": "workday:agiliti.wd5.myworkdayjobs.com:agiliti:careers",
+      "site": "careers",
+      "slug": "agiliti",
+      "wd": "wd5"
     },
     {
       "ats": "workday",
@@ -16061,7 +16085,7 @@
     },
     {
       "ats": "workday",
-      "company": "City of Sioux Falls",
+      "company": "Avera",
       "host": "avera.wd5.myworkdayjobs.com",
       "key": "workday:avera.wd5.myworkdayjobs.com:avera:avera-careers",
       "site": "avera-careers",
@@ -22931,7 +22955,7 @@
       "company": "Morningstar",
       "host": "morningstar.wd5.myworkdayjobs.com",
       "key": "workday:morningstar.wd5.myworkdayjobs.com:morningstar:morningstar",
-      "site": "Morningstar",
+      "site": "morningstar",
       "slug": "morningstar",
       "wd": "wd5"
     },
@@ -25223,10 +25247,10 @@
     },
     {
       "ats": "workday",
-      "company": "Resmed",
+      "company": "ResMed",
       "host": "resmed.wd3.myworkdayjobs.com",
       "key": "workday:resmed.wd3.myworkdayjobs.com:resmed:resmed_external_careers",
-      "site": "ResMed_External_Careers",
+      "site": "resmed_external_careers",
       "slug": "resmed",
       "wd": "wd3"
     },
@@ -26513,7 +26537,7 @@
       "company": "State Street",
       "host": "statestreet.wd1.myworkdayjobs.com",
       "key": "workday:statestreet.wd1.myworkdayjobs.com:statestreet:global",
-      "site": "global",
+      "site": "Global",
       "slug": "statestreet",
       "wd": "wd1"
     },

@@ -1,15 +1,16 @@
 # 2027 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **108 open roles** · newest first
+[← All listings](../../README.md) · **109 open roles** · newest first
 
-[All](../2027.md) 1,127 &nbsp;·&nbsp; [💻 Software & IT](software.md) 845 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 79 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,139 &nbsp;·&nbsp; [💻 Software & IT](software.md) 849 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 82 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Applied Intuition** | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6a98702cdd171c728579243f?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **C3 AI** | Forward Deployed Engineer - Federal, New Grad 2027 | Tysons, VA | Dec&nbsp;31 | [View on Jobright](https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Appian** | Associate Application Engineer (2027 Graduates) | McLean, VA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6a626313846162391c93591e?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **C3 AI** | Forward Deployed Engineer - Federal, New Grad 2027 | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;28 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |

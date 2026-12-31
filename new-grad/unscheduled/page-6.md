@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,965 open roles** · newest first
+[← All listings](../../README.md) · **2,947 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 857 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 456 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 299
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,24 +10,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Susquehanna International Group (SIG)** | Quantitative Researcher | Ardmore, PA | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11016/job?mobile=true&needsRedirect=false)** |
-| **Susquehanna International Group (SIG)** | Quantitative Systematic Trader | Ardmore, PA | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11020/job?mobile=true&needsRedirect=false)** |
-| **Susquehanna International Group (SIG)** | Quantitative Systematic Trader | Ardmore, PA | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11019/job?mobile=true&needsRedirect=false)** |
-| **Susquehanna International Group (SIG)** | Quantitative Systematic Trader | Philadelphia, PA, NYC | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11021/job?mobile=true&needsRedirect=false)** |
-| **Susquehanna International Group (SIG)** | Quantitative Systematic Trader | Philadelphia, PA, NYC | Jun&nbsp;29 | **[Apply](https://careers-sig.icims.com/jobs/11022/job?mobile=true&needsRedirect=false)** |
-| **Fidelity Investments** | Software Engineer | Jersey City, NJ | Jun&nbsp;27 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Jersey-City-NJ/XMLNAME-2026-Undergraduate---Leap--Software-Engineer--Jersey-City--NJ_2130181)** |
-| **Northeastern University** | R&D Software Engineer | Burlington, MA | Jun&nbsp;27 | **[Apply](https://northeastern.wd1.myworkdayjobs.com/careers/job/Burlington-MA/Temporary-R-D-Software-Engineer_R123231)** |
-| **Prime Healthcare** | Business Analyst 1 | Ontario, CA | Jun&nbsp;27 | **[Apply](https://careers-primehealthcare.icims.com/jobs/249171/job?mobile=true&needsRedirect=false)** |
-| **Varian** | Software Engineer - DevOps/.NET/Azure | United States | Jun&nbsp;27 | **[Apply](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/HES/DevOps-Engineer_R-26937-1)** |
-| **Cylake** | Software Engineer – University Grad | Sunnyvale, CA | Jun&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735/application)** |
-| **Jumio** | Research Engineer - Machine Learning & Robotics | Lenexa, KS | Jun&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/jumio/jobs/4709633005)** |
-| **SpaceX** | Software Engineer | Hawthorne, CA | Jun&nbsp;26 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8605075002)** |
-| **Anduril** | Mission Engineer, Air Dominance & Strike, Early Career | Costa Mesa, California | Jun&nbsp;25 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5174562007?gh_jid=5174562007)** |
-| **Ensign-Bickford Industries** | Electronics Development Engineer | Simsbury, CT | Jun&nbsp;25 | **[Apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Electrical-Development-Engineer_REQ107160-1)** |
-| **Field AI** | Humanoid Engineer - Manipulation | Irvine, CA | Jun&nbsp;25 | **[Apply](https://jobs.lever.co/field-ai/0d9c37e2-47ae-45f9-8e5d-cc0eccd499f4/apply)** |
-| **Palantir** | Software Engineer, New Grad - Privacy & Civil Liberties Engineering<br><sub>🎓 Graduating Fall 2026–Spring 2027 (required)</sub> | New York, NY | Jun&nbsp;25 | **[Apply](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90)** |
-| **Agile Defense** | Software Developer 1 | Aberdeen, MD | Jun&nbsp;23 | **[Apply](https://jobs.lever.co/agile-defense/4d5254dd-8366-4983-9156-a7f989fea964/apply)** |
-| **Hatch IT** | NLP/Linguistics Software Engineer | Cambridge, MA | Jun&nbsp;23 | **[Apply](https://jobs.lever.co/hatchit/a23a592b-edc0-498a-b90e-a521a706120e/apply)** |
 | **Notion** | Head of Early Career Recruiting | San Francisco, California | Jun&nbsp;22 | **[Apply](https://jobs.ashbyhq.com/notion/076371b1-e9b0-4ad7-b67b-ae9e4572f65a)** |
 | **Olsson** | Entry-Level Civil Engineer - Data Center | Des Moines, IA; Lincoln, NE +2 more | Jun&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5275707008)** |
 | **Solerity** | JavaScript Developer Software Engineer 1 | Fort Meade, MD | Jun&nbsp;22 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4272488)** |
@@ -178,6 +160,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
 | **Apple** | STA Engineer | Austin, TX | May&nbsp;6 | **[Apply](https://jobs.apple.com/en-us/details/200656987)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
+| **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;20 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Feb&nbsp;11 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000108865343)** |
 | **Glide** | Full Stack Engineer - Early Career | New York City | Feb&nbsp;2 | **[Apply](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d)** |
 | **Cerebras** | CoDesign & NextGen - New College Grad | Sunnyvale, CA | Jan&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507)** |
@@ -314,7 +297,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
 | **Beta Soft Systems** | Entry level Business Analyst | California City, CA | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83044399)** |
 | **Tech Tammina** | Quality Engineer - Entry Level | Morristown, TN | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/TecTammina/83059515)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Amentum** | Early Career Mechanical Engineer | US-TN-Oak Ridge | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Jr-Level-Mechanical-Engineer----Hybrid-Remote-_R0159519)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171918-12)** |
