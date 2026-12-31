@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🤖 Data & AI
 
-[← All listings](../../README.md) · **87 open roles** · newest first
+[← All listings](../../README.md) · **88 open roles** · newest first
 
-[All](../2026.md) 798 &nbsp;·&nbsp; [💻 Software & IT](software.md) 206 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 53 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 397
+[All](../2026.md) 794 &nbsp;·&nbsp; [💻 Software & IT](software.md) 204 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -18,32 +18,35 @@
 | **Newbury Franklin Industrials** | Data Associate | Buffalo, NY | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b33e33acf95b79b8de63da7?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Omnicom** | Senior Associate, Data Science | New York, NY | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6aa47dd4c1928370a285e268?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Primerica** | Data Analyst 1 | Duluth, GA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b33fb397705faf5cbe8c49a?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Procter & Gamble** | Analytics & Insights Advanced Analytics Manager | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6ae8a75403f4a1104b254dea?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Procter & Gamble** | Analytics & Insights Advanced Analytics Manager | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6a9eb50da7ba386c5d6734ec?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Procter & Gamble** | Analytics & Insights Advanced Analytics Manager | Fayetteville, AR | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6aa821b7654b2a9424cfad17?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Province Firm** | Data Analyst - Restructuring | Encino, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3577cd4c09c305ccd932bd?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Recology** | Data Quality Specialist 1 | Seattle, WA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b218ac1232bf49fe2e730c9?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **State of Nebraska** | DHHS Data Processing Team Lead | Lincoln, NE | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35644ad57a28677af87d67?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **StepStone Group** | Data Analyst | La Jolla, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b18670b125a56f8b6ca2d92?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **The Global Institute for Health and Human Rights** | Load Forecasting and Data Analyst I | Duluth, MN | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35bcfa4aff1da020ca6502?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Torentify** | Data Analyst | California | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35bc6b4c09c305ccd942f0?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Wolters Kluwer** | Business Analyst -Research & Analytics | Chicago, IL | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b358d74dc2f7ffbf87d60ff?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Armstrong World Industries** | Junior Data Analyst Job | Lancaster, PA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b172c85bacfefb9f725d1d4?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Booz Allen Hamilton** | Data Scientist | Fort Meade, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b264f4f14df4cb6e63c8edf?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Booz Allen Hamilton** | Data Scientist | Fort Meade, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b264f346b78cb63837099be?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Guidehouse** | Data Scientist | Bethesda, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6aaaeb6f76707040fb08313e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Klamath Basin Behavioral Health (KBBH)** | Data Analyst I | Klamath Falls, OR | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3454707705faf5cbe8e003?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Mortenson** | Data Scientist - Data Acquisition and Automation | Minneapolis, MN | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b171610846376c5e53c8164?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Santander** | Staff, Data Quality | Wilmington, MA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b34f03e2b2e0b30a52478d1?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **SAS Retail Services** | Retail Data Collector | Eugene, OR | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b35b7a7dc2f7ffbf87d67eb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Seattle Institute for Biomedical and Clinical Research** | Data Analyst I or II - Ioannou | Seattle, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b33e486266ae79a6dd8126c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **State of Nebraska** | DHHS Data Processing Team Lead | Lincoln, NE | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b35644ad57a28677af87d67?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **AMS** | Data Science Associate / Involved Media / NYC | Manhattan, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6adb8ab046a8cabdc1ff36f2?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ATIS** | Data Analyst | St. Louis, MO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b340a6929124bfbce9bc74f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **B4Corp** | 812365 Data Scientist $280,000.00 | Herndon, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b331fdda1c613142a3bd681?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **JSL Technologies, Inc.** | Technical Data Analyst | Port Hueneme, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6abffd148ff3fb9b3bc7a09f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Judi Health** | Underwriting Data Analyst | Charlotte, NC | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32895b2b2cc6cccfe7aaeb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Lentech, Inc.** | Junior Data Scientist | Fort Meade, MD | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b329964253dbcd7bb02a7e8?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **NYU Langone Health** | Research Data Associate | New York, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cbfc253dbcd7bb02b980?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **NYU Langone Health** | Research Data Associate - Brooklyn - Per Diem | Brooklyn, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b256497b389ac6326ac0637?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SAS Retail Services** | Retail Data Collector | Bozeman, MT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f13da1c613142a3bcc48?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SAS Retail Services** | Retail Data Collector | Missoula, MT | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32f12d253dbcd7bb02c5b7?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Workers'​ Compensation Insurance Rating Bureau of California (WCIRB)** | Data Analyst - Hybrid | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32d53c253dbcd7bb02bdd7?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Knowesis Inc.** | Data Scientist I | Alexandria, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad1254fae21edea94fd40b1?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Knowesis Inc.** | Data Scientist I | Hurlburt Field, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b12633eceef8eadd2d74504?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Knowesis Inc.** | Data Scientist I | Alexandria, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ad1210c256e49282e652e62?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Knowesis Inc.** | Data Scientist I | Hurlburt Field, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b05fb01460ce5352ae3d35e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b22da77665b591caac3d6f6?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Lockheed Martin** | Data Scientist Asc - E1 | Aurora, CO | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aacdbde2e757fcb5c8b6782?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Tekmerion Capital Management, LP** | Data Analyst | New York, NY | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -64,8 +67,6 @@
 | **Milliman** | Healthcare Data Analyst (MedInsight) | Seattle, Washington | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **OUTRIGGER Hospitality Group** | Data Warehouse Analyst | Honolulu, HI | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b0e08a82899ca384738c920?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Pueblo Of Sandia** | Data Analyst | Bernalillo, New Mexico | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2d844ac470f06583e4945d?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Eames Institute** | Collections Data & Cataloging Assistant | Richmond, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c6d407906d2159fe4b20f?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Northwestern University** | Research Data Analyst Associate | Evanston, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c948fc59bb841665fe61a?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SMX** | Data Analyst (5918) | Quantico, VA | Dec&nbsp;21 | **[Apply](https://www.smxtech.com/jobs/smxtech/data-analyst-5918/)** |
 | **Blue Cross and Blue Shield of Minnesota** | Member Data Integrity Specialist | Eagan, MN | Dec&nbsp;17 | **[Apply](https://careers.bluecrossmn.com/job/eagan/member-data-integrity-specialist/42354/104771972960)** |
 | **EOSYS** | Business Analyst, Analytics & Benchmarking | Chicago, IL | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b240a0079cb96bfd8bef968?utm_campaign=Business%20Analyst&utm_source=1103) |

@@ -1,13 +1,17 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **299 open roles** · newest first
+[← All listings](../../README.md) · **301 open roles** · newest first
 
-[All](../unscheduled.md) 2,964 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 559 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 678 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,975 &nbsp;·&nbsp; [💻 Software & IT](software.md) 864 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 464 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **MITRE** | Associate Complex Systems Modeler | McLean, VA; Bedford, MA | Dec&nbsp;30 | **[Apply](https://careers.mitre.org/us/en/job/R117506)** |
+| **MITRE** | Associate Modeling and Simulation / Operations Research Analyst | Colorado Springs, CO; McLean, VA +3 more | Dec&nbsp;30 | **[Apply](https://careers.mitre.org/us/en/job/R117949)** |
+| **MITRE** | Intermediate Complex Systems Modeler | McLean, VA; Bedford, MA | Dec&nbsp;30 | **[Apply](https://careers.mitre.org/us/en/job/R117762)** |
+| **MITRE** | Operations Research Analyst | Colorado Springs, CO; McLean, VA +2 more | Dec&nbsp;30 | **[Apply](https://careers.mitre.org/us/en/job/R117763)** |
 | **Unlimited Technology** | Entry Level Installation Technician | Herndon VA | Dec&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5521776008)** |
 | **Applied Materials** | Product Line Management I, New College Grad- Bachelor's (Santa Clara, CA) | Santa Clara, CA | Dec&nbsp;29 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Line-Management-I--New-College-Grad--Bachelor-s--Santa-Clara--CA-_R2630862-1)** |
 | **Ohio State University** | Research Administration Management Analyst - Cancer Trials | Columbus, OH | Dec&nbsp;29 | **[Apply](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Research-Administration-Management-Analyst---Cancer-Trials_R164937-2)** |
@@ -78,7 +82,6 @@
 | **FHLBank Chicago** | Model Risk Analyst | Chicago, IL | Dec&nbsp;8 | **[Apply](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578)** |
 | **Smiths Detection Group** | Backlog Analyst | Laconia, NH | Dec&nbsp;8 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000166006189)** |
 | **Olsson** | Entry-Level Land Surveyor | Oklahoma City, OK | Dec&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5503793008)** |
-| **Evio** | Product Operations Analyst - Digital Health | Remote in USA | Dec&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/evio/jobs/4760465005)** |
 | **Genius AI** | Customer Support Expert - New Grad | USA | Dec&nbsp;3 | **[Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee)** |
 | **KBP Brands** | Associate Business System Analyst | Leawood, KS | Dec&nbsp;3 | **[Apply](https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987)** |
 | **Johns Hopkins Applied Physics Laboratory** | Mission Modeling Analyst New Grad | Laurel, MD | Nov&nbsp;30 | **[Apply](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us)** |
@@ -134,7 +137,6 @@
 | **The Aerospace Corporation** | Enterprise Kill Chain Modeling & Simulation Staff Analyst | Colorado Springs, CO; Chantilly, VA +1 more | Oct&nbsp;29 | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Enterprise-Kill-Chain-M-S-Staff-Analyst_R017066)** |
 | **Dandy** | Business Development Representative (UT - Entry Level) | USA - Lehi UT | Oct&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/dandy/a2c25144-1357-47ac-9b27-07c50e42134e)** |
 | **Verkada** | MBA Full-Time Hire - Product | San Mateo, CA | Oct&nbsp;28 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5275090007)** |
-| **Unlimited Technology** | Entry Level Installation Technician | Herndon VA | Oct&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5463747008)** |
 | **Invenergy** | Analyst – Geospatial - GIS | Denver, CO | Oct&nbsp;26 | **[Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Denver-CO/Analyst--Geospatial--GIS-_R11267-1)** |
 | **Kiss Products** | Product Associate Product Development/Management | Port Washington, NY | Oct&nbsp;26 | **[Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Product-Associate-Product-Development-Management_R4320)** |
 | **University of Arkansas** | Research Analyst | Morrilton, AR | Oct&nbsp;24 | **[Apply](https://uasys.wd5.myworkdayjobs.com/uasys/job/Morrilton/Research-Analyst_R0093136)** |

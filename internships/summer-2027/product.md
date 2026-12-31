@@ -2,16 +2,17 @@
 
 [← All listings](../../README.md) · **181 open roles** · newest first
 
-[All](../summer-2027.md) 5,007 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,519 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 95 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 711
+[All](../summer-2027.md) 5,034 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,518 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 979 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,073 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 95 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 720
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **DC Water** | Summer Intern Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
+| **DC Water** | 815003-105:Summer Intern, Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;30 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
 | **Delta Air Lines** | Co-op, Operations Customer Center (OCC) Product Management (Summer 2027) | Atlanta, GA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b188d349ba6f7c1231d674b?utm_campaign=1047&utm_source=git) |
 | **Fanatics** | Summer 2027 Internship - Product Management Intern | Seattle, WA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6af9ae5df015f35e7418dc15?utm_campaign=1047&utm_source=git) |
 | **Muon Space** | Product Management Intern-Information Systems (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Dec&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007)** |
+| **TE Connectivity** | Product Manager Intern | Middletown, PA | Dec&nbsp;30 | **[Apply](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors)** |
 | **NVIDIA** | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1747b5b9f85466568f51fb?utm_campaign=1047&utm_source=git) |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;29 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2)** |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;29 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085)** |
@@ -33,7 +34,6 @@
 | **Total Quality Logistics** | Product Management Intern – TRAX (Summer 2027) | Cincinnati, OH | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b07457c20135524ca72b5b3?utm_campaign=1047&utm_source=git) |
 | **WoodmenLife** | 2027 Summer Product Owner Intern | Omaha, NE | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b110cb654b2ba99e32ce126?utm_campaign=1047&utm_source=git) |
 | **Adobe** | GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;23 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510)** |
-| **Consumers Credit Union** | Product Management Intern - Summer 2027 | Lake Forest, IL | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5ef6c59bb841665fd76e?utm_campaign=1047&utm_source=git) |
 | **INNIO** | Product Management Intern | Waukesha, WI | Dec&nbsp;23 | **[Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false)** |
 | **TE Connectivity** | Product Management Intern | Middletown, PA | Dec&nbsp;23 | **[Apply](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors)** |
 | **Great American Insurance Company** | Product Management Intern (Summer 2027) | Cincinnati, OH (USA) | Dec&nbsp;22 | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018)** |
@@ -46,7 +46,7 @@
 | **3M** | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Dec&nbsp;17 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)** |
 | **WEG** | Product Management Intern | Duluth, GA | Dec&nbsp;17 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273)** |
 | **Trimble** | Software Product Manager Intern | Westminster, CO | Dec&nbsp;16 | **[Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286)** |
-| **Akamai Technologies** | Intern - Product Management | United States | Dec&nbsp;15 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
+| **Akamai Technologies** | Product Management Intern | Remote in USA | Dec&nbsp;15 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
 | **Anduril** | 2027 Program Manager Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Honolulu, Hawaii | Dec&nbsp;15 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;15 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;15 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2)** |
@@ -135,7 +135,7 @@
 | **ByteDance** | Product Management Project Intern - Global Payment | San Jose, CA | Sep&nbsp;22 | **[Apply](https://jobs.bytedance.com/en/position/7686394581777631541/detail)** |
 | **AspenTech** | Product Owner Intern - Product Management | Houston, TX; Bedford, MA | Sep&nbsp;16 | **[Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471)** |
 | **NVIDIA** | Product Management MBA Intern - Data Center GPU | Santa Clara, CA | Sep&nbsp;15 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1)** |
-| **Waymo** | Salesforce Product Owner Intern - MBA | LA | Sep&nbsp;15 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8198582)** |
+| **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner | Los Angeles, California | Sep&nbsp;15 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8198582)** |
 | **Intuit** | Product Manager Intern | Mountain View, CA; San Diego, CA | Sep&nbsp;14 | **[Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632)** |
 | **LabCorp** | IT Product Manager Intern - Payer Team | Durham, NC | Sep&nbsp;14 | **[Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---IT-Product-Manager_2632185)** |
 | **Momentive** | Summer 2027 Product Management Intern | US WV Friendly | Sep&nbsp;11 | **[Apply](https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816)** |

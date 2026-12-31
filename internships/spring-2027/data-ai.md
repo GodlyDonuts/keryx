@@ -1,17 +1,21 @@
 # Spring 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **59 open roles** · newest first
+[← All listings](../../README.md) · **63 open roles** · newest first
 
-[All](../spring-2027.md) 339 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 45 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 104 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 344 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 43 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 55
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Complication** | Analytics Engineering Intern — Spring 2027 | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3568f623c9935090aecc2c?utm_campaign=1066&utm_source=git) |
+| **Complication** | Legal AI Engineering Intern — Spring 2027 | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35a9b554de026ba79fcbc3?utm_campaign=1048&utm_source=git) |
+| **MITRE** | Economic Research & Data Analytics Intern | Bedford, MA | Dec&nbsp;30 | **[Apply](https://careers.mitre.org/us/en/job/R118139)** |
+| **Univera Healthcare** | College Intern - AI Engineering | Rochester, NY; De Witt, NY +4 more | Dec&nbsp;30 | **[Apply](https://careers.univerahealthcare.com/us/en/job/JR104463)** |
 | **SWD INC** | Data Analytics/Business Intelligence Intern | Addison, IL | Dec&nbsp;29 | **[Apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027)** |
 | **SWD Inc.** | Data Analytics/Business Intelligence Intern (Spring 2027) | Addison, IL | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b3444a8266ae79a6dd833e7?utm_campaign=1066&utm_source=git) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-op | New Bremen, OH | Dec&nbsp;28 | **[Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors)** |
+| **CLEAR** | Conversational AI & Member Experience Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8507036)** |
 | **ENGIE** | AI Governance & Agent Development Intern | Houston, TX | Dec&nbsp;26 | **[Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)** |
 | **Teradyne** | AI Engineer Intern | North Reading, MA | Dec&nbsp;26 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1455140800/?ats=successfactors)** |
 | **First Solar** | Product Strategy & AI Intern | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)** |
@@ -30,7 +34,7 @@
 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Dec&nbsp;9 | **[Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us)** |
 | **Rescale** | Intern - Agentic AI Solutions<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;4 | **[Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)** |
 | **Analysis Group** | Senior Data Science Intern | Boston, MA | Dec&nbsp;3 | **[Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false)** |
-| **Mill** | Data Infrastructure Intern, Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, California | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
+| **Mill** | Data Infrastructure Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | San Bruno, CA | Dec&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005)** |
 | **Red Bull** | Data Analytics & CRM Intern | Harrison, NJ | Dec&nbsp;2 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832)** |
 | **Veradigm** | Client Success Analytics Intern | Raleigh, NC | Dec&nbsp;2 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224)** |
 | **Live Nation Entertainment** | Strategy and Analytics Intern | Beverly Hills, CA | Nov&nbsp;30 | **[Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525)** |

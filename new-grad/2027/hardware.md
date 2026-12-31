@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **83 open roles** · newest first
+[← All listings](../../README.md) · **79 open roles** · newest first
 
-[All](../2027.md) 1,165 &nbsp;·&nbsp; [💻 Software & IT](software.md) 874 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 18 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,128 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -16,7 +16,7 @@
 | **Tandem Diabetes Care** | Embedded Software Engineer 1 | United States | Dec&nbsp;15 | **[Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1)** |
 | **Snap** | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | Dec&nbsp;4 | **[Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694)** |
 | **Monarch Quantum** | Robotics Software Engineer | San Diego, CA | Dec&nbsp;3 | **[Apply](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply)** |
-| **Verkada** | Embedded Software Engineer - University Graduate 2027<br><sub>🎓 Graduating By Summer 2027 (stated)</sub> | San Mateo, CA United States | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007)** |
+| **Verkada** | Embedded Software Engineer New Grad<br><sub>🎓 Graduating By Summer 2027 (stated)</sub> | San Mateo, CA | Dec&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007)** |
 | **Marvell** | Software/Firmware Engineer – Early Career | Santa Clara, CA | Nov&nbsp;30 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2)** |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA | Nov&nbsp;20 | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309)** |
 | **Formlabs** | Embedded Software Engineer | Boston, MA | Nov&nbsp;19 | **[Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093)** |
@@ -35,12 +35,11 @@
 | **Vantive** | Embedded Software Engineer | Plymouth, MN | Nov&nbsp;3 | **[Apply](https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1)** |
 | **STR** | Associate Embedded Systems Emulation Engineer | Woburn, MA | Oct&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4721162006)** |
 | **Brain Corp** | Embedded Software Engineer 1 - Firmware | San Diego, CA | Oct&nbsp;8 | **[Apply](https://www.braincorp.com/open-positions?gh_jid=8879726002)** |
-| **Freeform** | FPGA Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Oct&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003)** |
 | **Anduril** | Early Career Firmware Engineer | Costa Mesa, CA | Sep&nbsp;22 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007)** |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA | Sep&nbsp;16 | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808)** |
 | **Mach Industries** | May 2027 New Graduate Engineer, Electrical / Avionics<br><sub>🎓 Graduating By Summer 2027 (required)</sub> | Huntington Beach, California; San Francisco, California | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401941009)** |
 | **Blue Origin** | Avionics / Embedded Software Engineer 1 - 2027 Starts | Seattle, WA; Cape Canaveral, FL +4 more | Aug&nbsp;31 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324)** |
-| **Freeform** | Electrical Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Aug&nbsp;19 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003)** |
+| **Freeform** | Electrical Engineer New Grad - Summer 2027 | LA | Aug&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003)** |
 | **SpaceX** | New Graduate Engineer, Electrical (Starship)<br><sub>🎓 Expected 2027 graduation (required)</sub> | Starbase, TX | Aug&nbsp;19 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002)** |
 | **AlphaOne Robotics** | Junior Robotics Software Engineer | Dallas, TX | — | **[Apply](https://app.dover.io/apply/job/7f098d3e-3028-4522-bec7-4d5c16220a92/)** |
 | **Amazon** | Robotics Software Engineer - Data Center Robotics | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10612129/apply)** |
@@ -50,7 +49,6 @@
 | **Apple** | Embedded Systems Engineer | Austin, TX | — | **[Apply](https://jobs.apple.com/en-us/details/200698884-0157)** |
 | **Applied Materials** | 2027 Engineer Development Rotation Program - Electrical Engineer I New College Grad - BS or MS (Gloucester, M… | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Engineer-Development-Rotation-Program---Electrical-Engineer-I-New-College-Grad---BS-or-MS--Gloucester--MA-_R2625757-1)** |
 | **Auterion** | Software Embedded Engineer - Hiring at Multiple Levels | Manassas, VA | — | **[Apply](https://auterion.com/company/careers-open-position/8892969002?gh_jid=8892969002)** |
-| **Coats** | Embedded Software Engineer I | La Vergne, TN | — | **[Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I)** |
 | **Cricut** | Firmware Engineer | South Jordan, UT | — | **[Apply](https://jobs.smartrecruiters.com/Cricut/744000155306769-firmware-engineer?oga=true)** |
 | **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094-1)** |
 | **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094)** |
@@ -67,7 +65,6 @@
 | **Great American Insurance Group** | Associate Product Analyst - Embedded Solutions | Cincinnati, OH | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Associate-Product-Analyst---Embedded-Solutions_R9882)** |
 | **HNTB** | New Grad Electrical Engineering I (2027) | Bellevue, WA (Seattle) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Bellevue-WA-Seattle/New-Grad-Electrical-Engineering-I--2027-_R-31682-1)** |
 | **HNTB** | New Grad Electrical Engineering I (2027) | Bellevue, WA (Seattle) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Bellevue-WA-Seattle/New-Grad-Electrical-Engineering-I--2027-_R-31682)** |
-| **Imagine One** | Hardware/Software Management Support | Keyport, WA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=584389)** |
 | **Impulse Space** | Embedded Software Engineer | Redondo Beach, CA | — | **[Apply](https://impulsespace.pinpointhq.com/en/postings/c0221837-8793-4ff0-b8de-de869c3564a3)** |
 | **Intel** | Mixed Signal Validation Engineer IOs | Folsom, CA +1 | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/Mixed-Signal-Validation-Engineer-IOs_JR0289831)** |
 | **Lockheed Martin** | Embedded Cyber Software Eng | Grand Prairie, TX | — | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478460060)** |
@@ -90,4 +87,3 @@
 | **Symbotic** | New Grad- Robotics Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Robotics-Software-Engineer_R8496)** |
 | **Valnet** | How-to Geek - Tech Writer - Windows - PC Hardware - Software & Linux | Philadelphia, PA | — | **[Apply](https://valnettech.applytojob.com/apply/uViOHp91x0/Howto-Geek-Tech-Writer-Windows-PC-Hardware-Software-Linux)** |
 | **Viasat** | Embedded Software Engineer - Early Career | Marlborough, MA | — | **[Apply](https://careers-viasat.icims.com/jobs/6722/job)** |
-| **Zoox** | Embedded Software Engineer | Foster City, CA | — | **[Apply](https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40)** |

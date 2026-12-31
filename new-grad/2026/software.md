@@ -1,17 +1,21 @@
 # 2026 new-grad roles: 💻 Software & IT
 
-[← All listings](../../README.md) · **206 open roles** · newest first
+[← All listings](../../README.md) · **204 open roles** · newest first
 
-[All](../2026.md) 798 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 87 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 53 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 397
+[All](../2026.md) 794 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 88 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amazon** | Software Development Engineer I | Seattle, WA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35817b54de026ba79fc2fe?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Amery Hospital & Clinic** | Application Analyst and Developer - Epic Radiant | Bloomington, MN | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b353956dc2f7ffbf87d438a?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **B4Corp** | 812350 Software Engineer $300,000.00 | Herndon, VA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35be0cdc2f7ffbf87d699f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Baylor Scott & White Health** | Analytics Developer 1 | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b1b4fa01cfd1407e7fe2344?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Bering Straits Native Corporation (BSNC)** | Junior Software Engineer | Dayton, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b35a06e23c9935090aedcb4?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Boeing** | Software Engineer (Associate, Experienced or Senior) / Bixby | Seal Beach, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3540e1dc2f7ffbf87d466a?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Boeing** | Software Engineer - Entry Level | Annapolis Junction, MD | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6acfe928c9f40bec907fed4a?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Boeing** | Software Engineer - Entry Level | Annapolis Junction, MD | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6afcf44dd16375029492870b?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Education Services LLC** | Multimedia / Web Content Developer | Draper, UT | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b357d514aff1da020ca5812?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **HealthPartners** | Application Analyst and Developer - Epic Radiant | Bloomington, MN | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b353c4ed57a28677af86ebc?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Hudson Hospital & Clinic** | Application Analyst and Developer - Epic Radiant | Bloomington, MN | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b353aa9dc2f7ffbf87d43ef?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **IBM** | Application Architect-Hybrid Cloud Manage | Tempe, AZ | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b12d1587a4d7d5d6e9192e4?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -41,6 +45,7 @@
 | **IBM** | Application Developer-Cloud FullStack | Brookhaven, GA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b12f0ba8871bada0e27db37?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **iCapital** | Python Engineer and Developer - Associate | Stamford, CT | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a88c600d34f700f87fca7d2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lyft** | Software Engineer | San Francisco, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b345c148c97ce6de2979487?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **MGM Resorts International** | Computer Engineer - The Cosmopolitan of Las Vegas | Las Vegas, NV | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b35b3e054de026ba79fccfb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Microsoft** | Software Engineer - CTJ - POLY | Annapolis Junction, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b1a9d4fc431073053250d3b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Oklo Inc** | Software Engineer I | Santa Clara, CA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a51d03abf63b66c7997d339?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **PEMCO** | Software Engineer | Seattle, WA | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -55,7 +60,6 @@
 | **Wyetech, LLC** | SWE2 -Software Engineer | Annapolis Junction, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b0f036bbfbd3c7230fb5492?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Wyetech, LLC** | SWE2- Software Engineer - JAVA | Annapolis Junction, MD | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b0efb28b92357529f91f949?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Altamira Technologies Corporation, A Parsons Company** | Junior Algorithm Developer | Warrenton, VA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b328955a1c613142a3b87ca?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Amentum** | Component Lab Computer Engineer | Crane, IN | Dec&nbsp;28 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234)** |
 | **BAE Systems** | Full-stack Software Engineer I | Nashua, NH | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b20018e0f54700d3388cd1f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | GXP Entry-Level Software Engineer (Hybrid) | San Diego, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32980fa1c613142a3baee1?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Software Configuration Management Analyst (ON-SITE) | Hudson, New Hampshire | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b208b1d0f54700d3388fb16?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -64,14 +68,12 @@
 | **Canvas Credit Union** | Symitar Programmer Analyst I | Lone Tree, CO | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32d2d44eb7c84abddb2c00?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **EY** | Service Delivery Center, Workflow Platform Frontend Engineer - Analyst | Alpharetta, GA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b160da9762b44279960fe5f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **General Atomics Aeronautical Systems** | Software Developer | Poway, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b2079664ae9a950287bd9e9?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Highmark Health** | Associate Software Engineer | Pittsburgh, PA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b344795cf95b79b8de6610c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Intuitive Machines** | Simulation Software Engineer | San Jose, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6ad64c903dc655658d8e4483?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Meow** | Software Engineer - December 2026 Graduates | New York City, NY | Dec&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8)** |
 | **Nooks** | Software Engineer, New Grad | San Francisco, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a739d94e55c73319eb18689?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Ramp** | Software Engineer, iOS | New York City, NY | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a50fcdc8d7d3e6cf1cbdd93?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **SpaceX** | Software Engineer (Starlink) | Redmond, WA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6a4323d438fa630841050552?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **State of Hawaiʻi** | INFORMATION TECHNOLOGY (BAND A) - PROGRAMMER - OAHU | Downtown, HI | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b33a428cf95b79b8de62e50?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **United Airlines** | Junior Full Stack Developer | Chicago, IL | Dec&nbsp;28 | **[Apply](https://careers.united.com/us/en/job/WHQ00027118)** |
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Venmo** | Software Engineer | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32cf35253dbcd7bb02bb51?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -110,7 +112,7 @@
 | **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a4298466c326942b4e835ad?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Palantir Technologies** | Software Engineer, New Grad - Production Infrastructure | Washington, D.C. | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Procter & Gamble** | IT Software Manager | Cincinnati, OH | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6af6403680054650a5e7d92f?utm_campaign=Product%20Management&utm_source=1103) |
-| **Rhoback** | Associate Frontend Developer, UI/UX | Charlottesville, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Rhoback** | Associate Frontend Developer, UI/UX | Charlottesville, VA | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **The Henry M. Jackson Foundation for the Advancement of Military Medicine** | Programmer Analyst - ASC | Bethesda, MD | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b1314c727e95e21ac716b0c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Two Sigma** | Software Engineering Full-Time Campus Hire (NYC) | New York, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6aa06a51a2266b538d2302df?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Venmo** | Software Engineer, Backend Python | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b13675d77e3753873e1e584?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -155,9 +157,6 @@
 | **The Amatriot Group** | Software Developer | Bethesda, MD | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af47a329144106c56a1e672?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **True Anomaly** | Software Integration Engineer | Denver, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6a49d736f9cbb100d1ab4459?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **WD** | Software Engineer | Colorado Springs, CO | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6a5e8be9270e3033b045eae8?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Render** | Software Engineer, Application Security (all levels) | San Francisco, CA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer - C++ / Digital Logic Design | Burlington, MA | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2cbb373e6a59afa76cf261?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **T-Rex Solutions, LLC** | Junior Java Developer | Washington, DC | Dec&nbsp;23 | [View on Jobright](https://jobright.ai/jobs/info/6b2d978dc470f06583e49661?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Graf Research** | Desktop EDA Software Engineer | Fairborn, OH | Dec&nbsp;18 | **[Apply](https://www.grafresearch.com/desktop-eda-software-engineer)** |
 | **Procter & Gamble** | Business Technology Analyst, Researcher- Product and Process Innovator | United States | Dec&nbsp;18 | [View on Jobright](https://jobright.ai/jobs/info/6b25ad2a8c05d77f41266eeb?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Procter & Gamble** | Business Technology Analyst, Researcher- Product and Process Innovator | Mason, OH | Dec&nbsp;17 | [View on Jobright](https://jobright.ai/jobs/info/6b25f00f8c05d77f41268944?utm_campaign=Business%20Analyst&utm_source=1103) |
@@ -208,7 +207,6 @@
 | **Convective** | Software Engineer, Operations | San Francisco, CA | Aug&nbsp;17 | **[Apply](https://jobs.convectivecapital.com/companies/voltair-2/jobs/90196552-software-engineer-operations#content)** |
 | **WellHive** | Jr. Software Engineer, Customer Solutions Engineering | Melbourne, FL | Aug&nbsp;17 | **[Apply](https://wellhive.applytojob.com/apply/KjqKdo7JNm/Jr-Software-Engineer-Customer-Solutions-Engineering)** |
 | **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Aug&nbsp;15 | **[Apply](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq)** |
-| **Freeform** | Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;7 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **Litera** | Associate Software Engineer | Denver, CO | Aug&nbsp;6 | **[Apply](https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347)** |
 | **BAE Systems** | Entry Level Software Engineer<br><sub>🇺🇸 US citizens only</sub> | Totowa, NJ | May&nbsp;4 | **[Apply](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer)** |
 | **Sigma Computing** | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | Apr&nbsp;6 | **[Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003)** |

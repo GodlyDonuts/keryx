@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,519 open roles** · newest first
+[← All listings](../../../README.md) · **1,518 open roles** · newest first
 
-[All](../../summer-2027.md) 5,007 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 971 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 181 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 711
+[All](../../summer-2027.md) 5,034 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 979 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,073 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 181 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 720
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 4 of 4 · [← Newer](page-3.md) · [1](../software.md) [2](page-2.md) [3](
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **The Federal Reserve System** | Summer 2027 Intern-Networking and Computer Engineering | Chicago, IL | — | **[Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Networking-and-Computer-Engineering_R-0000033610)** |
 | **Tyler Technologies** | DevOps Engineer Intern - Summer 2027 | Plano, TX | — | **[Apply](https://jobs.jobvite.com/tylertech/job/o5APAfwO)** |
 | **Victaulic** | 2027 Summer Internship – Information Technology | Easton, Pennsylvania | — | **[Apply](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)** |
 | **Voya Financial** | Summer 2027 Technology Intern | United States-Remote | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187)** |

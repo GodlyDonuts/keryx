@@ -1,8 +1,8 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **53 open roles** · newest first
+[← All listings](../../README.md) · **54 open roles** · newest first
 
-[All](../2026.md) 798 &nbsp;·&nbsp; [💻 Software & IT](software.md) 206 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 87 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 24 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 397
+[All](../2026.md) 794 &nbsp;·&nbsp; [💻 Software & IT](software.md) 204 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 88 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; [🧭 Product & program](product.md) 27 &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@
 |---|---|---|---:|---|
 | **Augury** | Application Engineer | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2cc062673928271bcaad?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Carollo Engineers** | Infrastructure Engineer (All levels Entry through Senior) | Walnut Creek, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3566794aff1da020ca4efa?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Quanta Manufacturing Fremont** | Test Engineer - Lvl 1 (Early Career) | Fremont, CA | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b3596dc4aff1da020ca5e54?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Quecon, Inc.** | System Administrator/Infrastructure Engineer | Egg Harbor Township, NJ | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b356ad0dc2f7ffbf87d55bb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Relativity Space** | Infrastructure Engineer I | Stennis Space Center, MS | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b182d7937079c74d558ac74?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **NIKSUN** | Junior Engineer, Product Mangement | Princeton, NJ | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49?utm_campaign=Product%20Management&utm_source=1103) |
@@ -22,7 +24,6 @@
 | **Ballast Research** | Engineer | Washington, DC | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b3233fd4eb7c84abddac9c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6af78aefe3d8d612bf4248ba?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **LaunchDarkly** | Demo Engineer | United States | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Dev Sec Engineering Asc - Onsite in Orlando, Fl - | Orlando, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6ac3c18a8ff3fb9b3bc81f98?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Engineering Aide Sr | Manassas, VA | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6afdb4680cde47528ec0db85?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Test Engineer Associate | Huntsville, AL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6aa1e2e72f936e4a53dae9ca?utm_campaign=Software%20Engineering&utm_source=1103) |

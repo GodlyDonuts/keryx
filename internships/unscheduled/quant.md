@@ -1,8 +1,8 @@
 # Internships with no season listed: 📈 Quant & trading
 
-[← All listings](../../README.md) · **33 open roles** · newest first
+[← All listings](../../README.md) · **30 open roles** · newest first
 
-[All](../unscheduled.md) 3,944 &nbsp;·&nbsp; [💻 Software & IT](software.md) 825 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 392 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 344 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,456 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 817
+[All](../unscheduled.md) 3,908 &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,447 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,11 +11,9 @@
 | **Engineers Gate** | Quantitative Researcher Intern<br><sub>🎓 Current students (stated)</sub> | New York | Dec&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152)** |
 | **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY | Dec&nbsp;29 | [View on Jobright](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1?utm_campaign=1079&utm_source=git) |
 | **Voloridge Investment Management, LLC** | Quantitative Research Fellowship 2027 | Jupiter, FL | Dec&nbsp;27 | [View on Jobright](https://jobright.ai/jobs/info/6a3b8f084d047136e092de2f?utm_campaign=1066&utm_source=git) |
-| **Teza Technologies** | Teza 2027 "Quantitative Research" Internship | Austin, TX | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6b12e32a8871bada0e27d179?utm_campaign=1066&utm_source=git) |
 | **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Dec&nbsp;7 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Dec&nbsp;7 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210774038)** |
 | **Pinterest** | UX Quantitative Research Intern (USA)<br><sub>🎓 Current students (stated)</sub> | Remote; San Francisco, CA +2 more | Oct&nbsp;1 | **[Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140217)** |
-| **Voloridge** | Quantitative Trading Intern 2027 | Jupiter, FL | Sep&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009)** |
 | **Base Power** | Quantitative Developer Intern | Austin, TX | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e)** |
 | **RTX Fintech & Research** | Intern Software Engineer - Trading Systems | New York, NY | Aug&nbsp;31 | **[Apply](https://app.trinethire.com/companies/656577-rtx-fintech-research-llc/jobs/123659-intern-software-engineer-trading-systems)** |
 | **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;4 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774061)** |
@@ -24,7 +22,6 @@
 | **DRW** | Quantitative Research Intern<br><sub>🎓 Graduating Dec 2027–Aug 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, New York City | Jul&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/drweng/jobs/7818540)** |
 | **Tower Research Capital** | Quantitative Trader Intern, PhD | New York | Jul&nbsp;5 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024138)** |
 | **Seven Research** | Quantitative Researcher - Summer Intern | New York | Aug&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/4894946008)** |
-| **Point72** | Quantitative Research Intern (NLP) | New York | May&nbsp;2025 | **[Apply](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002)** |
 | **Point72** | Quantitative Research Intern | New York, Seattle | Aug&nbsp;2024 | **[Apply](https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002)** |
 | **Point72** | Quantitative Software Developer Intern | New York | Aug&nbsp;2024 | **[Apply](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002)** |
 | **WorldQuant** | Quantitative Research Intern<br><sub>🎓 Graduating 2027–2028 (stated)</sub> | Beijing OR Shanghai | Aug&nbsp;2023 | **[Apply](https://job-boards.greenhouse.io/worldquant/jobs/4084570006)** |
