@@ -1,17 +1,16 @@
 # Winter 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **16 open roles** · newest first
+[← All listings](../../README.md) · **15 open roles** · newest first
 
-[All](../winter-2027.md) 93 &nbsp;·&nbsp; [💻 Software & IT](software.md) 18 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 94 &nbsp;·&nbsp; [💻 Software & IT](software.md) 20 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **ENGIE** | Utility Performance Engineer Intern | Iowa City, IA | Dec&nbsp;30 | **[Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors)** |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;26 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **Nokia** | TRX Engineer Co-op | Dallas, TX | Dec&nbsp;15 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616)** |
-| **Figure** | Systems Integration Engineer Intern \[Winter 2027\]<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006)** |
+| **Figure** | Systems Integration Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006)** |
 | **ZOLL Medical** | Test Development Engineering Co-op | Chelmsford, MA | Dec&nbsp;8 | **[Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956)** |
 | **ZOLL Medical** | Test Development Engineering Co-op | Chelmsford, MA | Dec&nbsp;8 | **[Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20954)** |
 | **Parabola** | Engineering Intern | San Francisco, California | Nov&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/prowork.ai/ec64d31c-ca7e-4633-b279-1589c53d7eb0)** |

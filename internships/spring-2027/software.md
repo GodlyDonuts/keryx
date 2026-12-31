@@ -1,8 +1,8 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **62 open roles** · newest first
+[← All listings](../../README.md) · **63 open roles** · newest first
 
-[All](../spring-2027.md) 344 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 63 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 43 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 55
+[All](../spring-2027.md) 344 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 43 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,6 +13,7 @@
 | **TSC** | Computer Engineering Spring Intern | Plymouth, MA | Dec&nbsp;29 | **[Apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2)** |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Dec&nbsp;26 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)** |
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;26 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
+| **First Solar** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Dec&nbsp;25 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **Idaho National Laboratory** | Linux System & Cloud Administrator Intern- Spring 2027 | Idaho Falls, ID | Dec&nbsp;17 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450)** |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;14 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
 | **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;11 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
@@ -25,14 +26,14 @@
 | **SharkNinja** | Spring 2027: Digital & Website Technology Intern<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;12 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728326006)** |
 | **Illumio** | Engineering Intern, SRE<br><sub>🎓 Expected Winter 2026 graduation (stated) · 🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Sunnyvale, California - HQ | Nov&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e)** |
 | **CACI** | Software Engineering Co-op | King of Prussia, PA | Nov&nbsp;6 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Spring-2027_334665)** |
-| **Bose** | Software/DSP Research Engineer Co-op | US, MA - Framingham | Nov&nbsp;3 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369)** |
+| **Bose** | Software/DSP Research Engineer Co-op | Framingham, MA | Nov&nbsp;3 | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369)** |
 | **Wabtec** | Software Engineering Co-op | Schenectady, NY | Oct&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016452226)** |
 | **Johnson & Johnson** | Technology IM R&D Co-op | Raritan, NJ | Oct&nbsp;15 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Technology-Off-Cycle-Co-Op_R-099204)** |
 | **Rivian** | Software Engineer Intern Co-op - Machine Learning Research - Perception | Palo Alto, CA | Oct&nbsp;15 | **[Apply](https://careers.rivian.com/jobs/33801?icims=1)** |
 | **Standard Aero** | IT Analyst Co-op<br><sub>🎓 Current students (required)</sub> | Cincinnati, OH | Oct&nbsp;9 | **[Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10255)** |
 | **SoloPulse** | Software Engineer Intern/Co-op - Spring 2027<br><sub>🎓 Current students (required)</sub> | Peachtree Corners, GA | Oct&nbsp;8 | **[Apply](https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef)** |
-| **First Solar** | Software Engineer Intern (1st Shift) - Spring 2027<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Oct&nbsp;5 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **First Solar** | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Oct&nbsp;2 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163)** |
+| **Honeywell** | Spring 2027 Software Engineering Co-op<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Sep&nbsp;29 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957)** |
 | **Johnson & Johnson** | Software Engineer Co-op | Halethorpe, MD | Sep&nbsp;23 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Halethorpe-Maryland-United-States-of-America/Heart-Recovery-Software-R-D-Co-Op_R-101393)** |
 | **Rivian** | Software Engineer Co-op Intern - Enterprise Applications | Plymouth, MI | Sep&nbsp;22 | **[Apply](https://careers.rivian.com/jobs/33804?icims=1)** |
 | **Tanium** | Security Engineering Intern<br><sub>🎓 Graduating Spring 2028–Fall 2027 (stated) · 🎓 Current students (stated)</sub> | Durham, NC (Hybrid) | Sep&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/tanium/jobs/8176398)** |

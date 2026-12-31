@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,073 open roles** · newest first
+[← All listings](../../../README.md) · **1,066 open roles** · newest first
 
-[All](../../summer-2027.md) 5,034 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,518 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 979 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 181 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 720
+[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 179 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 721
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **WSP** | Traffic Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;30 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96595)** |
-| **Aalo Atomics** | Summer 2027 Mechanical Engineering Internship - Idaho Falls, ID | Idaho Falls, ID | Sep&nbsp;29 | **[Apply](https://ats.rippling.com/aalo-atomics/jobs/638c7936-836b-499c-a3eb-30a0dd871ec6)** |
-| **Freeform** | Manufacturing Engineering Intern, CNC Machining (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Sep&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Doylestown, PA | Sep&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Philadelphia, PA | Sep&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009)** |
-| **Northrop Grumman** | Test Engineer Intern | Vandenberg Space Force Base, CA | Sep&nbsp;29 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Vandenberg-AFB/XMLNAME-2027-Test-Engineering-Intern---VSFB-CA_R10253497)** |
-| **Ralliant** | Manufacturing Engineering Intern - Summer 2027<br><sub>🎓 Graduating Winter 2026–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Plainville, CT | Sep&nbsp;29 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10681)** |
 | **Ralliant** | Manufacturing Engineering Intern - Summer 2027<br><sub>🎓 Graduating Winter 2026–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Boxborough, MA | Sep&nbsp;29 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680)** |
 | **RTX** | Display Systems Engineering Co-op | Cedar Rapids, IA | Sep&nbsp;29 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Sep&nbsp;29 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96526)** |
@@ -510,5 +503,12 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Santa Ana, CA | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Santa-Ana-CA/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26825)** |
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Charlotte, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26818)** |
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26819)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Indianapolis, IN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Indianapolis-IN/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26822)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Lake Mary, FL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Lake-Mary-FL/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26823)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Tampa, FL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Tampa-FL/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26826)** |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26992)** |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26994-1)** |
+| **Schreiber Foods** | Controls Engineer Intern - Summer 2027 - Logan, UT | Logan, UT | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Logan-UT/Controls-Engineer-Intern---Summer-2027---Logan--UT_R0037596)** |
+| **Schreiber Foods** | Manufacturing Engineer Intern (Summer 2027) | Grand Rapids, MI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

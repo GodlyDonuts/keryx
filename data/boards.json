@@ -7071,6 +7071,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Nuro",
+      "key": "greenhouse:nuro",
+      "slug": "nuro"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Nutrafol",
       "key": "greenhouse:nutrafol",
       "slug": "nutrafol"
@@ -26507,7 +26513,7 @@
       "company": "State Street",
       "host": "statestreet.wd1.myworkdayjobs.com",
       "key": "workday:statestreet.wd1.myworkdayjobs.com:statestreet:global",
-      "site": "Global",
+      "site": "global",
       "slug": "statestreet",
       "wd": "wd1"
     },

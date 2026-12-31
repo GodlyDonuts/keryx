@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,908 open roles** · newest first
+[← All listings](../../README.md) · **3,926 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 816 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 391 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,447 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 821 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 393 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,451 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 814
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Intuitive Surgical** | Financial Analyst Intern | Sunnyvale, CA | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505199)** |
+| **Intuitive Surgical** | Financial Analyst Intern | Peachtree Corners, GA | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505579)** |
+| **Micron Technology** | Intern - AI Systems and Infrastructure Engineering | Austin, TX | Aug&nbsp;31 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Austin-TX/Intern---AI-Systems-and-Infrastructure-Engineering_JR109990)** |
+| **RTX Fintech & Research** | Intern Software Engineer - Trading Systems | New York, NY | Aug&nbsp;31 | **[Apply](https://app.trinethire.com/companies/656577-rtx-fintech-research-llc/jobs/123659-intern-software-engineer-trading-systems)** |
+| **Metaphor** | Software Engineer, Intern<br><sub>🎓 Current students (stated)</sub> | San Francisco, California | Aug&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16)** |
+| **Wabtec** | Full-Time Spring Engineering Co-op | Erie, PA | Aug&nbsp;28 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014915476)** |
+| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;27 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
+| **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005)** |
+| **Astera Labs** | Hardware Design Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005)** |
+| **Astera Labs** | Hardware Test/Mechanical Engineer Intern | San Jose, California | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005)** |
+| **Astera Labs** | NPI Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005)** |
 | **Astera Labs** | Platform Software Diagnostics Intern | San Jose, California | Aug&nbsp;27 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005)** |
 | **CTP** | Analytics Intern | Boston, MA | Aug&nbsp;27 | **[Apply](https://ctpboston.com/careers/analytics-intern-2/)** |
 | **Fizz** | Social Media Manager Intern | United States | Aug&nbsp;27 | **[Apply](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a)** |
@@ -460,6 +471,8 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Bask** | Frontend Engineering Intern | USA +4 | — | **[Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/)** |
 | **Bask** | Software Engineering Intern | USA +4 | — | **[Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/)** |
 | **Bass Pro Shops** | Product Engineer Co-Op | Springfield, MO (Tracker Marine Base Camp) | — | **[Apply](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Engineer-Co-Op_R267071)** |
+| **Baxter** | Intern - Embedded Software - R&D | Raleigh, NC | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1)** |
+| **Baxter** | Intern - R&D - Embedded Software | Round Lake, IL | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1)** |
 | **Baxter International** | Research and Development Co-op | Batesville, Indiana | — | **[Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-215095-1)** |
 | **Becton Dickinson** | Staked Engineering Intern | USA NE - Columbus (East) | — | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057)** |
 | **Berkley Insurance** | CRM Admin/Developer Intern | Urbandale, IA | — | **[Apply](https://careers-berkley.icims.com/jobs/14445/crm-admin-developer-intern/job)** |
@@ -497,18 +510,5 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Booz Allen** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911)** |
 | **Booz Allen** | Design and Verification Engineer Intern | Beavercreek, OH | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)** |
 | **Booz Allen** | Hardware Test Engineer Intern | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)** |
-| **Booz Allen** | Software Engineer Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712)** |
-| **Booz Allen** | Systems Administrator - Summer Intern | Annapolis Junction, MD | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)** |
-| **Booz Allen** | University, Digital Transformation Analyst - Summer Intern | Arlington, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403)** |
-| **BorgWarner** | Electric Machine Design Engineering Intern | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040)** |
-| **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)** |
-| **BorgWarner** | IT Technician Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600)** |
-| **BorgWarner** | Manufacturing Process Engineering Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913)** |
-| **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
-| **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
-| **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true)** |
-| **Bosch** | Software Engineering Intern - Agentic AI Platform | Sunnyvale, CA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true)** |
-| **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | — | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)** |
-| **Bracco** | Electrical Engineering Intern (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Electrical-Engineering-Intern--R-D-Sustaining-_JR100315)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

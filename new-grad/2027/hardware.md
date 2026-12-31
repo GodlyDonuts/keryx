@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **79 open roles** · newest first
 
-[All](../2027.md) 1,128 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,127 &nbsp;·&nbsp; [💻 Software & IT](software.md) 845 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@
 |---|---|---|---:|---|
 | **Ghost Robotics** | ENGINEER - EMBEDDED SYSTEMS - ELECTRONICS | Philadelphia, PA | Dec&nbsp;29 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4617938)** |
 | **Motorola Solutions** | Embedded Software Engineer | Allen, TX | Dec&nbsp;29 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451)** |
-| **Ford Motor Company** | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | Dec&nbsp;24 | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607)** |
-| **Qualcomm** | #Embedded Firmware Engineer | Santa Clara, CA | Dec&nbsp;24 | **[Apply](https://careers.qualcomm.com/careers/job/446722449905)** |
 | **Draper** | Hardware Embedded Software Engineer | Cambridge, MA | Dec&nbsp;15 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251)** |
 | **Tandem Diabetes Care** | Embedded Software Engineer 1 | United States | Dec&nbsp;15 | **[Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1)** |
 | **Snap** | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | Dec&nbsp;4 | **[Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694)** |
@@ -53,6 +51,7 @@
 | **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094-1)** |
 | **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094)** |
 | **Evertz** | Embedded Software Engineer - Pittsburgh | Pittsburgh, PA | — | **[Apply](https://evertz.applytojob.com/apply/wTfwS5pJdj/Embedded-Software-Engineer-Pittsburgh)** |
+| **Ford Motor Company** | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607)** |
 | **Ford Motor Company** | Thermal Firmware Integration Engineer - Early Career Program - Advanced EV | Palo Alto, CA | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527)** |
 | **GE Vernova** | GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer | Wilmington, NC | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-2)** |
 | **GE Vernova** | GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer | Wilmington, NC | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-1)** |
@@ -76,6 +75,7 @@
 | **Northrop Grumman** | Calling all Embedded Software Engineers! | Chandler, AZ | — | **[Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/Calling-all-Embedded-Software-Engineers-_R10253219)** |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | — | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1)** |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | — | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer)** |
+| **Qualcomm** | #Embedded Firmware Engineer | Santa Clara, CA | — | **[Apply](https://careers.qualcomm.com/careers/job/446722449905)** |
 | **Raytheon** | RF Test Systems Engineer I - Test Software | McKinney, TX | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/RF-Test-Systems-Engineer-I---Test-Software_01893399)** |
 | **Relling** | Robotics Software Engineer - New Grad | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e)** |
 | **Sargent & Lundy** | Electrical Energy Consultant 1 (Entry-Level) - Summer 2027 | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Electrical-Energy-Consultant-1--Entry-Level----Summer-2027_JR-2026-26157)** |

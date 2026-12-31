@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **27 open roles** · newest first
 
-[All](../2026.md) 794 &nbsp;·&nbsp; [💻 Software & IT](software.md) 204 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 88 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
+[All](../2026.md) 827 &nbsp;·&nbsp; [💻 Software & IT](software.md) 202 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 123 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 23 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 3 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 395
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -21,7 +21,6 @@
 | **Altice USA** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Nail | Port Washington, NY | Dec&nbsp;25 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Alarm.com** | Product Manager | Tysons, VA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df?utm_campaign=Product%20Management&utm_source=1103) |
-| **Bevi** | Associate Product Manager - Hardware | Boston, MA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103) |
 | **IXL Learning** | IXL Associate Product Manager | San Mateo, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867?utm_campaign=Product%20Management&utm_source=1103) |
 | **Optimum Financial Group** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5?utm_campaign=Product%20Management&utm_source=1103) |
 | **Tyler Technologies** | Associate Product Manager | United States | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103) |
@@ -34,4 +33,5 @@
 | **insightsoftware** | Product Owner, Batch Processing - Equity | United States | Sep&nbsp;8 | **[Apply](https://magnitudesoftware.wd1.myworkdayjobs.com/en-US/External/job/USA---Remote/Product-Owner--Batch-Processing---Equity_REQ000629)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2026) | Orlando, FL | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380055009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager (New Grad 2026) | Tampa, FL | Aug&nbsp;24 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380054009)** |
+| **ARCO a Family of Construction Companies** | Entry Level Project Manager, Construction | St. Louis, MO | Aug&nbsp;22 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4379761009)** |
 | **WealthCounsel, LLC** | Associate Product Manager (Virtual, Full Time) | Jersey City, NJ | Aug&nbsp;21 | **[Apply](https://wealthcounsel-llc.gnahiring.com/job/1051727/associate-product-manager-virtual-full-time)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **720 open roles** · newest first
+[← All listings](../../../README.md) · **721 open roles** · newest first
 
-[All](../../summer-2027.md) 5,034 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,518 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 979 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,073 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 181 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,066 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 95 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 179 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005)** |
 | **The Brattle Group** | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;18 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005)** |
 | **Invesco** | Early Career Intern - Private Markets Product | Atlanta, GA | Sep&nbsp;17 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Private-Markets-Product_R-15545-1)** |
 | **NVIDIA** | Architecture Research Intern - Architecture - 2027 | Seattle, WA; Santa Clara, CA +1 more | Sep&nbsp;17 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)** |
@@ -60,9 +61,9 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Environmental (Summer 2027) | San Francisco, California; San Jose, California | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386122009)** |
 | **Macy's** | Macy's 2027 Summer Internship - Merchandising - Product Development<br><sub>🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;9 | **[Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91739)** |
 | **Macy's** | Macy's 2027 Summer Internship - Merchandising - Product Development<br><sub>🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;9 | **[Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91739)** |
-| **Navy Federal** | Summer Associate Internship (Credit Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32396)** |
+| **Navy Federal** | Credit Risk Analyst Intern<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32396)** |
+| **Navy Federal** | Product Strategist Intern - Student Loans<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361)** |
 | **Navy Federal** | Summer Associate Internship (Experience Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32357)** |
-| **Navy Federal** | Summer Associate Internship (Product Strategist - Student Loans)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361)** |
 | **Pilot Company** | Program Intern, Infrastructure Support | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148577368)** |
 | **Rocket Lab** | Fluid Component Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003)** |
 | **Rocket Lab** | Turbomachinery Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003)** |

@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **679 open roles** · newest first
 
-[All](../unscheduled.md) 2,975 &nbsp;·&nbsp; [💻 Software & IT](software.md) 864 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 464 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+[All](../unscheduled.md) 2,965 &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -62,7 +62,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Lockheed Martin** | Sustainment Engineer | Owego, NY | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476188280)** |
 | **Lockheed Martin** | System Integration and Test Associate Engineer | Orlando, FL | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477828957)** |
 | **Lockheed Martin** | Systems Integration & Test Engineer | Chelmsford, MA | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477757847)** |
-| **Lockheed Martin** | Systems Integration and Test Engineer | Grand Prairie, TX | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476323616)** |
 | **Lockheed Martin** | Systems Integration/Test Engineer | Camden, AR | Dec&nbsp;25 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478385026)** |
 | **Ultium Cells** | Vision Systems Engineer | Warren, OH | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35)** |
 | **Veregy** | Energy Engineer | Hoffman Estates, IL | Dec&nbsp;25 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48)** |
@@ -473,6 +472,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | New Haven, Connecticut | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387090009)** |
 | **Micron Technology** | Design Readiness Engineer New Grad | Boise, ID | Aug&nbsp;31 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Design-Readiness-Engineer_JR106372)** |
 | **Moog** | Associate Design Engineer - PWB Design | Buffalo, NY | Aug&nbsp;31 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Design-Engineer--PWB-Design_R-26-19750)** |
+| **NXP Semiconductors** | Entry Level NVM Reliability Lab Engineer | Austin, TX | Aug&nbsp;31 | **[Apply](https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302)** |
 | **Micron Technology** | Product Test Engineer New Grad | Boise, ID | Aug&nbsp;30 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Product-Test-Engineer_JR109985)** |
 | **Micron Technology** | R&D Equipment Engineer New Grad - TSE | Boise, ID | Aug&nbsp;30 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/TSE-R-D-Equipment-Engineer_JR110192)** |
 | **Micron Technology** | R&D Equipment Engineer New Grad - TSE | Boise, ID | Aug&nbsp;30 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/TSE-R-D-Equipment-Engineer_JR110198)** |

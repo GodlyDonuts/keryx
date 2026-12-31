@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **13 open roles** · newest first
 
-[All](../2027.md) 1,128 &nbsp;·&nbsp; [💻 Software & IT](software.md) 846 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 79 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,127 &nbsp;·&nbsp; [💻 Software & IT](software.md) 845 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 79 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 108 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 17 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,7 +11,7 @@
 | **Procter & Gamble** | Data Science (Master’s degree) (2027 Grads) | Cincinnati, OH | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6a8e132847679c68bf5e6886?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Regeneron** | 2027 Co-op Data Analytics & Digital Tools (IOPS) | Rensselaer, NY | Dec&nbsp;26 | [View on Jobright](https://jobright.ai/jobs/info/6adca2f3389e06bb41ad6e91?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **TikTok** | Data Scientist Graduate (TikTok Product) - 2027 Start | San Jose, CA | Dec&nbsp;24 | [View on Jobright](https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | New York City, New York; San Francisco, California | Dec&nbsp;23 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)** |
+| **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027)<br><sub>🎓 Graduating By Spring 2027 (stated)</sub> | New York City, New York; San Francisco, California | Dec&nbsp;23 | **[Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)** |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | Nov&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed)** |
 | **Atlassian** | Machine Learning Engineer - 2027 Graduate | Seattle, WA | Sep&nbsp;24 | **[Apply](https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job)** |
 | **TikTok** | Machine Learning Engineer Graduate - Commerce Ads - 2027 Start | San Jose, CA | Aug&nbsp;4 | **[Apply](https://lifeattiktok.com/search/7669711968024430853)** |

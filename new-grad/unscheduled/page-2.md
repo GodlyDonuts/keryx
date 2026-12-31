@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,975 open roles** · newest first
+[← All listings](../../README.md) · **2,965 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 864 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 558 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 464 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 862 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 552 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **SAIC** | Software Engineer | Chantilly, VA | Dec&nbsp;16 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073)** |
 | **Schneider Electric** | Engineer 1 / Senior Technician 1 - Electronics Hardware Tools and Methods | Lake Forest, CA | Dec&nbsp;16 | **[Apply](https://se.jibeapply.com/jobs/163397?icims=1&lang=en-us)** |
 | **Subsense** | Electrical Engineer - Hardware | Mountain View, CA | Dec&nbsp;16 | **[Apply](https://jobs.lever.co/subsense/2d93beb2-7226-4ffc-95e8-c27936a1f10c/apply)** |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | Dec&nbsp;16 | **[Apply](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply)** |
@@ -92,7 +91,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **SciTec** | Associate / Staff Systems Analyst | Aurora, CO | Dec&nbsp;14 | **[Apply](https://apply.workable.com/scitec/j/5BD21FA431/apply)** |
 | **TXSE** | Core Exchange Developer | Dallas, TX | Dec&nbsp;14 | **[Apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply)** |
 | **United Airlines** | Associate Analyst - Operations Performance & Analytics | Chicago, IL | Dec&nbsp;14 | **[Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108)** |
-| **Weekday AI** | Software Engineer - AI Expert | Remote in USA | Dec&nbsp;14 | **[Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply)** |
 | **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Dec&nbsp;14 | **[Apply](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq)** |
 | **Persona AI** | Engineer 1 - Perception | Houston, TX | Dec&nbsp;13 | **[Apply](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true)** |
 | **Apple** | Silicon Prototyping Engineer | Cupertino, CA | Dec&nbsp;12 | **[Apply](https://jobs.apple.com/en-us/details/200698951)** |
@@ -105,7 +103,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Amentum** | Early Career Electrical Design Engineer - Analog/Digital | Huntsville, AL | Dec&nbsp;11 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1)** |
 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | Dec&nbsp;11 | **[Apply](https://jobs.apple.com/en-us/details/200698930)** |
 | **Atoms** | AI Researcher - New Grad (BS/MS) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002)** |
-| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
 | **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980510002)** |
 | **Atoms** | Mechanical Engineer - New Grad | San Francisco, CA | Dec&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980511002)** |
@@ -442,7 +440,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **United States Cold Storage** | Customer Experience Analyst | Camden, NJ | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/uni1105uscs/JobBoard/f098a23a-c6d0-4336-8e06-18c0579c891d/OpportunityDetail?opportunityId=832aeda6-0c4c-4599-98ed-6b77ae57cbc1)** |
 | **USAble Life** | Web Developer 1 or 2 | Remote in USA | Nov&nbsp;20 | **[Apply](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306)** |
 | **USAN** | Application Developer New Grad | Norcross, GA | Nov&nbsp;20 | **[Apply](https://usan.bamboohr.com/careers/204/)** |
-| **Vertex Service Partners** | Junior AI Engineer | Charlotte, NC | Nov&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009)** |
 | **Analog Devices** | Test Engineer - Product Development | Chandler, AZ | Nov&nbsp;19 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Test-Engineer---Product-Development_R268502)** |
 | **GM Financial** | Pricing Analytics Analyst | Fort Worth, TX | Nov&nbsp;19 | **[Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261306)** |
 | **Intelliforce-IT Solutions Group** | Junior Software Engineer - Prime | Annapolis Junction, MD | Nov&nbsp;19 | **[Apply](https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime)** |
@@ -510,5 +507,8 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Inspired Flight Technologies** | Electrical Engineer 1 / 2 | San Luis Obispo, CA | Nov&nbsp;17 | **[Apply](https://inspiredflight.bamboohr.com/careers/65/)** |
 | **InterImage** | Hardware Engineer Level 0 | Fort Meade, MD | Nov&nbsp;17 | **[Apply](https://apply.workable.com/interimage/j/F38279AE12/apply)** |
 | **InterImage** | Software Engineer Level 0 | Fort Meade, MD | Nov&nbsp;17 | **[Apply](https://apply.workable.com/interimage/j/89601AD3BE/apply)** |
+| **L3Harris Technologies** | Associate Systems Integration and Test Engineering | Waco, TX | Nov&nbsp;17 | **[Apply](https://jobs.l3harris.com/job/Waco-Associate,-Systems-Integration-&-Test-Engineering-TX-76705/1451380100/?ats=successfactors)** |
+| **M&T Bank** | Technology Development Program - Capacity Management | Buffalo, NY | Nov&nbsp;17 | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Capacity-Management_R91938)** |
+| **Mirantis** | Software Engineer New Grad - Backend - Go | Raleigh, NC | Nov&nbsp;17 | **[Apply](https://jobs.smartrecruiters.com/Mirantis/744000162186029)** |
 
 Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-3.md)

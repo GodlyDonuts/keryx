@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **43 open roles** · newest first
 
-[All](../spring-2027.md) 344 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 63 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 105 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 2 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 55
+[All](../spring-2027.md) 344 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,7 +15,7 @@
 | **Siemens** | Research Intern - Machine Learning for Electronics Design Automation | Remote in USA | Dec&nbsp;25 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520)** |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027)<br><sub>🎓 Current students (stated)</sub> | United States | Dec&nbsp;17 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044)** |
 | **WSP** | Electrical Engineering Intern - Winter / Spring 2027<br><sub>🎓 Graduating Apr 2027 or later (required) · 🎓 Current students (stated)</sub> | Oradell, NJ | Dec&nbsp;16 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97688)** |
-| **Ralliant** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH | Dec&nbsp;14 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |
+| **Ralliant** | Firmware Engineer Co-op | Solon, OH | Dec&nbsp;14 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |
 | **Legrand** | Electrical Engineering Intern (Part Time, Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Syracuse, NY | Dec&nbsp;10 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2139)** |
 | **UntilLabs** | Robotics & Software Intern | United States | Dec&nbsp;10 | **[Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply)** |
 | **Advanced Energy** | Firmware Engineer Intern | Fort Collins, CO | Dec&nbsp;4 | **[Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)** |

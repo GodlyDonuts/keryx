@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **558 open roles** · newest first
+[← All listings](../../../README.md) · **552 open roles** · newest first
 
-[All](../../unscheduled.md) 2,975 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 864 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 464 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 34 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 301
+[All](../../unscheduled.md) 2,965 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 862 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 463 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 301
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -35,13 +35,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
 | **Innodata** | AI Content Specialist | Vermont | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266649009)** |
 | **Innodata** | Applied AI Analyst | Maryland | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266798009)** |
-| **Innodata** | Generative AI Associate | Texas | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248749009)** |
-| **Innodata** | Generative AI Associate | North Carolina | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266653009)** |
-| **Innodata** | Generative AI Associate | Iowa | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248729009)** |
-| **Innodata** | Generative AI Associate | Florida | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248774009)** |
-| **Innodata** | Generative AI Associate | Alabama | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248527009)** |
 | **Innodata** | Generative AI Associate | Mississippi | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266622009)** |
-| **Innodata** | Generative AI Associate | Minnesota | Jun&nbsp;11 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4248763009)** |
 | **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;11 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
 | **Evolver** | Generative AI Engineer - Python | Palo Alto, CA | Jun&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/evolver/jobs/4092111009)** |
 | **EXL** | Data Scientist Associate | United States | Jun&nbsp;8 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15323)** |
