@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **810 open roles** · newest first
+[← All listings](../../../README.md) · **812 open roles** · newest first
 
-[All](../../unscheduled.md) 3,939 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 826 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 350 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 30 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 74 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,107 +10,110 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;15 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
-| **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLakesideVillage/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatHighlandsRanch/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLaJolla/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/AllJobs/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatBentleyVillage/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatAventura/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViLiving/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatGrayhawk/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TidePointe/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/allcommunityjobs/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatPaloAlto/job/39985)** |
-| **New York ISO** | Co-Op - ICAP Market Operations<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Sep&nbsp;15 | **[Apply](https://job-boards.greenhouse.io/nyisocoops/jobs/5236014007)** |
-| **StoneRidge Senior Living Community** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stoneridge/job/39985)** |
-| **The Clare** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TheClare/job/39985)** |
-| **The Delaney at The Green** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheGreen/job/39985)** |
-| **The Delaney at The Vale** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;15 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheVale/job/39985)** |
-| **Astera Labs** | Product Marketing Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732835005)** |
-| **Base Power** | Material Planning Intern | Austin, TX | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93)** |
-| **Dark Wolf Solutions** | Virginia Tech College Fair - Internship<br><sub>🎓 Current students (stated)</sub> | Herndon, VA | Sep&nbsp;14 | **[Apply](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7994056003)** |
-| **Epic Games** | Level Design Intern | Cary, North Carolina | Sep&nbsp;14 | **[Apply](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004)** |
-| **Figma** | Product Design Intern (2027) | San Francisco, CA • New York, NY | Sep&nbsp;14 | **[Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004)** |
-| **JIRACOR** | Business Analyst Intern | Orlando, FL | Sep&nbsp;14 | **[Apply](https://j.brt.mv/PortalViewRequirement.do?reqGK=27785181)** |
-| **Pace** | Member of Technical Staff, Intern | New York City | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b)** |
-| **WebFX** | Digital Marketing - Account Management Internship | Harrisburg, PA | Sep&nbsp;14 | **[Apply](https://jobs.ashbyhq.com/webfx/8b096bbf-04f6-45df-bfe1-3807993ad62a)** |
-| **GRVTY** | 2027 Intern & New Graduate Pipeline Opportunity<br><sub>🎓 Expected 2027 graduation (stated)</sub> | McLean, Virginia | Sep&nbsp;13 | **[Apply](https://job-boards.greenhouse.io/grvty/jobs/4404766009)** |
-| **CAMS** | Human Resources Intern<br><sub>🎓 Graduating Dec 2026–May 2027 (stated) · 🎓 Current students (stated)</sub> | Houston, Texas | Sep&nbsp;11 | **[Apply](https://jobs.lever.co/camstex/20d232eb-986a-449c-aff4-e50086aed060)** |
-| **Civil Science** | Infrastructure Intern - St George | St. George, UT | Sep&nbsp;11 | **[Apply](https://careers.civilscience.com/jobs/699768-infrastructure-intern-st-george)** |
-| **Bosch** | Intern- Quality Systems Management | Albion, IN | Sep&nbsp;10 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000148848849)** |
-| **Esri** | Finance and Accounting Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217834007)** |
-| **Esri** | Professional Services and Consulting Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217867007)** |
-| **Astera Labs** | Compensation and Benefits Analyst Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732417005)** |
-| **Astera Labs** | Facilities Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731393005)** |
-| **Astera Labs** | Finance Intern (Accounting)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732412005)** |
-| **Astera Labs** | HR Operations Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732420005)** |
-| **Astera Labs** | Procurement Operations Specialist Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731993005)** |
-| **Astera Labs** | Supply Chain Analyst Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;9 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731991005)** |
-| **Navy Federal** | Summer Associate Internship (Operations Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32104)** |
-| **Navy Federal** | Summer Associate Internship (Product Strategist/Business Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Pensacola, FL | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32453)** |
-| **Navy Federal** | Summer Associate Internship (Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373)** |
-| **Navy Federal** | Summer Associate Internship (Security Automation)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32329)** |
-| **Navy Federal** | Summer Associate Internship (Security Standards Governance)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32447)** |
-| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32360)** |
-| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst - Security)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32352)** |
-| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;9 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32356)** |
-| **Pilot Company** | Program Intern, Product Design | Knoxville, TN | Sep&nbsp;9 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148576109)** |
-| **Stanley Consultants** | Student Intern 2027 - Transportation Traffic<br><sub>🎓 Current students (required)</sub> | DeBary, FL | Sep&nbsp;9 | **[Apply](https://jobs.lever.co/stanleygroup/f149f506-b70f-4d32-a4c7-bd427659e4a2)** |
-| **Astera Labs** | Serdes Failure Analysis Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005)** |
-| **Syska Hennessy Group** | ICT Summer Intern | Los Angeles, CA | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175613)** |
-| **Syska Hennessy Group** | ICT Summer Intern | New York, NY | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177878)** |
-| **Syska Hennessy Group** | ICT Summer Intern | Charlotte, NC | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8178032)** |
-| **Syska Hennessy Group** | Lighting Design Summer Intern | New York, NY | Sep&nbsp;8 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177851)** |
-| **Bosch** | Treasury Analyst Intern | Mount Prospect, IL | Sep&nbsp;4 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000147506529)** |
-| **Pilot Company** | Program Intern, Financial Systems | Knoxville, TN | Sep&nbsp;4 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000147587219)** |
-| **Schonfeld** | 2027 Core Operations Intern | Miami, Florida | Sep&nbsp;4 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8172070)** |
-| **BGE, Inc** | ROUND ROCK - Environmental Services, Internship | 101 W Louis Henna Blvd; Suite 400 +2 more | Sep&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5416111008)** |
-| **BGE, Inc** | ROUND ROCK - Environmental Services, Internship | 101 W Louis Henna Blvd; Suite 400 +2 more | Sep&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5416112008)** |
-| **BGE, Inc** | SAN ANTONIO - Environmental Services, Internship | 7330 San Pedro Ave.; Suite 301 +2 more | Sep&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5416122008)** |
-| **BGE, Inc** | SAN ANTONIO - Environmental Services, Internship | 7330 San Pedro Ave.; Suite 301 +2 more | Sep&nbsp;3 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5416121008)** |
-| **Dynamic Catholic** | Internship - Human Resources | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/72a06b1b-26df-431e-970b-f843e062d865)** |
-| **Dynamic Catholic** | Internship - Mission Team | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/b03f27e4-a338-4e74-8ebc-af2503c51726)** |
-| **Dynamic Catholic** | Internship - Videographer | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2)** |
-| **Dynamic Catholic** | Internship - Writer | Erlanger, Kentucky | Sep&nbsp;2 | **[Apply](https://jobs.lever.co/dynamiccatholic/e68a1cce-60c3-4820-a512-a2b4dc627484)** |
-| **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;1 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
-| **Crest Industries** | DIS-TRAN Steel 2027 Internship | Pineville, Louisiana | Aug&nbsp;31 | **[Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16)** |
-| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406116008)** |
-| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406115008)** |
-| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406120008)** |
-| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;31 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406119008)** |
-| **Intuitive Surgical** | Financial Analyst Intern | Sunnyvale, CA | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505199)** |
-| **Intuitive Surgical** | Financial Analyst Intern | Peachtree Corners, GA | Aug&nbsp;31 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505579)** |
-| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;27 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
-| **Fizz** | Social Media Manager Intern | United States | Aug&nbsp;27 | **[Apply](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a)** |
-| **Reply** | Social Network Intern<br><sub>🎓 Current students (stated)</sub> | Chicago, Illinois | Aug&nbsp;27 | **[Apply](https://jobs.lever.co/reply/7bb0afb0-cea1-4e7a-b51e-1c529f37d843)** |
-| **CALSTART** | Sustainability Intern | Remote | Aug&nbsp;26 | **[Apply](https://jobs.lever.co/calstart/3350ac64-55c8-41c9-b3a0-96eb993d2920)** |
-| **Rilla** | Product Designer, Internship | New York City | Aug&nbsp;20 | **[Apply](https://jobs.ashbyhq.com/rilla/c15fc0ad-6da3-4bab-9c64-f8288453b2ae)** |
-| **Leland** | Growth & Ops Intern: Courses & Events | Leland HQ - Lehi, UT (Hybrid) | Aug&nbsp;17 | **[Apply](https://jobs.ashbyhq.com/leland/23c6dd75-cc1e-457b-a666-2fbf944540e1)** |
-| **The Voleon Group** | Research Intern | Berkeley, CA | Aug&nbsp;7 | **[Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9)** |
-| **Palantir** | Product Designer, Internship - US Government<br><sub>🎓 Expected 2028 graduation (required)</sub> | Palo Alto, CA | Jul&nbsp;31 | **[Apply](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a)** |
-| **University of Wyoming** | Hourly Pooled - Compliance, Proposals, Agreements and Strategic Services Intern, Research Services<br><sub>🎓 Current students (required)</sub> | Laramie, WY | Jul&nbsp;30 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261942)** |
-| **MatX** | Laboratory Operations Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Jul&nbsp;20 | **[Apply](https://job-boards.greenhouse.io/matx/jobs/5365013008)** |
-| **University of Wyoming** | Hourly Pooled - Research Intern - Sheridan, WY (Dr. Harris) | Sheridan, WY | Jul&nbsp;13 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261664)** |
-| **Hubs.is** | Product Intern | Remote | Jul&nbsp;12 | **[Apply](https://jobs.ashbyhq.com/Hubs.is/00dc1010-f699-4f43-822b-fdfa57a0da8a)** |
-| **Impiricus** | Impiricus Intern<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA; New York, NY | Jul&nbsp;10 | **[Apply](https://job-boards.greenhouse.io/impiricus/jobs/5324077008)** |
-| **Snowflake** | SDR Intern - Munich | Fins Only-DE-Munich-MSO | Jul&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0)** |
-| **AMEND Consulting** | Quality Assurance Analyst - Co-op/Internship | Cincinnati, Ohio | Jun&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009)** |
-| **Base Power** | Sales Intern | Austin, TX | Jun&nbsp;29 | **[Apply](https://jobs.ashbyhq.com/base-power/fe71e011-a23a-4651-8f8a-9c0fcb5f1f22)** |
-| **Scopely** | Intern - Game Design (Slot) - Royal Lounge Casino | IN - Bangalore, India | Jun&nbsp;29 | **[Apply](https://job-boards.greenhouse.io/scopely/jobs/5256167008?gh_jid=5256167008)** |
-| **Quadrillion** | Research Intern<br><sub>🎓 Current students (required)</sub> | New York City | Jun&nbsp;28 | **[Apply](https://jobs.ashbyhq.com/quadrillion-labs/579cef88-1dbf-45b5-a938-7ddc23505765)** |
-| **Starfish Space** | Skillbridge Internship | Tukwila, Washington | Jun&nbsp;25 | **[Apply](https://jobs.ashbyhq.com/starfish-space-inc/a861c3d5-e80b-4e9d-82dd-a104ea5ecd58)** |
-| **Dyna Robotics** | Research Internship | Redwood City, CA | Jun&nbsp;9 | **[Apply](https://jobs.ashbyhq.com/dyna-robotics/5a431519-ee6b-4cb7-8a3a-422727053a09)** |
-| **NewsBreak** | Research Intern, Agent RL Training | Mountain View, California | May&nbsp;26 | **[Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4684555006)** |
-| **Periodic Labs** | Research Intern, Thin Films<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | May&nbsp;26 | **[Apply](https://jobs.ashbyhq.com/periodic-labs/2cfb099d-42f1-4dff-93f4-1862b13f914a)** |
-| **Empire State Realty Trust** | Social Media Content Creator Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Apr&nbsp;1 | **[Apply](https://jobs.lever.co/esrtreit/787bd17d-fd22-4391-a9e7-d3d5d445ec8a)** |
-| **Scout AI** | Skillbridge Internship | Paso Robles, CA | Mar&nbsp;31 | **[Apply](https://jobs.ashbyhq.com/scout-ai/b332579a-7c3b-42ab-955d-cd5688edb2b0)** |
-| **Scout AI** | Skillbridge Internship | Sunnyvale, CA or Paso Robles, CA | Mar&nbsp;30 | **[Apply](https://job-boards.greenhouse.io/scoutai/jobs/5170793008)** |
-| **Rilla** | Generalist Intern, 2027<br><sub>🎓 Current students (stated)</sub> | New York City | Mar&nbsp;19 | **[Apply](https://jobs.ashbyhq.com/rilla/450c6d61-15d8-40b8-8f72-bfbe49935831)** |
-| **Altis** | Paid Intern, Venture Intelligence Program<br><sub>🎓 Current students (stated)</sub> | New York City | Feb&nbsp;10 | **[Apply](https://jobs.ashbyhq.com/altis/163872c4-f988-4223-a646-b10c19aa4b7c)** |
+| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
+| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
+| **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;2026 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
+| **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
+| **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLakesideVillage/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatHighlandsRanch/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLaJolla/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/AllJobs/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatBentleyVillage/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatAventura/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViLiving/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatGrayhawk/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TidePointe/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/allcommunityjobs/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatPaloAlto/job/39985)** |
+| **New York ISO** | Co-Op - ICAP Market Operations<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nyisocoops/jobs/5236014007)** |
+| **StoneRidge Senior Living Community** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stoneridge/job/39985)** |
+| **The Clare** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TheClare/job/39985)** |
+| **The Delaney at The Green** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheGreen/job/39985)** |
+| **The Delaney at The Vale** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheVale/job/39985)** |
+| **Astera Labs** | Product Marketing Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732835005)** |
+| **Base Power** | Material Planning Intern | Austin, TX | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93)** |
+| **Dark Wolf Solutions** | Virginia Tech College Fair - Internship<br><sub>🎓 Current students (stated)</sub> | Herndon, VA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7994056003)** |
+| **Epic Games** | Level Design Intern | Cary, North Carolina | Sep&nbsp;2026 | **[Apply](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004)** |
+| **Figma** | Product Design Intern (2027) | San Francisco, CA • New York, NY | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004)** |
+| **JIRACOR** | Business Analyst Intern | Orlando, FL | Sep&nbsp;2026 | **[Apply](https://j.brt.mv/PortalViewRequirement.do?reqGK=27785181)** |
+| **Pace** | Member of Technical Staff, Intern | New York City | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b)** |
+| **WebFX** | Digital Marketing - Account Management Internship | Harrisburg, PA | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/webfx/8b096bbf-04f6-45df-bfe1-3807993ad62a)** |
+| **GRVTY** | 2027 Intern & New Graduate Pipeline Opportunity<br><sub>🎓 Expected 2027 graduation (stated)</sub> | McLean, Virginia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/grvty/jobs/4404766009)** |
+| **CAMS** | Human Resources Intern<br><sub>🎓 Graduating Dec 2026–May 2027 (stated) · 🎓 Current students (stated)</sub> | Houston, Texas | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/camstex/20d232eb-986a-449c-aff4-e50086aed060)** |
+| **Civil Science** | Infrastructure Intern - St George | St. George, UT | Sep&nbsp;2026 | **[Apply](https://careers.civilscience.com/jobs/699768-infrastructure-intern-st-george)** |
+| **Bosch** | Intern- Quality Systems Management | Albion, IN | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000148848849)** |
+| **Esri** | Finance and Accounting Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217834007)** |
+| **Esri** | Professional Services and Consulting Internship<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Redlands, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217867007)** |
+| **Astera Labs** | Compensation and Benefits Analyst Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732417005)** |
+| **Astera Labs** | Facilities Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731393005)** |
+| **Astera Labs** | Finance Intern (Accounting)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732412005)** |
+| **Astera Labs** | HR Operations Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732420005)** |
+| **Astera Labs** | Procurement Operations Specialist Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731993005)** |
+| **Astera Labs** | Supply Chain Analyst Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731991005)** |
+| **Navy Federal** | Summer Associate Internship (Operations Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32104)** |
+| **Navy Federal** | Summer Associate Internship (Product Strategist/Business Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Pensacola, FL | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32453)** |
+| **Navy Federal** | Summer Associate Internship (Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373)** |
+| **Navy Federal** | Summer Associate Internship (Security Automation)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32329)** |
+| **Navy Federal** | Summer Associate Internship (Security Standards Governance)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32447)** |
+| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32360)** |
+| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst - Security)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32352)** |
+| **Navy Federal** | Summer Associate Internship (Technical Risk Analyst)<br><sub>🎓 Graduating Dec 2027 or later (stated) · 🎓 Current students (required)</sub> | Vienna, VA | Sep&nbsp;2026 | **[Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32356)** |
+| **Pilot Company** | Program Intern, Product Design | Knoxville, TN | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000148576109)** |
+| **Stanley Consultants** | Student Intern 2027 - Transportation Traffic<br><sub>🎓 Current students (required)</sub> | DeBary, FL | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/stanleygroup/f149f506-b70f-4d32-a4c7-bd427659e4a2)** |
+| **Astera Labs** | Serdes Failure Analysis Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731668005)** |
+| **Syska Hennessy Group** | ICT Summer Intern | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175613)** |
+| **Syska Hennessy Group** | ICT Summer Intern | New York, NY | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177878)** |
+| **Syska Hennessy Group** | ICT Summer Intern | Charlotte, NC | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8178032)** |
+| **Syska Hennessy Group** | Lighting Design Summer Intern | New York, NY | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177851)** |
+| **Bosch** | Treasury Analyst Intern | Mount Prospect, IL | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000147506529)** |
+| **Pilot Company** | Program Intern, Financial Systems | Knoxville, TN | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/PilotCompany/744000147587219)** |
+| **Schonfeld** | 2027 Core Operations Intern | Miami, Florida | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8172070)** |
+| **BGE, Inc** | ROUND ROCK - Environmental Services, Internship | 101 W Louis Henna Blvd; Suite 400 +2 more | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5416111008)** |
+| **BGE, Inc** | ROUND ROCK - Environmental Services, Internship | 101 W Louis Henna Blvd; Suite 400 +2 more | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5416112008)** |
+| **BGE, Inc** | SAN ANTONIO - Environmental Services, Internship | 7330 San Pedro Ave.; Suite 301 +2 more | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5416122008)** |
+| **BGE, Inc** | SAN ANTONIO - Environmental Services, Internship | 7330 San Pedro Ave.; Suite 301 +2 more | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5416121008)** |
+| **Dynamic Catholic** | Internship - Human Resources | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/72a06b1b-26df-431e-970b-f843e062d865)** |
+| **Dynamic Catholic** | Internship - Mission Team | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/b03f27e4-a338-4e74-8ebc-af2503c51726)** |
+| **Dynamic Catholic** | Internship - Videographer | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2)** |
+| **Dynamic Catholic** | Internship - Writer | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/e68a1cce-60c3-4820-a512-a2b4dc627484)** |
+| **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
+| **Crest Industries** | DIS-TRAN Steel 2027 Internship | Pineville, Louisiana | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16)** |
+| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406116008)** |
+| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406115008)** |
+| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406120008)** |
+| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406119008)** |
+| **Intuitive Surgical** | Financial Analyst Intern | Sunnyvale, CA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505199)** |
+| **Intuitive Surgical** | Financial Analyst Intern | Peachtree Corners, GA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505579)** |
+| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;2026 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
+| **Fizz** | Social Media Manager Intern | United States | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a)** |
+| **Reply** | Social Network Intern<br><sub>🎓 Current students (stated)</sub> | Chicago, Illinois | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/reply/7bb0afb0-cea1-4e7a-b51e-1c529f37d843)** |
+| **CALSTART** | Sustainability Intern | Remote | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/calstart/3350ac64-55c8-41c9-b3a0-96eb993d2920)** |
+| **Rilla** | Product Designer, Internship | New York City | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rilla/c15fc0ad-6da3-4bab-9c64-f8288453b2ae)** |
+| **Leland** | Growth & Ops Intern: Courses & Events | Leland HQ - Lehi, UT (Hybrid) | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/leland/23c6dd75-cc1e-457b-a666-2fbf944540e1)** |
+| **The Voleon Group** | Research Intern | Berkeley, CA | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9)** |
+| **Palantir** | Product Designer, Internship - US Government<br><sub>🎓 Expected 2028 graduation (required)</sub> | Palo Alto, CA | Jul&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a)** |
+| **University of Wyoming** | Hourly Pooled - Compliance, Proposals, Agreements and Strategic Services Intern, Research Services<br><sub>🎓 Current students (required)</sub> | Laramie, WY | Jul&nbsp;2026 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261942)** |
+| **MatX** | Laboratory Operations Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/matx/jobs/5365013008)** |
+| **University of Wyoming** | Hourly Pooled - Research Intern - Sheridan, WY (Dr. Harris) | Sheridan, WY | Jul&nbsp;2026 | **[Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261664)** |
+| **Hubs.is** | Product Intern | Remote | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Hubs.is/00dc1010-f699-4f43-822b-fdfa57a0da8a)** |
+| **Impiricus** | Impiricus Intern<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA; New York, NY | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/impiricus/jobs/5324077008)** |
+| **Snowflake** | SDR Intern - Munich | Fins Only-DE-Munich-MSO | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0)** |
+| **AMEND Consulting** | Quality Assurance Analyst - Co-op/Internship | Cincinnati, Ohio | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009)** |
+| **Base Power** | Sales Intern | Austin, TX | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/base-power/fe71e011-a23a-4651-8f8a-9c0fcb5f1f22)** |
+| **Scopely** | Intern - Game Design (Slot) - Royal Lounge Casino | IN - Bangalore, India | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/scopely/jobs/5256167008?gh_jid=5256167008)** |
+| **Quadrillion** | Research Intern<br><sub>🎓 Current students (required)</sub> | New York City | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/quadrillion-labs/579cef88-1dbf-45b5-a938-7ddc23505765)** |
+| **Starfish Space** | Skillbridge Internship | Tukwila, Washington | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/starfish-space-inc/a861c3d5-e80b-4e9d-82dd-a104ea5ecd58)** |
+| **Dyna Robotics** | Research Internship | Redwood City, CA | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/dyna-robotics/5a431519-ee6b-4cb7-8a3a-422727053a09)** |
+| **NewsBreak** | Research Intern, Agent RL Training | Mountain View, California | May&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4684555006)** |
+| **Periodic Labs** | Research Intern, Thin Films<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | May&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/periodic-labs/2cfb099d-42f1-4dff-93f4-1862b13f914a)** |
+| **Empire State Realty Trust** | Social Media Content Creator Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Apr&nbsp;2026 | **[Apply](https://jobs.lever.co/esrtreit/787bd17d-fd22-4391-a9e7-d3d5d445ec8a)** |
+| **Scout AI** | Skillbridge Internship | Paso Robles, CA | Mar&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/scout-ai/b332579a-7c3b-42ab-955d-cd5688edb2b0)** |
+| **Scout AI** | Skillbridge Internship | Sunnyvale, CA or Paso Robles, CA | Mar&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/scoutai/jobs/5170793008)** |
+| **Rilla** | Generalist Intern, 2027<br><sub>🎓 Current students (stated)</sub> | New York City | Mar&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rilla/450c6d61-15d8-40b8-8f72-bfbe49935831)** |
+| **Altis** | Paid Intern, Venture Intelligence Program<br><sub>🎓 Current students (stated)</sub> | New York City | Feb&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/altis/163872c4-f988-4223-a646-b10c19aa4b7c)** |
 | **Palantir** | Deployment Strategist, Internship - US Government | Honolulu, HI | Dec&nbsp;2025 | **[Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e)** |
 | **ITS Logistics** | Student Intern- Logistics Sales- South Center | Fort Worth, TX | Dec&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/itslogisticsllc/jobs/5022396008)** |
 | **Toyota Research Institute** | Human Interactive Driving Research Intern, World Models<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;2025 | **[Apply](https://jobs.lever.co/tri/63d61db3-ac43-4c0d-8b9b-5006e3b92149)** |
@@ -294,7 +297,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Snap** | 2027 Generative Media Research Intern | Los Angeles, California | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179)** |
 | **Snap** | Research Intern 2027 | Bellevue, Washington | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)** |
 | **State of North Carolina** | Bentonville Battlefield Research Library Intern | Johnston County, NC | — | **[Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Bentonville-Battlefield-Research-Library-Intern_JR-129696)** |
-| **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-3)** |
 | **Swivel** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |
 | **Tencent** | Game Research & Development Intern, Engine Research | US-California-Los Angeles | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1)** |

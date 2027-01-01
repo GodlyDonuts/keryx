@@ -2324,6 +2324,12 @@
     },
     {
       "ats": "ashby",
+      "company": "Primordiant",
+      "key": "ashby:primordiant",
+      "slug": "primordiant"
+    },
+    {
+      "ats": "ashby",
       "company": "Probook",
       "key": "ashby:probook",
       "slug": "probook"
@@ -3358,6 +3364,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "Ascend Analytics",
+      "host": "ascendanalytics.bamboohr.com",
+      "key": "bamboohr:ascendanalytics",
+      "slug": "ascendanalytics"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Asure",
       "host": "asuresoftware.bamboohr.com",
       "key": "bamboohr:asuresoftware",
@@ -3474,6 +3487,13 @@
       "host": "dakotakitchen.bamboohr.com",
       "key": "bamboohr:dakotakitchen",
       "slug": "dakotakitchen"
+    },
+    {
+      "ats": "bamboohr",
+      "company": "Daycos",
+      "host": "daycos.bamboohr.com",
+      "key": "bamboohr:daycos",
+      "slug": "daycos"
     },
     {
       "ats": "bamboohr",
@@ -5178,6 +5198,12 @@
       "company": "Chicago Trading Company",
       "key": "greenhouse:ctccampusboard",
       "slug": "ctccampusboard"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "CyberMedia Technologies",
+      "key": "greenhouse:cybermediatechnologies",
+      "slug": "cybermediatechnologies"
     },
     {
       "ats": "greenhouse",
@@ -7683,9 +7709,15 @@
     },
     {
       "ats": "greenhouse",
-      "company": "Rushdown Studios",
+      "company": "Rushdown",
       "key": "greenhouse:rushdownstudios",
       "slug": "rushdownstudios"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "RVi Planning + Landscape Architecture",
+      "key": "greenhouse:rvi",
+      "slug": "rvi"
     },
     {
       "ats": "greenhouse",
@@ -10265,6 +10297,14 @@
     },
     {
       "ats": "oracle",
+      "company": "Ricoh",
+      "host": "cbha.fa.us2.oraclecloud.com",
+      "key": "oracle:cbha.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "cbha"
+    },
+    {
+      "ats": "oracle",
       "company": "Standard Aero",
       "host": "cva.fa.us1.oraclecloud.com",
       "key": "oracle:cva.fa.us1.oraclecloud.com:cx_3",
@@ -10286,6 +10326,14 @@
       "key": "oracle:ebez.fa.us2.oraclecloud.com:cx_4",
       "site": "CX_4",
       "slug": "ebez"
+    },
+    {
+      "ats": "oracle",
+      "company": "Oceaneering",
+      "host": "ebfr.fa.us2.oraclecloud.com",
+      "key": "oracle:ebfr.fa.us2.oraclecloud.com:cx_3001",
+      "site": "CX_3001",
+      "slug": "ebfr"
     },
     {
       "ats": "oracle",
@@ -10393,6 +10441,22 @@
     },
     {
       "ats": "oracle",
+      "company": "The Fedcap Group",
+      "host": "eckb.fa.us2.oraclecloud.com",
+      "key": "oracle:eckb.fa.us2.oraclecloud.com:cx_1001",
+      "site": "CX_1001",
+      "slug": "eckb"
+    },
+    {
+      "ats": "oracle",
+      "company": "The Fedcap Group",
+      "host": "eckb.fa.us2.oraclecloud.com",
+      "key": "oracle:eckb.fa.us2.oraclecloud.com:cx_1020",
+      "site": "CX_1020",
+      "slug": "eckb"
+    },
+    {
+      "ats": "oracle",
       "company": "Tradeweb",
       "host": "ecnf.fa.us2.oraclecloud.com",
       "key": "oracle:ecnf.fa.us2.oraclecloud.com:cx",
@@ -10438,6 +10502,14 @@
       "key": "oracle:ecyq.fa.em2.oraclecloud.com:cx_1",
       "site": "CX_1",
       "slug": "ecyq"
+    },
+    {
+      "ats": "oracle",
+      "company": "Yum! Brands",
+      "host": "eczd.fa.us2.oraclecloud.com",
+      "key": "oracle:eczd.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "eczd"
     },
     {
       "ats": "oracle",
@@ -11062,6 +11134,14 @@
       "key": "oracle:eifl.fa.us6.oraclecloud.com:cx_1",
       "site": "CX_1",
       "slug": "eifl"
+    },
+    {
+      "ats": "oracle",
+      "company": "Datavail",
+      "host": "eifn.fa.us6.oraclecloud.com",
+      "key": "oracle:eifn.fa.us6.oraclecloud.com:cx_3001",
+      "site": "CX_3001",
+      "slug": "eifn"
     },
     {
       "ats": "oracle",
@@ -11795,6 +11875,14 @@
       "ats": "oracle",
       "company": "HealthPartners",
       "host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
+      "key": "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:cx_4003",
+      "site": "CX_4003",
+      "slug": "fa-etnv-saasfaprod1"
+    },
+    {
+      "ats": "oracle",
+      "company": "HealthPartners",
+      "host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
       "key": "oracle:fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com:healthpartners",
       "site": "healthpartners",
       "slug": "fa-etnv-saasfaprod1"
@@ -11833,7 +11921,7 @@
     },
     {
       "ats": "oracle",
-      "company": "HEXAWARE",
+      "company": "Hexaware",
       "host": "fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com",
       "key": "oracle:fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com:cx_1",
       "site": "CX_1",
@@ -12740,6 +12828,12 @@
       "company": "City of San Francisco",
       "key": "smartrecruiters:cityandcountyofsanfrancisco1",
       "slug": "CityAndCountyOfSanFrancisco1"
+    },
+    {
+      "ats": "smartrecruiters",
+      "company": "City of New York",
+      "key": "smartrecruiters:cityofnewyork",
+      "slug": "CityOfNewYork"
     },
     {
       "ats": "smartrecruiters",
@@ -14951,7 +15045,7 @@
     },
     {
       "ats": "workday",
-      "company": "AAA Club Alliance",
+      "company": "Automobile Club of Southern California",
       "host": "ace.wd5.myworkdayjobs.com",
       "key": "workday:ace.wd5.myworkdayjobs.com:ace:careers",
       "site": "careers",
@@ -18281,6 +18375,15 @@
     },
     {
       "ats": "workday",
+      "company": "C Spire",
+      "host": "cspire-telapex.wd12.myworkdayjobs.com",
+      "key": "workday:cspire-telapex.wd12.myworkdayjobs.com:cspire-telapex:internships",
+      "site": "internships",
+      "slug": "cspire-telapex",
+      "wd": "wd12"
+    },
+    {
+      "ats": "workday",
       "company": "C&S Wholesale Grocers",
       "host": "cswg.wd1.myworkdayjobs.com",
       "key": "workday:cswg.wd1.myworkdayjobs.com:cswg:cs_careers",
@@ -20918,7 +21021,7 @@
     },
     {
       "ats": "workday",
-      "company": "Hypertherm",
+      "company": "Hypertherm Associates",
       "host": "hypertherm.wd503.myworkdayjobs.com",
       "key": "workday:hypertherm.wd503.myworkdayjobs.com:hypertherm:hypertherm-careers",
       "site": "hypertherm-careers",
@@ -22100,7 +22203,7 @@
       "company": "Littelfuse",
       "host": "littelfuse.wd1.myworkdayjobs.com",
       "key": "workday:littelfuse.wd1.myworkdayjobs.com:littelfuse:littelfuse-careers",
-      "site": "Littelfuse-Careers",
+      "site": "littelfuse-careers",
       "slug": "littelfuse",
       "wd": "wd1"
     },
@@ -22796,6 +22899,15 @@
       "site": "msbcareers",
       "slug": "midlandsb",
       "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "MiTek",
+      "host": "mii.wd5.myworkdayjobs.com",
+      "key": "workday:mii.wd5.myworkdayjobs.com:mii:csm",
+      "site": "csm",
+      "slug": "mii",
+      "wd": "wd5"
     },
     {
       "ats": "workday",

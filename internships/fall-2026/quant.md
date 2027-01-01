@@ -8,5 +8,5 @@
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Anthelion Capital** | Quant Developer / Quant Research Intern - 2026/2027<br><sub>🎓 Graduating Dec 2026–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | New York City | Jul&nbsp;23 | **[Apply](https://jobs.ashbyhq.com/anthelioncap/5e2ea37b-2369-474e-b717-c24c60976e96)** |
+| **Anthelion Capital** | Quant Developer / Quant Research Intern - 2026/2027<br><sub>🎓 Graduating Dec 2026–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | New York City | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/anthelioncap/5e2ea37b-2369-474e-b717-c24c60976e96)** |
 | **Point72** | Quantitative Researcher Intern | New York | Aug&nbsp;2024 | **[Apply](https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002)** |

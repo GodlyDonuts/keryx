@@ -1,13 +1,14 @@
 # 2026 new-grad roles: 📈 Quant & trading
 
-[← All listings](../../README.md) · **3 open roles** · newest first
+[← All listings](../../README.md) · **4 open roles** · newest first
 
-[All](../2026.md) 835 &nbsp;·&nbsp; [💻 Software & IT](software.md) 203 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 128 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 26 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 394
+[All](../2026.md) 847 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 30 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 53 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 389
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Fanatics** | Associate Product Manager - Trading Cards | New York, NY | Dec&nbsp;30 | [View on Jobright](https://jobright.ai/jobs/info/6b103ce49889c8801051751e?utm_campaign=Product%20Management&utm_source=1103) |
-| **Akuna Capital** | Junior Quantitative Researcher | Chicago, IL | Dec&nbsp;28 | [View on Jobright](https://jobright.ai/jobs/info/6b32e2b376ff64cd1eb527cc?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **AXQ Capital** | Quantitative Developer | New York | Nov&nbsp;1 | **[Apply](https://www.axqcap.com/careers/5575451004.html)** |
+| **Trexquant Investment LP** | Quantitative Researcher - Early Career (USA) | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5565f9268af95237beb75f?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Fanatics** | Associate Product Manager - Trading Cards | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b103ce49889c8801051751e?utm_campaign=Product%20Management&utm_source=1103) |
+| **Akuna Capital** | Junior Quantitative Researcher | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b32e2b376ff64cd1eb527cc?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **AXQ Capital** | Quantitative Developer | New York | Nov&nbsp;2026 | **[Apply](https://www.axqcap.com/careers/5575451004.html)** |

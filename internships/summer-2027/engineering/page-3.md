@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,064 open roles** · newest first
+[← All listings](../../../README.md) · **1,068 open roles** · newest first
 
-[All](../../summer-2027.md) 5,019 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,514 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 980 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 723
+[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 469 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 175 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 720
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,10 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Schreiber Foods** | Controls Engineer Intern - Summer 2027 - Logan, UT | Logan, UT | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Logan-UT/Controls-Engineer-Intern---Summer-2027---Logan--UT_R0037596)** |
+| **Schreiber Foods** | Manufacturing Engineer Intern (Summer 2027) | Grand Rapids, MI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026)** |
+| **Schreiber Foods** | Process Engineer Intern (Summer 2027) | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Process-Engineer-Intern--Summer-2027-_R0037592)** |
+| **Schreiber Foods** | Project Engineer Intern - Stephenville, TX - Summer 2027 | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Project-Engineer-Intern---Stephenville--TX---Summer-2027_R0038243)** |
 | **Schreiber Foods** | Project Engineering Intern - Richland Center, WI - Summer 2027 | Richland Center, WI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Richland-Center-WI/Project-Engineering-Intern---Richland-Center--WI---Summer-2027_R0037523)** |
 | **Sensata** | Mechanical Engineer Intern (Aerospace) - Summer 2027 | Thousand Oaks, CA | — | **[Apply](https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Thousand-Oaks-CA/Mechanical-Engineer-Intern--Aerospace----Summer-2027_IRC98482)** |
 | **Sensata** | Mechanical Engineer Intern (Aerospace) - Summer 2027 | Vista, CA | — | **[Apply](https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Vista-CA/Mechanical-Engineer-Intern--Aerospace----Summer-2027_IRC98483)** |
