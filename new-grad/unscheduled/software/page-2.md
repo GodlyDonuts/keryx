@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **832 open roles** · newest first
+[← All listings](../../../README.md) · **837 open roles** · newest first
 
-[All](../../unscheduled.md) 2,915 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 296
+[All](../../unscheduled.md) 2,917 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Google** | Software Engineer Early Career - Multiple Teams | Madison, WI; Seattle, WA +8 more | Aug&nbsp;2026 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/84680705375642310)** |
+| **Procter & Gamble** | IT Engineering New Grad - Software, Platform, & Network | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering--Software--Platform----Network----2027-Grads-_R000157918)** |
 | **Takt** | Associate Software Engineer - Frontend | Reston, VA | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/takt/e1e94261-9016-42c8-ab86-3b5adaf3cb98/application?embed=true)** |
 | **Trinzic** | Junior Software Engineer | King of Prussia, PA; Chantilly, VA +5 more | Aug&nbsp;2026 | **[Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/JR-Software-Engineer_R2128745)** |
 | **Fidelity Investments** | Software Engineer - Leap | Westlake, TX; Durham, NC +1 more | Aug&nbsp;2026 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/October-2027---Leap-Software-Engineer_2133884)** |
@@ -17,6 +19,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **TikTok** | Graduate Software Engineer - TikTok Search Data Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7675829388634392837)** |
 | **TikTok** | Research Scientist/Software Engineer - Neural Graphics and World Models | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668854153882011957)** |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
+| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
+| **SpaceX** | Software Engineer New Grad - Software - Application Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002)** |
 | **CACI** | Entry Level Software Engineer | Annapolis Junction, MD | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **Diesel Laptops** | Software Engineer | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833)** |
 | **Goldman Sachs** | Data Platform Engineering | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/181810)** |
@@ -34,6 +38,9 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Fidelity Investments** | Leap Software Engineer | Westlake, TX; Durham, NC +1 more | Aug&nbsp;2026 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877)** |
 | **Fidelity Investments** | Software Engineer - Leap Program | Westlake, TX; Durham, NC +1 more | Aug&nbsp;2026 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870)** |
 | **ITA International** | Junior Power Platform Developer | Remote in USA | Aug&nbsp;2026 | **[Apply](https://careers-ita-intl.icims.com/jobs/4470/job?mobile=true&needsRedirect=false)** |
+| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696058002)** |
+| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002)** |
+| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696097002)** |
 | **TikTok** | Backend Software Engineer Graduate - Creation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673669198965278981)** |
 | **TikTok** | Software Engineer Graduate - Ads Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673409179353139461)** |
 | **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674252889246005)** |
@@ -82,7 +89,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Flexcompute** | Software Engineer - Infrastructure | Watertown, MA | Aug&nbsp;2026 | **[Apply](https://apply.workable.com/flexcompute/j/143ECD1848/apply)** |
 | **ByteDance** | LLM Backend Engineer Graduate - Applied Machine Learning | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7667730992538585349/detail)** |
 | **ByteDance** | Software Development Engineer Graduate - Intent-Based Networking | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7671145911004842245/detail)** |
-| **Freeform** | Software Engineer New Grad | LA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **InterImage** | Full Stack Developer - Entry/Associate Level | Columbia, MD | Aug&nbsp;2026 | **[Apply](https://apply.workable.com/interimage/j/8DBD237A8E/apply)** |
 | **K2 Space** | Ground Software Engineer | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008)** |
 | **TikTok** | Backend Software Engineer Graduate - Data Lifecycle Management | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7670391173613160757)** |
@@ -99,10 +105,9 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Veeva Systems** | Associate Software Engineer - Engineering Development Program | Boston, MA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd/apply)** |
 | **Edgewater IT** | Application Developer 1 | Loveland, CO; Lakewood, CO +3 more | Aug&nbsp;2026 | **[Apply](https://careers-edgewaterit.icims.com/jobs/4760/job?mobile=true&needsRedirect=false)** |
 | **Medpace** | Shiny App Developer | Irving, TX | Aug&nbsp;2026 | **[Apply](https://careers.medpace.com/jobs/12908?icims=1&lang=en-us)** |
-| **Muon Space** | Software Engineer - Entry-Level | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
+| **Muon Space** | Software Engineer, Entry-Level | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
 | **Qualcomm** | AI Software Core Software Engineer - AI Software Platform - Machine Learning Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718120116)** |
 | **Qualcomm** | Entry Level & Senior Software Engineer - Core AI Software - Machine Learning Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718018413)** |
-| **Roblox** | Software Engineer - Early Career | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8072244?gh_jid=8072244)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Aug&nbsp;2026 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322)** |
 | **ByteDance** | 3D Graphics Innovation Engineer - PICO Foundation-Developer Technology | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7667926830305528117/detail)** |
 | **TikTok** | Backend Software Engineer Graduate - Digital Content Center | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668843238309824773)** |
@@ -162,7 +167,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **The Boeing Company** | Entry-Level Software Engineer-Developers | Seal Beach, CA; El Segundo, CA | Jul&nbsp;2026 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026518452)** |
 | **TAP Engineering** | CNO Analyst / Programmer Level 0 - TAP Engineering | Hanover, MD | Jul&nbsp;2026 | **[Apply](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/CNO-Analyst-Programmer-Level-0)** |
 | **Amazon** | EFA Network Software Engineer 1 - Annapurna Labs | Seattle, WA | Jul&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10481932/efa-network-software-engineer-i-annapurna-labs)** |
-| **L3Harris Technologies** | Software Engineering Associate | Melbourne, FL | Jul&nbsp;2026 | **[Apply](https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors)** |
 | **Supernova Technology** | Junior Software Engineer | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://ats.rippling.com/supernova-technology/jobs/7ea1a05c-b0e6-4f1a-b53c-193ce3d91502)** |
 | **Globus Medical** | Associate Software Engineer | King of Prussia, PA | Jul&nbsp;2026 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Software-Engineer_JR106980-1)** |
 | **Micron Technology** | New College Grad - Design Engineer, DRAM Technology and Products | Boise, ID - Main Site | Jul&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Design-Engineer--DRAM-Technology-and-Products_JR106211)** |
@@ -240,6 +244,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382)** |
 | **TikTok** | Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7631061681279797509)** |
 | **AeroVironment** | Computer Network Operations Developer | Jessup, MD | Jun&nbsp;2026 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/CNO-Developer_6358)** |
+| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
 | **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |

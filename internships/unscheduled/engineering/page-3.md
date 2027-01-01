@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,454 open roles** · newest first
+[← All listings](../../../README.md) · **1,459 open roles** · newest first
 
-[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
+[All](../../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,11 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / Los Angeles - 707 Wilshire Boulevard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Los-Angeles---707-Wilshire-Boulevard/Intern-Engineering-Designer--Rail-and-Transit_6684)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | CA / BC / Vancouver - 200 Granville Street | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--BC--Vancouver---200-Granville-Street/Intern-Engineering-Designer--Rail-and-Transit_6680)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6683)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / San Diego - 7676 Hazard Center Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--San-Diego---7676-Hazard-Center-Drive/Intern-Engineering-Designer--Rail-and-Transit_6686)** |
+| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
 | **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |

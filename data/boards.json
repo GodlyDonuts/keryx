@@ -11449,6 +11449,14 @@
     },
     {
       "ats": "oracle",
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "host": "epej.fa.us2.oraclecloud.com",
+      "key": "oracle:epej.fa.us2.oraclecloud.com:churchemployment",
+      "site": "ChurchEmployment",
+      "slug": "epej"
+    },
+    {
+      "ats": "oracle",
       "company": "Northwell Health",
       "host": "eppr.fa.us2.oraclecloud.com",
       "key": "oracle:eppr.fa.us2.oraclecloud.com:cx_2",
@@ -18722,6 +18730,15 @@
       "key": "workday:dmainc.wd5.myworkdayjobs.com:dmainc:dma",
       "site": "dma",
       "slug": "dmainc",
+      "wd": "wd5"
+    },
+    {
+      "ats": "workday",
+      "company": "Dollar Tree",
+      "host": "dollartree.wd5.myworkdayjobs.com",
+      "key": "workday:dollartree.wd5.myworkdayjobs.com:dollartree:dollartreeus",
+      "site": "dollartreeus",
+      "slug": "dollartree",
       "wd": "wd5"
     },
     {
@@ -26559,7 +26576,7 @@
       "company": "SPS Commerce",
       "host": "spscommerce.wd108.myworkdayjobs.com",
       "key": "workday:spscommerce.wd108.myworkdayjobs.com:spscommerce:sps",
-      "site": "SPS",
+      "site": "sps",
       "slug": "spscommerce",
       "wd": "wd108"
     },

@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **800 open roles** · newest first
 
-[All](../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,14 +10,21 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **10x Genomics** | Intern, Research Associate, Reagent Stability for Lab Automation | Pleasanton, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b250cf7095adb9185282e0f?utm_campaign=1048&utm_source=git) |
+| **Code Metal** | Research Intern (Formal Methods) | Boston, MA | Jan&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad)** |
+| **Federal Reserve Bank of San Francisco** | Undergraduate Intern – Research Focus | Minneapolis, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git) |
+| **Meta** | Research Scientist Intern, Actuation Materials & Devices (PhD) | Redmond, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b061d4bab701e690cabeb?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Image Sensor Design and Characterization (PhD) | Redmond, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1a19e4acbb325ef720774a?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Optical Design and Fabrication (PhD) | Redmond, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b497e33da2cbc90ec715d?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Optical System Design (PhD) | Sunnyvale, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aedfad15c81f621d310ff46?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Physics-Grounded Multimodal Robot Learning (PhD) | Redmond, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6afe59844ab3081626ab0ea7?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, Ranking & Recommendations (PhD) | Bellevue, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae1040705a39c3e2c70f221?utm_campaign=1048&utm_source=git) |
+| **Meta** | Research Scientist Intern, User Modeling and Reinforcement Learning (PhD) | Bellevue, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae12023de23f466ec8bc80d?utm_campaign=1048&utm_source=git) |
+| **Textron** | 2027 Internship - Business Analyst-Cust Svc | Wichita, KS | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3758ec4d43cd23618d0910?utm_campaign=1067&utm_source=git) |
 | **AffirmedRx, a Public Benefit Corporation** | Intern, Reporting Analyst | Louisville, KY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36f5694d43cd23618cfce7?utm_campaign=1066&utm_source=git) |
 | **ByteDance** | Research Intern (GPU Resource Efficiency) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a1198d2caf913eeeb0659?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Research Scientist Intern (Distributed NoSQL Database Systems) - 2027 Start (PhD) | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2c31fdb9c5ea21ace0bf80?utm_campaign=1079&utm_source=git) |
 | **Epiroc** | Intern - Product Support | Garland, Texas | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b0b6d04ab74e9fc7aef02bd?utm_campaign=1047&utm_source=git) |
-| **General Atomics** | Intern - Research & Development | Poway, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afde59f0cde47528ec0fba2?utm_campaign=1048&utm_source=git) |
-| **Microsoft** | Research Intern - Azure Research - Systems | Redmond, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b367dc958d1f681241529af?utm_campaign=1048&utm_source=git) |
-| **Sandia National Laboratories** | Intern, R&D Graduate Year Round - Radiation Detection Systems, Remote | Livermore, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b071e4efbcb892eea5e07d7?utm_campaign=1048&utm_source=git) |
-| **SIG SAUER, Inc.** | Intern, Research and Development (Uncrewed Systems) | Sanford, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b369d8158d1f68124153221?utm_campaign=1048&utm_source=git) |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | Dec&nbsp;2026 | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **Twelve** | Product Intern, Retail Kitting | Brooklyn, New York | Dec&nbsp;2026 | **[Apply](https://twelvenyc.bamboohr.com/careers/205/)** |
 | **AAR** | Product Line Intern - Business & General Aviation | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afb69a004af1c9f075c7c5f?utm_campaign=1047&utm_source=git) |
@@ -49,7 +56,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Xpansiv** | People & Culture Intern (February- April 2027)<br><sub>🎓 Current students (required)</sub> | New York | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/Xpansiv%20/bb29dc0b-a9b9-4fe5-932f-0db110b0ce76)** |
 | **AriensCo** | Business Analyst Intern | United States | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b32cd82253dbcd7bb02ba60?utm_campaign=1067&utm_source=git) |
 | **Tapestry** | Summer Global Supply Chain and Product Development Operations Internship | New York, New York, USA (Corporate Headquarters) | Dec&nbsp;2026 | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963)** |
-| **AAR** | Product Line Intern - Parts Supply | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af5eb7780054650a5e7a12f?utm_campaign=1047&utm_source=git) |
+| **AAR** | Product Line Intern - Parts Supply | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af5f99979862a378dcef5b0?utm_campaign=1047&utm_source=git) |
 | **AAR** | Product Line Rep Intern - Commercial Distribution | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af5f99680054650a5e7aa32?utm_campaign=1047&utm_source=git) |
 | **Badger Meter** | Business Analyst & Self-Service Adoption Intern | US - WI - Milwaukee HQ | Dec&nbsp;2026 | **[Apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analyst---Self-Service-Adoption-Intern_4643)** |
 | **CLEAR** | Brand Protection & Security Intelligence Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8506274)** |
@@ -225,7 +232,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **XPENG Motors** | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL<br><sub>🎓 Current students (required)</sub> | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002)** |
 | **CHS Inc.** | Business Systems Analyst Intern | Saint Paul, MN | Dec&nbsp;2026 | **[Apply](https://jobs.chsinc.com/job/inver-grove-heights/business-systems-analyst-intern/34006/104319304368)** |
 | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017250267)** |
-| **Code Metal** | Research Intern (Formal Methods) | Boston, MA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad)** |
 | **Lucid Motors** | Accounting Intern<br><sub>🎓 Current students (stated)</sub> | Amsterdam, NH | Dec&nbsp;2026 | **[Apply](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007)** |
 | **REGENT** | Product Strategy Intern | North Kingstown, Rhode Island | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/0b323eda-0f0e-4e8f-bb02-d576f319c3b1)** |
 | **TerraPower** | Business Development and Strategy Intern | Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535635009)** |
@@ -347,14 +353,10 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Bridgewater Associates** | 2028 Investment Associate Intern | New York City | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bridgewater89/jobs/8937917002)** |
 | **GenScript** | HR Operations Intern | Piscataway, New Jersey | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/genscript/jobs/5292736007)** |
 | **REGENT** | Radar Signal Processing Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3)** |
-| **REGENT** | State Estimation Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf)** |
 | **Toyota Research Institute** | Future Product Innovation Research Intern, Human Computer Interaction<br><sub>🎓 Current students (stated)</sub> | Los Altos, CA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7)** |
 | **Esri** | Global Operations Sustainability Internship<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5283602007)** |
 | **Esri** | Professional Services and Consulting Internship - St. Lous, MO<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | St. Louis, MO | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286722007)** |
 | **InterSystems** | Technical Services Co-op | Boston, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/intersystems/jobs/8200550003)** |
-| **REGENT** | Human Factors Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526)** |
-| **REGENT** | Modeling & Simulation Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/bca4be90-229d-49c4-8424-44a15dd72b1c)** |
-| **REGENT** | Performance Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/9cdc5628-fa73-4c8a-9aac-7a7399153a5b)** |
 | **Tower Research Capital** | Finance Intern | New York | Nov&nbsp;2026 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8372658)** |
 | **boisei labs** | Internship - Business Analyst | State College, PA | Nov&nbsp;2026 | **[Apply](https://boisei-labs.careers-page.com/jobs/4f3e40a2-b066-47be-a70b-2c009fe00997)** |
 | **Bosch** | Vision‑Language‑Action (VLA) Research Intern | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160212170)** |
@@ -365,8 +367,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Match Group** | Product Marketing Intern<br><sub>🎓 Current students (stated)</sub> | Los Angeles, California | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724)** |
 | **Match Group** | Social Marketing Intern<br><sub>🎓 Current students (stated)</sub> | Los Angeles, California | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002)** |
 | **Match Group** | User Experience Research Intern<br><sub>🎓 Current students (stated)</sub> | Los Angeles, California | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713)** |
-| **REGENT** | Electric Propulsion Unit (EPU) Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2)** |
-| **REGENT** | Energy Storage System (ESS) Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3)** |
 | **Rhoda AI** | Optical Sensing Intern - Robot Perception | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4)** |
 | **Skydio** | UX Product Design Intern<br><sub>🎓 Current students (stated)</sub> | San Mateo, California | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1)** |
 | **Syngenta Group** | Agronomic Research Intern | Waterloo, NE | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000160225319)** |

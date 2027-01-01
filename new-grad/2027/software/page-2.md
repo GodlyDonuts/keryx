@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 💻 Software & IT
 
-[← All listings](../../../README.md) · **902 open roles** · newest first
+[← All listings](../../../README.md) · **894 open roles** · newest first
 
-[All](../../2027.md) 1,199 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 87 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 45
+[All](../../2027.md) 1,190 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **CPI Card Group** | DevOps Engineer I | Nashville, TN | — | **[Apply](https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job)** |
-| **CRB** | Control Systems Developer I | Kansas City, MO | — | **[Apply](https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i?oga=true)** |
-| **Credence** | Junior SAP ABAP Developer | McLean, VA | — | **[Apply](https://apply.workable.com/credence/j/207F2F6631/)** |
-| **CrowdStrike** | Network Development Engineer - IT Cloud & Infrastructure | Remote - California | — | **[Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810)** |
-| **CyberMedia Technologies** | Junior Software Developer/Cobol Developer | Cleveland, OH | — | **[Apply](https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008)** |
 | **Daifuku** | Software Support Specialist I | Ellabell, GA | — | **[Apply](https://careers-daifuku-america.icims.com/jobs/22041/ilus---software-support-specialist-i/job)** |
 | **Daimler Truck** | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1)** |
 | **Daimler Truck** | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129)** |
@@ -121,7 +116,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Inductive Automation** | Software Support Supervisor - Hybrid - Folsom - CA | Folsom, CA | — | **[Apply](https://jobs.ashbyhq.com/inductive-automation-llc/74117d1a-6c34-42d0-a5ef-0147aa9c39fc)** |
 | **INDUS Technology** | Software Defined Networking Associate Engineer | Newport, RI | — | **[Apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job)** |
 | **Insteel Industries** | Applications Developer I | North Carolina | — | **[Apply](https://insteelindustries.applytojob.com/apply/Nn8XU74FeL/Applications-Developer-I)** |
-| **Intel** | EDA Tools Software Engineer | Hillsboro, OR | — | **[Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0287371)** |
 | **Interco** | Junior Software Developer | St. Louis, MO | — | **[Apply](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer?oga=true)** |
 | **Interstates** | Control Systems Developer I | Sioux Center, IA | — | **[Apply](https://www.interstates.com/careers/jobs?gh_jid=4520822009&gh_jid=4520822009)** |
 | **Interstates** | Control Systems Developer I | Omaha, NE | — | **[Apply](https://www.interstates.com/careers/jobs?gh_jid=4520575009&gh_jid=4520575009)** |
@@ -174,11 +168,13 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Micron Technology** | New College Grad - IT Software Support Engineer | Boise, ID | — | **[Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---ID1/New-College-Grad---IT-Software-Support-Engineer_JR111038)** |
 | **Micron Technology** | New College Grad - IT Software Support Engineer | Boise, ID | — | **[Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---ID1/New-College-Grad---IT-Software-Support-Engineer_JR108465)** |
 | **Micron Technology** | New College Grad - Software Engineer | Boise, ID | — | **[Apply](https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692)** |
+| **Microsoft** | Software Engineering - CoreAI | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914)** |
 | **Midtown Home Improvements** | Software Engineer I - Full Stack | Wentzville, MO | — | **[Apply](https://midtown-home-improvements.breezy.hr/p/824adfc228b2-software-engineer-i-full-stack)** |
 | **Mimi Dental Clinic** | Junior Software Engineer | USA | — | **[Apply](https://app.dover.io/apply/job/d5d25aa1-f116-4edb-9d7d-c7bafd275150/)** |
 | **MixRank** | Junior Software Engineer - Remote - Global - Full-Time | USA | — | **[Apply](https://app.dover.io/apply/job/52f862a9-5a5a-48b7-aabd-680524a42f51/)** |
 | **Modern Intelligence** | Junior Software Engineer | Austin, TX | — | **[Apply](https://jobs.lever.co/ModernIntelligence/9e12cdf2-72ad-4454-a72e-bb0c7d212401)** |
 | **Morningstar** | AI Associate Software Engineer - Central Tech AI - Partner Link | Chicago, IL | — | **[Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109)** |
+| **Motorola Solutions** | Business Applications Developer | Schaumburg, IL +1 | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Business-Applications-Developer_R70761)** |
 | **Motorola Solutions** | Site Reliability Engineer | Chicago, IL +4 | — | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Site-Reliability-Engineer_R70510)** |
 | **MrBeast** | Software Engineer - Data | San Mateo, CA | — | **[Apply](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004)** |
 | **Multiply Labs** | Software Engineer - Planning | San Francisco, CA | — | **[Apply](https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198)** |
@@ -191,7 +187,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **NCR** | System Software Developer | Atlanta, GA | — | **[Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/System-Software-Developer_R0158798)** |
 | **Nebo Agency** | Entry-Level Full Stack Engineer - or Externship | Atlanta, GA | — | **[Apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineer-or-Externship)** |
 | **Nemetschek** | Software Trainer II | Pasadena, CA | — | **[Apply](https://jobs.smartrecruiters.com/NemetschekSE2/744000161868109-software-trainer-ii?oga=true)** |
-| **Netic** | Software Engineer - Product - New Grad | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf)** |
 | **New Jersey Resources** | Associate Business Application Developer | Wall Township, NJ | — | **[Apply](https://jobs.dayforcehcm.com/en-US/njr/candidateportal/jobs/8703)** |
 | **Nexxis Solutions** | DevOps / Cloud Engineer General Application - Clearance Required | Annapolis Junction, MD | — | **[Apply](https://nexxis-solutions.breezy.hr/p/132672b21bad-devops-cloud-engineer-general-application-clearance-required)** |
 | **Ngo Consulting Partners** | Junior Software Engineer - QA & Automation | USA | — | **[Apply](https://app.dover.io/apply/job/eb8d0194-6ef0-43d5-9bb1-66e23d8faa06/)** |
@@ -232,7 +227,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Peraton** | Physical Scientist/Software Developer | Mississippi | — | **[Apply](https://careers-peraton.icims.com/jobs/184572/physical-scientist-software-developer/job)** |
 | **Peraton** | Software Engineering - Ignite Innovator Pgm - Associate- Blacksburg - VA | Blacksburg, VA | — | **[Apply](https://careers-peraton.icims.com/jobs/177377/software-engineering-%28ignite-innovator-pgm%29%2c-associate--blacksburg%2c-va/job)** |
 | **Percival Engineering** | Cyber - CNO Software Developer | Columbia, MD | — | **[Apply](https://percival-engineering.breezy.hr/p/e9efea275c8f-cyber-cno-software-developer)** |
-| **Philips** | Software Test Engineer | Cambridge, MA | — | **[Apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Atlanta, GA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/476)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Huntsville, AL | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/477)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Fort Worth, TX | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/474)** |
@@ -270,7 +264,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
 | **Robinhood** | Software Engineer | Bellevue, WA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242)** |
-| **Roblox** | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693)** |
 | **Roblox** | Software Engineer - Account Authentication | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704)** |
 | **Roblox** | Software Engineer - Continuous Integration | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356)** |
 | **Roblox** | Software Engineer - Data Access | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8168881?gh_jid=8168881)** |
@@ -328,7 +321,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Stoke Space** | Software Integration Engineer - Test Site | Moses Lake, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6215954004)** |
 | **Stoke Space** | Vehicle Software Engineer | Kent, WA | — | **[Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004)** |
 | **Striveworks** | Junior Software Engineer | Austin, TX | — | **[Apply](https://job-boards.greenhouse.io/striveworks/jobs/8002825003)** |
-| **StubHub** | Software Engineer I - New Grad - Consumer Experience | New York City, NY | — | **[Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101)** |
 | **STX** | Product Developer | Baltimore, MD | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3718543)** |
 | **Sub-Zero Group** | Application Developer/Analyst I | Madison, WI | — | **[Apply](https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628)** |
 | **Swivel** | Junior Software Engineer | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796)** |

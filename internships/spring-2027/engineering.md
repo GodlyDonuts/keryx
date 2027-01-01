@@ -1,13 +1,14 @@
 # Spring 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **106 open roles** · newest first
+[← All listings](../../README.md) · **107 open roles** · newest first
 
-[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Advanced Energy** | Intern - Mechanical Engineer - Spring 2027 | Fort Collins, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b4b998a4d453428b015be?utm_campaign=1048&utm_source=git) |
 | **Teradyne** | Design Engineer Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1462022500/?ats=successfactors)** |
 | **Teradyne** | Design and Verification Engineer Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1461920800/?ats=successfactors)** |
 | **CLEAR** | Engineering Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, NY | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8501848)** |
@@ -18,9 +19,9 @@
 | **Flex** | Quality Engineering Co-Op - Spring 2027 | USA, SC, Orangeburg | Dec&nbsp;2026 | **[Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-SC-Orangeburg/Quality-Engineering-Co-Op---Fall-2026_WD226046)** |
 | **Stantec** | Transmission Line Engineering Intern - Energy & Resources (Spring 2027) | Salt Lake City, UT | Dec&nbsp;2026 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009457)** |
 | **Howmet Aerospace** | Co-Op - Design Engineering (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Cleveland, OH | Dec&nbsp;2026 | **[Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895)** |
-| **Amperesand** | Reliability Engineering Intern | Reno, NV | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Arlington Heights, IL | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4558802009)** |
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Minneapolis, MN | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4559259009)** |
+| **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
 | **WSP** | Mechanical Engineering Intern - Spring 2027<br><sub>🎓 Graduating May 2027 or later (required) · 🎓 Current students (stated)</sub> | Gainesville, FL | Dec&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101315)** |
 | **WSP** | Civil Engineering Intern- Spring 2027<br><sub>🎓 Graduating May 2028 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Dec&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101219)** |
 | **Amperesand** | Quality Engineering Internship Spring 2027<br><sub>🎓 Current students (stated)</sub> | Reno, Nevada | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4548479009)** |

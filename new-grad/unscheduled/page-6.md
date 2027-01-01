@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,915 open roles** · newest first
+[← All listings](../../README.md) · **2,917 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,12 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
+| **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;2026 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;2026 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
+| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
+| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
@@ -101,11 +105,9 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;2026 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;2026 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
 | **Apple** | Analog Simulation/Environment Automation CAD Engineer | Sunnyvale, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656678)** |
-| **Apple** | ASIC Design and Integration Engineer – Silicon Security | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200652710)** |
 | **Apple** | Design Verification Engineer | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657243)** |
 | **Apple** | Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657001)** |
 | **Apple** | Design Verification Engineer | Seattle, WA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657034)** |
-| **Apple** | Design Verification Engineer | San Diego, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657224)** |
 | **Apple** | Design Verification Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657248)** |
 | **Apple** | Formal Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657422)** |
 | **Apple** | GPU DFT Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657281)** |
@@ -128,6 +130,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
 | **Apple** | STA Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656987)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
+| **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Feb&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000108865343)** |
 | **Glide** | Full Stack Engineer - Early Career | New York City | Feb&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d)** |
 | **Cerebras** | CoDesign & NextGen - New College Grad | Sunnyvale, CA | Jan&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507)** |
@@ -170,7 +173,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Link** | Entry Level Systems Administrator (VISTA), BS or HS+5 | Annapolis Junction, MD | Aug&nbsp;2024 | **[Apply](https://jobs.lever.co/linkllc/abf629c1-f670-41ec-bd4a-5c0d5a76a110)** |
 | **Flexport** | Inbound Sales Development Representative - New Grad | Chicago, Illinois | Mar&nbsp;2024 | **[Apply](https://job-boards.greenhouse.io/flexport/jobs/5850324)** |
 | **Palantir** | Product Designer, New Grad - US Government<br><sub>🎓 Expected 2027 graduation (required)</sub> | Washington, D.C | Jan&nbsp;2024 | **[Apply](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65)** |
-| **QualityAI** | Entry Level Moderator / Coordinator (Data Collection) | Redmond, WA | Jul&nbsp;2022 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government | Washington, D.C | Jun&nbsp;2022 | **[Apply](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government | New York, NY | Jun&nbsp;2022 | **[Apply](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca)** |
 | **Valdes Architecture & Engineering** | Electrical Engineer - Entry Level | Lombard, IL | Jan&nbsp;2022 | **[Apply](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966)** |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **680 open roles** · newest first
+[← All listings](../../README.md) · **679 open roles** · newest first
 
-[All](../unscheduled.md) 2,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -162,7 +162,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Diraq** | Cryo-Lab Engineer | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://diraq-2022.careers.hibob.com/jobs/49e94227-6f4f-4d61-9156-08c97771eb29)** |
 | **Elevate Semiconductor** | Product Engineer | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply)** |
 | **Formlabs** | R&D Reliability/Test Engineer – Entry Level | Somerville, MA | Dec&nbsp;2026 | **[Apply](https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136)** |
-| **L3Harris Technologies** | Associate Integration & Test Engineer | Wilmington, MA | Dec&nbsp;2026 | **[Apply](https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors)** |
 | **Micron Technology** | Product Architecture Engineer New Grad | San Jose, CA; Boise, ID | Dec&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Product-Architecture_JR117939)** |
 | **SpaceX** | New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002)** |
 | **GlobalFoundries** | Systems Engineer | Richardson, TX | Dec&nbsp;2026 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084)** |
@@ -195,6 +194,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Richmond, VA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009)** |
 | **NVIDIA** | Verification and Validation Engineer | Austin, TX | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676)** |
 | **TE Connectivity** | R&D/Product DVL Engineer 1 New Grad | Carpinteria, CA | Dec&nbsp;2026 | **[Apply](https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors)** |
+| **Anduril** | Optical Engineer New Grad | Waltham, MA | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)** |
 | **Broadcom** | Test Engineer - Ate | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896)** |
 | **NVIDIA** | Optical Package Test Engineer New Grad | Santa Clara, CA | Nov&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525)** |
 | **Tesla** | Engineering Technician - Sensors | Palo Alto, CA; Fremont, CA | Nov&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/291301)** |
@@ -228,7 +228,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Elutions** | Domain Engineer | Tampa, FL | Nov&nbsp;2026 | **[Apply](https://elutions.bamboohr.com/careers/172/)** |
 | **GrayMatter Robotics** | Forward Deployed Engineer | Remote in USA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true)** |
 | **Keenfinity** | Engineering Technician | Fairport, NY | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Keenfinity/744000162320679)** |
-| **L3Harris Technologies** | Associate, Integration and Test Engineering | Wilmington, MA | Nov&nbsp;2026 | **[Apply](https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1446383600/?ats=successfactors)** |
 | **Olsson** | Entry-Level Geotechnical Engineer (EIT) | Oklahoma City, OK | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5487572008)** |
 | **AECOM** | Entry Level Highway Civil Engineer | Conshohocken, PA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000162176094)** |
 | **AECOM** | Entry-Level Geotechnical Engineer | Germantown, MD | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000162172469)** |
@@ -396,7 +395,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Boeing** | Entry Level Test & Evaluation Engineer | Heath, OH | Oct&nbsp;2026 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Test---Evaluation-Engineer_JR2026516099)** |
 | **Olsson** | Entry Level Civil Engineer (Rail Terminal/Intermodal) | Loveland, CO; Omaha, NE | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5442585008)** |
 | **AECOM** | Entry-Level Civil Engineer - Drainage/Stormwater Transportation | Tampa, FL | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153001694)** |
-| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
+| **Bot Auto** | Planning & Control Engineer, Early Career | Houston, TX | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Fort Lauderdale, Florida | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009)** |
 | **AECOM** | Entry-Level Civil Engineer - Remediation - Hiring Event with AECOM - Raleigh | Raleigh, NC | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763569)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152727409)** |
@@ -510,5 +509,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Astera Labs** | Performance Engineer | San Jose, CA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005)** |
 | **NVIDIA** | GPU Verification Engineer New Grad | Westford, MA | Jul&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
 | **Appian** | Associate Application Engineer | McLean, VA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/appian/jobs/8035372)** |
+| **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

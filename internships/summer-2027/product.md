@@ -1,14 +1,16 @@
 # Summer 2027 internships: 🧭 Product & program
 
-[← All listings](../../README.md) · **176 open roles** · newest first
+[← All listings](../../README.md) · **178 open roles** · newest first
 
-[All](../summer-2027.md) 5,007 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,505 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,068 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 718
+[All](../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **ASTM International** | Product Management Intern | Remote in USA | Jan&nbsp;1 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1)** |
 | **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a87975925fc4e7ae3daddd7?utm_campaign=1047&utm_source=git) |
+| **The Church of Jesus Christ of Latter-day Saints** | 2027 Product Management Technical Intern (May & August hires)<br><sub>🎓 Current students (stated)</sub> | Riverton, UT | Dec&nbsp;2026 | **[Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)** |
 | **DC Water** | Summer Intern Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
 | **Delta Air Lines** | Co-op, Operations Customer Center (OCC) Product Management (Summer 2027) | Atlanta, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b188d349ba6f7c1231d674b?utm_campaign=1047&utm_source=git) |
 | **Muon Space** | Product Management Intern-Information Systems (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007)** |
@@ -16,7 +18,7 @@
 | **NVIDIA** | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1747b5b9f85466568f51fb?utm_campaign=1047&utm_source=git) |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2)** |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085)** |
-| **Salesforce** | Summer 2027 Intern - Product & Program Management | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b25a9cc8adab3bec560b268?utm_campaign=1047&utm_source=git) |
+| **Salesforce** | Summer 2027 Intern - Product & Program Management | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b25bc708c05d77f4126794a?utm_campaign=1047&utm_source=git) |
 | **Apex Tool Group** | Product Management Intern | Hunt Valley, Cockeysville, MD | Dec&nbsp;2026 | **[Apply](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors)** |
 | **AriensCo** | Product Management Intern | Brillion, WI | Dec&nbsp;2026 | **[Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353)** |
 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420)** |
@@ -42,7 +44,7 @@
 | **3M** | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Dec&nbsp;2026 | **[Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)** |
 | **WEG** | Product Management Intern | Duluth, GA | Dec&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273)** |
 | **Trimble** | Software Product Manager Intern | Westminster, CO | Dec&nbsp;2026 | **[Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286)** |
-| **Akamai Technologies** | Product Management Intern | Remote in USA | Dec&nbsp;2026 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
+| **Akamai Technologies** | Intern - Product Management | United States | Dec&nbsp;2026 | **[Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)** |
 | **Anduril** | 2027 Program Manager Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Honolulu, Hawaii | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;2026 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3)** |
 | **GE Vernova** | Product Management Leadership Program Intern | Schenectady, NY | Dec&nbsp;2026 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2)** |
@@ -143,7 +145,7 @@
 | **Shure** | Global Product Management Data Intern | Niles, IL | Sep&nbsp;2026 | **[Apply](https://careersus-shure.icims.com/jobs/5024/job?mobile=true&needsRedirect=false)** |
 | **Shure** | Global Product Management Intern - Conferencing | Niles, IL | Sep&nbsp;2026 | **[Apply](https://careersus-shure.icims.com/jobs/4990/job?mobile=true&needsRedirect=false)** |
 | **TikTok** | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7677493272788683013)** |
-| **Allied Solutions** | Product Management Intern - Risk Management | St. Paul, MN | Sep&nbsp;2026 | **[Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083)** |
+| **Allied Solutions** | Product Management Intern - Risk Management | St Paul, MN | Sep&nbsp;2026 | **[Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Coppell, TX | Aug&nbsp;2026 | **[Apply](https://careers-blackhawknetwork.icims.com/jobs/26868/job?mobile=true&needsRedirect=false)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Coppell, TX | Aug&nbsp;2026 | **[Apply](https://blackhawknetwork.jibeapply.com/jobs/26868?icims=1)** |
 | **Blackhawk Network Holdings** | Product Management Intern | Pleasanton, CA | Aug&nbsp;2026 | **[Apply](https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1)** |
@@ -153,7 +155,7 @@
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Pittsburgh, PA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381608009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | White Plains, NY | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4381601009)** |
 | **Brunswick** | Product Management Intern - Oils & Lubricants | Fond du Lac, WI | Aug&nbsp;2026 | **[Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213)** |
-| **DTCC** | Product Management Intern \[2027 Internship Program\]<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Jersey City, NJ | Aug&nbsp;2026 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410)** |
+| **DTCC** | Product Management Intern - 2027 Internship Program<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Tampa, FL; Jersey City, NJ | Aug&nbsp;2026 | **[Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410)** |
 | **Vertiv** | DC Power Product Management MBA Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Ft. Lauderdale, FL | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380264009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Memphis, TN | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380953009)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,926 open roles** · newest first
+[← All listings](../../README.md) · **3,950 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,40 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Armtec Defense Technologies** | Manufacturing Engineering Intern | East Camden, AR | Dec&nbsp;2026 | **[Apply](https://armtecdefensetechnologies.applytojob.com/apply/RcJRj8PBzc/Manufacturing-Engineering-Intern)** |
+| **Echodyne** | Operations Project Manager Intern | Woodinville, WA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4735121006)** |
+| **Empire State Realty Trust** | Design & Construction Intern<br><sub>🎓 Expected 2028 graduation (preferred) · 🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/esrtreit/6e1d2595-1b5d-4732-9a3d-191ab4efef31)** |
+| **Hudl** | Sales Intern | Lincoln, NE | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381)** |
+| **Illumio** | Corporate Communications Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, California - HQ | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/illumio/50758019-0adc-48e3-8302-a013e0fa2619)** |
+| **Lucid Motors** | Indirect Procurement Intern<br><sub>🎓 Current students (stated)</sub> | Amsterdam, NH | Dec&nbsp;2026 | **[Apply](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007)** |
+| **Nokia** | Nokia Bell Labs Thermal Research Intern | United States | Dec&nbsp;2026 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821)** |
+| **OHM Advisors** | Civil Engineering Intern (Hiring for May 2027) - Northern Michigan | Midland | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/ohm-advisors/j/60F69B047C/)** |
+| **Rheem** | IT End User Services Intern<br><sub>🎓 Current students (stated)</sub> | Fort Smith, AR | Dec&nbsp;2026 | **[Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4662)** |
+| **Skydio** | Communications Intern | San Mateo, California | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408)** |
+| **Solstice Advanced Materials** | Intern (Bachelor's) - Mechanical Engineer | Pottsville, PA | Dec&nbsp;2026 | **[Apply](https://ibzdjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SolsticeAdvanced/job/108309)** |
+| **Solstice Advanced Materials** | Intern (Bachelor's) - Mechanical Engineer | Pottsville, PA | Dec&nbsp;2026 | **[Apply](https://ibzdjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SolsticeAdvancedMaterials/job/108309)** |
+| **Standard Aero** | Engineering Intern (Metallurgical Engineering) | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734)** |
+| **The Church of Jesus Christ of Latter-day Saints** | Data Analytics Paid Intern - Meetinghouse Facilities | Salt Lake City, UT | Dec&nbsp;2026 | **[Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728)** |
+| **Toyota Research Institute** | Robotics Intern, Interactive Robot Policy Learning<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab)** |
+| **Vanguard** | College to Corporate IT Internship - Technical Product Manager | Malvern, PA | Dec&nbsp;2026 | **[Apply](https://www.vanguardjobs.com/job/23787222/college-to-corporate-it-internship-technical-product-manager-dallas-tx/)** |
+| **Vulcan Elements** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Benson, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5503051008)** |
+| **Vulcan Elements** | Environmental, Health, and Safety Intern<br><sub>🎓 Current students (stated)</sub> | Benson, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5500392008)** |
+| **Vulcan Elements** | Graduate Intern - Metallization<br><sub>🎓 Current students (stated)</sub> | Research Triangle Park, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510795008)** |
+| **Vulcan Elements** | Instructional Design Intern<br><sub>🎓 Current students (stated)</sub> | Benson, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5500266008)** |
+| **Vulcan Elements** | Materials & Process Intern<br><sub>🎓 Current students (stated)</sub> | Research Triangle Park, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510791008)** |
+| **Vulcan Elements** | Materials Analysis Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Research Triangle Park, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510782008)** |
+| **Vulcan Elements** | MBA Intern<br><sub>🎓 Current students (stated)</sub> | Research Triangle Park, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510802008)** |
+| **Vulcan Elements** | MBA Intern<br><sub>🎓 Current students (stated)</sub> | Research Triangle Park, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5502998008)** |
+| **Vulcan Elements** | SCADA/HMI Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Benson, NC | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008)** |
+| **AbbVie** | 2027 Combination Product Development Lab and Verification Intern | North Chicago, IL | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017461776)** |
+| **Amazon** | Software Engineering Intern | San Francisco, California | Dec&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern)** |
+| **Ambiq** | Validation Summer Intern<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009)** |
+| **ASML** | Internship – Production Data Analyst | Wilton, CT | Dec&nbsp;2026 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884)** |
+| **Atalanta** | Design Intern<br><sub>🎓 Current students (stated)</sub> | Washington D.C | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97)** |
+| **Atalanta** | Forward Deployed Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Washington D.C | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8)** |
+| **Bestow** | Business Operations and AI Intern<br><sub>🎓 Current students (preferred)</sub> | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d)** |
+| **Cartesian Systems** | Applied ML/CS PhD Internship (3-6 months)<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009)** |
+| **Castelion** | Intern, Flight Operations | Torrance, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009)** |
 | **Clarity Innovations** | VR/RE Engineer Intern | Herndon, VA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007)** |
 | **Corcept Therapeutics** | Biometrics Intern<br><sub>🎓 Current students (stated)</sub> | Redwood City, California | Dec&nbsp;2026 | **[Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292397004)** |
 | **Corcept Therapeutics** | Biostatistics Intern<br><sub>🎓 Current students (stated)</sub> | Redwood City, California | Dec&nbsp;2026 | **[Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6288667004)** |
@@ -49,7 +83,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Cubit Capital** | Dream Internship | Billerica, MA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/reframesystems/884c94f5-d61a-4721-bffb-9cb1fe809f91)** |
 | **Empire State Realty Trust** | OTA Sales Intern<br><sub>🎓 Current students (stated)</sub> | New York, New York | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/esrtreit/d6b5fe16-474c-4a48-8433-6f6151e429c0)** |
 | **Endeavour** | Mechatronics Engineer Intern<br><sub>🎓 Current students (stated)</sub> | United States (Remote) | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534432009)** |
-| **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform, ML & AI<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009)** |
+| **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009)** |
 | **First Horizon Bank** | Information Technology Intern<br><sub>🎓 Graduating May 2027–Dec 2028 (stated)</sub> | Memphis, TN | Dec&nbsp;2026 | **[Apply](https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1968)** |
 | **GoFundMe** | Product Design Intern (2027) | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503)** |
 | **Guardify** | Software Engineering Intern | Omaha, Nebraska | Dec&nbsp;2026 | **[Apply](https://guardify.recruitee.com/o/software-engineering-intern-1)** |
@@ -137,7 +171,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159)** |
 | **Castelion** | Development Test Engineering Intern<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009)** |
 | **Complex NTWRK** | Complex News Intern 2027- College Credit | New York | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/Complex/42d756c7-cf3b-4c2c-b623-f796381e7dd3)** |
-| **Emerson** | Cloud Software Engineering Intern<br><sub>🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Austin, TX | Dec&nbsp;2026 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995)** |
+| **Emerson Electric** | Cloud Software Engineering Intern<br><sub>🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | Austin, TX | Dec&nbsp;2026 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995)** |
 | **Idaho National Laboratory** | Graduate Research Assistant Internship – Science and Technology<br><sub>🎓 Current students (stated)</sub> | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2495)** |
 | **Idaho National Laboratory** | Undergraduate Research Assistant Internship - Science and Technology | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2499)** |
 | **RAVE Aerospace** | Intern - Hardware Technical Project Management | Brea | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/raveaerospace/j/94E5006A83/)** |
@@ -215,7 +249,6 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Amazon** | Software Engineering Intern | San Francisco, California | Dec&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern)** |
 | **Amazon** | Software Engineering Intern | San Francisco, California | Dec&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern)** |
 | **Amazon** | Software Engineering Intern | San Francisco, California | Dec&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern)** |
-| **Code Metal** | Research Intern (Formal Methods) | Boston, MA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad)** |
 | **Honeywell** | Data Science Engineer (PhD Coop)<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA | Dec&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328)** |
 | **Honeywell** | Data Science Engineer (PhD Coop)<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA | Dec&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159328)** |
 | **Honeywell** | Full Stack Data Engineer (Masters Coop)<br><sub>🎓 Current students (stated)</sub> | Atlanta, GA | Dec&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301)** |
@@ -415,7 +448,7 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **AECOM** | Highway Design Engineering Intern | Mechanicsburg, PA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000163324070)** |
 | **Blueprint** | Product Engineering Internship | Chicago, United States (Remote) | Nov&nbsp;2026 | **[Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/)** |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Hybrid (Silver Spring, MD) | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007)** |
-| **Capital Technology Group** | Summer Internship - Software Development | Hybrid (Silver Spring, MD) | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
+| **Capital Technology Group** | Summer Internship - Software Development | Silver Spring, MD | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007)** |
 | **Castelion** | Intern, Electrical Integration<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4483188009)** |
 | **Contoro** | Robotics Software Engineer Intern, Autonomy \[Automation\] | Austin, TX | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434)** |
 | **GHD** | Engineering Intern (Water)<br><sub>🎓 Current students (required)</sub> | HARRISBURG, PA | Nov&nbsp;2026 | **[Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28188)** |
@@ -433,7 +466,6 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Oceaneering** | 2027 Electrical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hanover, MD | Nov&nbsp;2026 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11952)** |
 | **Oceaneering** | 2027 Mechanical Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hanover, MD | Nov&nbsp;2026 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/12003)** |
 | **Oceaneering** | 2027 Systems Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hanover, MD | Nov&nbsp;2026 | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11958)** |
-| **Oscar** | Software Engineering Intern<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York City, NY | Nov&nbsp;2026 | **[Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472)** |
 | **REGENT** | Supply Chain Intern | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1)** |
 | **Sundt** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11948)** |
 | **Sundt Construction** | Transportation Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | NV | Nov&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11948)** |
@@ -478,37 +510,5 @@ Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Carboline** | Customer Service Analyst Intern<br><sub>🎓 Current students (stated)</sub> | St. Louis, MO | Nov&nbsp;2026 | **[Apply](https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_12/job/16553)** |
 | **Cummins** | ECJV - Electronic Systems Internship | Galesburg, MI | Nov&nbsp;2026 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440079)** |
 | **Cummins** | ECJV - Mechanical Engineering Internship | Galesburg, MI | Nov&nbsp;2026 | **[Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2439868)** |
-| **Flagship Pioneering** | Pioneering Medicines: Drug Substance (Process Modeling) Co-Op<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA USA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fspco-op012325/jobs/8948840002)** |
-| **Intuitive Surgical** | Learning Experience Research Intern | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000162406479)** |
-| **Mytra** | Software Engineer Intern | Brisbane, California | Nov&nbsp;2026 | **[Apply](https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292)** |
-| **Pyrotek** | Intern - Product Management | Spokane, WA | Nov&nbsp;2026 | **[Apply](https://www.pyrotek.com/company-info/careers/JobPosting/744000162385949)** |
-| **Re:Build Manufacturing** | Environmental, Health & Safety (EHS) Co-Op<br><sub>🎓 Current students (stated)</sub> | Rochester, NY | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005)** |
-| **REGENT** | Manufacturing Engineering Intern | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/6e880bc1-e111-47ce-962e-8253767a58e7)** |
-| **Samsung** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003)** |
-| **Samsung** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003)** |
-| **Samsung** | Intern, HBM Memory Architecture<br><sub>🎓 Current students (preferred)</sub> | San Jose, California | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003)** |
-| **Samsung Semiconductor** | Intern - SSD Firmware Engineer | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003)** |
-| **Sundt** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911)** |
-| **Sundt Construction** | CA Building Group Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11911)** |
-| **Toyota Research Institute** | Robotics Intern, Program Management and Operations<br><sub>🎓 Current students (stated)</sub> | Cambridge, MA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8)** |
-| **Trace3** | Sales Development Representative Intern<br><sub>🎓 Current students (preferred)</sub> | Colorado Springs, CO | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trace3/jobs/8399428?gh_jid=8399428)** |
-| **University of Virginia Investment Management Company (UVIMCO)** | 2028 Summer Investment Intern<br><sub>🎓 Graduating Dec 2028–May 2029 (preferred)</sub> | Charlottesville, Virginia | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/uvimco/jobs/5486467008)** |
-| **Wade Trim** | Engineer Summer Intern - #3085.12<br><sub>🎓 Current students (required)</sub> | Palm Bay, FL | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/wadetrim/06a4a1b1-466a-4d9d-8419-4ff50cb4a0cc)** |
-| **AECOM** | Highway Civil Engineering Intern | Conshohocken, PA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000162187579)** |
-| **Basis Research Institute** | Electronics & Sensing Engineer (Intern or Contractor) | New York, NY | Nov&nbsp;2026 | **[Apply](https://www.basis.ai/roles/electronics-sensing-engineer/)** |
-| **Bask Health** | Solutions Engineering Intern | United States (Remote) | Nov&nbsp;2026 | **[Apply](https://apply.workable.com/bask-health-1/j/F2B03DEBF2/)** |
-| **Berkshire Hathaway Energy** | Intern - Engineering<br><sub>🎓 Current students (stated)</sub> | Omaha, NE | Nov&nbsp;2026 | **[Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006017)** |
-| **Castelion** | Intern, Harness Manufacturing<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4509759009)** |
-| **Castelion** | Intern, PCBA Manufacturing<br><sub>🎓 Current students (required)</sub> | Torrance, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4509752009)** |
-| **Dark Wolf Solutions** | University of South Florida College Fair - Internship<br><sub>🎓 Current students (stated)</sub> | Tampa, FL | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8207405003)** |
-| **Emerson Electric** | Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Austin, TX | Nov&nbsp;2026 | **[Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013632)** |
-| **Empire State Realty Trust** | Leasing Intern<br><sub>🎓 Expected 2028 graduation (preferred) · 🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/esrtreit/36d00897-a787-4073-9d04-324d3587364d)** |
-| **Illumio** | Security and Compliance Analyst Intern<br><sub>🎓 Current students (required)</sub> | Sunnyvale, California - HQ | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c)** |
-| **Intuitive Surgical** | Clinical Development Engineering Intern | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000162128885)** |
-| **Leland** | Growth & Ops Intern, Academy<br><sub>🎓 Current students (stated)</sub> | Leland HQ - Lehi, UT (Hybrid) | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/leland/2e275d33-31df-4e75-915d-d393b8815773)** |
-| **Minitab** | Legal Intern | State College, Pennsylvania | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200710003)** |
-| **PGTEK** | SkillBridge Internship - Service Delivery Engineer | New York | Nov&nbsp;2026 | **[Apply](https://apply.workable.com/pgtek/j/95AF9B1C2C/)** |
-| **REGENT** | Guidance, Navigation and Control (GNC) Intern | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/6b044f00-b7e8-4141-8cd8-2d77fa40eea0)** |
-| **Renesas Electronics** | Field Applications Engineer Intern | Bridgewater, NJ | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162149612)** |
 
 Page 2 of 8 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-3.md)

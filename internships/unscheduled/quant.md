@@ -1,13 +1,14 @@
 # Internships with no season listed: 📈 Quant & trading
 
-[← All listings](../../README.md) · **28 open roles** · newest first
+[← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
+[All](../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Nomura** | 2027 Quantitative Development – Equities Systematic Trading Group – Global Markets Summer Analyst Program | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3773394d43cd23618d0cf4?utm_campaign=1066&utm_source=git) |
 | **Engineers Gate** | Quantitative Researcher Intern<br><sub>🎓 Current students (stated)</sub> | New York | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152)** |
 | **JP Morgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Dec&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Dec&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/210774038)** |

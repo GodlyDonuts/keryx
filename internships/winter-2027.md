@@ -1,21 +1,20 @@
 # Winter 2027 internships
 
-[← All listings](../README.md) · **94 open roles** · newest first
+[← All listings](../README.md) · **93 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
+**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Consolidated Precision Products Corp** | Engineering Intern opportunities available (Winter 2027) | Bloomington, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36a3e84d43cd23618cecd2?utm_campaign=1048&utm_source=git) |
 | **Keurig Dr Pepper** | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Dec&nbsp;2026 | **[Apply](https://kdrp.eightfold.ai/careers/job/1305714520995)** |
 | **The Opportunity Network** | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3)** |
 | **ENGIE** | Data Transformation Intern | Houston, TX | Dec&nbsp;2026 | **[Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)** |
 | **ENGIE** | Performance Analytics Intern | Houston, TX | Dec&nbsp;2026 | **[Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)** |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;2026 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;2026 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
-| **Engelhart** | Power & Gas Research Intern | Houston, TX | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
+| **Engelhart** | NA Power & Gas Research Internship | Houston, Texas | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
 | **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;2026 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
 | **Vertiv** | AI Intern (January 2027) | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
 | **Airbus** | Data Analyst Intern - Support & Services | Grand Prairie, TX | Dec&nbsp;2026 | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376)** |
@@ -40,7 +39,7 @@
 | **ByteDance** | Software Engineer Intern - CIS | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail)** |
 | **TikTok** | AI Agent Research Engineer Intern | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7712474642816764213)** |
 | **TikTok** | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7712474541516687621)** |
-| **QuEra Computing** | Photonics Data Engineer Intern - Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
+| **QuEra Computing** | Internship – Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **GrayMatter Robotics** | Robotics Engineering Intern: Systems & Applications | Carson, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b/application?embed=true)** |
 | **EFI Foundation** | Research Intern/Fellow | Washington, DC | Nov&nbsp;2026 | **[Apply](https://efifoundation.bamboohr.com/careers/43/)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
@@ -55,7 +54,7 @@
 | **Wabtec** | Firmware Engineering Co-Op | Waltham, MA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016605126)** |
 | **Figure** | Integration & Test - Mechanical Engineering Intern \[Winter 2027\]<br><sub>🎓 Graduating By 2026 (stated)</sub> | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4726631006)** |
 | **AECOM** | Digital Engineering Intern - BIM | Dallas, TX | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000158556674)** |
-| **Anduril** | Winter 2027 Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, Ohio; Costa Mesa, California | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007)** |
+| **Anduril** | Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, OH; Costa Mesa, CA | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007)** |
 | **Keysight Technologies** | R&D Software Engineer Intern | Santa Rosa, CA | Oct&nbsp;2026 | **[Apply](https://jobs.keysight.com/jobs/55110?icims=1)** |
 | **NVIDIA** | Product Management MBA Intern | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905)** |
 | **Hitachi** | Research Intern - Knowledge Engineering & Generative AI | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396)** |
@@ -70,7 +69,7 @@
 | **Risepoint** | Analytics Engineering Co-op | Remote in USA | Sep&nbsp;2026 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355)** |
 | **Risepoint** | Analytics Solutions Co-op | Remote in USA | Sep&nbsp;2026 | **[Apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763486)** |
-| **Western Digital** | Development Engineer Co-op Intern | Rochester, MN | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929)** |
+| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer | Rochester, MN | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929)** |
 | **Intuitive Surgical** | AI Research Intern | Sunnyvale, CA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000151714759)** |
 | **Rivian and Volkswagen Group Technologies** | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)<br><sub>🎓 Current students (stated)</sub> | Champaign, Illinois | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e)** |
 | **Ernst & Young** | Assurance Intern - Data and Intelligence Delivery | Salt Lake City, UT; Indianapolis, IN +11 more | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/b62Iqxo_xKj_eGnRD4WuOw?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
@@ -81,13 +80,13 @@
 | **Rivian** | Supply Chain Data, AI and Business Intelligence Co-op Intern | Normal, IL | Sep&nbsp;2026 | **[Apply](https://careers.rivian.com/jobs/33800?icims=1)** |
 | **Tesla** | Product Manager Intern - Residential Energy Engineering | Palo Alto, CA | Sep&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/283841)** |
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027) | Los Altos, CA | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f)** |
-| **Anduril** | Winter 2027 Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007)** |
-| **Anduril** | Winter 2027 Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)** |
+| **Anduril** | Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA; Costa Mesa, CA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007)** |
+| **Anduril** | Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007)** |
 | **Anduril** | Winter 2027 Test & Evaluation Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007)** |
 | **Skyworks** | Product/Test Engineering Co-op | Milpitas, CA | Sep&nbsp;2026 | **[Apply](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-%28Jan-June-2027%29-CA-95035/1429765300/?ats=successfactors)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |
 | **SK hynix** | Software Engineer Intern | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009)** |
-| **Stripe** | Software Engineer Intern - Summer or Winter | Seattle; WA +2 more | Sep&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
+| **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | Aug&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
 | **Tesla** | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Aug&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/281623)** |
 | **Netflix** | Machine Learning Scientist Intern - AI | Los Gatos, CA | Aug&nbsp;2026 | **[Apply](https://explore.jobs.netflix.net/careers/job/790317916733)** |
 | **Procter & Gamble** | Analytics & Insights Intern - Advanced Analytics | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697)** |

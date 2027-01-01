@@ -1,8 +1,8 @@
 # Winter 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **35 open roles** · newest first
+[← All listings](../../README.md) · **36 open roles** · newest first
 
-[All](../winter-2027.md) 94 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 93 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -26,6 +26,7 @@
 | **Trackman** | Baseball Data Operations Intern | Stamford, CT | Dec&nbsp;2026 | **[Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1)** |
 | **TikTok** | AI Agent Research Engineer Intern | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7712474642816764213)** |
 | **TikTok** | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7712474541516687621)** |
+| **QuEra Computing** | Internship – Data Management<br><sub>🎓 Current students (stated)</sub> | Boston, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;2026 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;2026 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038)** |

@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **111 open roles** · newest first
 
-[All](../2027.md) 1,199 &nbsp;·&nbsp; [💻 Software & IT](software.md) 902 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 87 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 45
+[All](../2027.md) 1,190 &nbsp;·&nbsp; [💻 Software & IT](software.md) 894 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,7 +13,6 @@
 | **Appian** | Associate Application Engineer (2027 Graduates) | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a626313846162391c93591e?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5521759008)** |
 | **Olsson** | Entry-Level Transportation Engineer - Traffic & ITS<br><sub>🎓 Expected May 2027 graduation (stated)</sub> | Overland Park, KS | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008)** |
-| **Anduril** | 2027 New Grad Optical Engineer | Waltham, Massachusetts | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007)** |
 | **Woodard & Curran** | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c)** |
 | **Woodard & Curran** | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096)** |
 | **Relativity Space** | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002)** |
@@ -26,6 +25,7 @@
 | **Woodard & Curran** | 2027 Entry-level Instrumentation, Controls & Automation Engineer (MA, RI, CT) | Massachusetts | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/woodardcurran/b89ed7ad-8772-4564-9480-ce8d7035f460)** |
 | **Observable Space** | Mechanical Engineer - New Graduate 2027<br><sub>🎓 Expected Summer 2027 graduation (stated)</sub> | Los Angeles, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/observable-space/ee4060b8-7eeb-442a-9025-376d2ba10adb)** |
 | **Woodard & Curran** | 2027 Entry-level Instrumentation, Controls & Automation Engineer (St. Charles, MO) | St. Charles, MO | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/woodardcurran/31e5954e-76c5-4021-af09-af45b26fdc61)** |
+| **General Matter** | Field Engineer (New Grad) | Paducah, KY | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5466633008)** |
 | **Anduril** | 2027 New Grad GNC Engineer | Costa Mesa, California | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270855007?gh_jid=5270855007)** |
 | **Anduril** | 2027 New Grad Low Observables Engineer | Costa Mesa, California | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007)** |
 | **Anduril** | 2027 Early Career Supply Chain Engineer | Costa Mesa, California | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268564007?gh_jid=5268564007)** |

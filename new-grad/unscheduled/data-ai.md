@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **544 open roles** · newest first
+[← All listings](../../README.md) · **537 open roles** · newest first
 
-[All](../unscheduled.md) 2,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
+[All](../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -50,7 +50,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Lockheed Martin** | AI Machine Learning Engineering Asc - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304546)** |
 | **Lockheed Martin** | Artificial Intelligence Machine Learning Engineering – Early Career - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304747)** |
 | **Lockheed Martin** | Data Analyst Early Career | Fort Worth, TX | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012766)** |
-| **Lockheed Martin** | Data Analyst Early Career - GRS/Core-LMLS Aero Segment | Fort Worth, TX | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012796)** |
 | **Lockheed Martin** | Machine Learning Engineer Associate – Early Career - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627)** |
 | **Stanford University** | Research Data Analyst | Washington, DC; Stanford, CA | Dec&nbsp;2026 | **[Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819)** |
 | **University of Redlands** | Data Analyst - Inland Empire Mental Health Training & Integration Center | Redlands, CA | Dec&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c)** |
@@ -59,7 +58,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Becton Dickinson** | Senior Engineer - Applied ML/AI Algorithms R&D for Advanced Patient Monitoring | Irvine, CA | Dec&nbsp;2026 | **[Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-562322-1)** |
 | **CHS** | Data Engineer - Associate | Inver Grove Heights, MN | Dec&nbsp;2026 | **[Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors)** |
 | **GlobalFoundries** | Data Systems and Automation Analyst | Austin, TX | Dec&nbsp;2026 | **[Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457)** |
-| **United Mailing Services** | Entry-Level Data Analyst | Brookfield, WI | Dec&nbsp;2026 | **[Apply](https://unitedmailingservices.bamboohr.com/careers/48/)** |
 | **Axos Bank** | AI Engineer | Centennial, CO; Omaha, NE | Dec&nbsp;2026 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035)** |
 | **Axos Bank** | AI Engineer | Irvine, CA; San Diego, CA | Dec&nbsp;2026 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1)** |
 | **Cognitiv** | Machine Learning Engineer New Grad - Features | San Mateo, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009)** |
@@ -104,17 +102,14 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **General Dynamics Mission Systems** | AI Innovator | Pittsfield, MA | Dec&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false)** |
 | **iManage** | Applied AI Engineer | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/imanage/jobs/4551677009)** |
 | **NVIDIA** | Research Scientist New Grad - Autonomous Systems and Physical AI Research | Canada, Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1)** |
-| **Roblox** | Machine Learning Engineer – Early Career | San Mateo, CA | Dec&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186)** |
 | **Ernst & Young** | Financial Services Organization Senior Engineer - Service Delivery Center - Agentic AI Engineering | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://careers.ey.com/ey/job/Dallas-FSO-SDC-Senior-Engineer-Agentic-AI-Engineering-TX-75270/1466100633/)** |
 | **Pekin Insurance** | Data Engineer 1 | Pekin, IL | Dec&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a)** |
-| **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **United Airlines** | Associate Analyst - Operations Performance & Analytics | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108)** |
+| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
-| **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **ByteDance** | Research Scientist Graduate - AI-Native Database Systems | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7709968441256888629/detail)** |
 | **Intetics** | Data Surveyor | Detroit, MI | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/intetics-2/j/A9705ADC16/apply)** |
 | **Intetics** | Field Data Researcher | Detroit, MI | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/intetics-2/j/C438FAFDBA/apply)** |
-| **Roblox** | Data Scientist PhD Early Career - Economy<br><sub>🎓 Current students (required)</sub> | San Mateo, CA | Dec&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556)** |
 | **Spark the Journey** | Data Assistant - Youth Programs | Washington, DC | Dec&nbsp;2026 | **[Apply](https://sparkthejourney.bamboohr.com/careers/76/)** |
 | **Booyah** | Junior Data Analyst | Denver, CO | Dec&nbsp;2026 | **[Apply](https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836)** |
 | **Broadview Federal Credit Union** | AI Context Engineer | Albany, NY | Dec&nbsp;2026 | **[Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1)** |
@@ -185,6 +180,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Alchemy** | Data Analyst Supply Chain & Logistics | Bloomington, IN | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/ALC1004TELCO/JobBoard/e3a8eb11-96c0-4968-9120-a910524a61db/OpportunityDetail?opportunityId=deead4e5-f3c3-48ec-bacd-6d920b1967b9)** |
 | **Aquestive Therapeutics** | AI Data Analyst | Warren, NJ | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/AQU1000AQUE/JobBoard/8a380b89-3c6f-4511-8697-2fe5c64de6ac/OpportunityDetail?opportunityId=aa154c5d-996c-468e-964a-6559881157cc)** |
 | **Autura** | Data Operations Associate | Houston, TX; Cleveland, OH +3 more | Nov&nbsp;2026 | **[Apply](https://autura.com/careers?gh_jid=5470341008)** |
+| **Further** | Entry-Level AI/Data Engineer | Cleveland, OH | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002)** |
 | **Milliman** | AI Product Engineer | Brookfield, WI, Remote in USA | Nov&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e)** |
 | **Northern Trust** | Senior Associate - Identity & Access Management - Identity Data Warehouse | Tempe, AZ | Nov&nbsp;2026 | **[Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Tempe-AZ/Senior-Associate--Identity---Access-Management---Identity-Data-Warehouse--IDW-_R162883)** |
 | **Sante** | AI Engineer | Austin, TX | Nov&nbsp;2026 | **[Apply](https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1)** |
@@ -210,7 +206,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Tantalus Systems** | Analytics Engineer | Burnaby, BC; Raleigh, NC +1 more | Nov&nbsp;2026 | **[Apply](https://tantalussystems.bamboohr.com/careers/195/)** |
 | **TriMark Digital** | AI Product & Automation Specialist | Raleigh, NC | Nov&nbsp;2026 | **[Apply](https://trimark.bamboohr.com/careers/151/)** |
 | **Koch Industries** | Manufacturing Data Technician | Camarillo, CA; Thousand Oaks, CA | Nov&nbsp;2026 | **[Apply](https://koch.avature.net/en_US/careers/JobDetail/197883)** |
-| **Roblox** | Data Scientist – PhD Early Career - Safety<br><sub>🎓 Current students (stated)</sub> | San Mateo, CA | Nov&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186)** |
 | **Foley Entertainment Group** | Associate – Business Strategy and Analytics | Las Vegas, NV | Nov&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666784)** |
 | **Figure** | Data Collection Quality Support - Pilot Support Team | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4729425006)** |
 | **Tulane University** | Data Analyst 1 | New Orleans, LA | Nov&nbsp;2026 | **[Apply](https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2296)** |
@@ -293,7 +288,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **TikTok** | Machine Learning Engineer Graduate - Conversational AI | Seattle, WA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7670685495206857013)** |
 | **TikTok** | Machine Learning Engineer Graduate - Conversational AI | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7670686314588801333)** |
 | **TikTok** | Research Scientist New Grad - Conversational AI | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7670685496821713205)** |
-| **Roblox** | Senior Machine Learning Engineer - PhD Early Career<br><sub>🎓 Current students (stated)</sub> | San Mateo, CA | Oct&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8242623?gh_jid=8242623)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7694054165508557109)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7694346612567214389)** |
 | **TikTok** | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7694353236283935029)** |
@@ -345,7 +339,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Johns Hopkins Applied Physics Laboratory** | PhD Graduate - Artificial Intelligence and Machine Learning - Research Scientist | Laurel, MD | Sep&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/60018?icims=1)** |
 | **Johns Hopkins Applied Physics Laboratory** | Synthetic Aperture Radar Machine Learning Engineer - Imaging Systems | Laurel, MD | Sep&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59994?icims=1)** |
 | **DraftKings** | Data Science Engineer | Boston, MA | Sep&nbsp;2026 | **[Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959)** |
-| **ID.me** | Data Scientist New Grad<br><sub>🎓 Expected Jun 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003)** |
 | **Ernst & Young** | Assurance Analyst - Data and Intelligence Delivery | Salt Lake City, UT; Indianapolis, IN +10 more | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/AZkeE_LpYYLfvoE0TkyIJw?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **TikTok** | Data Engineer Graduate | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7681779180341709109)** |
 | **Johns Hopkins Applied Physics Laboratory** | Data Scientist New Grad - Computer Scientist - Decision Systems | Laurel, MD | Sep&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59918?icims=1)** |
@@ -391,6 +384,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **ByteDance** | Research Scientist - DPU & AI Infrastructure | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673946040656267573/detail)** |
 | **ByteDance** | Research Scientist Graduate - DPU & AI Infra - PhD | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673941558289205509/detail)** |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932)** |
+| **QualityAI** | Entry Level Moderator - Data Collection | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Smarter Agent** | Junior Data Engineer - Multiple Teams | Collingswood, NJ | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SmarterAgent/743999706496509)** |
 | **Dexis Consulting Group** | Computer Operator 1 - Testing and Data Collection | Aberdeen Proving Ground, MD | Aug&nbsp;2026 | **[Apply](https://dexisonline.com/jobs/?gh_jid=4724778005)** |
 | **Numberly** | Forward Deployed Engineer - AI & Data Analyst | Paris; France +2 more | Aug&nbsp;2026 | **[Apply](https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor)** |
@@ -492,7 +486,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Omnicom Group** | Data Analyst | Salt Lake City, UT | Jul&nbsp;2026 | **[Apply](https://interpublic.wd5.myworkdayjobs.com/omc/job/Salt-Lake-City-Utah-United-States-of-America/Data-Analyst_6764-AM-1)** |
 | **LexisNexis Risk Solutions** | Data Scientist 1 - Dsap | Alpharetta, GA | Jul&nbsp;2026 | **[Apply](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Data-Scientist-I--DSAP-_R116014)** |
 | **RELX** | Data Scientist 1 - Dsap | Alpharetta, GA | Jul&nbsp;2026 | **[Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Data-Scientist-I--DSAP-_R116014-1)** |
-| **Bot Auto** | Algorithm Engineer New Grad - Deep Learning & Vision | Houston, TX, SF | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5371947008)** |
+| **Bot Auto** | Algorithm Engineer, Deep Learning & Vision (New Grad) | Houston, TX | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5371947008)** |
 | **Tavern Research** | Data Scientist 1 | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://ats.rippling.com/tavernresearch/jobs/1a3cfbeb-973a-4528-8fc6-43c04e179ea8)** |
 | **PMG** | Graduate Leadership Program - Data Analytics | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/pmg/jobs/8587036002)** |
 | **Odyssey** | AI Resident | Palo Alto, CA; London, UK | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d/application?embed=true)** |
@@ -510,5 +504,11 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Innodata** | Generative AI Associate | Remote in USA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307430009)** |
 | **Innodata** | Generative AI Associate | Minnesota | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307425009)** |
 | **Innodata** | Generative AI Associate | Tennessee | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307421009)** |
+| **Revenue Analytics** | Data Scientist | Atlanta, GA | Jul&nbsp;2026 | **[Apply](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply)** |
+| **Genesis AI** | Data Collection Operator | San Carlos, CA | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/genesis/3804635c-b86b-430f-9314-c9c92c85e6df/application?embed=true)** |
+| **KSB** | Machine Learning Engineer | Grovetown, GA | Jul&nbsp;2026 | **[Apply](https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Machine-Learning-Engineer_JR_30052-1)** |
+| **Tesla** | AI Engineer - Whole Body Controls - Optimus | Palo Alto, CA | Jul&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/275999)** |
+| **Preference Model** | Member of Technical Staff New Grad - Machine Learning Capabilities | Seattle, WA; Toronto, ON +1 more | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application)** |
+| **IMC Trading** | Graduate Machine Learning Researcher | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907416101)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

@@ -29,7 +29,7 @@
 | **Ambarella** | Software Architecture Intern | United States | Aug&nbsp;2026 | **[Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Software-Architecture-Engineer-Intern_JR100365)** |
 | **Ambarella** | Software Engineer Intern | United States | Aug&nbsp;2026 | **[Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Software-Development-Engineer-Intern_JR100366-1)** |
 | **Kognitos** | Software Engineer Intern - AI-Native | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5/application?embed=true)** |
-| **Copart** | Technology Product Analyst Intern | Dallas, TX - Headquarters | Aug&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR110789)** |
+| **Copart** | Technology Product Analyst Intern | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR110789)** |
 | **Micron Technology** | Realtime Defect Analysis Intern - Yield Technology | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Realtime-Defect-Analysis--RDA--Yield-Technology_JR109054)** |
 | **SimIS** | Artificial Intelligence Developer Intern - Aerospace/Aviation | Suffolk, VA | Aug&nbsp;2026 | **[Apply](https://simisinc.applytojob.com/apply/U1yOSyvkvH/AerospaceAviation-Artificial-Intelligence-Developer-Intern)** |
 | **Framatome** | Computer Science Engineer Intern Co-op - Univ/Co-op Technical | Richland, WA | Aug&nbsp;2026 | **[Apply](https://careers-framatome.icims.com/jobs/3295/job?mobile=true&needsRedirect=false)** |
@@ -43,6 +43,9 @@
 | **University of St. Thomas** | Digital Innovation & Learning Technology Intern | St Paul, MN | Aug&nbsp;2026 | **[Apply](https://studentemployment-stthomas.icims.com/jobs/9527/job?mobile=true&needsRedirect=false)** |
 | **Crowe** | Data Analytics Developer Intern - Consulting Practice | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041)** |
 | **Inbulks** | Junior Front End Developer Intern | Long Island City, Queens, NY | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/InbulksCorp/743999750129753)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
+| **Felix Magazine** | Web Developer/Programmer Intern | LA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |
 | **ByteDance** | Data Platform Engineer Intern - Global Engineering CDN | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7538139519473092882/detail)** |
 | **Johnson & Johnson** | Software Engineer Coop<br><sub>🛂 No visa sponsorship</sub> | Cincinnati, Ohio | Aug&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineer-Coop_R-092820)** |
 | **ByteDance** | GPU/AI Application Platform Engineer Intern - Server Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7668475133954197765/detail)** |
@@ -53,12 +56,12 @@
 | **Stellar Science** | Scientific Software Developer Intern Co-op | Albuquerque, NM | Aug&nbsp;2026 | **[Apply](https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship)** |
 | **TikTok** | Research Engineer Intern - Monetization Technology - Business Integrity | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668204394458466565)** |
 | **TikTok** | Software Engineer Intern - ML Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668696895234197813)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109964)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109965)** |
+| **Copart** | Software Engineer Intern | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109964)** |
+| **Copart** | Software Engineer Intern | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109965)** |
 | **Red Bull** | 2026 Internship, Fall - IT | Harrison, NJ | Jul&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/RedBull/744000139170170)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR110079)** |
+| **Copart** | Software Engineer Intern | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR110079)** |
 | **Moog** | Intern, IT Computer Science - Data Analytics | Buffalo, NY | Jul&nbsp;2026 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-17145)** |
-| **Copart** | Software Engineering Intern | Dallas, TX - Headquarters | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109689)** |
+| **Copart** | Software Engineer Intern | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109689)** |
 | **Citadel Securities** | Software Engineer Intern | Miami, FL, NYC | Jul&nbsp;2026 | **[Apply](https://www.citadelsecurities.com/careers/details/software-engineer-intern-us/)** |
 | **HARMAN** | Intern – Software Engineering<br><sub>🛂 No visa sponsorship</sub> | Sunnyvale, CA | Jun&nbsp;2026 | **[Apply](https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Software-Engineering/31931)** |
 | **Markem-Imaje** | Software Engineer Intern | Keene, NH | Jun&nbsp;2026 | **[Apply](https://careers.dovercorporation.com/job/Keene-Software-Engineer-Intern-NH-03431/1404722033)** |
@@ -71,6 +74,3 @@
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true)** |
 | **Skydio** | Software Engineer Intern (Fall 2026 / Winter 2027) | San Mateo, CA | May&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee)** |
 | **TikTok** | Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Apr&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629248119245261061)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Chicago, IL | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337967)** |
-| **Felix Magazine** | Web Developer/Programmer Intern/Volunteer | Los Angeles, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/LuxeMediaLLC/83337884)** |
