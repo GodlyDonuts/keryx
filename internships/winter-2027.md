@@ -45,7 +45,7 @@
 | **EFI Foundation** | Research Intern/Fellow | Washington, DC | Nov&nbsp;2026 | **[Apply](https://efifoundation.bamboohr.com/careers/43/)** |
 | **TMRW Sports** | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL | Nov&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960)** |
 | **Kira** | Software Engineering Intern (Winter '27)<br><sub>🎓 Current students (stated)</sub> | New York or San Francisco | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe)** |
-| **Truveta** | Winter Software Engineering Intern | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
+| **Truveta** | Software Engineer Intern | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;2026 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078)** |
 | **Parabola** | Engineering Intern | San Francisco, California | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/prowork.ai/ec64d31c-ca7e-4633-b279-1589c53d7eb0)** |
 | **University of Texas at Austin** | DSR Lab Data Student Assistant Intern | Austin, TX | Nov&nbsp;2026 | **[Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038)** |
@@ -55,7 +55,7 @@
 | **Wabtec** | Firmware Engineering Co-Op | Waltham, MA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016605126)** |
 | **Figure** | Integration & Test - Mechanical Engineering Intern \[Winter 2027\]<br><sub>🎓 Graduating By 2026 (stated)</sub> | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4726631006)** |
 | **AECOM** | Digital Engineering Intern - BIM | Dallas, TX | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000158556674)** |
-| **Anduril** | Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, OH; Costa Mesa, CA | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007)** |
+| **Anduril** | Winter 2027 Business Operations Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Ashville, Ohio; Costa Mesa, California | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007)** |
 | **Keysight Technologies** | R&D Software Engineer Intern | Santa Rosa, CA | Oct&nbsp;2026 | **[Apply](https://jobs.keysight.com/jobs/55110?icims=1)** |
 | **NVIDIA** | Product Management MBA Intern | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905)** |
 | **Hitachi** | Research Intern - Knowledge Engineering & Generative AI | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396)** |
@@ -81,8 +81,8 @@
 | **Rivian** | Supply Chain Data, AI and Business Intelligence Co-op Intern | Normal, IL | Sep&nbsp;2026 | **[Apply](https://careers.rivian.com/jobs/33800?icims=1)** |
 | **Tesla** | Product Manager Intern - Residential Energy Engineering | Palo Alto, CA | Sep&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/283841)** |
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027) | Los Altos, CA | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f)** |
-| **Anduril** | Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA; Costa Mesa, CA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007)** |
-| **Anduril** | Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007)** |
+| **Anduril** | Winter 2027 Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007)** |
+| **Anduril** | Winter 2027 Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)** |
 | **Anduril** | Winter 2027 Test & Evaluation Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007)** |
 | **Skyworks** | Product/Test Engineering Co-op | Milpitas, CA | Sep&nbsp;2026 | **[Apply](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-%28Jan-June-2027%29-CA-95035/1429765300/?ats=successfactors)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |

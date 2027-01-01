@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **681 open roles** · newest first
+[← All listings](../../README.md) · **680 open roles** · newest first
 
-[All](../unscheduled.md) 2,937 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 300
+[All](../unscheduled.md) 2,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,6 +17,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59354)** |
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1)** |
 | **Hyve Solutions** | System Engineer | Fremont, CA | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Tampa, Florida | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357345009)** |
 | **MITRE** | Associate FIB-SEM Engineer | Albuquerque, NM | Dec&nbsp;2026 | **[Apply](https://careers.mitre.org/us/en/job/R117799)** |
 | **MITRE** | Associate Systems Engineer | McLean, VA; Bedford, MA | Dec&nbsp;2026 | **[Apply](https://careers.mitre.org/us/en/job/R118084)** |
 | **MITRE** | Modeling and Simulation Engineer - Associate | McLean, VA | Dec&nbsp;2026 | **[Apply](https://careers.mitre.org/us/en/job/R118190)** |
@@ -194,7 +195,6 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Richmond, VA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009)** |
 | **NVIDIA** | Verification and Validation Engineer | Austin, TX | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676)** |
 | **TE Connectivity** | R&D/Product DVL Engineer 1 New Grad | Carpinteria, CA | Dec&nbsp;2026 | **[Apply](https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors)** |
-| **Anduril** | Optical Engineer New Grad | Waltham, MA | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007)** |
 | **Broadcom** | Test Engineer - Ate | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896)** |
 | **NVIDIA** | Optical Package Test Engineer New Grad | Santa Clara, CA | Nov&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525)** |
 | **Tesla** | Engineering Technician - Sensors | Palo Alto, CA; Fremont, CA | Nov&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/291301)** |

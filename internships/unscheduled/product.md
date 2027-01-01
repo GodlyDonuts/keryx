@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **76 open roles** · newest first
 
-[All](../unscheduled.md) 3,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+[All](../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,13 +11,13 @@
 | **Lumentum** | Internship - SW Developer Support - Program Management Office | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://lumentum.wd5.myworkdayjobs.com/en-US/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729)** |
 | **Oliver Healthcare Packaging** | Marketing Intern – Product Management (MBA) | Grand Rapids, MI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afdccfc0324c008a17e1153?utm_campaign=1047&utm_source=git) |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | United States | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36c9514d43cd23618cf658?utm_campaign=1047&utm_source=git) |
+| **The Church of Jesus Christ of Latter-day Saints** | 2027 Product Management Technical Intern (May & August hires) | Lehi, UT | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3728296887318a209d24ff?utm_campaign=1047&utm_source=git) |
 | **DC Water** | 601012-087:Summer Intern, IT-Project Management<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2385)** |
 | **Procter & Gamble** | IT Project & Product Manager Internship | Cincinnati, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a8ca1e025fc4e7ae3db9886?utm_campaign=1047&utm_source=git) |
 | **Samsung Semiconductor** | Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics) | Mountain View, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afbd05007bef169f5ffdf09?utm_campaign=1047&utm_source=git) |
 | **TAIRC** | Technical Product Owner | Indiana | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b34ebae2509c7c268dd7023?utm_campaign=1047&utm_source=git) |
 | **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5b07c59bb841665fd668?utm_campaign=1047&utm_source=git) |
 | **Cologix** | Summer Internship - IT Project Management / Analyst<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5)** |
-| **Teradata** | Product Manager Intern - Agentic Developer Platform | San Diego, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3334564eb7c84abddb41b0?utm_campaign=1047&utm_source=git) |
 | **Trace3** | Program Management Intern | Colorado Springs, CO | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788)** |
 | **Complication** | Product Management & User Research Intern | Berkeley, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b34715c8c97ce6de2979807?utm_campaign=1047&utm_source=git) |
 | **ByteDance** | Product Management Project Intern (Global Payment) - 2027 Start | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b22870d714c4b0694cec225?utm_campaign=1047&utm_source=git) |

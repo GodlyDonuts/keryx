@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **812 open roles** · newest first
+[← All listings](../../README.md) · **800 open roles** · newest first
 
-[All](../unscheduled.md) 3,958 &nbsp;·&nbsp; [💻 Software & IT](software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **AffirmedRx, a Public Benefit Corporation** | Intern, Reporting Analyst | Louisville, KY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36f5694d43cd23618cfce7?utm_campaign=1066&utm_source=git) |
 | **ByteDance** | Research Intern (GPU Resource Efficiency) - 2027 Start (PhD) | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a1198d2caf913eeeb0659?utm_campaign=1079&utm_source=git) |
 | **ByteDance** | Research Scientist Intern (Distributed NoSQL Database Systems) - 2027 Start (PhD) | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2c31fdb9c5ea21ace0bf80?utm_campaign=1079&utm_source=git) |
 | **Epiroc** | Intern - Product Support | Garland, Texas | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b0b6d04ab74e9fc7aef02bd?utm_campaign=1047&utm_source=git) |
@@ -19,7 +20,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **SIG SAUER, Inc.** | Intern, Research and Development (Uncrewed Systems) | Sanford, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b369d8158d1f68124153221?utm_campaign=1048&utm_source=git) |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | Dec&nbsp;2026 | **[Apply](https://swbc.wd1.myworkdayjobs.com/collegeinternships/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-2)** |
 | **Twelve** | Product Intern, Retail Kitting | Brooklyn, New York | Dec&nbsp;2026 | **[Apply](https://twelvenyc.bamboohr.com/careers/205/)** |
-| **AAR** | Product Line Intern - Business & General Aviation | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afb5bf87f9ead6668ea13d2?utm_campaign=1047&utm_source=git) |
+| **AAR** | Product Line Intern - Business & General Aviation | Chicago, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afb69a004af1c9f075c7c5f?utm_campaign=1047&utm_source=git) |
 | **AEG** | Spring Intern, Product Knowledge (AXS)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002)** |
 | **AXS** | Spring Intern, Product Knowledge (AXS)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/axs/jobs/8971826002)** |
 | **Cologix** | Summer Internship - Marketing<br><sub>🎓 Current students (stated)</sub> | Columbus, OH | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/cologix/8d2050b3-a146-4e9d-af81-a048537abd81)** |
@@ -39,12 +40,10 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Sandhills Global** | Business Analyst Intern | Lincoln, NE | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b331b05241a73c892d4e8dd?utm_campaign=1067&utm_source=git) |
 | **University of Miami** | Research Assistant Intern (temporary) | Miami, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b333da1c9f6180057495a2a?utm_campaign=1066&utm_source=git) |
 | **VAST** | Construction and Facilities Intern<br><sub>🎓 Current students (required)</sub> | Long Beach, California | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/vast/jobs/4725862006?gh_jid=4725862006)** |
-| **Chobani** | Intern: Product Strategy | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b33e86d7705faf5cbe8bcfc?utm_campaign=1047&utm_source=git) |
 | **Clera** | Operations Intern | United States (Remote) | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0)** |
 | **Cologix** | Summer Internship - Billing Financial Systems<br><sub>🎓 Current students (required)</sub> | Denver, CO | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50)** |
 | **Cologix** | Summer Internship - Business Development<br><sub>🎓 Current students (required)</sub> | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/cologix/1964746c-d49b-4271-ae09-f401d25d2073)** |
 | **Diamond Foundry** | Summer R&D Intern | Bay Area, California | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff)** |
-| **FC Cincinnati** | Performance Analyst Intern | Cincinnati, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3289c0253dbcd7bb028359?utm_campaign=1066&utm_source=git) |
 | **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst Intern<br><sub>🎓 Current students (stated)</sub> | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003)** |
 | **VAST** | Space Food Systems Intern<br><sub>🎓 Current students (required)</sub> | Long Beach, California | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006)** |
 | **Xpansiv** | People & Culture Intern (February- April 2027)<br><sub>🎓 Current students (required)</sub> | New York | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/Xpansiv%20/bb29dc0b-a9b9-4fe5-932f-0db110b0ce76)** |
@@ -267,7 +266,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Trace3** | Workforce & Community Engagement Intern | Irvine, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trace3/jobs/8406389?gh_jid=8406389)** |
 | **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York | Nov&nbsp;2026 | **[Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916)** |
 | **Hook** | Content Licensing Intern | New York City | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/hookmusic/66339265-ef2f-4c67-976a-ba59e6a14484)** |
-| **ICONIQ Capital** | 2027 Marketing Intern | San Francisco, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8385842)** |
 | **Lucid Motors** | Integrated Content & Communications Intern | Amsterdam, NH | Nov&nbsp;2026 | **[Apply](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007)** |
 | **Lucid Motors** | PMO & Strategic Projects Intern | Amsterdam, NH | Nov&nbsp;2026 | **[Apply](https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007)** |
 | **Minitab** | Digital Marketing Intern<br><sub>🎓 Current students (stated)</sub> | Chicago, Illinois | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8219887003)** |
@@ -347,16 +345,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Rhoda AI** | Research Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599)** |
 | **The MJ Companies** | Pharmacy Consultant Internship<br><sub>🎓 Current students (stated)</sub> | Carmel, IN | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/themjcos/jobs/5479231008)** |
 | **Bridgewater Associates** | 2028 Investment Associate Intern | New York City | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bridgewater89/jobs/8937917002)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Torrance CA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Salt Lake City UT | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Brighton MI | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/d3b9db3d-2a26-4635-95be-bfbffbed0a06)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | San Diego CA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/8fd7eb78-cd90-4b8b-a8a2-8291af238b0b)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Vancouver WA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Norwood MA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/90bf753d-f2ef-495a-9e5d-7ecc7ac277be)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Chicago/Skokie IL | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Irvine CA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/c77ac1d0-fe2f-4d00-8324-2fbe6f303df6)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Santa Fe NM | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/3b89bf77-8841-44ef-99f3-736b1bdde15f)** |
-| **EP Wealth Advisors** | Wealth Management Intern<br><sub>🎓 Current students (required)</sub> | Walnut Creek CA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/epwealth/1a433b78-fd46-4acf-91c3-9363661dfc92)** |
 | **GenScript** | HR Operations Intern | Piscataway, New Jersey | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/genscript/jobs/5292736007)** |
 | **REGENT** | Radar Signal Processing Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3)** |
 | **REGENT** | State Estimation Intern (Summer) | North Kingstown, Rhode Island | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf)** |
@@ -510,5 +498,17 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Base Power** | Deployments Operations Intern | Austin, TX | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2)** |
 | **Base Power** | Design Intern | Austin, TX | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/base-power/5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd)** |
 | **Bellingham at West Chester** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BellinghamatWestChester/job/39985)** |
+| **Casa de las Campanas** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CasaDeLasCampanas/job/39985)** |
+| **Clarendale West End** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/clarendalewestend/job/39985)** |
+| **Datadog** | Research Science Intern (PhD)<br><sub>🎓 Current students (stated)</sub> | New York, New York; Pittsburgh, Pennsylvania | Sep&nbsp;2026 | **[Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657)** |
+| **Dynamic Catholic** | Internship - Fundraising | Erlanger, Kentucky | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/dynamiccatholic/f554a4b1-08b9-40e6-8a02-8ed3c3cf46ca)** |
+| **Greenwood Village South** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatSilverstone/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLakesideVillage/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatHighlandsRanch/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatLaJolla/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/AllJobs/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatBentleyVillage/job/39985)** |
+| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatAventura/job/39985)** |
 
 Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)

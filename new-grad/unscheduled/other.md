@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔬 Research & business
 
-[← All listings](../../README.md) · **300 open roles** · newest first
+[← All listings](../../README.md) · **296 open roles** · newest first
 
-[All](../unscheduled.md) 2,937 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 2,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -82,7 +82,6 @@
 | **DaVita** | Business Analyst - Rops | Georgia | Dec&nbsp;2026 | **[Apply](https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0489321)** |
 | **FHLBank Chicago** | Model Risk Analyst | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578)** |
 | **Smiths Detection Group** | Backlog Analyst | Laconia, NH | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000166006189)** |
-| **Olsson** | Entry-Level Land Surveyor | Oklahoma City, OK | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5503793008)** |
 | **Genius AI** | Customer Support Expert - New Grad | USA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee)** |
 | **KBP Brands** | Associate Business System Analyst | Leawood, KS | Dec&nbsp;2026 | **[Apply](https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987)** |
 | **Johns Hopkins Applied Physics Laboratory** | Mission Modeling Analyst New Grad | Laurel, MD | Nov&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us)** |
@@ -110,7 +109,6 @@
 | **National Laboratory of the Rockies** | Postdoctoral Researcher - Privacy-Preserving Federated Learning and Super Intelligent Systems Security | Golden, CO | Nov&nbsp;2026 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Privacy-Preserving-Federated-Learning-and-SI-Security_R14628)** |
 | **Urban Science** | Analyst | Long Beach, CA | Nov&nbsp;2026 | **[Apply](https://careers-urbanscience.icims.com/jobs/5237/job?mobile=true&needsRedirect=false)** |
 | **Vanasse Hangen Brustlin** | Entry Level Transportation Safety Analyst | Washington, DC; Raleigh, NC +1 more | Nov&nbsp;2026 | **[Apply](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false)** |
-| **Further** | Graduate Program: Entry Level Analyst | Cleveland, OH | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002)** |
 | **Los Angeles Dodgers** | Analyst, International Baseball Strategy & Information | LA | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/LOS1000LADOD/JobBoard/5365ad6e-23ff-4703-bb77-1e9451fb855e/OpportunityDetail?opportunityId=20423a68-4102-4a60-929a-d562b37746ca)** |
 | **United States Cold Storage** | Customer Experience Analyst | Camden, NJ | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/uni1105uscs/JobBoard/f098a23a-c6d0-4336-8e06-18c0579c891d/OpportunityDetail?opportunityId=832aeda6-0c4c-4599-98ed-6b77ae57cbc1)** |
 | **Specialized** | Early Career Equipment Product & Launch Manager | Morgan Hill, CA | Nov&nbsp;2026 | **[Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Equipment-Product---Launch-Manager_R0012128)** |
@@ -118,7 +116,6 @@
 | **Cambridge Systematics** | Transportation Analyst | United States | Nov&nbsp;2026 | **[Apply](https://jobs.jobvite.com/camsyscareers/job/oBv0Afwq?nl=1&nl=1&fr=false)** |
 | **TikTok** | Logistics Product Strategy & Operations Graduate | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7706618594172881205)** |
 | **Mercor** | Early Career & University Recruiter | New York City | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/mercor/a9e61c01-b8d3-454f-b0fc-1f5fa0f6ddce)** |
-| **The Federal Reserve System** | Quantitative Fellow | Boston, MA; Washington, DC +7 more | Nov&nbsp;2026 | **[Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088)** |
 | **Re:Build Manufacturing** | Entry Level Composite Technician | Rock Hill, SC | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4753751005)** |
 | **Veris Insights** | Research Analyst - Product Launchpad Program | Washington, DC | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/verisinsights/c6f7e462-a24e-408f-a143-8768c7e3a748/apply)** |
 | **Zone 5 Technologies** | Systems Integration and Test Technician 1/2 | San Luis Obispo, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/zone5technologies/jobs/5478790008)** |
@@ -147,7 +144,6 @@
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7698902624003229957/detail)** |
 | **DriveTime** | Analyst – Performance Reporting | Tempe, AZ | Oct&nbsp;2026 | **[Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst--Performance-Reporting_R16542)** |
 | **General Dynamics Mission Systems** | Operations Analyst | Pittsburgh, PA | Oct&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/75777/job?mobile=true&needsRedirect=false)** |
-| **Anduril** | Early Career Business Operations Analyst - Connected Warfare | Seattle, WA; Washington, DC +1 more | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271811007)** |
 | **ByteDance** | Research Scientist | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7698902624389482757/detail)** |
 | **AECOM** | Entry-Level Project Control Analyst - Hiring Event with AECOM - Boston, MA | Boston, MA | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000156587420)** |
 | **Olsson** | Entry-Level Surveyor | Holdrege, NE; Kearney, NE | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5456726008)** |

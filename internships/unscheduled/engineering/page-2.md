@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,457 open roles** · newest first
+[← All listings](../../../README.md) · **1,454 open roles** · newest first
 
-[All](../../unscheduled.md) 3,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 812
+[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **AECOM** | Civil Engineering Intern | Waterloo, IA | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153572490)** |
-| **AECOM** | Roadway Engineering Intern - Networking Event with AECOM – Atlanta, GA | Atlanta, GA | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153611529)** |
-| **Amentum** | Performance Engineering Intern | US-TX-Houston | Oct&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Performance-Engineering-Intern_R0172180-1)** |
 | **Bedrock Robotics** | 2027 Internship Test Operations Engineer<br><sub>🎓 Current students (required)</sub> | Lockhart, TX | Oct&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a)** |
 | **RosaicLabs** | CPU Architecture & Performance Engineer - Intern | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab)** |
 | **North Dakota Office of Guardianship and Conservatorship** | Intern Engineer Dickinson | Dickinson County, KS | Oct&nbsp;2026 | **[Apply](https://www.cnd.nd.gov/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&SiteId=11000&FOCUS=Applicant&JobOpeningId=3033607&PostingSeq=1)** |
@@ -163,7 +160,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Syska Hennessy Group** | Mechanical Engineer Summer Intern | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177511)** |
 | **Syska Hennessy Group** | Mechanical Engineer Summer Intern | San Francisco, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177276)** |
 | **Syska Hennessy Group** | Mechanical Engineering Summer Intern | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175600)** |
-| **Syska Hennessy Group** | Plumbing Engineering Summer Intern | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8175610)** |
 | **Texas Instruments** | North Texas: Industrial Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017630)** |
 | **Texas Instruments** | North Texas: Industrial Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017630)** |
 | **Texas Instruments** | North Texas: Manufacturing Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017628)** |
@@ -510,5 +506,9 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Rail-and-Transit_6685)** |
 | **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6895)** |
 | **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / Los Angeles - 707 Wilshire Boulevard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Los-Angeles---707-Wilshire-Boulevard/Intern-Engineering-Designer--Rail-and-Transit_6684)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | CA / BC / Vancouver - 200 Granville Street | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--BC--Vancouver---200-Granville-Street/Intern-Engineering-Designer--Rail-and-Transit_6680)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6683)** |
+| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / San Diego - 7676 Hazard Center Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--San-Diego---7676-Hazard-Center-Drive/Intern-Engineering-Designer--Rail-and-Transit_6686)** |
+| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

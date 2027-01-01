@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,457 open roles** · newest first
+[← All listings](../../../README.md) · **1,454 open roles** · newest first
 
-[All](../../unscheduled.md) 3,958 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 812
+[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,10 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | CA / BC / Vancouver - 200 Granville Street | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--BC--Vancouver---200-Granville-Street/Intern-Engineering-Designer--Rail-and-Transit_6680)** |
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6683)** |
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / San Diego - 7676 Hazard Center Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--San-Diego---7676-Hazard-Center-Drive/Intern-Engineering-Designer--Rail-and-Transit_6686)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
 | **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
 | **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |
@@ -311,6 +307,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **Powers & Sons Construction** | Project Engineer Internship | Indianapolis, Indiana | — | **[Apply](https://powersandsons.bamboohr.com/careers/91/)** |
 | **ProMach** | Controls Engineer -Summer Intern | US NY Bay Shore | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-NY-Bay-Shore/Controls-Engineer--Summer-Intern_JR101944)** |
 | **ProMach** | Controls Engineering Intern | Forest, VA | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Forest-VA-USA/Controls-Engineering-Intern_JR101984)** |
+| **ProMach** | Mechanical Design Engineer Intern | Holland, MI | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Holland-MI-USA/Mechanical-Design-Engineer-Intern_JR101915)** |
 | **ProMach** | Mechanical Engineer Summer Intern | US NY Bay Shore | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-NY-Bay-Shore/Mechanical-Engineer-Summer-Intern_JR101932)** |
 | **ProMach** | Mechanical Engineering Intern | Forest, VA | — | **[Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Forest-VA-USA/Mechanical-Engineering-Interns-1_JR101987)** |
 | **Prysmian** | Engineering Intern (Jackson, TN) | Jackson, TN | — | **[Apply](https://prysmiangroup.wd3.myworkdayjobs.com/Careers/job/Jackson-TN/Engineering-Intern_R-38214-2)** |

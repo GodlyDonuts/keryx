@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,958 open roles** · newest first
+[← All listings](../../README.md) · **3,926 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 848 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 812
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,39 +10,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Intuitive Surgical** | Mechanical Engineering Intern | Sunnyvale, CA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146769559)** |
-| **Olsson** | Survey Internship | Grand Island, NE | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5394227008)** |
-| **Syngenta Group** | Engineering Internship with Seed Quality | Nampa, Idaho | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146751758)** |
-| **Tencent** | AI Business Analyst Intern | US-California-Palo Alto | Sep&nbsp;2026 | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Business-Analyst-Intern_R108039-1)** |
-| **Bosch** | Calibration Process Data Science Intern (8 months/40 hours per week) | Farmington Hills, MI | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000146546699)** |
-| **Bosch** | Mechanical Design Engineering Intern | Fort Lauderdale, FL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000146471610)** |
-| **Crest Industries** | DIS-TRAN Steel 2027 Internship | Pineville, Louisiana | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16)** |
-| **GHD** | Environmental Engineering Intern<br><sub>🎓 Current students (required)</sub> | TAMPA, FL | Aug&nbsp;2026 | **[Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28128)** |
-| **Hermeus** | Mechanical Engineering Intern - Fall 2027<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60)** |
-| **Integra FEC** | (SPRING) Data Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406100008)** |
-| **Integra FEC** | (SPRING) Data Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406101008)** |
-| **Integra FEC** | (SPRING) Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406092008)** |
-| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406116008)** |
-| **Integra FEC** | (SPRING) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406115008)** |
-| **Integra FEC** | (SUMMER) Data Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406109008)** |
-| **Integra FEC** | (SUMMER) Data Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406110008)** |
-| **Integra FEC** | (SUMMER) Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406095008)** |
-| **Integra FEC** | (SUMMER) Data Scientist Intern - PhD<br><sub>🎓 Current students (required)</sub> | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406094008)** |
-| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406120008)** |
-| **Integra FEC** | (SUMMER) Research Analyst Intern | Austin, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integra/jobs/5406119008)** |
-| **Intuitive Surgical** | Financial Analyst Intern | Sunnyvale, CA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505199)** |
-| **Intuitive Surgical** | Financial Analyst Intern | Peachtree Corners, GA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505579)** |
-| **Micron Technology** | Intern - AI Systems and Infrastructure Engineering | Austin, TX | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Austin-TX/Intern---AI-Systems-and-Infrastructure-Engineering_JR109990)** |
-| **RTX Fintech & Research** | Intern Software Engineer - Trading Systems | New York, NY | Aug&nbsp;2026 | **[Apply](https://app.trinethire.com/companies/656577-rtx-fintech-research-llc/jobs/123659-intern-software-engineer-trading-systems)** |
-| **Metaphor** | Software Engineer, Intern<br><sub>🎓 Current students (stated)</sub> | San Francisco, California | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16)** |
-| **Wabtec** | Full-Time Spring Engineering Co-op | Erie, PA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014915476)** |
-| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;2026 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
-| **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005)** |
-| **Astera Labs** | Hardware Design Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005)** |
-| **Astera Labs** | Hardware Test/Mechanical Engineer Intern | San Jose, California | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005)** |
-| **Astera Labs** | NPI Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005)** |
-| **Astera Labs** | Platform Software Diagnostics Intern | San Jose, California | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005)** |
-| **CTP** | Analytics Intern | Boston, MA | Aug&nbsp;2026 | **[Apply](https://ctpboston.com/careers/analytics-intern-2/)** |
 | **Fizz** | Social Media Manager Intern | United States | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a)** |
 | **JAARS, Inc.** | Software Developer Fellow - January 2027 Start | Waxhaw, NC | Aug&nbsp;2026 | **[Apply](https://jaarspeople.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN1130)** |
 | **Micron Technology** | Intern - Technical Customer Management, AI | Longmont-MAX- Office, CO | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---Technical-Customer-Management--AI_JR109454)** |
@@ -510,5 +477,38 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Investments - Portfolio Management - New York | New York, NY | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Portfolio-Management---New-York_R266471)** |
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chica… | Chicago, IL | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475)** |
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York | New York, NY | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477)** |
+| **BlackRock** | 2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco | San Francisco, CA | — | **[Apply](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---San-Francisco_R266476)** |
+| **Blattner** | IT Help Desk Intern | Avon, MN | — | **[Apply](https://blattner.wd5.myworkdayjobs.com/BlattnerCompany/job/Avon-MN/IT-Help-Desk-Intern_R9125)** |
+| **Bloom Energy** | AI Ecosystem Sales Associate Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Ecosystem-Sales-Associate-Intern_JR-25455)** |
+| **Bloom Energy** | Controls Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650)** |
+| **Bloom Energy** | Controls Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629)** |
+| **Bloom Energy** | Data Center Operations Intern (Business Operations and Strategy) | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Center-Operations-Intern--Business-Operations-and-Strategy-_JR-25478)** |
+| **Bloom Energy** | Manufacturing Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788)** |
+| **Bloom Energy** | Manufacturing Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789)** |
+| **Bloom Energy** | Manufacturing Industrial Engineering Intern | Newark, Delaware | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783)** |
+| **Bloom Energy** | Mechanical Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813)** |
+| **Bloom Energy** | MLOps Software Engineering Intern - MS/PhD | San Jose, CA | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612)** |
+| **Bloom Energy** | Stack Engineering Intern | San Jose, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866)** |
+| **Bloom Energy** | System Test Engineering Intern | Fremont, California | — | **[Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945)** |
+| **Bloomberg Industry Group** | Engineering Intern | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703)** |
+| **Bloomberg Industry Group** | Engineering Intern | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145704)** |
+| **Bloomberg Industry Group** | Engineering Intern - AI Enablement | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846)** |
+| **Bloomberg Industry Group** | Engineering Intern - News Automation | Arlington, VA - 1801 S Bell (INDG) | — | **[Apply](https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017)** |
+| **BlueScope** | Electrical Engineering Co-Op | OH-Delta | — | **[Apply](https://bluescopenac.wd5.myworkdayjobs.com/BNACareers/job/OH-Delta/Electrical-Engineering-Co-Op_REQ-2346)** |
+| **Booz Allen** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911)** |
+| **Booz Allen** | Design and Verification Engineer Intern | Beavercreek, OH | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)** |
+| **Booz Allen** | Hardware Test Engineer Intern | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)** |
+| **Booz Allen** | Software Engineer Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712)** |
+| **Booz Allen** | Systems Administrator - Summer Intern | Annapolis Junction, MD | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)** |
+| **Booz Allen** | University, Digital Transformation Analyst - Summer Intern | Arlington, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403)** |
+| **BorgWarner** | Electric Machine Design Engineering Intern | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040)** |
+| **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)** |
+| **BorgWarner** | IT Technician Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600)** |
+| **BorgWarner** | Manufacturing Process Engineering Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913)** |
+| **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
+| **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
+| **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true)** |
+| **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | — | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)** |
+| **Bracco** | Electrical Engineering Intern (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Electrical-Engineering-Intern--R-D-Sustaining-_JR100315)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

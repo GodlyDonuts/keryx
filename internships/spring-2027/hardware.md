@@ -1,8 +1,8 @@
 # Spring 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **42 open roles** · newest first
+[← All listings](../../README.md) · **41 open roles** · newest first
 
-[All](../spring-2027.md) 342 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -12,7 +12,6 @@
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44)** |
 | **STMicroelectronics** | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238)** |
 | **STMicroelectronics** | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239)** |
-| **Siemens** | Research Intern - Machine Learning for Electronics Design Automation | Remote in USA | Dec&nbsp;2026 | **[Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520)** |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027)<br><sub>🎓 Current students (stated)</sub> | United States | Dec&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044)** |
 | **WSP** | Electrical Engineering Intern - Winter / Spring 2027<br><sub>🎓 Graduating Apr 2027 or later (required) · 🎓 Current students (stated)</sub> | Oradell, NJ | Dec&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97688)** |
 | **Ralliant** | Firmware Engineer Co-op | Solon, OH | Dec&nbsp;2026 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |

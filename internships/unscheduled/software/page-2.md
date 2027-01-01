@@ -1,8 +1,8 @@
 # Internships with no season listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **848 open roles** · newest first
+[← All listings](../../../README.md) · **836 open roles** · newest first
 
-[All](../../unscheduled.md) 3,958 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 342 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,457 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 812
+[All](../../unscheduled.md) 3,926 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 337 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,454 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 28 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,21 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30496/job)** |
-| **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30488/job)** |
-| **Docusign** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30470/job)** |
-| **Docusign** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30470/software-engineer-intern/job)** |
-| **Docusign** | Software Engineer Intern | Seattle, WA | — | **[Apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job)** |
-| **Dover** | Intern, IT Leadership Development Program | Downers Grove, Illinois | — | **[Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548)** |
-| **Drive Medical** | Intern I - Software | Somerset, PA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962959)** |
-| **Electric Power Engineers** | Software Power Systems Engineering Intern | Austin, TX | — | **[Apply](https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job)** |
-| **Element Biosciences** | Software Automation Test Intern | San Diego, CA | — | **[Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004)** |
-| **Engramme** | Back-End Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696)** |
-| **Engramme** | Full-Stack Software Engineer - Co-op / extended internship | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2)** |
-| **Entrust** | AI Developer Intern | Shakopee, MN | — | **[Apply](https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397)** |
-| **Equifax** | Technology Intern | USA - Georgia - Alpharetta - 30005 | — | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Technology-Intern_J00170964)** |
-| **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle Campus | — | **[Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310)** |
-| **Fab2** | Automation Software Engineering Intern - Summer | Austin, TX +1 | — | **[Apply](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475)** |
 | **Fab2** | Fab Software Engineering Intern - Summer | Austin, TX +1 | — | **[Apply](https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0)** |
 | **Fab2** | Infrastructure Software Engineering Intern - Summer | Austin, TX +1 | — | **[Apply](https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7)** |
 | **Fab2** | Rust Software Engineering Intern - Chip Design Tools - Summer | Austin, TX +1 | — | **[Apply](https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361)** |
@@ -78,8 +63,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Hewlett Packard Enterprise** | Systems Software Engineer Intern | Bloomington, MN | — | **[Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401)** |
 | **Hitachi** | Software Engineering Co-op | Liberty, SC | — | **[Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Liberty-South-Carolina-United-States/Software-Engineering-Co-op_R0148733)** |
 | **Holiday World** | Software Engineer Internship - UNPAID | USA | — | **[Apply](https://app.dover.io/apply/job/3fe57939-9964-48c4-a7eb-ce2ee0bb002c/)** |
-| **HP** | Software Engineering Intern - AIML Platform - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1)** |
-| **HP** | Software Engineering Intern - AIML Platform - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800)** |
 | **HP** | Software Engineering Intern - Connectivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1)** |
 | **HP** | Software Engineering Intern - Connectivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812)** |
 | **HP** | Software Engineering Intern - Product & Developer Productivity - HP IQ | San Francisco, CA | — | **[Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803)** |
@@ -178,6 +161,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **MillerKnoll** | IT Application Analyst Intern - Manufacturing and Logistics | MI - Zeeland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Zeeland/IT-Application-Analyst-Intern---Manufacturing-and-Logistics_JR110323)** |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730)** |
 | **Mindsmith** | Software Engineering Intern | Lehi, UT | — | **[Apply](https://app.dover.io/apply/job/e0ca8149-6811-4de9-ba38-65a0244a2b7e/)** |
+| **Minitab** | Software Engineering Intern | State College, PA | — | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003)** |
+| **Minitab** | Software Quality Engineer Intern | State College, PA | — | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003)** |
 | **MiTek** | Software Engineering Intern - MiTek Production | Chesterfield, MO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-3)** |
 | **MiTek** | Software Engineering Intern - MiTek Production | Chesterfield, MO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/universityrecruiting/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-5)** |
 | **MiTek** | Software Engineering Intern - MiTek Structure | Greenwood Village, CO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Greenwood-Village-CO-USA/Software-Engineering-Intern_R06668-2)** |
@@ -222,6 +207,9 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Northrop Grumman** | 2027 Software Test Engineering Intern- Huntsville AL | Huntsville, AL | — | **[Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Software-Test-Engineering-Intern--Huntsville-AL_R10247483)** |
 | **Northrop Grumman** | 2027 Software Testing Engineering Intern - Apopka FL | Apopka, FL | — | **[Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-Software-Testing-Engineering-Intern---Apopka-FL_R10259820-1)** |
 | **Novacore** | IT/Security Intern | Conshohocken-PA | — | **[Apply](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102)** |
+| **Oceaneering** | 2027 Software Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Hanover, MD | — | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988)** |
+| **Oceaneering** | Azure AKS DevOps Intern<br><sub>🎓 Current students (stated)</sub> | Houston, TX | — | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11636)** |
+| **Oceaneering** | C++ Software Intern | Austin, TX +1 | — | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514)** |
 | **OCLC** | Security Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992)** |
 | **Operio** | Software Engineering Intern | Palo Alto, CA | — | **[Apply](https://app.dover.io/apply/job/c0d270a6-eb23-4837-960f-eacb542a7434/)** |
 | **Origin Bank** | Enterprise Technology Intern | Ruston, LA | — | **[Apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Enterprise-Technology-Intern_R-2569-2)** |
@@ -235,13 +223,14 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Peraton** | Mission Systems Software & Edge Computing Intern - Norman - OK | Oklahoma | — | **[Apply](https://careers-peraton.icims.com/jobs/172378/mission-systems-software-%26-edge-computing-intern---norman%2c-ok/job)** |
 | **Performance Contracting Group** | IT Software Development Intern | Lenexa, KS | — | **[Apply](https://jobs.dayforcehcm.com/en-US/pcg/candidateportal/jobs/11345)** |
 | **PHI Aviation** | QA Technology Analyst Intern - Helipass | Lafayette, LA - Helipass | — | **[Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA---Helipass/QA-Technology-Analyst-Intern---Helipass_REQ001992)** |
-| **Plus3 IT Systems** | Cloud Engineer Intern | Reston, VA | — | **[Apply](https://p3it.bamboohr.com/careers/37)** |
+| **Plus3 IT Systems** | Cloud Engineer Intern | Reston, Virginia | — | **[Apply](https://p3it.bamboohr.com/careers/37/)** |
 | **Poet** | Software Developer Intern | Sioux Falls, SD | — | **[Apply](https://poet.wd1.myworkdayjobs.com/en-US/poet/job/Sioux-Falls-SD/Software-Developer-Intern_R101786-1)** |
 | **Priceline** | Software Engineering - Full Stack - Northeastern Co-op | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822)** |
 | **Priceline** | Software Engineering - Web/Javascript - Northeastern Co-op | New York City, NY | — | **[Apply](https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818)** |
 | **Primordiant** | Intern - Robot Software | Menlo Park, CA | — | **[Apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538)** |
 | **Prologis** | IT Customer Experience Technologies Intern | Denver, Colorado | — | **[Apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829)** |
 | **Proofpoint** | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | — | **[Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092)** |
+| **Protagonist** | Software Engineering Intern<br><sub>🎓 Current students (required)</sub> | Washington, DC | — | **[Apply](https://job-boards.greenhouse.io/protagonist/jobs/6236620004)** |
 | **PURIS** | Software Engineering Intern | Minneapolis, MN | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029)** |
 | **QinetiQ** | Software Engineer Intern | Fort Belvoir, VA | — | **[Apply](https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job)** |
 | **RaceTrac** | IT Operations Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3… | — | **[Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/IT-Operations-Intern_R10021037)** |
@@ -258,9 +247,11 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Raytheon** | Software Engineering Intern - ISET-IN-2 | Sterling, VA | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017)** |
 | **Raytheon** | Software Platform Intern - Onsite | Aurora, CO | — | **[Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Software-Platform-Intern--Onsite-_01874067)** |
 | **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri | — | **[Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650)** |
+| **REGENT** | Mission Software Engineering Intern - Summer<br><sub>🎓 Current students (stated)</sub> | North Kingstown, RI | — | **[Apply](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa)** |
 | **Reid Petroleum** | Software Development Paid Internship | Lockport, NY | — | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052)** |
 | **Revealed** | Software Engineering Intern | Americas +1 | — | **[Apply](https://app.dover.io/apply/job/6fe86bf8-84ea-4818-b389-cf07de4c8201/)** |
 | **RGA Reinsurance Company** | Summer Intern - Global Technology | United States; Creve Coeur +2 more | — | **[Apply](https://rgare.wd1.myworkdayjobs.com/Careers/job/United-States-Creve-Coeur-MO-CityPlace/Summer-Intern---Global-Technology_J28414-1)** |
+| **Ricoh** | SW Engineer - Microservice Developer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Boulder, CO | — | **[Apply](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580)** |
 | **Rivet** | Full-Stack Engineering Intern | USA | — | **[Apply](https://app.dover.io/apply/job/a984ef07-3cd6-488b-9c66-ac95b6feb640/)** |
 | **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1)** |
 | **Rockwell Automation** | Intern - Software Engineer | Milwaukee, WI | — | **[Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2)** |
@@ -290,7 +281,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Sophinea** | Mobile App Developer Intern | Manassas, VA | — | **[Apply](https://apply.workable.com/sophinea/j/B392177653/)** |
 | **State of Wisconsin Investment Board** | Information Security Intern | Madison Wisconsin | — | **[Apply](https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Information-Security-Intern_R-001332)** |
 | **State Street** | Software Engineer Internship - Full-time - Jan - June 2027 | Quincy, MA | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732)** |
-| **State Street** | Software Engineer/AI Engineering - Technology Intern - Full-time Internship - Jan - June 2027 | Boston, MA +1 | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460)** |
 | **State Street** | Software Engineering Intern - Full-time Internship - Jan - June 2027 | Boston, MA | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272)** |
 | **State Street** | Software Engineering Intern - Full-time Internship - Jan - June 2027 | Boston, MA | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504)** |
 | **State Street** | Software Engineering Intern - Full-time Internship - Jan - June 2027 | Boston, MA | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1)** |
@@ -303,7 +293,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Swivel** | Software Engineering Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482)** |
 | **Symbotic** | Co-op - Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111)** |
 | **Symbotic** | Intern- Software Engineer | Wilmington, MA | — | **[Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963)** |
-| **Syska Hennessy Group** | Software Developer - Innovation Summer Intern | New York City, NY | — | **[Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938)** |
 | **Systems Planning and Analysis** | Full Stack AI Developer Intern | Alexandria, VA | — | **[Apply](https://careers-spa.icims.com/jobs/25121/job)** |
 | **Tapestry** | Summer IT, Digital & Data Analytics Internship | New York, New York, USA (Corporate Headquarters) | — | **[Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-IT--Digital---Data-Analytics-Internship_JR20965)** |
 | **TCOM** | Software Engineering Intern | Sioux Falls, SD | — | **[Apply](https://recruiting.ultipro.com/tco1001tcom/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5)** |
@@ -351,7 +340,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Voya Financial** | Finance Technology Strategy Intern | Atlanta, GA | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Finance-Technology-Strategy-Intern_JR0033474)** |
 | **Waters** | IT Intern - Software Development Platform Engineer | Milford, MA | — | **[Apply](https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job)** |
 | **Wellmark** | Software Engineer Internship - AI Platform Team | Des Moines, IA | — | **[Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670-software-engineer-internship-ai-platform-team?oga=true)** |
-| **York Space Systems** | Flight Software Engineering Intern | Greenwood Village, CO | — | **[Apply](https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/3805)** |
 | **York Space Systems** | Ground Software Engineering Intern | Greenwood Village, CO | — | **[Apply](https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/4902)** |
 | **Zingage** | 🏴‍☠️ Software Engineer - Intern or Co-Op | New York City, NY | — | **[Apply](https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/)** |
 | **ZipRecruiter** | Software Engineer - Intern<br><sub>🎓 Graduating Dec 2027–Nov 2028 (required) · 🎓 Current students (required)</sub> | Santa Monica, CA | — | **[Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)** |

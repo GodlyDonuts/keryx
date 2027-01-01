@@ -1,14 +1,15 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **53 open roles** · newest first
+[← All listings](../../README.md) · **54 open roles** · newest first
 
-[All](../2026.md) 847 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 30 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 389
+[All](../2026.md) 846 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 129 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 29 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 385
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Amazon** | Quality Assurance Engineer, Prime Video Ads | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aad9aa7de327d3e210d3717?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Appian** | Solution Engineering Analyst (Dec 2026 Grads) | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2439e2155d4348d2e2d2d2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Tenstorrent** | Staff Engineer, CPU Formal Verification | Austin, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b232e3b665b591caac409d7?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Augury** | Application Engineer | United States | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2cc062673928271bcaad?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Carollo Engineers** | Infrastructure Engineer (All levels Entry through Senior) | Walnut Creek, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3566794aff1da020ca4efa?utm_campaign=Software%20Engineering&utm_source=1103) |

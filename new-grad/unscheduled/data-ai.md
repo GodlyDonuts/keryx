@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **546 open roles** · newest first
+[← All listings](../../README.md) · **544 open roles** · newest first
 
-[All](../unscheduled.md) 2,937 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 300
+[All](../unscheduled.md) 2,915 &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -109,7 +109,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Pekin Insurance** | Data Engineer 1 | Pekin, IL | Dec&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a)** |
 | **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **United Airlines** | Associate Analyst - Operations Performance & Analytics | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108)** |
-| **Atoms** | AI Researcher - New Grad (PhD) | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
+| **Atoms** | AI Researcher New Grad | SF, Mountain View, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002)** |
 | **Atoms** | AI Researcher New Grad - PhD | SF, Mountain View, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002)** |
 | **ByteDance** | Research Scientist Graduate - AI-Native Database Systems | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7709968441256888629/detail)** |
 | **Intetics** | Data Surveyor | Detroit, MI | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/intetics-2/j/A9705ADC16/apply)** |
@@ -185,7 +185,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Alchemy** | Data Analyst Supply Chain & Logistics | Bloomington, IN | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/ALC1004TELCO/JobBoard/e3a8eb11-96c0-4968-9120-a910524a61db/OpportunityDetail?opportunityId=deead4e5-f3c3-48ec-bacd-6d920b1967b9)** |
 | **Aquestive Therapeutics** | AI Data Analyst | Warren, NJ | Nov&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/AQU1000AQUE/JobBoard/8a380b89-3c6f-4511-8697-2fe5c64de6ac/OpportunityDetail?opportunityId=aa154c5d-996c-468e-964a-6559881157cc)** |
 | **Autura** | Data Operations Associate | Houston, TX; Cleveland, OH +3 more | Nov&nbsp;2026 | **[Apply](https://autura.com/careers?gh_jid=5470341008)** |
-| **Further** | Entry-Level AI/Data Engineer | Cleveland, OH | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002)** |
 | **Milliman** | AI Product Engineer | Brookfield, WI, Remote in USA | Nov&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e)** |
 | **Northern Trust** | Senior Associate - Identity & Access Management - Identity Data Warehouse | Tempe, AZ | Nov&nbsp;2026 | **[Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Tempe-AZ/Senior-Associate--Identity---Access-Management---Identity-Data-Warehouse--IDW-_R162883)** |
 | **Sante** | AI Engineer | Austin, TX | Nov&nbsp;2026 | **[Apply](https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1)** |
@@ -225,7 +224,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Salesforce** | AI Labs Rotational Fellow | Seattle; WA +2 more | Nov&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643)** |
 | **Salesforce** | AI Labs Rotational Fellow | Seattle; WA +2 more | Nov&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1)** |
 | **Shield AI** | Perception Engineer - Multimodal & Embodied AI | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true)** |
-| **State of Wyoming** | HCBS Data Analyst | Cheyenne, WY | Nov&nbsp;2026 | **[Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0)** |
 | **Techstra Solutions** | AI Engineer | Pittsburgh, PA | Nov&nbsp;2026 | **[Apply](https://techstrasolutions.applytojob.com/apply/h0W1v7gpzI/AI-Engineer)** |
 | **Texas Democratic Party** | GOTV Data Associate | Beaumont, TX; Midland, TX +24 more | Nov&nbsp;2026 | **[Apply](https://ats.rippling.com/texas-democratic-party/jobs/24442774-3178-44e0-96d5-1610f63a330d)** |
 | **National Laboratory of the Rockies** | Postdoctoral Researcher in Scientific Machine Learning and Cross-scale Predictive Modeling | Golden, CO | Nov&nbsp;2026 | **[Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher-in-Scientific-Machine-Learning-and-Cross-scale-Predictive-Modeling_R14604)** |
@@ -393,7 +391,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **ByteDance** | Research Scientist - DPU & AI Infrastructure | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673946040656267573/detail)** |
 | **ByteDance** | Research Scientist Graduate - DPU & AI Infra - PhD | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673941558289205509/detail)** |
 | **Fannie Mae** | Analytics Associate - Analytics-Test | Washington, DC; Plano, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999715055932)** |
-| **QualityAI** | Entry Level Moderator - Data Collection | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Smarter Agent** | Junior Data Engineer - Multiple Teams | Collingswood, NJ | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SmarterAgent/743999706496509)** |
 | **Dexis Consulting Group** | Computer Operator 1 - Testing and Data Collection | Aberdeen Proving Ground, MD | Aug&nbsp;2026 | **[Apply](https://dexisonline.com/jobs/?gh_jid=4724778005)** |
 | **Numberly** | Forward Deployed Engineer - AI & Data Analyst | Paris; France +2 more | Aug&nbsp;2026 | **[Apply](https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor)** |
@@ -510,5 +507,8 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Innodata** | Generative AI Associate | Wisconsin | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307424009)** |
 | **Innodata** | Generative AI Associate | Indiana | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307417009)** |
 | **Innodata** | Generative AI Associate | Kentucky | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307418009)** |
+| **Innodata** | Generative AI Associate | Remote in USA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307430009)** |
+| **Innodata** | Generative AI Associate | Minnesota | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307425009)** |
+| **Innodata** | Generative AI Associate | Tennessee | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4307421009)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

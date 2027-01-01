@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **32 open roles** · newest first
+[← All listings](../../README.md) · **31 open roles** · newest first
 
-[All](../2026.md) 847 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 30 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 53 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 389
+[All](../2026.md) 846 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 129 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 29 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 385
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -28,7 +28,6 @@
 | **Yaskawa America, Inc. - Drives & Motion Division** | Product Manager | Waukegan, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3006c84eb7c84abddaa772?utm_campaign=Product%20Management&utm_source=1103) |
 | **Altice USA** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager, Nail | Port Washington, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8?utm_campaign=Product%20Management&utm_source=1103) |
-| **Optimum Financial Group** | Assoc Product Manager B2B | Bethpage, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5?utm_campaign=Product%20Management&utm_source=1103) |
 | **TheGuarantors** | Product Manager | New York, NY | Dec&nbsp;2026 | **[Apply](https://ats.rippling.com/theguarantors-open-positions/jobs/1e9a62b8-1865-4bee-a773-46d59c645b66)** |
 | **Copart** | Associate Product Manager | Dallas, TX | Nov&nbsp;2026 | **[Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795)** |
 | **ARCO a Family of Construction Companies** | Project Manager (New Grad 2026) | Fort Myers, FL | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4434892009)** |

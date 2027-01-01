@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **30 open roles** · newest first
+[← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../2026.md) 847 &nbsp;·&nbsp; [💻 Software & IT](software.md) 212 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 53 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 32 &nbsp;·&nbsp; [🔬 Research & business](other.md) 389
+[All](../2026.md) 846 &nbsp;·&nbsp; [💻 Software & IT](software.md) 214 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 129 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 54 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 31 &nbsp;·&nbsp; [🔬 Research & business](other.md) 385
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -23,7 +23,6 @@
 | **Verkada** | Embedded Software Engineer, Access Control | San Mateo, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **SpaceX** | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9001001002)** |
 | **Lockheed Martin** | LRASM Embedded Software Engineer | Orlando, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a96ea29e4e60e4b8da5ab41?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Apogee Research, LLC** | Embedded Software Engineer | Arlington, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b126da716fb26a9adf310de?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **John Deere** | Part-Time Student - Software Engineer, Embedded OS - Cary, NC | Cary, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b128e25ceef8eadd2d753fe?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Women In Science** | Early Career RF Embedded Software Computer Engineer, Onsite | Albuquerque, NM | Dec&nbsp;2026 | **[Apply](https://womeninscience.com/posting/7375320)** |
 | **Premier Global Links LLC** | Software Engineer – Semiconductor & RTL Design | San Jose, CA | Nov&nbsp;2026 | **[Apply](https://www.careers-page.com/premier-global-links/job/X977W99Y)** |

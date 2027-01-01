@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **86 open roles** · newest first
+[← All listings](../../README.md) · **87 open roles** · newest first
 
-[All](../2027.md) 1,208 &nbsp;·&nbsp; [💻 Software & IT](software.md) 918 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 12 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 109 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,199 &nbsp;·&nbsp; [💻 Software & IT](software.md) 902 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 13 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 19 &nbsp;·&nbsp; [🧭 Product & program](product.md) 22 &nbsp;·&nbsp; [🔬 Research & business](other.md) 45
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -19,6 +19,7 @@
 | **Monarch Quantum** | Robotics Software Engineer | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply)** |
 | **Verkada** | Embedded Software Engineer New Grad<br><sub>🎓 Graduating By Summer 2027 (stated)</sub> | San Mateo, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007)** |
 | **Marvell** | Software/Firmware Engineer – Early Career | Santa Clara, CA | Nov&nbsp;2026 | **[Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2)** |
+| **SpaceX** | New Graduate Engineer, Electrical (Starfall)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002)** |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA | Nov&nbsp;2026 | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309)** |
 | **Formlabs** | Embedded Software Engineer | Boston, MA | Nov&nbsp;2026 | **[Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093)** |
 | **GE Vernova** | Embedded Software Engineer | Roanoke, VA | Nov&nbsp;2026 | **[Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Roanoke-US-VA-3/Embedded-Software-Engineer_R5059206-2)** |
@@ -34,14 +35,16 @@
 | **DMC Engineering** | Entry Level Electrical Design Engineer (University of Dayton Spring 2027) | Boston; Chicago (Headquarters) +6 more | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480520008)** |
 | **Ultima Genomics** | Firmware Engineer 1 | Fremont, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004)** |
 | **Vantive** | Embedded Software Engineer | Plymouth, MN | Nov&nbsp;2026 | **[Apply](https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1)** |
+| **SpaceX** | New Graduate Engineer, Electrical (Starshield)<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002)** |
 | **STR** | Associate Embedded Systems Emulation Engineer | Woburn, MA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4721162006)** |
 | **Brain Corp** | Embedded Software Engineer 1 - Firmware | San Diego, CA | Oct&nbsp;2026 | **[Apply](https://www.braincorp.com/open-positions?gh_jid=8879726002)** |
-| **Anduril** | Early Career Firmware Engineer | Costa Mesa, CA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007)** |
+| **Anduril** | 2027 Early Career Firmware Engineer | Costa Mesa, California | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007)** |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA | Sep&nbsp;2026 | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808)** |
 | **Mach Industries** | May 2027 New Graduate Engineer, Electrical / Avionics<br><sub>🎓 Graduating By Summer 2027 (required)</sub> | Huntington Beach, California; San Francisco, California | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401941009)** |
 | **Blue Origin** | Avionics / Embedded Software Engineer 1 - 2027 Starts | Seattle, WA; Cape Canaveral, FL +4 more | Aug&nbsp;2026 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324)** |
 | **Freeform** | Electrical Engineer New Grad - Summer 2027 | LA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003)** |
 | **SpaceX** | New Graduate Engineer, Electrical (Starship)<br><sub>🎓 Expected 2027 graduation (required)</sub> | Starbase, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002)** |
+| **Anduril** | 2027 Early Career Electrical Engineer | Atlanta, Georgia; Boston, Massachusetts +7 more | May&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007)** |
 | **a.i. solutions** | Avionics - Flight Software Engineer | Kennedy Space Center, FL | — | **[Apply](https://recruiting.ultipro.com/ais1000aisi/JobBoard/b22b728d-47a6-4550-9005-01c83b9a527f/OpportunityDetail?opportunityId=3ed13abc-d6ae-41c3-ac82-08b2707c1e79)** |
 | **AlphaOne Robotics** | Junior Robotics Software Engineer | Dallas, TX | — | **[Apply](https://app.dover.io/apply/job/7f098d3e-3028-4522-bec7-4d5c16220a92/)** |
 | **Amazon** | Robotics Software Engineer - Data Center Robotics | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10612129/apply)** |
@@ -52,8 +55,6 @@
 | **Applied Materials** | 2027 Engineer Development Rotation Program - Electrical Engineer I New College Grad - BS or MS (Gloucester, M… | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Engineer-Development-Rotation-Program---Electrical-Engineer-I-New-College-Grad---BS-or-MS--Gloucester--MA-_R2625757-1)** |
 | **Auterion** | Software Embedded Engineer - Hiring at Multiple Levels | Manassas, VA | — | **[Apply](https://auterion.com/company/careers-open-position/8892969002?gh_jid=8892969002)** |
 | **Cricut** | Firmware Engineer | South Jordan, UT | — | **[Apply](https://jobs.smartrecruiters.com/Cricut/744000155306769-firmware-engineer?oga=true)** |
-| **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094-1)** |
-| **Daimler Truck** | Embedded Software Developer II | Portland, OR | — | **[Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094)** |
 | **Evertz** | Embedded Software Engineer - Pittsburgh | Pittsburgh, PA | — | **[Apply](https://evertz.applytojob.com/apply/wTfwS5pJdj/Embedded-Software-Engineer-Pittsburgh)** |
 | **Ford Motor Company** | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607)** |
 | **Ford Motor Company** | Thermal Firmware Integration Engineer - Early Career Program - Advanced EV | Palo Alto, CA | — | **[Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527)** |

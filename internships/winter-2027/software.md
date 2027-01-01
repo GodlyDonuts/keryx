@@ -13,13 +13,13 @@
 | **KLA** | Software Engineer Intern | Milpitas, CA | Dec&nbsp;2026 | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)** |
 | **ByteDance** | Software Engineer Intern - CIS | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail)** |
 | **Kira** | Software Engineering Intern (Winter '27)<br><sub>🎓 Current students (stated)</sub> | New York or San Francisco | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe)** |
-| **Truveta** | Winter Software Engineering Intern | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
+| **Truveta** | Software Engineer Intern | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004)** |
 | **Keysight Technologies** | R&D Software Engineer Intern | Santa Rosa, CA | Oct&nbsp;2026 | **[Apply](https://jobs.keysight.com/jobs/55110?icims=1)** |
 | **Johnson Controls** | Software Engineer Co-op | Burlington, MA | Oct&nbsp;2026 | **[Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408)** |
 | **Figure** | Middleware Software Intern | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4605724006)** |
 | **RTX** | Software Engineer Co-op | Marlborough, MA; Tewksbury, MA | Oct&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Co-op--January-2027-_01878330)** |
 | **Rivian** | Software Engineer Intern Co-op - Product Lifecycle Management | Palo Alto, CA | Sep&nbsp;2026 | **[Apply](https://careers.rivian.com/jobs/33746?icims=1)** |
-| **Anduril** | Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007)** |
+| **Anduril** | Winter 2027 Software Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)** |
 | **SK hynix** | Software Engineer Intern | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009)** |
 | **Stripe** | Software Engineer Intern - Summer or Winter | Seattle; WA +2 more | Sep&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128745)** |
 | **Tesla** | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Aug&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/281623)** |

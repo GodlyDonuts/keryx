@@ -2,7 +2,7 @@
 
 [← All listings](../../../README.md) · **1,068 open roles** · newest first
 
-[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 469 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 175 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 720
+[All](../../summer-2027.md) 5,007 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,505 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 718
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Doylestown, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Philadelphia, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009)** |
 | **Northrop Grumman** | Test Engineer Intern | Vandenberg Space Force Base, CA | Sep&nbsp;2026 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Vandenberg-AFB/XMLNAME-2027-Test-Engineering-Intern---VSFB-CA_R10253497)** |
 | **Ralliant** | Manufacturing Engineering Intern - Summer 2027<br><sub>🎓 Graduating Winter 2026–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Plainville, CT | Sep&nbsp;2026 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10681)** |
 | **Ralliant** | Manufacturing Engineering Intern - Summer 2027<br><sub>🎓 Graduating Winter 2026–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Boxborough, MA | Sep&nbsp;2026 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680)** |
@@ -79,7 +81,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **CesiumAstro** | Summer 2027 - Systems Engineering Internship<br><sub>🎓 Current students (required)</sub> | Westminster, CO | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/CesiumAstro/a3b0f097-9d62-4a67-9800-de5dfe416da2)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Pittsburgh, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403132009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Cleveland, OH | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403137009)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Milwaukee, WI | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009)** |
 | **Raths, Raths & Johnson, Inc** | Structural Engineer Intern - Summer 2027 | Willowbrook | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/raths-raths-and-johnson/j/A482CB0523/)** |
 | **Rendezvous Robotics** | Mechanical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408601009)** |
 | **Rocket Lab** | Manufacturing Engineering Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Middle River, MD | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003)** |
@@ -145,7 +146,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **CRB** | Process Utilities Engineer Intern (Summer 2027) | Irvine, CA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/CRB/744000148578810)** |
 | **CRB** | Structural Engineer Intern (Summer 2027) | St. Louis, MO | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/CRB/744000148583359)** |
 | **Crest Industries** | Beta Engineering Summer 2027 Internship | Pineville, Louisiana | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/crestoperations/776e2e50-9c77-41d7-9c51-05cd1075f2ab)** |
-| **Langan Engineering & Environmental Services** | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Jacksonville, Florida | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375393009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Charlotte, NC | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4332727009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Irvine, California | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382663009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Portland, OR | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386074009)** |
@@ -166,7 +166,7 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **RTX** | Systems Engineer Co-op - Avi MIL Fms/Das | Cedar Rapids, IA | Sep&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Summer-Fall-Co-Op---Systems-Engineer---AVI-MIL-FMS-DAS--Onsite-_01872240)** |
 | **RTX** | Systems Engineer Co-op - Aviation Military Foreign Military Sales | Cedar Rapids, IA | Sep&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Spring-Summer-Co-Op---Systems-Engineer---AVI-MIL-FMS--Onsite-_01872234)** |
 | **Vertiv** | Associate Engineering Intern - ECAD (Graduate Level/MBA) (Summer 2027) | Westerville, OH | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279285)** |
-| **Vertiv** | Design Engineering Intern - Summer 2027 | Delaware, OH; Fort Lauderdale, FL +1 more | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211)** |
+| **Vertiv** | Design Engineering Internship (Summer 2027) | Delaware, OH | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211)** |
 | **Vertiv** | Mechanical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Anderson, SC | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279300)** |
 | **Vertiv** | Mechanical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Anderson, SC | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279301)** |
 | **Vertiv** | Product Material Compliance Engineering Intern (Summer 2027) | Westerville, OH | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279284)** |
@@ -228,8 +228,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Hoffman Construction** | Intern Project Engineer Summer 2027, Idaho | Boise, ID | Aug&nbsp;2026 | **[Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1444)** |
 | **Hoffman Construction** | Intern Project Engineer Summer 2027, Washington | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1442)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Boston, MA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382459009)** |
-| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
-| **Compeer Financial** | Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Sun Prairie, WI; Mankato, MN +1 more | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
+| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | IL-Bloomington; WI-SunPrairie | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008)** |
+| **Compeer Financial** | Intern Engineering<br><sub>🎓 Current students (stated)</sub> | WI-Sun Prairie; IL-Bloomington | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008)** |
 | **Esri** | GIS Engineer Intern<br><sub>🎓 Current students (stated)</sub> | Redlands, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524)** |
 | **Honeywell** | Chemical Engineering - Summer 2027 Intern<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155524)** |
@@ -280,8 +280,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Weatherford** | USA - Weatherford Summer Engineering Internship<br><sub>🎓 Current students (stated)</sub> | Houston, TX | Aug&nbsp;2026 | **[Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107150)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360846009)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Houston, TX | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361552009)** |
-| **Vertiv** | Test Engineer Intern<br><sub>🎓 Current students (required)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024)** |
-| **Vertiv** | Thermal Engineer Intern - Summer 2027 | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813)** |
+| **Vertiv** | Test Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024)** |
+| **Vertiv** | Thermal Engineering Intern (Summer 2027) | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | San Antonio, TX | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355825009)** |
 | **PDT Partners** | Summer 2027 Systems Engineering Intern<br><sub>🎓 Graduating Fall 2027 or later (stated)</sub> | New York, NY | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8083292)** |
 | **Kairos Power** | Civil Engineering Internship - Summer 2027 | Alameda; CA +2 more | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123620004)** |

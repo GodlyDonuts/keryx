@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,937 open roles** · newest first
+[← All listings](../../README.md) · **2,915 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 300
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,30 +10,8 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **True Anomaly** | Platform Engineer - AI | Long Beach, CA; Denver, CO | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5166540007)** |
-| **EXL** | Junior Software Developer | United States | Jun&nbsp;2026 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15785)** |
-| **Kinetik** | Financial Systems & Analytics Analyst | Houston, TX | Jun&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/kinetik/CANDIDATEPORTAL/jobs/1941)** |
-| **People Culture Talent** | Full-Stack Engineer<br><sub>🛂 No visa sponsorship</sub> | San Francisco, CA | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/people-culture-talent/c1049c49-aea6-4862-a711-a4c78cf6e959)** |
-| **GM Performance Power Units** | Embedded Software Engineer - Energy Recovery System | Concord, NC | Jun&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887)** |
-| **Palantir** | Deployment Strategist, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299)** |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382)** |
-| **TikTok** | Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7631061681279797509)** |
-| **TikTok** | Data Knowledge System Research Scientist Graduate - Data Platform-Global Live | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7628363726332102965)** |
-| **TikTok** | Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629234781608724741)** |
-| **TikTok** | Research Scientist - Multiple Teams | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629235064786127109)** |
-| **TikTok** | Research Scientist - Video Generation - Intelligent Creation | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7630999744861718837)** |
-| **TikTok** | Research Scientist Graduate - Intelligent Creation | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7631001257579104565)** |
-| **AeroVironment** | Computer Network Operations Developer | Jessup, MD | Jun&nbsp;2026 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/CNO-Developer_6358)** |
-| **Equifax** | Data & Analytics Rotational Development Program Associate | Alpharetta, GA | Jun&nbsp;2026 | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/D-A-Rotational-Development-Program-Associate_J00171083)** |
-| **Globus Medical** | Associate Product Manager | Audubon, PA | Jun&nbsp;2026 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Product-Manager_JR105815)** |
-| **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | Jun&nbsp;2026 | **[Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781)** |
-| **Micron Technology** | Memory Design Engineer New Grad - HBM | Richardson, TX | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Memory-Design-Engineer--HBM_JR93183-1)** |
-| **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
-| **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
 | **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;2026 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
 | **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;2026 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
-| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
-| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
 | **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
 | **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
@@ -192,6 +170,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Link** | Entry Level Systems Administrator (VISTA), BS or HS+5 | Annapolis Junction, MD | Aug&nbsp;2024 | **[Apply](https://jobs.lever.co/linkllc/abf629c1-f670-41ec-bd4a-5c0d5a76a110)** |
 | **Flexport** | Inbound Sales Development Representative - New Grad | Chicago, Illinois | Mar&nbsp;2024 | **[Apply](https://job-boards.greenhouse.io/flexport/jobs/5850324)** |
 | **Palantir** | Product Designer, New Grad - US Government<br><sub>🎓 Expected 2027 graduation (required)</sub> | Washington, D.C | Jan&nbsp;2024 | **[Apply](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65)** |
+| **QualityAI** | Entry Level Moderator / Coordinator (Data Collection) | Redmond, WA | Jul&nbsp;2022 | **[Apply](https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government | Washington, D.C | Jun&nbsp;2022 | **[Apply](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb)** |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government | New York, NY | Jun&nbsp;2022 | **[Apply](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca)** |
 | **Valdes Architecture & Engineering** | Electrical Engineer - Entry Level | Lombard, IL | Jan&nbsp;2022 | **[Apply](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966)** |
@@ -286,7 +265,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
 | **Beta Soft Systems** | Entry level Business Analyst | California City, CA | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83044399)** |
 | **Tech Tammina** | Quality Engineer - Entry Level | Morristown, TN | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/TecTammina/83059515)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Amentum** | Early Career Mechanical Engineer | US-TN-Oak Ridge | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Jr-Level-Mechanical-Engineer----Hybrid-Remote-_R0159519)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171918-12)** |

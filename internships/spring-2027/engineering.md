@@ -2,13 +2,12 @@
 
 [← All listings](../../README.md) · **106 open roles** · newest first
 
-[All](../spring-2027.md) 342 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 62 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 42 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 336 &nbsp;·&nbsp; [💻 Software & IT](software.md) 61 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Firefly Aerospace** | Internship - Propulsion Engineering - Spring 2027 | Briggs, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a23e8acbb325ef7207d72?utm_campaign=1048&utm_source=git) |
 | **Teradyne** | Design Engineer Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1462022500/?ats=successfactors)** |
 | **Teradyne** | Design and Verification Engineer Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1461920800/?ats=successfactors)** |
 | **CLEAR** | Engineering Intern<br><sub>🎓 Graduating Spring 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | New York, NY | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/clear/jobs/8501848)** |
@@ -97,6 +96,7 @@
 | **Thea Energy** | Manufacturing Engineering Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Kearny, NJ | Jul&nbsp;2026 | **[Apply](https://jobs.lever.co/thea.energy/9571cb70-2c19-4739-ba46-8e6b43b9c219)** |
 | **Applied Materials** | 2027 Spring Materials Engineering Co-op (Thin Film) - Doctorate (Gloucester, MA) | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285)** |
 | **Applied Materials** | 2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA) | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Process-Engineer-Co-op---Doctorate--Gloucester--MA-_R2633258)** |
+| **Berkshire Grey** | Spring 2027 Mechanical Engineering Co-op | Bedford, Massachusetts | — | **[Apply](https://berkshiregrey.bamboohr.com/careers/761/)** |
 | **Flex** | Plastic Molding Engineering Co-Op - Spring 2027 | USA, IL, Libertyville | — | **[Apply](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-IL-Libertyville/Plastic-Molding-Engineering-Co-Op---Spring-2027_WD229696)** |
 | **GE Aerospace** | Unison Engineering Part-time Co-op - US - Spring 2027 | Saint George UT US 1 | — | **[Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Saint-George-UT-US-1/Unison-Engineering-Part-time-Co-op---US---Spring-2027_R5040016)** |
 | **GE Vernova** | GE Vernova Nuclear Engineering Co-Op/Intern - Spring 2027 | Wilmington NC USA | — | **[Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Engineering-Co-Op-Intern---Spring-2027_R5048552-1)** |

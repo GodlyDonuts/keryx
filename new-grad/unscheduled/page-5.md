@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,937 open roles** · newest first
+[← All listings](../../README.md) · **2,915 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 300
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,27 +10,8 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Johns Hopkins Applied Physics Laboratory** | Robotics Researcher - Research and Exploratory Development Department - Robotics Group | Laurel, MD | Aug&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59459?icims=1)** |
-| **Johns Hopkins Applied Physics Laboratory** | Subsea Robotics Engineer New Grad | Laurel, MD | Aug&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59364?icims=1)** |
-| **LG Electronics** | Product Planning Program Manager | Alpharetta, GA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/lgelectronics/jobs/5389459008)** |
-| **Micron Technology** | AI Innovation Research Engineer New Grad | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594)** |
-| **SpaceX** | Electrical Engineer New Grad - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696490002)** |
-| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink)<br><sub>🎓 Graduating 2026–2027 (stated)</sub> | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002)** |
-| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Redmond, WA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696058002)** |
-| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Palo Alto, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696080002)** |
-| **SpaceX** | Software Engineer New Grad - Software - Starlink<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Bastrop, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8696097002)** |
-| **TikTok** | Backend Software Engineer Graduate - Creation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673669198965278981)** |
-| **TikTok** | Global Product Strategy & Operations Graduate - Scaled Growth | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673335985398106373)** |
-| **TikTok** | LLM Post-Training Engineer Graduate - Research & Product | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673672141012093189)** |
-| **TikTok** | Product Manager Graduate - Ads Interface Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673194618236078341)** |
-| **TikTok** | Product Manager Graduate - Sales and Operations Management Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673331530758228229)** |
-| **TikTok** | Product Manager Graduate - Signal and Identity Product | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673330687380490501)** |
-| **TikTok** | Software Engineer Graduate - Ads Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673409179353139461)** |
-| **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674252889246005)** |
-| **TikTok** | Software Engineer Graduate - Media Engine | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673667938889009461)** |
-| **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
-| **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
 | **zaimler** | Software Engineer - Query Engine | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply)** |
+| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Accenture** | Software Engineering Associate | Arlington County, Arlington, VA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961)** |
 | **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673268418623293749/detail)** |
 | **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure - PhD | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673264681083898165/detail)** |
@@ -344,7 +325,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **PMG** | Graduate Leadership Program - Data Analytics | Dallas, TX | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/pmg/jobs/8587036002)** |
 | **Odyssey** | AI Resident | Palo Alto, CA; London, UK | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d/application?embed=true)** |
 | **Faros AI** | Software Engineer New Grad | San Mateo, CA | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066/application?embed=true)** |
-| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Miami, Florida | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Chicago, IL; Indianapolis, IN +1 more | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009)** |
 | **Sunday Robotics** | Memory Developer - In-house - PM Shift | Redwood City, CA | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/sunday/41d7bd17-a739-46a5-8d5f-e8c85daa541d/application?embed=true)** |
 | **The Brattle Group** | Data and AI Engineer | Boston, MA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4713471005)** |
@@ -510,5 +490,25 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Pennsylvania State University** | Data Extraction Programming | State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Data-Extraction-Programming_REQ_0000075672-1)** |
 | **Micron Technology** | Design Engineer - HBM Design for Test | Richardson, TX | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Design-Engineer--HBM-DFT_JR93231-1)** |
 | **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698)** |
+| **True Anomaly** | Platform Engineer - AI | Long Beach, CA; Denver, CO | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5166540007)** |
+| **EXL** | Junior Software Developer | United States | Jun&nbsp;2026 | **[Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15785)** |
+| **Kinetik** | Financial Systems & Analytics Analyst | Houston, TX | Jun&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/kinetik/CANDIDATEPORTAL/jobs/1941)** |
+| **People Culture Talent** | Full-Stack Engineer<br><sub>🛂 No visa sponsorship</sub> | San Francisco, CA | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/people-culture-talent/c1049c49-aea6-4862-a711-a4c78cf6e959)** |
+| **GM Performance Power Units** | Embedded Software Engineer - Energy Recovery System | Concord, NC | Jun&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887)** |
+| **Palantir** | Deployment Strategist, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299)** |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, D.C | Jun&nbsp;2026 | **[Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382)** |
+| **TikTok** | Applied Scientist - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7631061681279797509)** |
+| **TikTok** | Data Knowledge System Research Scientist Graduate - Data Platform-Global Live | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7628363726332102965)** |
+| **TikTok** | Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629234781608724741)** |
+| **TikTok** | Research Scientist - Multiple Teams | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629235064786127109)** |
+| **TikTok** | Research Scientist - Video Generation - Intelligent Creation | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7630999744861718837)** |
+| **TikTok** | Research Scientist Graduate - Intelligent Creation | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7631001257579104565)** |
+| **AeroVironment** | Computer Network Operations Developer | Jessup, MD | Jun&nbsp;2026 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/CNO-Developer_6358)** |
+| **Equifax** | Data & Analytics Rotational Development Program Associate | Alpharetta, GA | Jun&nbsp;2026 | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/D-A-Rotational-Development-Program-Associate_J00171083)** |
+| **Globus Medical** | Associate Product Manager | Audubon, PA | Jun&nbsp;2026 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Product-Manager_JR105815)** |
+| **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | Jun&nbsp;2026 | **[Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781)** |
+| **Micron Technology** | Memory Design Engineer New Grad - HBM | Richardson, TX | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Memory-Design-Engineer--HBM_JR93183-1)** |
+| **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
+| **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
 
 Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) · [Older →](page-6.md)

@@ -20,7 +20,7 @@
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015763486)** |
 | **Rivian and Volkswagen Group Technologies** | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)<br><sub>🎓 Current students (stated)</sub> | Champaign, Illinois | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e)** |
 | **Peter Basso Associates** | Electrical Engineering Co-op - Winter 2027 Term | Troy, MI | Sep&nbsp;2026 | **[Apply](https://peterbassoassociates.applytojob.com/apply/0tmq3y5TRh/Electrical-Engineering-Coop-Winter-2027-Term)** |
-| **Anduril** | Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Quincy, MA; Costa Mesa, CA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007)** |
+| **Anduril** | Winter 2027 Electrical Engineer Co-op<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California; Quincy, Massachusetts | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990015249216)** |
 | **Wabtec** | Firmware Engineer Co-op | Waltham, MA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014629016)** |
 | **Astranis Space Technologies** | Embedded Software Developer - Network/Payload Intern - Winter 2027 | San Francisco, CA | — | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006)** |

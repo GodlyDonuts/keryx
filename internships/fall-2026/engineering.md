@@ -31,6 +31,7 @@
 | **First Solar** | Manufacturing Engineering Intern (Fall 2026/Spring 2027) | New Iberia, LA | Aug&nbsp;2026 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025559)** |
 | **First Solar** | Manufacturing Engineering Intern (Fall 2026/Spring 2027) | Perrysburg, OH | Aug&nbsp;2026 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025557)** |
 | **Micron Technology** | Digital IP Design Engineer Intern - DRAM | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Digital-IP-Design-Engineer--DRAM_JR108533)** |
+| **OceanComm** | Engineering Intern/Co-op | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://apply.workable.com/oceancomm/j/78353F7951/apply)** |
 | **Micron Technology** | DRAM Design Engineer Intern | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Design-Engineer_JR108468)** |
 | **Micron Technology** | DRAM Design Engineer Intern | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Design-Engineer_JR108448)** |
 | **Moog** | Product Engineering Intern | Buffalo, NY | Aug&nbsp;2026 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-19224)** |
@@ -38,7 +39,6 @@
 | **k-ID** | Engineering Intern - Program | United States | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/k-id/18619df2-45d8-4732-8815-9a340d498d48/application?embed=true)** |
 | **Nidec** | Test Lab Engineer Co-op | St. Louis, MO | Jul&nbsp;2026 | **[Apply](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---WPE-MO/Test-Lab-Engineer-Co-op_R0016732)** |
 | **Cadence Design Systems** | Product Engineering Intern - Simulation and Verification | Burlington, MA | Jun&nbsp;2026 | **[Apply](https://cadence.wd1.myworkdayjobs.com/University_Talent/job/Burlington-MA/Product-Engineering-Internship--Simulation-and-Verification--Fall-2026-_R53475)** |
-| **OceanComm** | Engineering Intern / Co-op | Chicago | Jun&nbsp;2026 | **[Apply](https://apply.workable.com/oceancomm/j/78353F7951/)** |
 | **Hearst** | WMUR Engineering and Production Intern | Manchester, NH | Mar&nbsp;2026 | **[Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2026430)** |
 | **Mill** | Product Design Engineering Intern, Fall/Winter 2026 | San Bruno, California | Mar&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/mill/jobs/4674154005)** |
 | **Bracco** | R&D Engineering Co-op (Fall 2026) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op_JR100320)** |

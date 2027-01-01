@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,937 open roles** · newest first
+[← All listings](../README.md) · **2,915 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 546 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 459 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 681 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 300
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 544 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 455 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 680 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 75 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 296
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Medical Mutual of Ohio** | Software Developer 1 | Brooklyn, OH | Jan&nbsp;1 | **[Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42)** |
 | **Amazon** | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX +2 more | Dec&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027)** |
 | **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Dec&nbsp;2026 | **[Apply](https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors)** |
 | **Avera** | Data Scientist | Sioux Falls, SD | Dec&nbsp;2026 | **[Apply](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151)** |
@@ -33,6 +34,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Hyve Solutions** | System Engineer | Oregon, Fremont, CA | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1)** |
 | **Hyve Solutions** | System Engineer | Fremont, CA | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408)** |
 | **JB Harris Group** | Junior Business & Data Analyst | Newnan, GA | Dec&nbsp;2026 | **[Apply](https://jbh.bamboohr.com/careers/265/)** |
+| **Langan Engineering & Environmental Services** | Entry-Level Geotechnical Engineer | Tampa, Florida | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357345009)** |
 | **Lansing Board of Water & Light** | Data Analyst 1 - Strategic Planning | Lansing, MI | Dec&nbsp;2026 | **[Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591)** |
 | **Loop** | AI Software Engineer New Grad | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16)** |
 | **MITRE** | Associate Cloud Developer | McLean, VA | Dec&nbsp;2026 | **[Apply](https://careers.mitre.org/us/en/job/R117424)** |
@@ -343,7 +345,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Seagate Technology** | Senior Engineer - Materials Science & Machine Learning | Fremont, CA | Dec&nbsp;2026 | **[Apply](https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-%28Early-Career%29-CA-94536/1451764500/?ats=successfactors)** |
 | **Seagate Technology** | Test Infrastructure Software Engineer | Shakopee, MN; Longmont, CO | Dec&nbsp;2026 | **[Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/?ats=successfactors)** |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635)** |
-| **Zendrop** | AI-First Fullstack Developer – Early Career | West Palm Beach, FL | Dec&nbsp;2026 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
+| **Zendrop** | AI-First Fullstack Developer, Early Career | West Palm Beach, Florida | Dec&nbsp;2026 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
 | **AECOM** | Entry-Level Civil Engineer | Columbia, SC | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000168317409)** |
 | **Alloy Partners** | Software Engineer - Digital Health & AI | Atlanta, GA | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply)** |
 | **BGE, Inc** | HOUSTON - Structural Engineering - Transportation, New Grad | 10777 Westheimer Road; Suite 400 +2 more | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517422008)** |
@@ -482,7 +484,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Adobe** | Research Scientist New Grad | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591)** |
 | **AECOM** | Entry-Level Civil Engineer | Columbia, SC | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000167537619)** |
 | **Analytical Mechanics Associates** | Data Analyst | Indiana | Dec&nbsp;2026 | **[Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886)** |
-| **Anduril** | Product Manager New Grad | Washington, DC; Costa Mesa, CA | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007)** |
 | **Applied Materials** | Marketing Analyst - New College Grad-Master's | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818)** |
 | **Arista Networks** | Hardware Design Engineer - High Speed Networking | Nashua, NH | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000167532719)** |
 | **Cheiron** | Associate Product Manager - Technical | Los Altos, CA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true)** |
@@ -509,6 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Tepa** | Application Developer | Alexandria, VA | Dec&nbsp;2026 | **[Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340)** |
 | **Trimble** | AI Agentic Software Engineer | Westminster, CO | Dec&nbsp;2026 | **[Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806)** |
 | **Accenture** | AI Native Engineer - Technology | Boston, MA; Seattle, WA +11 more | Dec&nbsp;2026 | **[Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691)** |
-| **Actfore** | Junior Data Scientist | Reston, VA | Dec&nbsp;2026 | **[Apply](https://actfore.bamboohr.com/careers/58/)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

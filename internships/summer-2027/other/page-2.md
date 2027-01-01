@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **720 open roles** · newest first
+[← All listings](../../../README.md) · **718 open roles** · newest first
 
-[All](../../summer-2027.md) 5,015 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,507 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 469 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,068 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 93 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 175 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,007 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,505 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 468 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,068 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **The Brattle Group** | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005)** |
-| **Invesco** | Early Career Intern - Private Markets Product | Atlanta, GA | Sep&nbsp;2026 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Private-Markets-Product_R-15545-1)** |
-| **NVIDIA** | Architecture Research Intern - Architecture - 2027 | Seattle, WA; Santa Clara, CA +1 more | Sep&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)** |
 | **NVIDIA** | PhD Research Intern - Generalist Embodied Agents Research | Remote in USA, Santa Clara, CA | Sep&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103)** |
 | **Rocket Lab** | Supply Chain Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Long Beach, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003)** |
 | **Rocket Lab** | Supply Chain Intern Summer 2027<br><sub>🎓 Current students (required) · 🎓 Returning to school (stated)</sub> | Middle River, MD | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003)** |
@@ -214,6 +211,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Salesforce** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-1)** |
 | **Sanofi** | 2027 Summer Co-op Drug Product Development and Biopharmaceutics, Framingham, MA | Framingham, MA | — | **[Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Drug-Product-Development-and-Biopharmaceutics--Framingham--MA_R2863415)** |
 | **Slack** | Summer 2027 Intern - Slack Research, PhD | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3)** |
+| **Slack** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | — | **[Apply](https://salesforce.wd12.myworkdayjobs.com/slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631)** |
 | **Susquehanna** | Macro Analyst Intern (Summer 2027, June start) 🛂 | New York, NY | — | **[Apply](https://careers.sig.com/jobs/10725)** |
 | **T. Rowe Price** | 2027 Summer MBA Intern – Fixed Income (Credit Research) | Baltimore, MD | — | **[Apply](https://troweprice.wd5.myworkdayjobs.com/troweprice/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641)** |
 | **Takeda** | 2027 U.S. Summer Internship Program: Global Product Protection Forensic Laboratory Intern | Lexington, MA | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-US-Summer-Internship-Program--Global-Product-Protection-Forensic-Laboratory-Intern_R0193736)** |
