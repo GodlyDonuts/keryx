@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **985 open roles** · newest first
+[← All listings](../../../README.md) · **986 open roles** · newest first
 
-[All](../../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,516 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 721
+[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -309,7 +309,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Merck** | Optical Imaging Data Science Intern | Boston, MA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Optical-Imaging-Data-Science-Intern---Intern_R412885)** |
 | **RTX** | Artificial Intelligence / Machine Learning Methods Intern | East Hartford, CT | Sep&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Artificial-Intelligence---Machine-Learning-Methods-Intern--Summer-2027---Onsite-_01869917)** |
 | **Thermo Fisher Scientific** | Senior Operations Data Analytics Intern | United States | Sep&nbsp;2026 | **[Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Ho-Chi-Minh-City-Vietnam/Sr-Operations-Data-Analytics-Intern_R-01366619)** |
-| **Vertiv** | Data and Analytics Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Westerville, OH | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280588)** |
+| **Vertiv** | Data and Analytics Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Westerville, OH | Sep&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280588)** |
 | **Ernst & Young** | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT; Indianapolis, IN +10 more | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **Applied Materials** | Summer 2027 Global Technical Learning Center Data Analyst Intern- Bachelor's/Master's (Albany, NY) | Albany, NY | Sep&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/AlbanyNY/Summer-2027-Global-Technical-Learning-Center-Data-Analyst-Intern--Bachelor-s-Master-s--Albany--NY-_R2627551)** |
 | **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - Annapolis Junction, MD<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Data-Scientist-Intern---Annapolis-Junction--MD_R0248408)** |
@@ -391,8 +391,8 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Skyworks** | Audio AI Engineer Intern | Hillsboro, OR | Aug&nbsp;2026 | **[Apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors)** |
 | **The Nuclear Company** | Data Science & Machine Learning Fellow Intern<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | Washington, DC | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391923008)** |
 | **TikTok** | Data Science Intern - Advertisement Team | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673226686054107445)** |
-| **Vertiv** | Sales Data Analytics Intern (Summer 2027) | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279291)** |
-| **Vertiv** | Sales Data Analytics Intern (Summer 2027) | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279293)** |
+| **Vertiv** | Sales Data Analytics Intern | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279291)** |
+| **Vertiv** | Sales Data Analytics Intern - Summer 2027 | Westerville, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279293)** |
 | **TikTok** | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7672883129493948677)** |
 | **TikTok** | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7672881840860940597)** |
 | **TikTok** | Machine Learning Engineer Intern - E-Commerce Recommendation Mall | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7672920375646488885)** |
@@ -486,6 +486,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **RLI** | Data Scientist Intern - Peoria, IL (Summer 2027) | Peoria, IL | — | **[Apply](https://rlicorp.wd1.myworkdayjobs.com/rli_corp_careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935)** |
 | **SouthState Bank** | Summer 2027 Data Analytics Intern (Remote) | Remote Opportunity - VA, NC; SC, GA +1 more | — | **[Apply](https://southstatebank.wd5.myworkdayjobs.com/external/job/Remote-Opportunity---VA-NC-SC-GA--FL-AL-TX--CO/Summer-2027-Data-Analytics-Intern--Remote-_R-06279)** |
 | **State Street** | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Boston, Massachusetts | — | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324)** |
+| **Takeda** | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA | — | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718)** |
 | **Tokio Marine HCC** | Data Engineering Intern - Summer 2027 | Texas - Houston (Corporate Office) | — | **[Apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Texas---Houston-Corporate-Office/Data-Engineering-Intern---Summer-2027_2026-908)** |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1)** |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417)** |

@@ -3693,6 +3693,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "LemonEdge",
+      "host": "lemonedge.bamboohr.com",
+      "key": "bamboohr:lemonedge",
+      "slug": "lemonedge"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Lexical Intelligence",
       "host": "lexical.bamboohr.com",
       "key": "bamboohr:lexical",
@@ -4454,6 +4461,12 @@
       "company": "Ascend",
       "key": "greenhouse:ascend21",
       "slug": "ascend21"
+    },
+    {
+      "ats": "greenhouse",
+      "company": "Aspen AI",
+      "key": "greenhouse:aspenai",
+      "slug": "aspenai"
     },
     {
       "ats": "greenhouse",
@@ -7481,6 +7494,12 @@
     },
     {
       "ats": "greenhouse",
+      "company": "Pyramid Healthcare",
+      "key": "greenhouse:pyramidhealthcare",
+      "slug": "pyramidhealthcare"
+    },
+    {
+      "ats": "greenhouse",
       "company": "Quantiq",
       "key": "greenhouse:quantiq",
       "slug": "quantiq"
@@ -10329,7 +10348,7 @@
     },
     {
       "ats": "oracle",
-      "company": "Oceaneering",
+      "company": "Ebfr",
       "host": "ebfr.fa.us2.oraclecloud.com",
       "key": "oracle:ebfr.fa.us2.oraclecloud.com:cx_3001",
       "site": "CX_3001",
@@ -11315,6 +11334,14 @@
       "ats": "oracle",
       "company": "Idaho National Laboratory",
       "host": "elhe.fa.us8.oraclecloud.com",
+      "key": "oracle:elhe.fa.us8.oraclecloud.com:cx_1002",
+      "site": "CX_1002",
+      "slug": "elhe"
+    },
+    {
+      "ats": "oracle",
+      "company": "Idaho National Laboratory",
+      "host": "elhe.fa.us8.oraclecloud.com",
       "key": "oracle:elhe.fa.us8.oraclecloud.com:pro",
       "site": "pro",
       "slug": "elhe"
@@ -11422,6 +11449,14 @@
       "key": "oracle:eofe.fa.us2.oraclecloud.com:cx_3001",
       "site": "CX_3001",
       "slug": "eofe"
+    },
+    {
+      "ats": "oracle",
+      "company": "Texas Children's Hospital",
+      "host": "eohh.fa.us2.oraclecloud.com",
+      "key": "oracle:eohh.fa.us2.oraclecloud.com:cx",
+      "site": "CX",
+      "slug": "eohh"
     },
     {
       "ats": "oracle",
@@ -12041,6 +12076,14 @@
     },
     {
       "ats": "oracle",
+      "company": "eClerx",
+      "host": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com",
+      "key": "oracle:fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "fa-ewji-saasfaprod1"
+    },
+    {
+      "ats": "oracle",
       "company": "EXL",
       "host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
       "key": "oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:cx_2",
@@ -12262,6 +12305,14 @@
       "key": "oracle:hcrb.fa.us2.oraclecloud.com:cx",
       "site": "CX",
       "slug": "hcrb"
+    },
+    {
+      "ats": "oracle",
+      "company": "Trail King",
+      "host": "hcre.fa.us2.oraclecloud.com",
+      "key": "oracle:hcre.fa.us2.oraclecloud.com:cx_1",
+      "site": "CX_1",
+      "slug": "hcre"
     },
     {
       "ats": "oracle",
@@ -12597,6 +12648,14 @@
       "host": "icfcjb.fa.ocs.oraclecloud.com",
       "key": "oracle:icfcjb.fa.ocs.oraclecloud.com:aerospace",
       "site": "Aerospace",
+      "slug": "icfcjb"
+    },
+    {
+      "ats": "oracle",
+      "company": "Honeywell Aerospace",
+      "host": "icfcjb.fa.ocs.oraclecloud.com",
+      "key": "oracle:icfcjb.fa.ocs.oraclecloud.com:cx_4001",
+      "site": "CX_4001",
       "slug": "icfcjb"
     },
     {
@@ -12962,6 +13021,12 @@
       "company": "Fannie Mae",
       "key": "smartrecruiters:fanniemae1sb",
       "slug": "FannieMae1SB"
+    },
+    {
+      "ats": "smartrecruiters",
+      "company": "FEMSA",
+      "key": "smartrecruiters:femsa",
+      "slug": "FEMSA"
     },
     {
       "ats": "smartrecruiters",
@@ -13376,6 +13441,12 @@
       "company": "Sandisk",
       "key": "smartrecruiters:sandisk",
       "slug": "Sandisk"
+    },
+    {
+      "ats": "smartrecruiters",
+      "company": "SAP",
+      "key": "smartrecruiters:sapitbusinesssysteme",
+      "slug": "SAPITBusinessSysteme"
     },
     {
       "ats": "smartrecruiters",
@@ -14072,6 +14143,12 @@
       "company": "Executive Title Agency",
       "key": "workable:executive-title-agency",
       "slug": "executive-title-agency"
+    },
+    {
+      "ats": "workable",
+      "company": "Exotec",
+      "key": "workable:exotec",
+      "slug": "exotec"
     },
     {
       "ats": "workable",
@@ -18557,7 +18634,7 @@
       "company": "Deutsche Bank",
       "host": "db.wd3.myworkdayjobs.com",
       "key": "workday:db.wd3.myworkdayjobs.com:db:dbwebsite",
-      "site": "DBWebsite",
+      "site": "dbwebsite",
       "slug": "db",
       "wd": "wd3"
     },
@@ -18752,10 +18829,10 @@
     },
     {
       "ats": "workday",
-      "company": "Dover",
+      "company": "Dover Corporation",
       "host": "dover.wd103.myworkdayjobs.com",
       "key": "workday:dover.wd103.myworkdayjobs.com:dover:dover",
-      "site": "Dover",
+      "site": "dover",
       "slug": "dover",
       "wd": "wd103"
     },
@@ -23057,7 +23134,7 @@
       "company": "Monolithic Power Systems",
       "host": "monolithicpower.wd12.myworkdayjobs.com",
       "key": "workday:monolithicpower.wd12.myworkdayjobs.com:monolithicpower:mps_careers",
-      "site": "MPS_Careers",
+      "site": "mps_careers",
       "slug": "monolithicpower",
       "wd": "wd12"
     },

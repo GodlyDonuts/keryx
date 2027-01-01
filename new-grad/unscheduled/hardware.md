@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **457 open roles** · newest first
+[← All listings](../../README.md) · **435 open roles** · newest first
 
-[All](../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -421,28 +421,6 @@
 | **Apple** | ASIC Design Engineer | Santa Clara, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200662702)** |
 | **Apple** | ASIC Design Engineer - Pixel Ip DMA | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200660772)** |
 | **Field AI** | Embedded Systems Engineer | Irvine, CA | May&nbsp;2026 | **[Apply](https://jobs.lever.co/field-ai/5aa0a3ef-b693-4404-829a-63d8b9dad776/apply)** |
-| **Apple** | Analog Simulation/Environment Automation CAD Engineer | Sunnyvale, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656678)** |
-| **Apple** | Design Verification Engineer | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657243)** |
-| **Apple** | Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657001)** |
-| **Apple** | Design Verification Engineer | Seattle, WA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657034)** |
-| **Apple** | Design Verification Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657248)** |
-| **Apple** | GPU DFT Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657281)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658821)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | San Diego, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658819)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658810)** |
-| **Apple** | SoC DFT DV Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657230)** |
-| **Apple** | SoC DFT Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657229)** |
-| **Apple** | SoC Firmware Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656978)** |
-| **Apple** | SoC Full Chip DV Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657237)** |
-| **Apple** | SoC Physical Design Engineer - Electrical Analysis | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658160)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657743)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | Waltham, MA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657986)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658151)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657740)** |
-| **Apple** | SoC Physical Design Engineer - Static Timing Analysis | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657915)** |
-| **Apple** | SoC Physical Design Engineer - Static Timing Analysis | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658152)** |
-| **Apple** | SoC Physical Design Engineer - Top Level | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200645433)** |
-| **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
 | **Mesotech International** | Electronic Systems Engineer (Entry-Level) | Rancho Cordova, CA | Oct&nbsp;2025 | **[Apply](https://jobs.smartrecruiters.com/MesotechInternationalInc/744000085097170)** |
 | **Valdes Architecture & Engineering** | Electrical Engineer - Entry Level | Lombard, IL | Jan&nbsp;2022 | **[Apply](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |

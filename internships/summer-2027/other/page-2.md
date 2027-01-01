@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **721 open roles** · newest first
+[← All listings](../../../README.md) · **722 open roles** · newest first
 
-[All](../../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 178 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005)** |
+| **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005)** |
 | **The Brattle Group** | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005)** |
 | **Invesco** | Early Career Intern - Private Markets Product | Atlanta, GA | Sep&nbsp;2026 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Private-Markets-Product_R-15545-1)** |
 | **NVIDIA** | Architecture Research Intern - Architecture - 2027 | Seattle, WA; Santa Clara, CA +1 more | Sep&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)** |
@@ -142,7 +144,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Varda Space** | Environmental Health & Safety (EHS) Internship – Summer 2027<br><sub>🎓 Current students (required)</sub> | El Segundo, California | Nov&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7527870003?gh_jid=7527870003)** |
 | **Perpay** | Finance Internship, Summer 2027<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | Philadelphia, Pennsylvania | Oct&nbsp;2024 | **[Apply](https://job-boards.greenhouse.io/perpay/jobs/4536787007)** |
 | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas | — | **[Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Fort-Smith-Arkansas-United-States-of-America/Finance-Systems-Intern--Summer-2027_JR00054095)** |
-| **Amgen** | Grad Intern - Quantitative Pharmacology (Summer 2027) | US - California - South San Francisco | — | **[Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804)** |
 | **Applied Materials** | 2027 Summer Product Marketing Intern - BS or MS (Gloucester, MA) | Gloucester, MA | — | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Product-Marketing-Intern---BS-or-MS--Gloucester--MA-_R2630824)** |
 | **AstraZeneca** | Summer 2027 Quantitative Intern PhD | US - Boston - MA | — | **[Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Quantitative-Intern-PhD_R-264278)** |
 | **AtkinsRéalis** | Project Services Analyst Intern - Summer 2027 | US.PA.Philadelphia | — | **[Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/USPAPhiladelphia/Project-Services-Analyst-Intern---Summer-2027_R-160363-1)** |

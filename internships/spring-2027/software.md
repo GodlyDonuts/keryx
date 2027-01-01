@@ -1,8 +1,8 @@
 # Spring 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **62 open roles** · newest first
+[← All listings](../../README.md) · **63 open roles** · newest first
 
-[All](../spring-2027.md) 338 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -14,6 +14,7 @@
 | **Liebherr** | Software Development Intern | Newport News, VA | Dec&nbsp;2026 | **[Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)** |
 | **First Solar** | Software Engineer Intern<br><sub>🎓 Current students (required)</sub> | Perrysburg, OH | Dec&nbsp;2026 | **[Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)** |
 | **Idaho National Laboratory** | Linux System & Cloud Administrator Intern- Spring 2027 | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450)** |
+| **Idaho National Laboratory** | Linux System & Cloud Administrator Intern- Spring 2027 | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2450)** |
 | **Commonwealth of Massachusetts** | IT Application Business Analyst Developer Co-op | Boston, MA | Dec&nbsp;2026 | **[Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0)** |
 | **Hologic** | Software Engineer Co-op<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Marlborough, MA | Dec&nbsp;2026 | **[Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957)** |
 | **Veradigm** | Software Development Intern | Raleigh, NC | Dec&nbsp;2026 | **[Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267)** |

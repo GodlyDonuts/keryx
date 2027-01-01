@@ -1,8 +1,8 @@
 # Internships with no season listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,459 open roles** · newest first
+[← All listings](../../../README.md) · **1,448 open roles** · newest first
 
-[All](../../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 77 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 800
+[All](../../unscheduled.md) 3,936 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 838 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 798
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,16 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / Los Angeles - 707 Wilshire Boulevard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Los-Angeles---707-Wilshire-Boulevard/Intern-Engineering-Designer--Rail-and-Transit_6684)** |
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | CA / BC / Vancouver - 200 Granville Street | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--BC--Vancouver---200-Granville-Street/Intern-Engineering-Designer--Rail-and-Transit_6680)** |
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Rail-and-Transit_6683)** |
-| **Global Infrastructure** | Intern Engineering Designer, Rail and Transit | US / CA / San Diego - 7676 Hazard Center Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--San-Diego---7676-Hazard-Center-Drive/Intern-Engineering-Designer--Rail-and-Transit_6686)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / NY / New York - 32 Old Slip | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---32-Old-Slip/Intern-Engineering-Designer--Water_6740)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Intern-Engineering-Designer--Water_6440)** |
-| **Global Infrastructure** | Intern Engineering Designer, Water | US / VA / Alexandria - 5301 Shawnee Road | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--VA--Alexandria---5301-Shawnee-Road/Intern-Engineering-Designer--Water_6732)** |
-| **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / CA / Sherman Oaks - 15250 Ventura Blvd | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--CA--Sherman-Oaks---15250-Ventura-Blvd/Intern--Mechanical-Designer_6633)** |
-| **Global Infrastructure** | Intern, Mechanical Engineering Designer | US / MO / St. Louis - 6 South Old Orchard | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--MO--St-Louis---6-South-Old-Orchard/Intern-Mechanical-Engineering-Designer_6611)** |
-| **Global Infrastructure** | Stagiaire – Concepteur en génie, Ponts / Intern Engineering Designer, Bridge | CA / QC / Montréal - 1010 De La Gauchetière Oue… | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--QC--Montral---1010-De-La-Gauchetire-Ouest/Stagiaire---Concepteur-en-gnie--Ponts---Intern-Engineering-Designer--Bridge_6855)** |
 | **Global Infrastructure** | Transportation Engineering Intern | US / NY / New York - 322 Eighth Avenue | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Transportation-Engineering-Intern_6749)** |
 | **Global Infrastructure** | Transportation Engineering Intern | US / NY / New York - 322 Eighth Avenue | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--NY--New-York---322-Eighth-Avenue/Transportation-Engineering-Intern_6819)** |
 | **Global Infrastructure** | Transportation/Traffic Engineering Intern | US / IL / Chicago - 200 South Wacker Drive | — | **[Apply](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---200-South-Wacker-Drive/Transportation-Traffic-Engineering-Intern_6766)** |
@@ -389,7 +379,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 | **Teledyne** | Manufacturing Engineering Intern | US - Miamisburg, OH | — | **[Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Manufacturing-Engineering-Intern_REQ37414)** |
 | **Teledyne** | Mechanical Engineering Intern | US - Miamisburg, OH | — | **[Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Mechanical-Engineering-Intern_REQ35562)** |
 | **Teledyne** | Mechanical Engineering Intern - CW | US - Wilsonville, OR | — | **[Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Wilsonville-OR/Mechanical-Engineering-Intern---CW_REQ37514)** |
-| **Tencent** | Mechanical Engineering Intern | US-Washington-Bellevue | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1)** |
 | **The Aerospace Corporation** | 2027 Communication Architectures Modeling and Analysis Engineering Grad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Grad-Intern_R017010)** |
 | **The Aerospace Corporation** | 2027 Electro-Optical Engineering Grad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electro-Optical-Engineering-Grad-Intern_R016684)** |
 | **The Aerospace Corporation** | 2027 Electro-Optical Engineering Undergrad Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electro-Optical-Engineering-Undergrad-Intern_R016683)** |

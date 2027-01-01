@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **985 open roles** · newest first
+[← All listings](../../README.md) · **986 open roles** · newest first
 
-[All](../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+[All](../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Aspen Technology** | Data Science Intern - Summer 2027 - Bedford, MA | Bedford, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa9bc6528e24cb38513bc90?utm_campaign=1066&utm_source=git) |
 | **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA | Jan&nbsp;1 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92)** |
 | **ASTM International** | Additive Manufacturing Materials Data Intern | West Conshohocken, PA | Jan&nbsp;1 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42)** |
 | **Callaway Golf** | Summer 2027 Internship - Artificial Intelligence | Carlsbad, California | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b356ff74c09c305ccd930f0?utm_campaign=1048&utm_source=git) |
@@ -17,6 +18,9 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Capital One** | Current PhD - Data Science Internship - Summer 2027 | McLean, VA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git) |
 | **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Jan&nbsp;1 | **[Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)** |
 | **Dollar Tree** | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | Jan&nbsp;1 | **[Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)** |
+| **Green Bay Packaging** | Data Analytics Intern: Summer 2027 Opportunity | Howard, WI | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37b8d06887318a209d38f0?utm_campaign=1066&utm_source=git) |
+| **Meta** | Data Scientist Intern, Product Analytics (Summer 2027) | Menlo Park, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ada63974c3adc437cecc557?utm_campaign=1066&utm_source=git) |
+| **Meta** | Data Scientist Intern, Product Analytics (Summer 2027) | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6adbba3046a8cabdc1ff4697?utm_campaign=1066&utm_source=git) |
 | **Nissan Motor Corporation** | AI Intern - Summer 2027 - Dallas, TX or Franklin, TN | Irving, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae0ec265a5afc94bd2c8cc7?utm_campaign=1048&utm_source=git) |
 | **Nissan Motor Corporation** | Digital Products & AI Strategy Intern - Summer 2027 - Franklin, TN | Franklin, TN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac6d7960e027c0f3b3b4a6f?utm_campaign=1047&utm_source=git) |
 | **Q2** | 2027 Summer Internship - Data Science | Austin, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git) |
@@ -24,7 +28,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Synopsys Inc** | Summer 2027: Applied AI Engineering Internship | Morrisville, NC | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b36a0f56887318a209d0d27?utm_campaign=1048&utm_source=git) |
 | **Synopsys Inc** | Summer 2027: EDA AI Engineering Internship | Sunnyvale, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b36850c58d1f68124152c29?utm_campaign=1048&utm_source=git) |
 | **Allianz Life** | Summer 2027 Graduate Data Science Internship / Hybrid | Minneapolis, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afe4a0a8cffea7c97c91e2c?utm_campaign=1066&utm_source=git) |
-| **Empower** | Data Scientist Intern | Greenwood Village, CO | Dec&nbsp;2026 | **[Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444)** |
 | **Google** | Business Data Scientist Intern, PhD, Summer 2027 | Mountain View, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa8013682e82a31997c32e7?utm_campaign=1066&utm_source=git) |
 | **Google** | Data Scientist, Research Intern, PhD, Summer 2027 | Mountain View, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git) |
 | **QTS Data Centers** | Summer 2027 Internship: Tableau Analytics and Business Intelligence | Overland Park, KS | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b7eaf23fec64f943f9c92?utm_campaign=1066&utm_source=git) |
@@ -38,7 +41,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Brooks Running** | Run Research Data Science Intern | Seattle, WA | Dec&nbsp;2026 | **[Apply](https://careers.brooksrunning.com/us/en/job/P-100095)** |
 | **CAPITAL Services** | Data Scientist Intern | Sioux Falls, SD | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89)** |
 | **Dalio Family Office** | Data Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Westport, CT | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004)** |
-| **Empower** | Summer 2027 Intern - Data Scientist | Greenwood Village, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b369fcfdc2f7ffbf87d88f7?utm_campaign=1066&utm_source=git) |
+| **Empower** | Summer 2027 Intern - Data Scientist | CO Greenwood Village | Dec&nbsp;2026 | **[Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444)** |
 | **Genmab** | Clinical Biomarker Data Analytics Intern | Princeton, NJ | Dec&nbsp;2026 | **[Apply](https://careers.genmab.com/global/en/job/R19035)** |
 | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Dec&nbsp;2026 | **[Apply](https://careers.genmab.com/global/en/job/R18979)** |
 | **Green Bay Packaging** | Data Analytics Intern | Green Bay, WI | Dec&nbsp;2026 | **[Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5)** |
@@ -52,7 +55,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **DC Water** | 204000-096:Summer Intern, Facilities Asset Data Analytics<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396)** |
 | **DC Water** | 806000-031:Summer Intern, LFDC Inventory Data<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384)** |
 | **DC Water** | 815012-016:Summer Intern, Pumping Data Analytics<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402)** |
-| **Delta Air Lines** | Graduate Intern, Data Scientist (Summer 2027) | Atlanta, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b16da190e5f00f17d067eff?utm_campaign=1066&utm_source=git) |
 | **Haemonetics** | Service Org Analytics Intern | Boston, MA | Dec&nbsp;2026 | **[Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354)** |
 | **Jack Henry** | AI Platform Support Engineer Intern | Allen, TX; Springfield, MO | Dec&nbsp;2026 | **[Apply](https://jackhenry.avature.net/careers/JobDetail/17712)** |
 | **MKS Inc.** | 2027 Summer Intern - Data Analytics (R20826) | Andover, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b173d47b9f85466568f4d07?utm_campaign=1066&utm_source=git) |
@@ -65,7 +67,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Boston Children's Hospital** | People Analytics Intern | Boston, MA | Dec&nbsp;2026 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841)** |
 | **Boston Children's Hospital** | Research Data Quality Intern - College COACH Program | Boston, MA | Dec&nbsp;2026 | **[Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765)** |
 | **Cologix** | Summer Internship: Business Intelligence & Data Analytics<br><sub>🎓 Current students (stated)</sub> | Denver, CO | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade)** |
-| **Gallo** | Geospatial Data Science Intern | Modesto, CA | Dec&nbsp;2026 | **[Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors)** |
 | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA | Dec&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312)** |
 | **Ingersoll Rand** | AI SAP Center of Excellence Intern | Davidson, NC | Dec&nbsp;2026 | **[Apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors)** |
 | **J. Wagner** | Analytics and AI Intern | Plymouth, MN | Dec&nbsp;2026 | **[Apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors)** |
@@ -98,7 +99,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **MIT Lincoln Laboratory** | Summer Research Program Intern - AI & Machine Learning Researcher, Group | Lexington, MA | Dec&nbsp;2026 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-%28Group-05-52%29-MA-02420/1438250000/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards | Lexington, MA | Dec&nbsp;2026 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-%2804-47%29-MA-02420/1442894100/?ats=successfactors)** |
 | **MIT Lincoln Laboratory** | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | Dec&nbsp;2026 | **[Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-%28Group-45%29-MA-02420/1444705100/?ats=successfactors)** |
-| **New York Power Authority** | Data Management Intern | White Plains, NY | Dec&nbsp;2026 | **[Apply](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors)** |
 | **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | Dec&nbsp;2026 | **[Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors)** |
 | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | Dec&nbsp;2026 | **[Apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors)** |
 | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | Dec&nbsp;2026 | **[Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors)** |
@@ -130,7 +130,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Neurocrine Biosciences** | Omnichannel Analytics Intern | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582)** |
 | **OceanX** | Data & AI Intern<br><sub>🛂 No visa sponsorship</sub> | New York City, NY | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004)** |
 | **OceanX** | Ocean Data Applications Intern | New York City, NY | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301906004)** |
-| **Takeda** | Manufacturing Science AI/ML Intern | Round Lake, IL | Dec&nbsp;2026 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740)** |
+| **Takeda** | 2027 Summer Internship Program: Manufacturing Science AI/ML Intern | USA - IL - Round Lake - Drug Delivery | Dec&nbsp;2026 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740)** |
 | **Wavestone** | Internship Summer 2027 - Undergraduate Level (Data & AI)<br><sub>🛂 No visa sponsorship</sub> | Pittsburgh, PA, United States (Hybrid) | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168801429)** |
 | **Coherent** | Summer Intern - Supply Chain Data Management & APS Readiness<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated) · 🎓 Current students (stated)</sub> | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016333)** |
 | **Faith Technologies** | AI Engineer Intern | Menasha, WI | Dec&nbsp;2026 | **[Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516)** |
@@ -145,7 +145,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Sierra Nevada Corporation** | AI Intern | Lone Tree, CO | Dec&nbsp;2026 | **[Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254)** |
 | **Synopsys** | Agentic AI for Digital Implementation Intern | Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://synopsys.avature.net/careers/JobDetail/20153)** |
 | **Synopsys** | AI Intern | Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://synopsys.avature.net/careers/JobDetail/20168)** |
-| **Takeda** | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Dec&nbsp;2026 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743)** |
+| **Takeda** | 2027 Summer Internship Program: Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Dec&nbsp;2026 | **[Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743)** |
 | **TD Synnex** | AI Pioneer Internship | Greenville, SC; Gilbert, AZ +1 more | Dec&nbsp;2026 | **[Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324)** |
 | **Waymo** | Machine Learning Intern<br><sub>🎓 Current students (stated)</sub> | Mountain View, CA | Dec&nbsp;2026 | **[Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232)** |
 | **Callaway Golf** | Artificial Intelligence Intern | Carlsbad, CA | Dec&nbsp;2026 | **[Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029)** |
@@ -347,7 +347,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Bosch** | Digital Marketing Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164341348)** |
 | **Bosch** | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259)** |
 | **CareSource** | 2027 Summer Internship Program - Data Monitoring | United States | Nov&nbsp;2026 | **[Apply](https://careers.caresource.com/job/united-states/2027-summer-internship-program-data-monitoring/51136/104010016448)** |
-| **Conning** | Investment Data Analyst Intern | Hartford, CT | Nov&nbsp;2026 | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136)** |
+| **Conning** | Investment Data Analyst Intern (Summer 2027) | Hartford, CT | Nov&nbsp;2026 | **[Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136)** |
 | **GoFundMe** | Data Science Intern, Masters or PHD Summer 2027<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488)** |
 | **Intuitive Surgical** | AI/ML Engineer Intern | Sunnyvale, CA | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059)** |
 | **Lennar** | Data Engineer Intern - Growth Specialist | Miami, FL | Nov&nbsp;2026 | **[Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516)** |
@@ -403,8 +403,8 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Publicis Groupe** | Identity Analytics Intern | Chicago, IL | Nov&nbsp;2026 | **[Apply](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us)** |
 | **Schnucks** | Data Science Generative AI Intern | St. Louis; MO +3 more | Nov&nbsp;2026 | **[Apply](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971)** |
 | **TransUnion** | Data Science and Analytics Intern | Chicago, IL | Nov&nbsp;2026 | **[Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450)** |
+| **Vertiv** | AI Intern | Westerville, OH; Fort Lauderdale, FL +1 more | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620)** |
 | **Vertiv** | AI Intern (Summer 2027) | Huntsville, AL | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621)** |
-| **Vertiv** | AI Intern (Summer 2027) | Huntsville, AL | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620)** |
 | **Crusoe** | AI Applied Research PhD Intern, Summer 2027<br><sub>🎓 Graduating Fall 2027–Spring 2029 (stated) · 🎓 Current students (stated)</sub> | San Francisco, CA - US | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b)** |
 | **iCapital Network** | Data Solutions - Summer 2027 Intern | Stamford, Connecticut | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8945261002)** |
 | **Sallie Mae** | Data Lifecycle and Governance Intern | Newark, DE | Nov&nbsp;2026 | **[Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697)** |
@@ -488,7 +488,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **PPL** | AI Governance & Automation Intern | Louisville, KY; Providence, RI +1 more | Nov&nbsp;2026 | **[Apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us)** |
 | **Raft** | AI/ML Intern - Summer 2027<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | McLean, Virginia | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/raft/jobs/6240555004)** |
 | **Raft** | Data Engineering Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | McLean, Virginia | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/raft/jobs/6239800004)** |
-| **Tenet Healthcare** | Data Engineer Intern – Summer 2027 – Onsite in Dallas, TX | Dallas, TX | Nov&nbsp;2026 | **[Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)** |
+| **Tenet Healthcare** | Data Engineer Intern | Dallas, TX | Nov&nbsp;2026 | **[Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)** |
 | **V2X** | AI Engineering Intern | Indianapolis, IN | Nov&nbsp;2026 | **[Apply](https://careers.gov2x.com/jobs/63949?icims=1&lang=en-us)** |
 | **Vizient** | Research Analytics & Insights Intern | Chicago, IL | Nov&nbsp;2026 | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2)** |
 | **Baird** | Automation & AI Solutions Intern | Milwaukee, WI | Nov&nbsp;2026 | **[Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1)** |

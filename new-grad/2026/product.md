@@ -1,8 +1,8 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **30 open roles** · newest first
+[← All listings](../../README.md) · **29 open roles** · newest first
 
-[All](../2026.md) 854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 31 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 388
+[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 34 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -16,7 +16,6 @@
 | **SPS Commerce** | Associate Product Manager | Rogers, AR | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc?utm_campaign=Product%20Management&utm_source=1103) |
 | **Taco, Inc.** | Product Management Specialist | Cranston, RI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36cadd58d1f68124153e1d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Transaction Network Services (TNS)** | Associate Product Manager – Financial Markets | Illinois | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afe26160cde47528ec12280?utm_campaign=Product%20Management&utm_source=1103) |
-| **Volexity** | Product Manager - Cybersecurity - Washington DC | Silver Spring, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b369ddc4d43cd23618ceaed?utm_campaign=Product%20Management&utm_source=1103) |
 | **Shorr Packaging Corp.** | National Accounts Corrugated Product Manager I | Cincinnati, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6adfcf735dc7953215a4324d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Capital One** | Senior Associate, Product Manager- Global Payment Network | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ac139ff372c01f6cd72d1df?utm_campaign=Product%20Management&utm_source=1103) |
 | **NJM Insurance Group** | Insurance Product Management Analyst, Associate - HYBRID | Trenton, NJ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c?utm_campaign=Product%20Management&utm_source=1103) |

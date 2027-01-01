@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,917 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,20 +10,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
-| **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
-| **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;2026 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
-| **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;2026 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
-| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
-| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
-| **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
-| **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
-| **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
-| **Innodata** | AI Content Specialist | Vermont | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266649009)** |
-| **Innodata** | Applied AI Analyst | Maryland | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266798009)** |
-| **Innodata** | Generative AI Associate | Mississippi | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266622009)** |
-| **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
-| **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
 | **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
 | **Viridien** | Seismic Imaging Analyst | Houston, TX | Jun&nbsp;2026 | **[Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Seismic-Imaging-Analyst_JR101333-2)** |
 | **AQR Capital Management** | Portfolio Implementation Analyst - Stock Selection | Greenwich, CT | Jun&nbsp;2026 | **[Apply](https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183)** |
@@ -104,31 +90,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **NVIDIA** | Systems Software Engineer New Grad | Hillsboro, OR | May&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083)** |
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;2026 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;2026 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
-| **Apple** | Analog Simulation/Environment Automation CAD Engineer | Sunnyvale, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656678)** |
-| **Apple** | Design Verification Engineer | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657243)** |
-| **Apple** | Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657001)** |
-| **Apple** | Design Verification Engineer | Seattle, WA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657034)** |
-| **Apple** | Design Verification Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657248)** |
-| **Apple** | Formal Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657422)** |
-| **Apple** | GPU DFT Design Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657281)** |
-| **Apple** | Integration Engineer | Santa Clara, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657280)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658821)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | San Diego, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658819)** |
-| **Apple** | Mixed-Signal Behavioral Modeling Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658810)** |
-| **Apple** | SoC DFT DV Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657230)** |
-| **Apple** | SoC DFT Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657229)** |
-| **Apple** | SoC Firmware Engineer | Cupertino, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656978)** |
-| **Apple** | SoC Full Chip DV Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657237)** |
-| **Apple** | SoC Physical Design Engineer - Electrical Analysis | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658160)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657743)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | Waltham, MA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657986)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658151)** |
-| **Apple** | SoC Physical Design Engineer - Place and Route | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657740)** |
-| **Apple** | SoC Physical Design Engineer - Static Timing Analysis | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657915)** |
-| **Apple** | SoC Physical Design Engineer - Static Timing Analysis | Beaverton, OR | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200658152)** |
-| **Apple** | SoC Physical Design Engineer - Top Level | San Jose, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200645433)** |
-| **Apple** | Software Engineer Silicon Engineering Documentation Tools | Lafayette, KS | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200661584)** |
-| **Apple** | STA Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656987)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
 | **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Feb&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000108865343)** |

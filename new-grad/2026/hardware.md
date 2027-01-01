@@ -1,14 +1,17 @@
 # 2026 new-grad roles: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **31 open roles** · newest first
+[← All listings](../../README.md) · **34 open roles** · newest first
 
-[All](../2026.md) 854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 55 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 388
+[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Apogee Research** | Embedded Software Engineer | Arlington County, Arlington, VA | Jan&nbsp;1 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1)** |
+| **Fish & Richardson P.C.** | Technology Specialist (Computer Science and Electrical Engineering) | Minneapolis, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac5af66372c01f6cd73af0f?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Fish & Richardson P.C.** | Technology Specialist (Computer Science and Electrical Engineering) | Silicon Valley, California | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac5a6460e027c0f3b3afc44?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **LeoLabs** | Embedded Software Engineer-PIPELINE | Menlo Park, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b11c9f91ea92104b5f85a50?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Parker Hannifin** | Software Engineer I - Embedded – Defense Systems Division | Irvine, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b30b08a4d453428b00808?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Amazon** | ASIC Formal Verification Engineer I, Annapurna Labs | Austin, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aece2ae3967d67f635a0923?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Amazon** | SDE, MLA hardware/software co-design, Annapurna Labs Machine Learning Acceleration | Cupertino, California | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/695c42e822c9dc0d3d54206a?utm_campaign=Software%20Engineering&utm_source=1103) |

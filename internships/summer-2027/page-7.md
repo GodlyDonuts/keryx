@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,025 open roles** · newest first
+[← All listings](../../README.md) · **5,049 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -200,8 +200,7 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Dallas Fort Worth International Airport** | Undergraduate Internship - Geospatial Data | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Geospatial-Data_JR102119-1)** |
 | **Five Rings** | Summer 2027 - Trading Operations Engineer Intern | New York | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008)** |
 | **Gecko Robotics** | Embedded Software Engineer Intern - RoboSPLAT - Field Infra | Pittsburgh, PA | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a/application?embed=true)** |
-| **General Dynamics Information Technology** | Software Development Intern | Falls Church, VA | Sep&nbsp;2026 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406)** |
-| **HF Sinclair** | IT Data Analytics Intern | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors)** |
+| **General Dynamics Information Technology** | Summer 2027 Software Development Internship | USA VA Falls Church | Sep&nbsp;2026 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406)** |
 | **HiArc** | Electrical Engineer Intern | Merrimack, NH | Sep&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496)** |
 | **Inmar Intelligence** | Software Engineering Intern | Winston-Salem, NC | Sep&nbsp;2026 | **[Apply](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)** |
 | **Johnson & Johnson** | Software Engineering Intern - Robotics R&D<br><sub>🛂 No visa sponsorship</sub> | Santa Clara, California | Sep&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Software-Engineering-Intern---Robotics-R-D_R-099919)** |
@@ -510,5 +509,6 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Dick's Sporting Goods** | Retail Analytics Intern - Corporate Internship | Pittsburgh, PA | Sep&nbsp;2026 | **[Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1)** |
 | **Dick's Sporting Goods** | Software Engineer Intern - Corporate Internship | Pittsburgh, PA | Sep&nbsp;2026 | **[Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1)** |
 | **Formlabs** | Hardware Reliability Intern | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619)** |
+| **Formlabsinternships** | Global Sourcing Intern (Summer 2027) | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8186605)** |
 
 Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-8.md)

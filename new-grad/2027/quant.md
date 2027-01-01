@@ -1,8 +1,8 @@
 # 2027 new-grad roles: 📈 Quant & trading
 
-[← All listings](../../README.md) · **19 open roles** · newest first
+[← All listings](../../README.md) · **18 open roles** · newest first
 
-[All](../2027.md) 1,190 &nbsp;·&nbsp; [💻 Software & IT](software.md) 894 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 85 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 111 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,242 &nbsp;·&nbsp; [💻 Software & IT](software.md) 939 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 92 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 112 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@
 |---|---|---|---:|---|
 | **Marshall Wace** | Quant Research - Quant Associate Programme - 2027 | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a8ecf69a10ee661e24d510c?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Five Rings** | Campus Full Time 2027 - Quantitative Trader | New York, NY | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255334008)** |
-| **Tower Research Capital** | Quantitative Trader/Researcher - 2027 | New York | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a509ca82e2ceb72963b34f6?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **ION Group** | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply)** |
 | **Gauntlet Networks** | Quant Developer (Early Career) | New York City / San Francisco / Los Angeles / R… | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344)** |
 | **Old Mission** | ETF Sales Trader - 2027 Graduate Program (August Start) | New York, NY | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d)** |

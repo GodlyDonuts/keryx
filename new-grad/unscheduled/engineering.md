@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **679 open roles** · newest first
+[← All listings](../../README.md) · **677 open roles** · newest first
 
-[All](../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -150,6 +150,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Cirrus Logic** | Validation and Characterization Engineer New Grad | Austin, TX | Dec&nbsp;2026 | **[Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108/apply)** |
 | **L3Harris Technologies** | Engineering Technician | Salt Lake City, UT | Dec&nbsp;2026 | **[Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Engineering-Technician-A,-2nd-Shift-UT-84116/1457132300/?ats=successfactors)** |
 | **Moog** | Component Engineer | Phoenix, AZ | Dec&nbsp;2026 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Phoenix-AZ/Component-Engineer_R-26-21753)** |
+| **NXP Semiconductors** | Entry Level Product/Test Engineer | Austin, TX | Dec&nbsp;2026 | **[Apply](https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659)** |
 | **Applied Materials** | Systems Engineer 2 | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499)** |
 | **ASML** | System Integration and Test Engineer | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer---2nd-Shift_J-00360248)** |
 | **ASML** | System Integration and Test Engineer | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00360247)** |
@@ -509,6 +510,5 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Astera Labs** | Performance Engineer | San Jose, CA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4718443005)** |
 | **NVIDIA** | GPU Verification Engineer New Grad | Westford, MA | Jul&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102)** |
 | **Appian** | Associate Application Engineer | McLean, VA | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/appian/jobs/8035372)** |
-| **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
 
 Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-2.md)

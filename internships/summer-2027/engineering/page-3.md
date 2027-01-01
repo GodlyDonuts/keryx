@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,067 open roles** · newest first
+[← All listings](../../../README.md) · **1,075 open roles** · newest first
 
-[All](../../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 721
+[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,14 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Santa Ana, CA | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Santa-Ana-CA/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26825)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Charlotte, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26818)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26819)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Indianapolis, IN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Indianapolis-IN/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26822)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Lake Mary, FL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Lake-Mary-FL/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26823)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Tampa, FL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Tampa-FL/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26826)** |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26992)** |
+| **Sargent & Lundy** | Transmission & Distribution Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Transmission---Distribution-Engineering-Intern---Grid--Summer-2027-_JR-2026-26994-1)** |
 | **Schreiber Foods** | Controls Engineer Intern - Summer 2027 - Logan, UT | Logan, UT | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Logan-UT/Controls-Engineer-Intern---Summer-2027---Logan--UT_R0037596)** |
 | **Schreiber Foods** | Manufacturing Engineer Intern (Summer 2027) | Grand Rapids, MI | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026)** |
 | **Schreiber Foods** | Process Engineer Intern (Summer 2027) | Stephenville, TX | — | **[Apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/Stephenville-TX/Process-Engineer-Intern--Summer-2027-_R0037592)** |

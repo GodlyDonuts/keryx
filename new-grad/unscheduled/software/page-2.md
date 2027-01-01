@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **837 open roles** · newest first
+[← All listings](../../../README.md) · **827 open roles** · newest first
 
-[All](../../unscheduled.md) 2,917 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,16 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Google** | Software Engineer Early Career - Multiple Teams | Madison, WI; Seattle, WA +8 more | Aug&nbsp;2026 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/84680705375642310)** |
-| **Procter & Gamble** | IT Engineering New Grad - Software, Platform, & Network | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering--Software--Platform----Network----2027-Grads-_R000157918)** |
-| **Takt** | Associate Software Engineer - Frontend | Reston, VA | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/takt/e1e94261-9016-42c8-ab86-3b5adaf3cb98/application?embed=true)** |
-| **Trinzic** | Junior Software Engineer | King of Prussia, PA; Chantilly, VA +5 more | Aug&nbsp;2026 | **[Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/JR-Software-Engineer_R2128745)** |
-| **Fidelity Investments** | Software Engineer - Leap | Westlake, TX; Durham, NC +1 more | Aug&nbsp;2026 | **[Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/October-2027---Leap-Software-Engineer_2133884)** |
-| **General Dynamics Mission Systems** | Software Engineer - Entry Level | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false)** |
-| **TikTok** | Graduate Software Engineer - TikTok Search Data Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7675829388634392837)** |
-| **TikTok** | Research Scientist/Software Engineer - Neural Graphics and World Models | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668854153882011957)** |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
-| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
 | **SpaceX** | Software Engineer New Grad - Software - Application Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002)** |
 | **CACI** | Entry Level Software Engineer | Annapolis Junction, MD | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **Diesel Laptops** | Software Engineer | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833)** |

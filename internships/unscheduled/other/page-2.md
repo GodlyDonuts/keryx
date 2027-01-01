@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **800 open roles** · newest first
+[← All listings](../../../README.md) · **798 open roles** · newest first
 
-[All](../../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 77 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,936 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 838 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,7 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViLiving/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatGrayhawk/job/39985)** |
 | **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TidePointe/job/39985)** |
@@ -286,7 +285,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Snap** | Research Intern 2027 | Bellevue, Washington | — | **[Apply](https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689)** |
 | **State of North Carolina** | Bentonville Battlefield Research Library Intern | Johnston County, NC | — | **[Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Bentonville-Battlefield-Research-Library-Intern_JR-129696)** |
 | **SWBC** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-3)** |
-| **Swivel** | Integration Analyst Intern | San Antonio, TX | — | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |
 | **Tencent** | Game Research & Development Intern, Engine Research | US-California-Los Angeles | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1)** |
 | **Tencent** | Game Research & Development Intern, Engine Research | US-Washington-Bellevue | — | **[Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1)** |
 | **The Aerospace Corporation** | 2027 Explosives Systems Graduate Intern | El Segundo, CA | — | **[Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303)** |

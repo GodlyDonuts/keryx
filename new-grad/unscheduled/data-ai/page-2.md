@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **537 open roles** · newest first
+[← All listings](../../../README.md) · **532 open roles** · newest first
 
-[All](../../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 837 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 827 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,11 +10,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Olsson** | Entry-Level Civil Engineer - Data Center | Des Moines, IA; Lincoln, NE +2 more | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5275707008)** |
-| **Pennsylvania State University** | Data Extraction Programming | State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Data-Extraction-Programming_REQ_0000075672-1)** |
-| **Snowflake** | AI Research Scientist, New Grad – Agents & Reinforcement Learning | US-WA-Bellevue | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698)** |
-| **Kinetik** | Financial Systems & Analytics Analyst | Houston, TX | Jun&nbsp;2026 | **[Apply](https://jobs.dayforcehcm.com/en-US/kinetik/CANDIDATEPORTAL/jobs/1941)** |
-| **TikTok** | Data Knowledge System Research Scientist Graduate - Data Platform-Global Live | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7628363726332102965)** |
 | **TikTok** | Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program | San Jose, CA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629234781608724741)** |
 | **Equifax** | Data & Analytics Rotational Development Program Associate | Alpharetta, GA | Jun&nbsp;2026 | **[Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/D-A-Rotational-Development-Program-Associate_J00171083)** |
 | **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |

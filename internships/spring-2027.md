@@ -2,13 +2,14 @@
 
 [← All listings](../README.md) · **338 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 41 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 54
+**All** &nbsp;·&nbsp; [💻 Software & IT](spring-2027/software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](spring-2027/data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](spring-2027/hardware.md) 41 &nbsp;·&nbsp; [⚙️ Other engineering](spring-2027/engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](spring-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](spring-2027/product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](spring-2027/other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Advanced Energy** | Intern - Mechanical Engineer - Spring 2027 | Fort Collins, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b4b998a4d453428b015be?utm_campaign=1048&utm_source=git) |
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa?utm_campaign=1048&utm_source=git) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-Op - Spring 2027 - Indefinite Work Authorization Required | New Bremen, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af8633042ae65e2c8f3cdf1?utm_campaign=1066&utm_source=git) |
 | **Teradyne** | Design Engineer Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1462022500/?ats=successfactors)** |
 | **Doctors Without Borders/Médecins Sans Frontières - USA** | Social Media for Science Intern | Washington, District of Columbia | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/msfcareers/jobs/5518942008)** |
@@ -55,6 +56,7 @@
 | **FORTÉ** | Field Engineering and Integration Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Minneapolis, MN | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4559259009)** |
 | **FORTÉ** | Project Management Intern<br><sub>🎓 Graduating Spring 2026–Spring 2027 (stated)</sub> | Boston, MA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/forte-us/jobs/4558747009)** |
 | **Idaho National Laboratory** | Linux System & Cloud Administrator Intern- Spring 2027 | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450)** |
+| **Idaho National Laboratory** | Linux System & Cloud Administrator Intern- Spring 2027 | Idaho Falls, ID | Dec&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2450)** |
 | **SharkNinja** | Spring 2027: Social Content Studio Co-op (January to June)<br><sub>🎓 Current students (stated)</sub> | CA - Irvine | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733336006)** |
 | **Vertiv** | Electrical Engineering Intern (Spring/Winter 2027)<br><sub>🎓 Current students (stated)</sub> | United States | Dec&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044)** |
 | **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)** |
@@ -90,7 +92,6 @@
 | **Uhaul** | Software Development Intern | Phoenix, AZ | Dec&nbsp;2026 | **[Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023)** |
 | **Varda Space** | Structures Engineering Internship - Spring 2027<br><sub>🎓 Current students (required)</sub> | El Segundo, California | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003)** |
 | **WSP** | Structural Engineering Co-op - Spring 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Boston, MA | Dec&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100138)** |
-| **Advanced Energy** | Firmware Engineer Intern | Fort Collins, CO | Dec&nbsp;2026 | **[Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)** |
 | **Bosch** | Manufacturing Engineering/Operations Co-op - Spring 2027 | Pineville, NC | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165317827)** |
 | **Rescale** | Intern - Agentic AI Solutions<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)** |
 | **Rescale** | Intern - HPC Engineer, Services<br><sub>🎓 Expected Spring 2027 graduation (stated)</sub> | Remote (United States) | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a)** |
@@ -278,7 +279,6 @@
 | **Johnson & Johnson** | Data Science Co-op - Spring 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Data-Science-Co-Op--Spring-2027_R-095743)** |
 | **Tesla** | AI Hardware Physical Design Engineer Intern - AI Hardware | Palo Alto, CA; Austin, TX +1 more | Aug&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/281233)** |
 | **Bosch** | Spring 2027 Key User - Supply Chain / Computer Science - Co-op | Summerville, SC | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145511458)** |
-| **Freeform** | Mechanical Engineering Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7921114003)** |
 | **RTX** | Software Engineer Intern - Spring 2027 | Melbourne, FL | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Software-Engineering-Intern--Spring-2027-_01864146)** |
 | **The Nuclear Company** | AI Applied Research Intern<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | Washington, DC | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391888008)** |
 | **Medpace** | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://careers.medpace.com/jobs/12921?icims=1)** |

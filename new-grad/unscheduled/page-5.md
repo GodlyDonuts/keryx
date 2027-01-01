@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,917 open roles** · newest first
+[← All listings](../../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,20 +10,6 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **TikTok** | Software Engineer Graduate - Ads Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673409179353139461)** |
-| **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674252889246005)** |
-| **TikTok** | Software Engineer Graduate - Media Engine | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673667938889009461)** |
-| **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
-| **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
-| **zaimler** | Software Engineer - Query Engine | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
-| **Accenture** | Software Engineering Associate | Arlington County, Arlington, VA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961)** |
-| **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673268418623293749/detail)** |
-| **ByteDance** | Research Scientist Graduate - Seed AI Foundation Model Infrastructure - PhD | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673264681083898165/detail)** |
-| **CACI** | IT Data Specialist | Washington, DC | Aug&nbsp;2026 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/IT-Data-Specialist---Entry-Level_330605)** |
-| **Dunn Solutions Group** | Big Data BI Consultant | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88312432)** |
-| **Dunn Solutions Group** | Java Developer | Minneapolis, MN | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88657218)** |
-| **Dunn Solutions Group** | Java Developer | Raleigh, NC | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88657168)** |
 | **Dunn Solutions Group** | Java Developer | Skokie, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88312248)** |
 | **Pennsylvania State University** | Software Research and Development Engineer - Applied Research Laboratory | State College, PA | Aug&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Research-and-Development-Engineer_REQ_0000080402-2)** |
 | **PHIHONG USA** | Firmware Engineer | Bohemia, NY | Aug&nbsp;2026 | **[Apply](https://phihong.bamboohr.com/careers/446/)** |
@@ -510,5 +496,19 @@ Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Globus Medical** | Associate Product Manager | Audubon, PA | Jun&nbsp;2026 | **[Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Product-Manager_JR105815)** |
 | **Hewlett Packard Enterprise** | Research Engineer | Milpitas, CA | Jun&nbsp;2026 | **[Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781)** |
 | **Micron Technology** | Memory Design Engineer New Grad - HBM | Richardson, TX | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Memory-Design-Engineer--HBM_JR93183-1)** |
+| **Micron Technology** | New Grad Design Engineer - Semiconductor Design Engineer - DRAM Products Group | Boise, ID | Jun&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR89353)** |
+| **Pennsylvania State University** | Research Assistant | University Park, State College, PA | Jun&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant-Sivasubramaniam-Group_REQ_0000078962-2)** |
+| **PIMCO** | Quantitative Research Analyst - Client Solutions & Analytics | Newport Beach, CA | Jun&nbsp;2026 | **[Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Quantitative-Research-Analyst_R106236)** |
+| **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;2026 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
+| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
+| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
+| **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
+| **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
+| **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
+| **Innodata** | AI Content Specialist | Vermont | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266649009)** |
+| **Innodata** | Applied AI Analyst | Maryland | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266798009)** |
+| **Innodata** | Generative AI Associate | Mississippi | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266622009)** |
+| **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
+| **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
 
 Page 5 of 6 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) · [Older →](page-6.md)

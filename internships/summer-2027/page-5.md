@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,025 open roles** · newest first
+[← All listings](../../README.md) · **5,049 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Tevora** | Cybersecurity Internship Summer 2027 - Payments<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721)** |
-| **Tevora** | Cybersecurity Internship Summer 2027 - Solutions<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d)** |
 | **Tevora** | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c)** |
 | **Tevora** | Cybersecurity Internship Summer 2027 - Threat<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758)** |
 | **Tevora** | Cybersecurity Internship Summer2027 - Federal<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d)** |
@@ -218,7 +216,7 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Constellation Energy** | Data & Digital Transformation Intern - Geysers | Middletown, CA | Oct&nbsp;2026 | **[Apply](https://jobs.constellationenergy.com/jobs/140352?icims=1&lang=en-us)** |
 | **CVS Health** | Innovation & Technology Internship - Data Science - Summer 2027 (Graduate)<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038)** |
 | **CVS Health** | Innovation & Technology Internship - Data Science - Summer 2027 (Undergraduate)<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067)** |
-| **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Graduate<br><sub>🛂 No visa sponsorship</sub> | New York City, NY | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128)** |
+| **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Graduate<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128)** |
 | **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Undergrad<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Undergrad_R1081114)** |
 | **CVS Health** | Software Engineer Intern - Platform & Applications | Dallas, TX; Scottsdale, AZ +2 more | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193)** |
 | **DoorDash** | Drone Operations, Intern - Labs (Summer 2027)<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | San Francisco, CA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381)** |
@@ -510,5 +508,7 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Flight Controls Systems Intern (Summer 2027) - Onsite | US-IA-CEDAR RAPIDS-193 | Oct&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Controls-Systems-Intern--Summer-2027----Onsite_01871125)** |
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career | San Francisco, California | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003)** |
 | **Alcon** | Clinical Data Science Intern<br><sub>🛂 No visa sponsorship</sub> | Fort Worth, Texas | Oct&nbsp;2026 | **[Apply](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Clinical-Data-Science-Intern_R-2026-50204)** |
+| **Amazon** | Business Analyst Intern | Bellevue, WA | Oct&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027)** |
+| **Applied Materials** | Electrical Engineer Intern - Controls/PCB | Gloucester, MA | Oct&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658)** |
 
 Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-6.md)

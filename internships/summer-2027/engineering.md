@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **1,067 open roles** · newest first
+[← All listings](../../README.md) · **1,075 open roles** · newest first
 
-[All](../summer-2027.md) 5,025 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+[All](../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -11,29 +11,27 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Amrize** | Mining Engineering Intern (Summer 2027) | Canon City, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae8bff803f4a1104b255ea4?utm_campaign=1048&utm_source=git) |
+| **Aspen Technology** | Power System Engineering Intern - Digital Grid Management - Summer 2027 | Medina, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa9ccad10b1cd4f41607fd1?utm_campaign=1048&utm_source=git) |
+| **BAE Systems** | F-35 Program Quality Engineer Intern III, (Summer 2027) Nashua, NH | Nashua, NH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b072d202c2b1d2eebe12ac6?utm_campaign=1048&utm_source=git) |
+| **Charter Steel** | Casting Engineer Intern (Summer 2027) | Shawano, WI | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae23b39de23f466ec8c4310?utm_campaign=1048&utm_source=git) |
 | **HII** | 2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING | Pascagoula, MS | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b13299627e95e21ac717b30?utm_campaign=1048&utm_source=git) |
 | **Michael Baker International** | Civil Engineering Intern, Summer 2027 | Katy, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa992453387a3d9b67d59ad?utm_campaign=1048&utm_source=git) |
+| **Motorola Solutions** | Test Engineering Summer Internship 2027 | Greater Chicago Area | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b38ec5eb9f35750a9a814?utm_campaign=1048&utm_source=git) |
 | **Nissan Motor Corporation** | New Model Plastics BDM Engineer Intern - Summer 2027 - Smyrna, TN | Smyrna, TN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae0ec2ade23f466ec8ba4de?utm_campaign=1048&utm_source=git) |
 | **PAE** | Mechanical Engineer Internship Summer 2027 - Denver, CO | Denver, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aab7160c85610f4a4844b3c?utm_campaign=1048&utm_source=git) |
 | **PAE** | Plumbing Design Engineer Internship Summer 2027 - Los Angeles, CA | Los Angeles, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3455ed29124bfbce9bdd64?utm_campaign=1048&utm_source=git) |
 | **Sensata** | Mechanical Engineer Intern (Dynapower) - Summer 2027 | Dynapower South Burlington, VT | Jan&nbsp;1 | **[Apply](https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Dynapower-South-Burlington-VT/Mechanical-Engineer-Intern--Dynapower----Summer-2027_IRC98334)** |
 | **Sierra Space** | 2027 Summer Internship - Mechanical Engineering | Centennial, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aff1c1c72b9be368528e62e?utm_campaign=1048&utm_source=git) |
+| **Skanska** | Project Engineer Intern- Summer 2027 | Boston, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b043a4c4c822a415e66f421?utm_campaign=1048&utm_source=git) |
+| **STV** | Civil Engineering Intern - Summer 2027 | Waco, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae3c231d7424a2a828e2ae4?utm_campaign=1048&utm_source=git) |
+| **Textron** | 2027 Summer High School Intern - Engineering (Columbus, GA) | Columbus, GA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b374b326887318a209d294b?utm_campaign=1048&utm_source=git) |
 | **Textron** | 2027 Summer Intern - Engineering - AVR Partnership | Fort Worth, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3758f258d1f681241550d0?utm_campaign=1048&utm_source=git) |
 | **Textron Aviation** | 2027 Summer High School Intern - Engineering (Columbus, GA) | Columbus, GA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b375a794d43cd23618d0927?utm_campaign=1048&utm_source=git) |
 | **Ulteig** | Summer 2027 Civil Engineer Intern - Surface Transportation | Sioux Falls, SD | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa86c373a9f0a4fe6f19388?utm_campaign=1048&utm_source=git) |
 | **Ulteig** | Summer 2027 Transmission Civil- Structural Engineer Intern | Greenwood Village, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aab0d4476707040fb083da4?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Water Resources Engineering Intern - Summer 2027 | Brentwood, TN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae288af829a3bada1605c31?utm_campaign=1048&utm_source=git) |
 | **Amazon** | Quality Assurance Engineer, Summer US 2027 | Sunnyvale, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b0f62441878ab7c82035549?utm_campaign=1079&utm_source=git) |
-| **Atwell, LLC** | Civil Engineering Internship - Summer 2027 | Bonita Springs, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36de9158d1f681241541a2?utm_campaign=1048&utm_source=git) |
-| **City and County of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (… | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36b4a158d1f6812415372d?utm_campaign=1048&utm_source=git) |
 | **City of San Francisco** | San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (… | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017680366)** |
-| **Craig Hospital** | Rehab Engineering Tech Intern l Summer 2027 | Englewood, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36ef494d43cd23618cfc3b?utm_campaign=1048&utm_source=git) |
-| **Farnsworth Group, Inc.** | Civil Engineering Intern - Summer 2027 | Tinley Park, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ac6fe080e027c0f3b3b50b3?utm_campaign=1048&utm_source=git) |
-| **Farnsworth Group, Inc.** | Transportation Engineering Intern - Summer 2027 | Nashville, TN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ac6fe11d9621c5b283ab698?utm_campaign=1048&utm_source=git) |
-| **RVi Planning + Landscape Architecture** | Civil Engineering Internship - Summer 2027 | Fort Myers, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36bc0b58d1f681241538f7?utm_campaign=1048&utm_source=git) |
-| **RVi Planning + Landscape Architecture** | Civil Engineering Internship - Summer 2027 | Palm Beach Gardens, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36bbba58d1f681241538dd?utm_campaign=1048&utm_source=git) |
-| **RVi Planning + Landscape Architecture** | Civil Engineering Internship - Summer 2027 | Tampa, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36c0fddc2f7ffbf87d90c6?utm_campaign=1048&utm_source=git) |
-| **RVi Planning + Landscape Architecture** | Civil Engineering Internship - Summer 2027 | Bonita Springs, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36bbc7d5e448a481eb8abb?utm_campaign=1048&utm_source=git) |
 | **Synopsys** | Technical-Engineering Intern | Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://synopsys.avature.net/careers/JobDetail/20525)** |
 | **Synopsys** | Technical-Engineering Intern | Morrisville, NC | Dec&nbsp;2026 | **[Apply](https://synopsys.avature.net/careers/JobDetail/20046)** |
 | **TDW** | Engineering Intern - Summer 2027 | Tulsa, OK | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afc8ad47df9c4ceafebaf0d?utm_campaign=1079&utm_source=git) |
@@ -218,7 +216,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **SambaNova Systems** | DFT Engineer Intern | Austin, TX; San Jose, CA | Nov&nbsp;2026 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004)** |
 | **SambaNova Systems** | Physical Design Engineer Intern | Austin, TX; San Jose, CA | Nov&nbsp;2026 | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004)** |
 | **Stantec** | Mechanical Engineering Intern - Buildings (Summer 2027) | Seattle, WA | Nov&nbsp;2026 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026)** |
-| **Draper** | Simulation Engineer Intern | Cambridge, MA | Nov&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181)** |
+| **Draper** | Simulation Engineering Intern (Summer 2027) | Cambridge, MA | Nov&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181)** |
 | **Legrand** | Certification Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Canonsburg, PA | Nov&nbsp;2026 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1978)** |
 | **Northrop Grumman** | Digital Engineer Intern | Manhattan Beach, CA | Nov&nbsp;2026 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Digital-Engineer-Intern---Manhattan-Beach-CA_R10262090)** |
 | **Ralliant** | Applications Engineering Intern (Summer 2027) | Beaverton, OR | Nov&nbsp;2026 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11249)** |
@@ -321,7 +319,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **General Matter** | Summer 2027 Internship - Field Engineer<br><sub>🎓 Graduating Summer 2027 or later (required) · 🎓 Current students (required)</sub> | Paducah, Kentucky | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5473803008)** |
 | **Lumbermen's** | Industrial Engineer Internship | Byron Center, MI | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/lumbermens/jobs/5474347008)** |
 | **Novelis** | Automotive Engineering Co-op | Kennesaw, GA | Nov&nbsp;2026 | **[Apply](https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false)** |
-| **Draper** | Optics-Physics Sensor Engineer Intern | Cambridge, MA | Nov&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094)** |
+| **Draper** | Optics-Physics Sensor Engineering Intern (Summer 2027) | Cambridge, MA | Nov&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094)** |
 | **SharkNinja** | Summer 2027: Industrial Design Intern (May through August) | Needham, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | Tempe, AZ | Nov&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98655)** |
 | **WSP** | Structural Engineering Intern- Summer 2027<br><sub>🎓 Graduating Jan 2028 or later (required) · 🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98774)** |
@@ -510,5 +508,7 @@ Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [O
 | **WSP** | Traffic Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96595)** |
 | **Aalo Atomics** | Summer 2027 Mechanical Engineering Internship - Idaho Falls, ID | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://ats.rippling.com/aalo-atomics/jobs/638c7936-836b-499c-a3eb-30a0dd871ec6)** |
 | **Freeform** | Manufacturing Engineering Intern, CNC Machining (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Doylestown, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009)** |
+| **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Philadelphia, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009)** |
 
 Page 1 of 3 · **1** [2](engineering/page-2.md) [3](engineering/page-3.md) · [Older →](engineering/page-2.md)

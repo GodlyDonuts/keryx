@@ -1,8 +1,8 @@
 # 2026 new-grad roles: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **55 open roles** · newest first
+[← All listings](../../README.md) · **52 open roles** · newest first
 
-[All](../2026.md) 854 &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 31 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 388
+[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 34 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -30,7 +30,7 @@
 | **Shield** | Engineer II, Integration - New Grad - 6202 | Arlington, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b337fb5266ae79a6dd7fe25?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Ballast Research** | Engineer | Washington, DC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3233fd4eb7c84abddac9c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Infineon Technologies** | Graduate- Engineer Digital Design | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af78ae241166cab7564ca27?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af78af1d0eefb7d11b8d97a?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Infineon Technologies** | Graduate- Senior Engineer Digital Design | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af78aefe3d8d612bf4248ba?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Dev Sec Engineering Asc - Onsite in Orlando, Fl - | Orlando, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ac3c18a8ff3fb9b3bc81f98?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Engineering Aide Sr | Manassas, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afdb4680cde47528ec0db85?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Test Engineer Associate | Huntsville, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa1e2e72f936e4a53dae9ca?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -38,9 +38,6 @@
 | **BTI360** | UI React Engineer - Polygraph Required | Chantilly, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a50e5b48d7d3e6cf1cbd311?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Flexential** | Critical Infrastructure Engineer - Flexential Talent Community | Douglasville, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Marmon Foodservice Technologies** | Quality Assurance Engineer | Charlottesville, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af6686079862a378dcf3749?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **BAE Systems** | Entry Level Engineer, VERGE Mentoring Program | Endicott, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b10a80f3cc7346fb0b28e14?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Esri** | Product Engineer I – ArcGIS Pro Sharing Team | Redlands, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa0945aea127c3794698051?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Yardi** | Associate Quality Assurance Engineer | Cleveland, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad90717e4b94611ab851eab?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Cowboy Space** | Tooling Design Engineer (Early Career I) | Kent, Washington | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4)** |
 | **Cowboy Space** | Turbomachinery Engineer - Early Career | Kent, Washington | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48)** |
 | **Micron Technology** | New College Grad - Product Applications Engineer | Longmont-MAX- Office, CO | Dec&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/New-College-Grad---Product-Applications-Engineer_JR115693-1)** |

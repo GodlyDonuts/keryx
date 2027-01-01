@@ -1,8 +1,8 @@
 # Internships with no season listed: 🧭 Product & program
 
-[← All listings](../../README.md) · **77 open roles** · newest first
+[← All listings](../../README.md) · **78 open roles** · newest first
 
-[All](../unscheduled.md) 3,950 &nbsp;·&nbsp; [💻 Software & IT](software.md) 842 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 403 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 340 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,459 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 800
+[All](../unscheduled.md) 3,936 &nbsp;·&nbsp; [💻 Software & IT](software.md) 838 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 798
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@
 |---|---|---|---:|---|
 | **ASTM International** | Intern, Product Management | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3755dbd5e448a481eba212?utm_campaign=1047&utm_source=git) |
 | **Danaher** | Product Management Intern | Logan, UT | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1afb674bab701e690ca698?utm_campaign=1047&utm_source=git) |
+| **UMB Bank** | Data Product Management Intern | Kansas City, MO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1af60c1cfd1407e7fdf6c6?utm_campaign=1047&utm_source=git) |
 | **Oliver Healthcare Packaging** | Marketing Intern – Product Management (MBA) | Grand Rapids, MI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afdccfc0324c008a17e1153?utm_campaign=1047&utm_source=git) |
 | **Teradata** | Product Manager Intern - Agentic Developer Platform | United States | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36c9514d43cd23618cf658?utm_campaign=1047&utm_source=git) |
 | **DC Water** | 601012-087:Summer Intern, IT-Project Management<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2385)** |

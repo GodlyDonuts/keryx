@@ -2,12 +2,13 @@
 
 [← All listings](../../README.md) · **41 open roles** · newest first
 
-[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 107 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 106 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa?utm_campaign=1048&utm_source=git) |
 | **TSC** | Hardware Engineering Spring Intern | Plymouth, MA | Dec&nbsp;2026 | **[Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2)** |
 | **KiddeFenwal** | Embedded Software Engineering Co-op Intern | Ashland, MA | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44)** |
 | **STMicroelectronics** | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238)** |
@@ -17,7 +18,6 @@
 | **Ralliant** | Firmware Engineer Co-op | Solon, OH | Dec&nbsp;2026 | **[Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505)** |
 | **Legrand** | Electrical Engineering Intern (Part Time, Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Syracuse, NY | Dec&nbsp;2026 | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2139)** |
 | **UntilLabs** | Robotics & Software Intern | United States | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply)** |
-| **Advanced Energy** | Firmware Engineer Intern | Fort Collins, CO | Dec&nbsp;2026 | **[Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)** |
 | **Advanced Energy** | Firmware Engineer Intern | Eden Prairie, MN | Dec&nbsp;2026 | **[Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors)** |
 | **Rivian** | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Dec&nbsp;2026 | **[Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us)** |
 | **Commonwealth Fusion Systems** | Intern - Electrical Engineer - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Devens, MA | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747)** |

@@ -1,8 +1,8 @@
 # Spring 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **107 open roles** · newest first
+[← All listings](../../README.md) · **106 open roles** · newest first
 
-[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 62 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
+[All](../spring-2027.md) 338 &nbsp;·&nbsp; [💻 Software & IT](software.md) 63 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 59 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 41 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 14 &nbsp;·&nbsp; [🔬 Research & business](other.md) 54
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -90,7 +90,6 @@
 | **Hermeus** | Structures Engineering Intern - Spring/Fall 2027<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878)** |
 | **Draper** | Optics-Physics Sensor Engineering Co-op - Spring 2027 | Cambridge, MA | Aug&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884)** |
 | **Thea Energy** | Test Engineering Intern - Spring 2027<br><sub>🎓 Current students (stated)</sub> | Kearny, NJ | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/thea.energy/5912ba14-1003-4f4f-84f2-74f7155e49ad)** |
-| **Freeform** | Mechanical Engineering Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7921114003)** |
 | **Nexus Engineering Group** | Instrumentation & Controls Engineer Intern or Co-Op (Spring 2027)<br><sub>🎓 Current students (stated)</sub> | Maumee, OH | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/nexuse-group/0eff47b7-f4f4-4519-9016-5dc2b2470cf4)** |
 | **Phoenix Contact** | Manufacturing Co-Op - High School Students - Spring 2027 | Middletown, Pennsylvania | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/7817228003)** |
 | **Rendezvous Robotics** | Mechanical Engineering Intern (Spring 2027)<br><sub>🎓 Current students (required)</sub> | Golden, CO | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329123009)** |

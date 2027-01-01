@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,917 open roles** · newest first
+[← All listings](../README.md) · **2,878 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 457 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 679 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -18,7 +18,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Clever Devices** | Associate – Product Management | Woodbury, NY | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8470f6a-8e49-4f4f-816d-03db54cb3eac&jobId=9201324960337_6&requisitionId=9201324960337_6)** |
 | **Fortinet** | Early Careers: Applied AI Engineer | Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587)** |
 | **Google** | Silicon Digital Design Engineer | San Jose, CA; Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://www.google.com/about/careers/applications/jobs/results/139167400032379590)** |
-| **Manulife Financial** | Associate Data Scientist | Boston, MA; Toronto, ON | Dec&nbsp;2026 | **[Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2)** |
 | **Northwestern Mutual** | Data Engineer 1 | Milwaukee, WI | Dec&nbsp;2026 | **[Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1)** |
 | **Red Hawk Technologies** | Entry Level AI Engineer | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer)** |
 | **SpaceX** | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/9003982002)** |
@@ -251,7 +250,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Lockheed Martin** | AI Machine Learning Engineering Asc - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304546)** |
 | **Lockheed Martin** | Artificial Intelligence Machine Learning Engineering – Early Career - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304747)** |
 | **Lockheed Martin** | Component Engineer Associate | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477701621)** |
-| **Lockheed Martin** | Data Analyst Early Career | Fort Worth, TX | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012766)** |
 | **Lockheed Martin** | DevSecOps Software Engineer - RMS Core | Mt Laurel Township, NJ | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476521323)** |
 | **Lockheed Martin** | Early Career Software Engineer - F35 Displays Applications | Fort Worth, TX | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476225665)** |
 | **Lockheed Martin** | Electrical Engineer Early Career - RMS Core | Owego, NY | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477784508)** |
@@ -265,8 +263,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Lockheed Martin** | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901)** |
 | **Lockheed Martin** | Software Engineer - RMS Core | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490)** |
 | **Lockheed Martin** | Software Engineer – Early Career - Space | Littleton, CO | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815)** |
-| **Lockheed Martin** | Software Engineer – Early Career - Space | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413298)** |
-| **Lockheed Martin** | Software Engineer – Early Career - Space | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305)** |
 | **Lockheed Martin** | Sustainment Engineer | Owego, NY | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996476188280)** |
 | **Lockheed Martin** | System Integration and Test Associate Engineer | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477828957)** |
 | **Lockheed Martin** | Systems Integration & Test Engineer | Chelmsford, MA | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477757847)** |
@@ -282,7 +278,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Stanford University** | Predoctoral Research Fellow | Stanford, CA | Dec&nbsp;2026 | **[Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190)** |
 | **Stanford University** | Research Data Analyst | Washington, DC; Stanford, CA | Dec&nbsp;2026 | **[Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819)** |
 | **Sterling Computers** | Backend ML Engineer | North Sioux City, SD | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1)** |
-| **The Manitowoc Company** | Software Engineer 1 | Shady Grove, PA | Dec&nbsp;2026 | **[Apply](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369)** |
 | **Ultium Cells** | Vision Systems Engineer | Warren, OH | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35)** |
 | **University of Arizona** | Research Analyst - Radiology & Imaging Sci | Tucson, AZ | Dec&nbsp;2026 | **[Apply](https://arizona.csod.com/ux/ats/careersite/4/requisition/27242/application?c=arizona)** |
 | **University of Redlands** | Data Analyst - Inland Empire Mental Health Training & Integration Center | Redlands, CA | Dec&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c)** |
@@ -343,7 +338,6 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Seagate Technology** | Senior Engineer - Materials Science & Machine Learning | Fremont, CA | Dec&nbsp;2026 | **[Apply](https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-%28Early-Career%29-CA-94536/1451764500/?ats=successfactors)** |
 | **Seagate Technology** | Test Infrastructure Software Engineer | Shakopee, MN; Longmont, CO | Dec&nbsp;2026 | **[Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/?ats=successfactors)** |
 | **Walmart** | Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635)** |
-| **Zendrop** | AI-First Fullstack Developer – Early Career | West Palm Beach, FL | Dec&nbsp;2026 | **[Apply](https://zendrop.bamboohr.com/careers/53/)** |
 | **AECOM** | Entry-Level Civil Engineer | Columbia, SC | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000168317409)** |
 | **Alloy Partners** | Software Engineer - Digital Health & AI | Atlanta, GA | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply)** |
 | **BGE, Inc** | HOUSTON - Structural Engineering - Transportation, New Grad | 10777 Westheimer Road; Suite 400 +2 more | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517422008)** |
@@ -510,5 +504,11 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Trimble** | AI Agentic Software Engineer | Westminster, CO | Dec&nbsp;2026 | **[Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806)** |
 | **Accenture** | AI Native Engineer - Technology | Boston, MA; Seattle, WA +11 more | Dec&nbsp;2026 | **[Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691)** |
 | **Actfore** | Junior Data Scientist | Reston, VA | Dec&nbsp;2026 | **[Apply](https://actfore.bamboohr.com/careers/58/)** |
+| **AECOM** | Entry-Level Civil Engineer | Greenville, SC | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000167291304)** |
+| **AMD** | SoC Emulation & Prototyping Engineer | California | Dec&nbsp;2026 | **[Apply](https://careers.amd.com/jobs/107445?icims=1&lang=en-us)** |
+| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713)** |
+| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710)** |
+| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709)** |
+| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

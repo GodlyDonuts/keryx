@@ -1,8 +1,8 @@
 # Winter 2027 internships
 
-[← All listings](../README.md) · **93 open roles** · newest first
+[← All listings](../README.md) · **92 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 36 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
+**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 35 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 15 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,7 +15,6 @@
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;2026 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **IBM** | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Dec&nbsp;2026 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434)** |
 | **Engelhart** | NA Power & Gas Research Internship | Houston, Texas | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545)** |
-| **Novonesis** | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Dec&nbsp;2026 | **[Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212)** |
 | **Vertiv** | AI Intern (January 2027) | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061)** |
 | **Airbus** | Data Analyst Intern - Support & Services | Grand Prairie, TX | Dec&nbsp;2026 | **[Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376)** |
 | **Winklevoss Capital** | Software Engineering Intern (Winter 2027)<br><sub>🎓 Current students (stated)</sub> | New York City | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58)** |

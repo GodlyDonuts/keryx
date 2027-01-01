@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,025 open roles** · newest first
+[← All listings](../../README.md) · **5,049 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,516 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](other.md) 721
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 6 of 11 · [← Newer](page-5.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Amazon** | Business Analyst Intern | Bellevue, WA | Oct&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027)** |
-| **Applied Materials** | Electrical Engineer Intern - Controls/PCB | Gloucester, MA | Oct&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658)** |
 | **Coinbase** | Forward Deployed Engineer Intern (HR Technology)<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Oct&nbsp;2026 | **[Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510)** |
 | **General Motors** | AI Research Intern - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146)** |
 | **General Motors** | Data Scaling Intern - Data Scaling - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132)** |
@@ -25,7 +23,7 @@ Page 6 of 11 · [← Newer](page-5.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Stantec** | Mining Engineering Intern - Energy & Resources (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Phoenix, AZ | Oct&nbsp;2026 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008018)** |
 | **TikTok** | Creative Product Manager Intern - Multiple Teams | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7693732178706974981)** |
 | **TikTok** | Creative Product Operations Intern - Multiple Teams | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7693727532178229509)** |
-| **Vertiv** | Energy Storage Product Management Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
+| **Vertiv** | Energy Storage Product Management Intern<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Oct&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379)** |
 | **Vertiv** | Procurement Intern - Infrastructure Solutions (Summer 2027)<br><sub>🎓 Graduating 2027–May 2028 (stated)</sub> | Greenville, SC | Oct&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203)** |
 | **Workday** | Cybersecurity Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | USA, CA, Pleasanton | Oct&nbsp;2026 | **[Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Cybersecurity-Engineer-Intern_JR-0110809)** |
 | **Workday** | Machine Learning Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | USA, CA, Pleasanton | Oct&nbsp;2026 | **[Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Machine-Learning-Engineer-Intern_JR-0110812)** |
@@ -488,7 +486,9 @@ Page 6 of 11 · [← Newer](page-5.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Astranis** | Software Engineer Backend Intern (Summer 2027)<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | San Francisco, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4705214006)** |
 | **ByteDance** | Product Management Project Intern - Global Payment | San Jose, CA | Sep&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7686394581777631541/detail)** |
 | **CACI** | Software Engineering Intern - Summer 2027 | Sterling, VA | Sep&nbsp;2026 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Software-Engineering-Intern---Summer-2027_332386)** |
+| **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2092)** |
 | **Idaho National Laboratory** | Computer Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2092)** |
+| **Idaho National Laboratory** | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2093)** |
 | **Idaho National Laboratory** | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093)** |
 | **Johnson & Johnson** | Project Delivery Digital Engineering & Property Services Co-op | New Brunswick, NJ | Sep&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Project-Delivery-Digital-Engineering---Property-Services-Co-Op_R-096717)** |
 | **Leidos** | Software Developer Intern<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00192858)** |

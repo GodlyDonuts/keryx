@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **679 open roles** · newest first
+[← All listings](../../../README.md) · **677 open roles** · newest first
 
-[All](../../unscheduled.md) 2,917 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 457 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 435 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Cerebras** | Kernel Engineer New Grad | Canada | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true)** |
 | **Rantec Power Systems Inc** | PCB Design Engineer | Baywood-Los Osos, CA | Jul&nbsp;2026 | **[Apply](https://rantecpowersystemsinc.applytojob.com/apply/nMOXhYH0yo/PCB-Design-Engineer)** |
 | **SRI International** | Test Engineer 1 | Princeton, NJ | Jul&nbsp;2026 | **[Apply](https://careers-sri.icims.com/jobs/6439/job?mobile=true&needsRedirect=false)** |
 | **Dome Systems Inc** | Product Engineer | Redwood City, CA | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/dome-systems-inc/573303b2-efe1-409d-bf58-968a6a2f82a0/application?embed=true)** |
@@ -71,9 +72,6 @@ Page 2 of 2 · [← Newer](../engineering.md) · [1](../engineering.md) **2**
 | **Astera Labs** | Serdes Failure Analysis Engineer | San Jose, CA | May&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4695147005)** |
 | **NVIDIA** | DFT Engineer – New College Grad | Santa Clara, CA | May&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/DFT-Engineer---New-College-Grad_JR2016865)** |
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;2026 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
-| **Apple** | Formal Verification Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657422)** |
-| **Apple** | Integration Engineer | Santa Clara, CA | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657280)** |
-| **Apple** | STA Engineer | Austin, TX | May&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200656987)** |
 | **Olsson** | Entry-level Civil Engineer - Site Design/Municipal | Grand Island, NE; Kearney, NE +3 more | Sep&nbsp;2025 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/4934474008)** |
 | **Eastern Research Group** | Entry Level Engineers/Scientists/Chemists/Technicians | Research Triangle Park, NC | Sep&nbsp;2024 | **[Apply](https://jobs.lever.co/erg/e1c34ead-a5f9-4d6d-b686-7d347f2051ae)** |
 | **STEM Xpert** | Entry Level OPT Position - Manufacturing Engineer/Production Engineer/Automotive Engineer | Troy, OH | Aug&nbsp;2017 | **[Apply](https://jobs.smartrecruiters.com/StemXpert1/743999658345753)** |

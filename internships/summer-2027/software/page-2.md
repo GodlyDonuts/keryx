@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,516 open roles** · newest first
+[← All listings](../../../README.md) · **1,521 open roles** · newest first
 
-[All](../../summer-2027.md) 5,025 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 985 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 467 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,067 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 178 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 721
+[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 722
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Infleqtion** | Summer 2027 Internship - Quantum Software (QSW) | Chicago, Illinois | Oct&nbsp;2026 | **[Apply](https://apply.workable.com/coldquanta/j/EB77DE8198/)** |
-| **Nintendo** | Software Engineer Intern - Audio | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4470048009)** |
-| **Nintendo** | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4471972009)** |
 | **Nintendo** | Software Engineer Intern - CPU Profiler | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4469762009)** |
 | **Nintendo** | Software Engineer Intern - Platform Security | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4469778009)** |
 | **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | Oct&nbsp;2026 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1)** |
@@ -58,7 +55,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Allstate Insurance Company** | Arity - Software Engineer Intern<br><sub>🛂 No visa sponsorship</sub> | USA - NC (Remote) | Oct&nbsp;2026 | **[Apply](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---NC-Remote/Arity---Software-Engineer-Intern_R36266)** |
 | **CVS Health** | Innovation & Technology Internship - Data Science - Summer 2027 (Graduate)<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038)** |
 | **CVS Health** | Innovation & Technology Internship - Data Science - Summer 2027 (Undergraduate)<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067)** |
-| **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Graduate<br><sub>🛂 No visa sponsorship</sub> | New York City, NY | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128)** |
+| **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Graduate<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128)** |
 | **CVS Health** | Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Undergrad<br><sub>🛂 No visa sponsorship</sub> | NY - New York | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Undergrad_R1081114)** |
 | **CVS Health** | Software Engineer Intern - Platform & Applications | Dallas, TX; Scottsdale, AZ +2 more | Oct&nbsp;2026 | **[Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Cyber Security (Spring & Summer 2027) | Parsippany, NJ | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009)** |
@@ -317,6 +314,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Amazon** | Security Engineer Internship – 2027 (US) | Seattle, Washington | Sep&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us)** |
 | **Astranis** | Software Engineer Backend Intern (Summer 2027)<br><sub>🎓 Current students (stated) · 🇺🇸 US citizens only</sub> | San Francisco, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/astranis/jobs/4705214006)** |
 | **CACI** | Software Engineering Intern - Summer 2027 | Sterling, VA | Sep&nbsp;2026 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Software-Engineering-Intern---Summer-2027_332386)** |
+| **Idaho National Laboratory** | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2093)** |
 | **Idaho National Laboratory** | Cyber Security Research Intern - Summer 2027 | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093)** |
 | **Leidos** | Software Developer Intern<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00192858)** |
 | **Northrop Grumman** | Cyber Software Engineer Intern<br><sub>🇺🇸 US citizens only</sub> | Tampa, FL | Sep&nbsp;2026 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Tampa/XMLNAME-2027-Cyber-Software-Engineer-Intern---Tampa-FL_R10249530)** |
@@ -389,8 +387,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **APEX Analytix** | Automation Developer Intern | Greensboro, NC | Sep&nbsp;2026 | **[Apply](https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7)** |
 | **CAI** | Cybersecurity Analyst Intern | California | Sep&nbsp;2026 | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/California/Cybersecurity-Analyst-Intern_R8488)** |
 | **CAI** | Software Developer Intern | Pennsylvania | Sep&nbsp;2026 | **[Apply](https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Software-Developer-Intern_R8462)** |
-| **General Dynamics Information Technology** | Software Development Intern | Falls Church, VA | Sep&nbsp;2026 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406)** |
-| **HF Sinclair** | IT Data Analytics Intern | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors)** |
+| **General Dynamics Information Technology** | Summer 2027 Software Development Internship | USA VA Falls Church | Sep&nbsp;2026 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406)** |
 | **Inmar Intelligence** | Software Engineering Intern | Winston-Salem, NC | Sep&nbsp;2026 | **[Apply](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)** |
 | **Lunar Outpost** | Ground Software Engineering Intern - Summer 2027 | Golden, Colorado | Sep&nbsp;2026 | **[Apply](https://lunaroutpost.bamboohr.com/careers/398/)** |
 | **Northrop Grumman** | 2027 Cyber Software Engineer Intern - Cincinnati OH<br><sub>🇺🇸 US citizens only</sub> | United States-Ohio-Cincinnati | Sep&nbsp;2026 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Cincinnati/XMLNAME-2027-Cyber-Software-Engineer-Intern---Cincinnati-OH_R10249186)** |
@@ -510,5 +507,8 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Booz Allen** | University - 2027 Summer Games Cyber Security Intern - Honolulu, HI<br><sub>🇺🇸 US citizens only</sub> | Honolulu, HI | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411)** |
 | **Booz Allen** | University - 2027 Summer Games Cyber Security Intern - Huntsville, AL<br><sub>🇺🇸 US citizens only</sub> | Huntsville, AL | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Cyber-Security-Intern---Huntsville--AL_R0248412)** |
 | **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Software-Developer-Intern---Annapolis-Junction--MD_R0248403)** |
+| **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Ft. Walton Beach, FL<br><sub>🇺🇸 US citizens only</sub> | Fort Walton Beach, FL | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Software-Developer-Intern---Ft-Walton-Beach--FL_R0248404)** |
+| **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Honolulu, HI<br><sub>🇺🇸 US citizens only</sub> | Honolulu, HI | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393)** |
+| **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Huntsville, AL<br><sub>🇺🇸 US citizens only</sub> | Huntsville, AL | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394)** |
 
 Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) [4](page-4.md) · [Older →](page-3.md)

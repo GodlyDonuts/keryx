@@ -1202,7 +1202,7 @@
       "boards": [],
       "company": "PACCAR",
       "key": "04c34b795b267f43cbee8179",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.paccar.com/"
     },
@@ -2995,6 +2995,13 @@
       "key": "0c1f0458f056f58f8e195ad0",
       "last_scanned": "2026-12-16",
       "url": "https://www.golden1.com/"
+    },
+    {
+      "company": "David McDavid Automotive Group",
+      "error": "public request failed for https://www.mcdavid.com/: HTTP Error 403: Forbidden",
+      "key": "0c247da228b1e559e7b7254a",
+      "last_scanned": "2027-01-01",
+      "url": "https://www.mcdavid.com/"
     },
     {
       "company": "SimpliSafe",
@@ -5064,7 +5071,7 @@
       "boards": [],
       "company": "Ascend Learning",
       "key": "144a2b991e5b3353c37376aa",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.ascendlearning.com/"
     },
@@ -7874,7 +7881,7 @@
       "boards": [],
       "company": "LeoLabs",
       "key": "1f28333300df1aae557f19ce",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.leolabs.space/"
     },
@@ -7979,7 +7986,7 @@
       "boards": [],
       "company": "Carta Healthcare",
       "key": "1f713b63ae05beb5dbcd3c15",
-      "last_scanned": "2026-12-20",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.carta.healthcare/"
     },
@@ -10046,7 +10053,7 @@
       "boards": [],
       "company": "Vermeer Corporation",
       "key": "27cf12f1f087e446088a0f16",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://borestore.com/"
     },
@@ -11579,7 +11586,7 @@
       "company": "Ocean Spray Cranberries",
       "error": "public response exceeded 3145728 bytes",
       "key": "2d5fe9fb195b1f3a6819e22e",
-      "last_scanned": "2026-10-28",
+      "last_scanned": "2027-01-01",
       "url": "https://www.oceanspray.com/"
     },
     {
@@ -12739,7 +12746,7 @@
       "company": "Hays Electrical Services",
       "error": "Invalid IPv6 URL",
       "key": "30ffb6acf2a645d44c3b6372",
-      "last_scanned": "2026-12-17",
+      "last_scanned": "2027-01-01",
       "url": "https://www.hayselectrical.com/"
     },
     {
@@ -14717,7 +14724,7 @@
       ],
       "company": "Charter Steel",
       "key": "385299934be93f94321c3e84",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.chartersteel.com/"
     },
@@ -16091,7 +16098,7 @@
       ],
       "company": "Truveta",
       "key": "3e371d1904db17ca04300022",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.truveta.com/"
     },
@@ -16263,7 +16270,7 @@
       "company": "Apogee Enterprises, Inc.",
       "error": "public request failed for https://www.apog.com/: HTTP Error 403: Forbidden",
       "key": "3ee3dc54fc740deb6b8628c3",
-      "last_scanned": "2026-11-02",
+      "last_scanned": "2027-01-01",
       "url": "https://www.apog.com/"
     },
     {
@@ -16395,7 +16402,7 @@
       "boards": [],
       "company": "Austin Brockenbrough & Associates, LLC",
       "key": "3f633d482be90703815c187b",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://brockenbrough.com/"
     },
@@ -19601,7 +19608,7 @@
       ],
       "company": "Amgen",
       "key": "4b3a4b9d8baf2ce7db9fd337",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.amgen.com/"
     },
@@ -25228,7 +25235,7 @@
       "boards": [],
       "company": "Mid-Continent Instruments and Avionics",
       "key": "60155ff4835c050ca09c423f",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://mcico.com/"
     },
@@ -27251,7 +27258,7 @@
       "boards": [],
       "company": "Design Ready Controls",
       "key": "67a07255d5e0631f094d48b1",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://designreadycontrols.com/"
     },
@@ -28722,7 +28729,7 @@
       "company": "Littelfuse",
       "error": "public request failed for https://www.littelfuse.com/: HTTP Error 403: Forbidden",
       "key": "6cffbf51787f841d31a22c00",
-      "last_scanned": "2026-12-28",
+      "last_scanned": "2027-01-01",
       "url": "https://www.littelfuse.com/"
     },
     {
@@ -30296,7 +30303,7 @@
       "boards": [],
       "company": "Victoria\u2019s Secret & Co.",
       "key": "73c7b4fb6494f0cb1ce250a5",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.victoriassecret.com/"
     },
@@ -31186,7 +31193,7 @@
       "boards": [],
       "company": "Hader Solutions",
       "key": "7726f297049a26f7c58c10eb",
-      "last_scanned": "2026-10-17",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.linkedin.com/company/109439043"
     },
@@ -35040,8 +35047,9 @@
     {
       "boards": [],
       "company": "STMicroelectronics",
+      "error": "public request failed for https://www.st.com/: The read operation timed out",
       "key": "85b10e90effac9ef17410d42",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.st.com/"
     },
@@ -36875,7 +36883,7 @@
       ],
       "company": "Element Biosciences",
       "key": "8c6f3f0db28afeb74b15aaf6",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.elementbiosciences.com/"
     },
@@ -37856,7 +37864,7 @@
       "company": "NYC Department of Environmental Protection (NYC DEP)",
       "error": "public request failed for https://www.nyc.gov/dep: HTTP Error 403: Forbidden",
       "key": "90aa5c5ac60cd675d4a911f3",
-      "last_scanned": "2026-12-05",
+      "last_scanned": "2027-01-01",
       "url": "https://nyc.gov/dep"
     },
     {
@@ -37928,7 +37936,7 @@
       "boards": [],
       "company": "Benesch",
       "key": "90db692358dce8ccf23709b5",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.benesch.com/"
     },
@@ -38032,7 +38040,7 @@
       "company": "Cadence",
       "error": "public request failed for https://www.cadence.com/: HTTP Error 403: Forbidden",
       "key": "9147379edce13e52e2f1e878",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2027-01-01",
       "url": "https://www.cadence.com/"
     },
     {
@@ -38468,7 +38476,7 @@
       "company": "Zoro.com",
       "error": "public request failed for https://www.zoro.com:443/: HTTP Error 403: Forbidden",
       "key": "92cac02590451a9f81388f82",
-      "last_scanned": "2026-12-31",
+      "last_scanned": "2027-01-01",
       "url": "https://zoro.com/"
     },
     {
@@ -41900,7 +41908,7 @@
       "company": "RTX",
       "error": "public request failed for https://rtx.com/: HTTP Error 403: Forbidden",
       "key": "9ffce8358b05b9e90aa3d2e1",
-      "last_scanned": "2026-12-31",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://rtx.com/"
     },
@@ -42887,7 +42895,7 @@
       "boards": [],
       "company": "Hatch",
       "key": "a351c040928902eb71b64a51",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.hatch.com/"
     },
@@ -43726,7 +43734,7 @@
       ],
       "company": "UMB Bank",
       "key": "a6520f2c4fa4f5e4dbc9a3c6",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.umb.com/"
     },
@@ -44487,7 +44495,7 @@
       "boards": [],
       "company": "Mercury Systems",
       "key": "a95c2772fff499d5e2740f8c",
-      "last_scanned": "2026-12-25",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.mrcy.com/"
     },
@@ -44625,7 +44633,7 @@
       ],
       "company": "Honeywell Technologies",
       "key": "a9d0ab3dbb5cf97602536917",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.honeywell.com/"
     },
@@ -47165,7 +47173,7 @@
       "boards": [],
       "company": "Prophet",
       "key": "b41dfa8b5da096615085026b",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.prophet.com/"
     },
@@ -48195,7 +48203,7 @@
       ],
       "company": "Aspen Technology",
       "key": "b7e4e136e231b90df835c757",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.aspentech.com/"
     },
@@ -48336,7 +48344,7 @@
       "boards": [],
       "company": "Tencent",
       "key": "b87ecd9e97ce2ca33d0eb9ac",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.tencent.com/"
     },
@@ -49547,7 +49555,7 @@
       ],
       "company": "FormFactor Inc.",
       "key": "bcec806a7194120c1761b7f3",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.formfactor.com/"
     },
@@ -52581,7 +52589,7 @@
       ],
       "company": "SCP Health",
       "key": "c876b828f44d8f32754b6a1e",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.scphealth.com/"
     },
@@ -57625,7 +57633,7 @@
       "company": "Ahold Delhaize USA",
       "error": "public request failed for https://www.adusa.com/: HTTP Error 403: Forbidden",
       "key": "da23f789b7f957919fb3d324",
-      "last_scanned": "2026-12-09",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.adusa.com/"
     },
@@ -57928,7 +57936,7 @@
       ],
       "company": "LOFT",
       "key": "db558387c4ec0207f93db43a",
-      "last_scanned": "2026-11-04",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.loft.com/"
     },
@@ -61521,7 +61529,7 @@
       ],
       "company": "NOV",
       "key": "e979de7095d4c0e7ec4292f6",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://www.nov.com/"
     },
@@ -61589,7 +61597,7 @@
       "boards": [],
       "company": "Empower",
       "key": "e9d1f10fdf9309fa4539ddb3",
-      "last_scanned": "2026-12-13",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 1,
       "url": "https://driveempower.com/"
     },
@@ -63198,7 +63206,7 @@
       "boards": [],
       "company": "Gauss Management Research & Engineering (GMRE Inc.)",
       "key": "ef1315e9d54ea3388a3cc5b9",
-      "last_scanned": "2026-12-11",
+      "last_scanned": "2027-01-01",
       "resolved_roles": 0,
       "url": "https://gmre-inc.com/"
     },
