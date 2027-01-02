@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **18 open roles** · newest first
 
-[All](../2027.md) 1,242 &nbsp;·&nbsp; [💻 Software & IT](software.md) 939 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 17 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 92 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 112 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
+[All](../2027.md) 1,211 &nbsp;·&nbsp; [💻 Software & IT](software.md) 919 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 12 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 86 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 112 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 21 &nbsp;·&nbsp; [🔬 Research & business](other.md) 43
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -16,7 +16,7 @@
 | **Graham Capital Management** | Trading Technology Software Developer | Norwalk, CT | Oct&nbsp;2026 | **[Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005)** |
 | **Belvedere Trading** | Quantitative Researcher - Entry Level 2027 | Chicago, Illinois | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68)** |
 | **Optiver** | Graduate Quantitative Researcher, PhD (2027 Start) | New York, NY | Oct&nbsp;2026 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/graduate-quantitative-researcher-phd-2027-start/)** |
-| **Voloridge** | Quantitative Developer - New University Graduate | Jupiter, FL | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009)** |
+| **Voloridge** | Quantitative Developer Grad | Jupiter, FL | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009)** |
 | **Old Mission** | Floor Trader - 2027 Graduate Program (February/August Start) | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161)** |
 | **Old Mission Capital** | Floor Trader - 2027 Graduate Program (August Start) | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://www.oldmissioncapital.com/careers/?gh_jid=7993756003)** |
 | **Old Mission** | Trading Production Engineer - 2027 Graduate Program | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/old-mission-capital/c15a04cc-696a-4463-aae4-6b73bcf07162)** |

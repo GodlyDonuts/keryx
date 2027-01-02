@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../README.md) · **2,878 open roles** · newest first
+[← All listings](../README.md) · **2,889 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](unscheduled/software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](unscheduled/data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](unscheduled/hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](unscheduled/engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](unscheduled/quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](unscheduled/product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](unscheduled/other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **JANSON** | Junior Data Analyst/Developer | Fort Cavazos, TX | Jan&nbsp;1 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768)** |
 | **Medical Mutual of Ohio** | Software Developer 1 | Brooklyn, OH | Jan&nbsp;1 | **[Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42)** |
 | **Amazon** | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX +2 more | Dec&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027)** |
 | **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Dec&nbsp;2026 | **[Apply](https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors)** |
@@ -509,6 +510,5 @@ Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](u
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713)** |
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710)** |
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709)** |
-| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714)** |
 
 Page 1 of 6 · **1** [2](unscheduled/page-2.md) [3](unscheduled/page-3.md) [4](unscheduled/page-4.md) [5](unscheduled/page-5.md) [6](unscheduled/page-6.md) · [Older →](unscheduled/page-2.md)

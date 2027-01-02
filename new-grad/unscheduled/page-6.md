@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,878 open roles** · newest first
+[← All listings](../../README.md) · **2,889 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,17 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Schweitzer Engineering Laboratories** | Electronics Test Engineer | Pullman, WA; Lewiston, ID | Jun&nbsp;2026 | **[Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677)** |
+| **Anduril** | Early Career Electrical Engineer | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007)** |
+| **Anduril** | Software Engineer | Boston, MA; Seattle, WA +3 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007)** |
+| **Emerald AI** | Distributed Systems Engineer - Backend/Distributed Systems | Boston, MA; Washington, DC +1 more | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true)** |
+| **iboss** | Full Stack Java Software Engineer | Washington, DC; Austin, TX +2 more | Jun&nbsp;2026 | **[Apply](https://jobs.jobvite.com/iboss/job/orvdAfwt?nl=1&nl=1&fr=false)** |
+| **Innodata** | AI Content Analyst | Utah | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266638009)** |
+| **Innodata** | AI Content Specialist | Vermont | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266649009)** |
+| **Innodata** | Applied AI Analyst | Maryland | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266798009)** |
+| **Innodata** | Generative AI Associate | Mississippi | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/innodatainc/jobs/4266622009)** |
+| **Mariana Minerals** | Machine Learning Engineer | Houston, TX; Ann Arbor, MI | Jun&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/marianaminerals/44c92dd6-55f2-4e44-9360-bf4676466dac/application)** |
+| **Quantiq** | Hardware Developer New Grad | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009)** |
 | **Quantiq** | Software Developer New Grad | Austin, TX | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009)** |
 | **Viridien** | Seismic Imaging Analyst | Houston, TX | Jun&nbsp;2026 | **[Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Seismic-Imaging-Analyst_JR101333-2)** |
 | **AQR Capital Management** | Portfolio Implementation Analyst - Stock Selection | Greenwich, CT | Jun&nbsp;2026 | **[Apply](https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183)** |
@@ -91,7 +102,6 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **MJH Life Sciences** | Associate Product Engineer | Remote in USA | May&nbsp;2026 | **[Apply](https://mjhlifesciences.wd1.myworkdayjobs.com/Careers/job/United-States/Associate-Product-Engineer_JR102409-1)** |
 | **Synergy ECP** | Software Engineer | Annapolis Junction, MD | May&nbsp;2026 | **[Apply](https://jobs.lever.co/synergyecp/9937b3dd-fa2f-40ae-995b-3a896a0e3bd9/apply)** |
 | **Figma** | Data Scientist, Core Data | New York, NY; San Francisco, CA | May&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004)** |
-| **Stripe** | Product Manager: New Grad Accelerator | San Francisco, New York City, Seattle | Mar&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=7737124)** |
 | **National Software Management** | Entry Level Business Analyst | Jersey City, NJ | Feb&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000108865343)** |
 | **Glide** | Full Stack Engineer - Early Career | New York City | Feb&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d)** |
 | **Cerebras** | CoDesign & NextGen - New College Grad | Sunnyvale, CA | Jan&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507)** |
@@ -228,6 +238,7 @@ Page 6 of 6 · [← Newer](page-5.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
 | **Beta Soft Systems** | Entry level Business Analyst | California City, CA | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83044399)** |
 | **Tech Tammina** | Quality Engineer - Entry Level | Morristown, TN | May&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/TecTammina/83059515)** |
+| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Amentum** | Early Career Mechanical Engineer | US-TN-Oak Ridge | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Jr-Level-Mechanical-Engineer----Hybrid-Remote-_R0159519)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171914-11)** |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | US-TX-Houston | — | **[Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Early-Career-Spaceflight-Hardware-Propulsion-Engineer_R0171918-12)** |

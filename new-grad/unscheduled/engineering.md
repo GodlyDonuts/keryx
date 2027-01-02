@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **677 open roles** · newest first
 
-[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,889 &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -396,7 +396,7 @@ Page 1 of 2 · **1** [2](engineering/page-2.md) · [Older →](engineering/page-
 | **Boeing** | Entry Level Test & Evaluation Engineer | Heath, OH | Oct&nbsp;2026 | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Heath-OH/Entry-Level-Test---Evaluation-Engineer_JR2026516099)** |
 | **Olsson** | Entry Level Civil Engineer (Rail Terminal/Intermodal) | Loveland, CO; Omaha, NE | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5442585008)** |
 | **AECOM** | Entry-Level Civil Engineer - Drainage/Stormwater Transportation | Tampa, FL | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153001694)** |
-| **Bot Auto** | Planning & Control Engineer, Early Career | Houston, TX | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
+| **Bot Auto** | Planning & Control Engineer – Early Career | Houston, TX | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5441694008)** |
 | **Langan Engineering & Environmental Services** | Entry-Level Civil Engineer | Fort Lauderdale, Florida | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009)** |
 | **AECOM** | Entry-Level Civil Engineer - Remediation - Hiring Event with AECOM - Raleigh | Raleigh, NC | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152763569)** |
 | **AECOM** | Entry-Level Engineer - Water - Hiring Event with AECOM – Boston, MA | Chelmsford, MA | Sep&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000152727409)** |

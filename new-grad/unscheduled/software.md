@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../README.md) · **827 open roles** · newest first
+[← All listings](../../README.md) · **831 open roles** · newest first
 
-[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,889 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **JANSON** | Junior Data Analyst/Developer | Fort Cavazos, TX | Jan&nbsp;1 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768)** |
 | **Medical Mutual of Ohio** | Software Developer 1 | Brooklyn, OH | Jan&nbsp;1 | **[Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42)** |
 | **Agiliti** | Associate Software Engineer | Eden Prairie, MN | Dec&nbsp;2026 | **[Apply](https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226)** |
 | **Loop** | AI Software Engineer New Grad | Chicago, IL | Dec&nbsp;2026 | **[Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16)** |
@@ -450,7 +451,6 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Gravitate** | Software Engineer Entry Level | Dallas, TX | Sep&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069)** |
 | **Pennsylvania State University** | Software Engineer - Multiple Teams | Reston, VA | Sep&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/R-D-Engineer--Software-Engineer_REQ_0000081569-2)** |
 | **Pennsylvania State University** | Software Engineer - Strategic Systems Operation Division | State College, PA | Sep&nbsp;2026 | **[Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer--Software-Engineer_REQ_0000081602-2)** |
-| **Perpay** | Software Engineer New Grad<br><sub>🎓 Expected 2027 graduation (stated) · 🎓 Current students (stated)</sub> | Philadelphia, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/perpay/jobs/4034578007)** |
 | **Virtual Technologies Group** | Web Developer - Front End | Washington, DC | Sep&nbsp;2026 | **[Apply](https://virtualtechnologygroupllc.applytojob.com/apply/7eGy8jc0JK/Web-Developer)** |
 | **Axos Bank** | Developer | San Diego, CA | Sep&nbsp;2026 | **[Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA---Data-Analyst_JR4770)** |
 | **General Dynamics Mission Systems** | Software Engineer | Dedham, MA | Sep&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/74819/job?mobile=true&needsRedirect=false)** |
@@ -464,6 +464,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **Castelion** | Flight Software Engineer | Torrance, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386832009)** |
 | **General Dynamics Mission Systems** | Software Engineer | Scottsdale, AZ | Sep&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/74823/job?mobile=true&needsRedirect=false)** |
 | **Aerotech** | Software Engineer - Enterprise Development | Pittsburgh, PA | Sep&nbsp;2026 | **[Apply](https://aerotech.applytojob.com/apply/K8ctztnPW6/Software-Engineer-Enterprise-Development)** |
+| **DoorDash** | Software Engineer 1 - Entry-Level<br><sub>🎓 Graduating Fall 2026–Summer 2027 (stated)</sub> | Seattle, WA; SF, LA +1 more | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709)** |
 | **Edgehog Trading** | Graduate Software Engineer | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://ats.rippling.com/edgehog-trading/jobs/0d6b0e5c-be84-4324-8ee3-b875504e01d8)** |
 | **Ernst & Young** | Artificial Intelligence Analyst - Tax Technology and Transformation - Artificial Intelligence | Dallas, TX, NYC | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/k-0h0FlaXImE-sESVrR35A?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **Ernst & Young** | Tax Analyst - Tax Technology and Transformation - Products | Dallas, TX, NYC | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/OkYiCxMUcwvD2VbChlun9Q?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
@@ -480,6 +481,7 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **InterSystems** | Software Engineer Rotational Program - Early Career | Boston, MA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/intersystems/jobs/7827894003)** |
 | **Johns Hopkins Applied Physics Laboratory** | Software Developer - Modeling, Simulation and Analysis Tool | Laurel, MD | Sep&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59599?icims=1)** |
 | **Johns Hopkins Applied Physics Laboratory** | Software Developer New Grad - Engagement Optimization | Laurel, MD | Sep&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/59510?icims=1)** |
+| **Stripe** | Software Engineer New Grad | Seattle; WA +2 more | Sep&nbsp;2026 | **[Apply](https://stripe.com/jobs/search?gh_jid=8128744)** |
 | **Travelers** | Engineering Development Program - Software Engineering | Cockeysville, MD; Hartford, CT +2 more | Sep&nbsp;2026 | **[Apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Engineering-Development-Program--EDP----Software-Engineering_R-52271)** |
 | **Framatome** | Computer Science Engineer 1 - Early Careers | Lynchburg, VA | Aug&nbsp;2026 | **[Apply](https://careers-framatome.icims.com/jobs/3320/job?mobile=true&needsRedirect=false)** |
 | **Framatome** | Computer Science Engineer 1 - Richland | Richland, WA | Aug&nbsp;2026 | **[Apply](https://careers-framatome.icims.com/jobs/3321/job?mobile=true&needsRedirect=false)** |
@@ -508,7 +510,5 @@ Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)
 | **General Dynamics Mission Systems** | Software Engineer - Entry Level | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false)** |
 | **TikTok** | Graduate Software Engineer - TikTok Search Data Infra | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7675829388634392837)** |
 | **TikTok** | Research Scientist/Software Engineer - Neural Graphics and World Models | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668854153882011957)** |
-| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
-| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
 
 Page 1 of 2 · **1** [2](software/page-2.md) · [Older →](software/page-2.md)

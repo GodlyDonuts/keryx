@@ -1,16 +1,16 @@
 # Summer 2027 internships: 📈 Quant & trading
 
-[← All listings](../../README.md) · **91 open roles** · newest first
+[← All listings](../../README.md) · **90 open roles** · newest first
 
-[All](../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
+[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Engelhart** | Quantitative Research Internship | Houston, Texas | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059)** |
+| **Engelhart** | Quantitative Research Intern | Houston, TX | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059)** |
 | **Energy Transfer Partners** | Commodity Trading Analyst Intern | Overland Park, KS | Dec&nbsp;2026 | **[Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Overland-Park-Kansas/Intern---Commodity-Trading-Analyst_JR_2610003520)** |
-| **Schonfeld** | Quantitative Research Intern<br><sub>🎓 Current students (stated)</sub> | Greenwich, CT | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386)** |
+| **Schonfeld** | 2027 Quantitative Research Intern<br><sub>🎓 Current students (stated)</sub> | Greenwich, Connecticut | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386)** |
 | **KBRA** | 2027 Summer Intern - Quantitative Modeling (NY)<br><sub>🎓 Current students (required)</sub> | New York, New York | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002)** |
 | **Viking Forest Products** | Business Analytics Intern - Trading Operations | Eden Prairie, MN | Dec&nbsp;2026 | **[Apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern)** |
 | **Teza Technologies** | Quantitative Research Intern | London, UK; Austin, TX | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true)** |
@@ -49,7 +49,7 @@
 | **Goldman Sachs** | Quantitative Strategist Intern - Americas - The Core Quantitative Strats | Salt Lake City, UT | Aug&nbsp;2026 | **[Apply](https://higher.gs.com/roles/171551?type=students)** |
 | **Goldman Sachs** | Quantitative Strategist Intern - Asset and Wealth Management - Quantitative Strats | Salt Lake City, UT | Aug&nbsp;2026 | **[Apply](https://higher.gs.com/roles/171549?type=students)** |
 | **Goldman Sachs** | Quantitative Strats Analyst Intern - Americas - Investment Banking | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://higher.gs.com/roles/171548?type=students)** |
-| **PEAK6** | Trading Internship for Women+ Summer 2027 | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061)** |
+| **PEAK6** | Trading Intern | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061)** |
 | **JPMorganChase** | 2027 Quantitative Research – Asset Management – Summer Internship – Analyst - United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774074)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774038)** |
 | **JPMorganChase** | 2027 Quantitative Research – Markets – Summer Internship - Associate – United States<br><sub>🎓 Graduating Dec 2027–Aug 2028 (required) · 🎓 Current students (required)</sub> | New York, NY | Aug&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774061)** |
@@ -57,29 +57,29 @@
 | **Susquehanna** | Quantitative Systematic Trading Intern (Master's, Summer 2027) | New York, NY | Jul&nbsp;2026 | **[Apply](https://careers.sig.com/jobs/10823)** |
 | **Susquehanna** | Quantitative Systematic Trading Intern (PhD, Summer 2027) | New York, NY | Jul&nbsp;2026 | **[Apply](https://careers.sig.com/jobs/10822)** |
 | **Chicago Trading Company** | Quant Trading Intern (Summer 2027)<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/ctccampusboard/jobs/4708188005)** |
+| **Five Rings** | Quantitative Trader Intern (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated)</sub> | New York, NY | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008)** |
 | **Five Rings** | Summer Intern 2027 - Quantitative Researcher (PhD) | New York | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349219008)** |
-| **Five Rings** | Summer Intern 2027 - Quantitative Trader<br><sub>🎓 Graduating Winter 2027–Summer 2028 (stated)</sub> | New York | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008)** |
 | **Akuna Capital University** | Quantitative Development & Strategy Intern<br><sub>🎓 Graduating By Aug 2028 (required) · 🎓 Current students (stated)</sub> | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481)** |
 | **Hudson River Trading** | Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027 | London, United Kingdom; New York, NY +1 more | Jul&nbsp;2026 | **[Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837)** |
 | **Arrowstreet Capital** | Quantitative Developer Intern | Boston, MA | Jul&nbsp;2026 | **[Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506)** |
 | **Arrowstreet Capital** | Quantitative Researcher Intern | Boston, MA | Jul&nbsp;2026 | **[Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505)** |
 | **Flow Traders** | Quantitative Trading Intern (Summer 2027)<br><sub>🎓 Expected 2028 graduation (preferred) · 🎓 Current students (stated)</sub> | New York, NY | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166)** |
-| **Tower Research Capital** | Quantitative Developer Intern | Chicago, IL, NYC | Jul&nbsp;2026 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334)** |
-| **Tower Research Capital** | Quantitative Trader Intern | Chicago, IL, NYC | Jul&nbsp;2026 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128)** |
+| **Tower Research Capital** | Quantitative Developer Intern - Summer 2027 | New York, Chicago | Jul&nbsp;2026 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334)** |
+| **Tower Research Capital** | Quantitative Trader/Researcher Intern - Summer 2027 | New York, Chicago | Jul&nbsp;2026 | **[Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128)** |
 | **Optiver** | Quantitative Research Intern (PhD, Austin) | Austin, TX | Jul&nbsp;2026 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/austin/quantitative-research-intern-phd-summer-2027/)** |
 | **Optiver** | Quantitative Research Intern (PhD, Chicago) | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-research-intern-phd-summer-2027/)** |
-| **IMC Trading** | Quantitative Research Intern (PhD) - Summer 2027<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago | Jul&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101)** |
+| **IMC Trading** | Quantitative Research Intern<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Jul&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101)** |
 | **Susquehanna International Group (SIG)** | Quantitative Research Intern | Philadelphia, PA, NYC | Jun&nbsp;2026 | **[Apply](https://careers-sig.icims.com/jobs/10818/job?mobile=true&needsRedirect=false)** |
 | **Susquehanna International Group (SIG)** | Quantitative Research Intern | Philadelphia, PA, NYC | Jun&nbsp;2026 | **[Apply](https://careers-sig.icims.com/jobs/10820/job?mobile=true&needsRedirect=false)** |
 | **Susquehanna International Group (SIG)** | Quantitative Systematic Trading Intern | Philadelphia, PA, NYC | Jun&nbsp;2026 | **[Apply](https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false)** |
 | **Susquehanna International Group (SIG)** | Quantitative Systematic Trading Intern - PhD | Philadelphia, PA, NYC | Jun&nbsp;2026 | **[Apply](https://careers-sig.icims.com/jobs/10822/job?mobile=true&needsRedirect=false)** |
-| **IMC Trading** | Quantitative Research Intern (BS/MS) - Summer 2027<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago | Jun&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)** |
+| **IMC Trading** | Quantitative Research Intern<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)** |
 | **IMC Trading** | Quantitative Trader Intern (Summer 2027)<br><sub>🎓 Graduating Sep 2027–Jul 2028 (stated)</sub> | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823923101)** |
 | **Two Sigma** | Quantitative Researcher Intern | New York, NY | Jun&nbsp;2026 | **[Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945)** |
 | **Virtu Financial** | Quantitative Researcher Intern (2027, Undergrad) | New York, NY | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/8142539002)** |
 | **JPMorganChase** | Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 | New York, NY (multiple US) | Jun&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690325)** |
 | **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
-| **Voloridge** | Quantitative Research Intern 2027 | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
+| **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
 | **TransMarket Group** | Quantitative Trader Intern<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007)** |
 | **D. E. Shaw** | Quantitative Analyst Intern | New York, NY | Apr&nbsp;2026 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-intern-new-york-summer-2027-5890)** |
 | **D. E. Shaw** | Quantitative Analyst Intern (PhD) | New York, NY | Apr&nbsp;2026 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-ph-d-intern-new-york-summer-2027-5891)** |
@@ -94,7 +94,6 @@
 | **Brevan Howard** | 2027 Summer Internship Program – Trading, New York | New York | — | **[Apply](https://wd3.myworkdaysite.com/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Trading--New-York_JR101583)** |
 | **Citi** | Markets Quantitative Analysis Summer Analyst | New York, NY | — | **[Apply](https://jobs.citi.com/job/new-york/markets-quantitative-analysis-summer-analyst-new-york-city-us-2027/287/89809477472)** |
 | **Cubist Systematic Strategies** | Quantitative Developer Intern | New York, NY | — | **[Apply](https://job-boards.greenhouse.io/point72/jobs/7297613002)** |
-| **InfiniteQuant** | Quantitative Developer - Internship - Summer 2027 | New York City, NY | — | **[Apply](https://jobs.smartrecruiters.com/InfiniteQuant/744000147163879-quantitative-developer-internship-summer-2027?oga=true)** |
 | **PEAK6** | Trading Bootcamp Micro-Internship - Summer 2027 | Chicago, IL | — | **[Apply](https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1)** |
 | **Susquehanna** | Quantitative Strategy Developer Intern (Summer 2027, June start) | Bala Cynwyd, PA | — | **[Apply](https://careers.sig.com/jobs/10838)** |
 | **Susquehanna** | Trading System Engineering Intern 🇺🇸 | Bala Cynwyd, PA | — | **[Apply](https://careers.sig.com/jobs/10837)** |

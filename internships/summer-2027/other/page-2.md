@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🔬 Research & business
 
-[← All listings](../../../README.md) · **722 open roles** · newest first
+[← All listings](../../../README.md) · **719 open roles** · newest first
 
-[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005)** |
-| **The Brattle Group** | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005)** |
-| **The Brattle Group** | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005)** |
 | **Invesco** | Early Career Intern - Private Markets Product | Atlanta, GA | Sep&nbsp;2026 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Private-Markets-Product_R-15545-1)** |
 | **NVIDIA** | Architecture Research Intern - Architecture - 2027 | Seattle, WA; Santa Clara, CA +1 more | Sep&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395)** |
 | **NVIDIA** | PhD Research Intern - Generalist Embodied Agents Research | Remote in USA, Santa Clara, CA | Sep&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103)** |
@@ -37,7 +34,7 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Dow Jones** | Research Analyst Intern - Summer Internship Program | Houston, TX | Sep&nbsp;2026 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55298)** |
 | **Formlabsinternships** | Materials Intern (Summer 2027) | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8200036)** |
 | **Graham Capital Management** | 2027 Graham Capital Summer Internship – CT / NYC | New York, New York; Norwalk, Connecticut | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4721074005?gh_jid=4721074005)** |
-| **National Life** | Market Research Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX; Montpelier, VT | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
+| **National Life** | Market Research Intern<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT; Addison, TX | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009)** |
 | **Robinhood** | Crypto Partnership Intern (Summer 2027)<br><sub>🎓 Expected Winter 2027 graduation (stated) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710)** |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Menlo Park, CA | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187)** |
 | **Robinhood** | People Partner Intern (Summer 2027)<br><sub>🎓 Current students (preferred)</sub> | New York, NY | Sep&nbsp;2026 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614)** |
@@ -77,8 +74,8 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 | **Coinbase** | Payment Risk Intern<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Sep&nbsp;2026 | **[Apply](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447)** |
 | **Coinbase** | Policy Intern<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Sep&nbsp;2026 | **[Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556)** |
 | **Formlabsinternships** | Global Sourcing Intern (Summer 2027) | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8186605)** |
+| **ID.me** | Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **ID.me** | Summer Intern 2027 - General Program<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003)** |
-| **ID.me** | Summer Intern 2027 - Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Addison, TX | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009)** |
 | **RF-SMART** | Product Strategy Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Jacksonville, Florida | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008)** |

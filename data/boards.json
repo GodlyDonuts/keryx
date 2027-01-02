@@ -4029,6 +4029,13 @@
     },
     {
       "ats": "bamboohr",
+      "company": "WingSwept",
+      "host": "wingswept.bamboohr.com",
+      "key": "bamboohr:wingswept",
+      "slug": "wingswept"
+    },
+    {
+      "ats": "bamboohr",
       "company": "Zendrop",
       "host": "zendrop.bamboohr.com",
       "key": "bamboohr:zendrop",
@@ -15873,6 +15880,15 @@
       "key": "workday:apacheip.wd1.myworkdayjobs.com:apacheip:apache_careers",
       "site": "apache_careers",
       "slug": "apacheip",
+      "wd": "wd1"
+    },
+    {
+      "ats": "workday",
+      "company": "Apogee Enterprises, Inc.",
+      "host": "apog.wd1.myworkdayjobs.com",
+      "key": "workday:apog.wd1.myworkdayjobs.com:apog:apogee",
+      "site": "Apogee",
+      "slug": "apog",
       "wd": "wd1"
     },
     {

@@ -1,14 +1,15 @@
 # 2026 new-grad roles: 🧭 Product & program
 
-[← All listings](../../README.md) · **29 open roles** · newest first
+[← All listings](../../README.md) · **30 open roles** · newest first
 
-[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 34 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
+[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Capital One** | Manager, Product Manager - Small Business Bank | McLean, VA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b2061700f54700d3388ee01?utm_campaign=Product%20Management&utm_source=1103) |
+| **EliseAI** | Associate Product Manager / Housing | San Francisco, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b382b7e2b2a00ec06fd151a?utm_campaign=Product%20Management&utm_source=1103) |
 | **Tyler Technologies** | Associate Product Manager | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103) |
 | **Amazon** | test-do-not-apply T3-08.2026, Product Manager, Alexa | Kent, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aff73b2b47661ae4a62ca41?utm_campaign=Product%20Management&utm_source=1103) |
 | **Bevi** | Associate Product Manager - Hardware | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74?utm_campaign=Product%20Management&utm_source=1103) |

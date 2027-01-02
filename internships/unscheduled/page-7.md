@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,936 open roles** · newest first
+[← All listings](../../README.md) · **3,916 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 838 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 798
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,26 +10,6 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **iHeartMedia** | Research Intern | Virtual, FL | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Virtual-FL/Research-Intern_Req37325)** |
-| **iHeartMedia** | Sales Research Insights Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3)** |
-| **iHeartMedia** | UX Research Team Intern | New York, NY (55th St) | — | **[Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3)** |
-| **iHerb** | Software Development Intern | Remote - USA | — | **[Apply](https://job-boards.greenhouse.io/iherb/jobs/7776154003)** |
-| **IKO North America** | Engineering Internship | Sylacauga, AL | — | **[Apply](https://iko.wd3.myworkdayjobs.com/IKO_Careers/job/Sylacauga-AL/Engineering-Internship_REQ-13890)** |
-| **Illinois Housing Development Authority** | Software Engineer Intern | Chicago, IL | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=526642)** |
-| **IMEG** | Chemical Engineering Intern / Ann Arbor, MI | Ann Arbor, MI | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668)** |
-| **IMEG** | Civil Engineering Intern / Billings, MT | Billings, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546)** |
-| **IMEG** | Civil Engineering Intern / Bozeman, MT | Bozeman, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Bozeman-MT/Civil-Engineering-Intern---Bozeman--MT_R-16529)** |
-| **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Houston--TX_R-16337)** |
-| **IMEG** | Civil Engineering Intern / Dallas, TX | Dallas, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Dallas-TX/Civil-Engineering-Intern---Dallas--TX_R-16333)** |
-| **IMEG** | Civil Engineering Intern / Hardin, MT | Hardin, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994)** |
-| **IMEG** | Civil Engineering Intern / Havre, MT | Havre, MT | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993)** |
-| **IMEG** | Civil Engineering Intern / Macomb, IL | Macomb, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399)** |
-| **IMEG** | Civil Engineering Intern / Manassas, VA | Washington, DC | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561)** |
-| **IMEG** | Civil Engineering Intern / Melbourne, FL | Melbourne, FL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Melbourne-FL/Civil-Engineering-Intern---Melbourne--FL_R-16840)** |
-| **IMEG** | Civil Engineering Intern / Rock Island, IL | Rock Island, IL | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern---Rock-Island--IL_R-16401)** |
-| **IMEG** | Civil Engineering Intern / Sioux Falls, SD | Sioux Falls, SD | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357)** |
-| **IMEG** | Electrical Engineering Intern / Idaho Falls, ID | Idaho Falls, ID | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029)** |
-| **IMEG** | Mechanical Engineering Co-op / Philadelphia, PA | Philadelphia, PA | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Philadelphia-PA/Mechanical-Engineering-Co-op---Philadelphia--PA_R-16908)** |
 | **IMEG** | Mechanical Engineering Intern / Minneapolis, MN | Minneapolis, MN | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463)** |
 | **IMEG** | Structural Engineering Intern / Fairfax, VA | Washington, DC | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Washington-DC/Structural-Intern---Fairfax--VA_R-16618)** |
 | **IMEG** | Structural Engineering Intern / Fort Worth, TX | Fort Worth, TX | — | **[Apply](https://wd1.myworkdaysite.com/Imeg_Careers/job/Fort-Worth-TX/Structural-Engineering-Intern---Fort-Worth--TX_R-16423)** |
@@ -140,7 +120,6 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **KLA** | Software Engineering Intern - Tooling Analytics & Automation | Ann Arbor, MI +1 | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517)** |
 | **KLA** | Software Engineering Intern – AI/ML for Diagnostics & Calibration | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129)** |
 | **KLA** | Software Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Intern_2642700)** |
-| **KLA** | Software Quality Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2)** |
 | **KLA** | Software Quality Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1)** |
 | **KLA** | Systems Engineering Intern | Milpitas, CA | — | **[Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1)** |
 | **KLA Corporation** | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | — | **[Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1)** |
@@ -181,6 +160,7 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Las Vegas Sands** | Intern - Information Technology | Dallas, Texas | — | **[Apply](https://sands.wd1.myworkdayjobs.com/referral_sands_careers/job/Dallas-Texas/Intern---Information-Technology_R26_0204)** |
 | **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR | — | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602)** |
 | **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR | — | **[Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103601)** |
+| **Legrand** | Firmware Engineering Intern | Reno, NV | — | **[Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809)** |
 | **Leidos** | IT COOP/Disaster Recovery Specialist | Odenton, MD | — | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776)** |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | — | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701)** |
 | **Leidos** | Network Orchestration and Analytics Engineering Intern | 6314 Remote/Teleworker US | — | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788)** |
@@ -336,9 +316,9 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Micron Technology** | Intern- YE Physical Failure Analysis Engineer | Boise, ID - ID1 | — | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern--YE-Physical-Failure-Analysis-Engineer_JR114537)** |
 | **Microsoft** | Research Intern - AI Software Systems | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557075527)** |
 | **Microsoft** | Research Intern - Efficient AI Software Systems | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557041731)** |
+| **Microsoft** | Research Intern - Firmware Security | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557075140)** |
 | **Microsoft** | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557073455)** |
 | **Microsoft** | Research Intern - Research in Software Engineering - ML Systems - Agents | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557054069)** |
-| **Microsoft** | Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA | Redmond, WA | — | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913)** |
 | **Midland States Bank** | Intern - Financial Services Cloud Admin - Salesforce | St. Louis, MO | — | **[Apply](https://midlandsb.wd1.myworkdayjobs.com/en-US/msbcareers/job/St-Louis-MO/Intern---Financial-Services-Cloud-Admin---Salesforce_JR1470)** |
 | **MillerKnoll** | Development Engineering Intern | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Development-Engineering-Intern_JR110170-1)** |
 | **MillerKnoll** | Development Engineering Intern | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Development-Engineering-Intern_JR110169-1)** |
@@ -349,8 +329,6 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **MillerKnoll** | Tailored Studio Program Management Intern (Engineering) | MI - Holland | — | **[Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1)** |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730)** |
 | **Mindsmith** | Software Engineering Intern | Lehi, UT | — | **[Apply](https://app.dover.io/apply/job/e0ca8149-6811-4de9-ba38-65a0244a2b7e/)** |
-| **Minitab** | Software Engineering Intern | State College, PA | — | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003)** |
-| **Minitab** | Software Quality Engineer Intern | State College, PA | — | **[Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003)** |
 | **MiTek** | Software Engineering Intern - MiTek Production | Chesterfield, MO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-3)** |
 | **MiTek** | Software Engineering Intern - MiTek Production | Chesterfield, MO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/universityrecruiting/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-5)** |
 | **MiTek** | Software Engineering Intern - MiTek Structure | Greenwood Village, CO | — | **[Apply](https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Greenwood-Village-CO-USA/Software-Engineering-Intern_R06668-2)** |
@@ -510,5 +488,27 @@ Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Oceaneering** | C++ Software Intern | Austin, TX +1 | — | **[Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514)** |
 | **OCLC** | Security Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992)** |
 | **OCLC** | Systems Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Systems-Engineer-Intern_R0003990)** |
+| **OCLC** | Test Engineer Intern | Dublin, OH / Hybrid | — | **[Apply](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980)** |
+| **ODL, Inc** | Corporate Product Management Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251)** |
+| **ODL, Inc** | Quality Engineering Intern | Zeeland, MI | — | **[Apply](https://odl.wd5.myworkdayjobs.com/ODL/job/Zeeland-MI/Quality-Engineering-Intern_R004266)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426-1)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439-1)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426)** |
+| **Operio** | Software Engineering Intern | Palo Alto, CA | — | **[Apply](https://app.dover.io/apply/job/c0d270a6-eb23-4837-960f-eacb542a7434/)** |
+| **Origin Bank** | Enterprise Technology Intern | Ruston, LA | — | **[Apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Enterprise-Technology-Intern_R-2569-2)** |
+| **Orion Steel** | Inventory and Procurement Data Analytics Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Inventory-and-Procurement-Data-Analytics-Intern_R8164)** |
+| **Orion Steel** | Mechanical Engineering Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Mechanical-Engineering-Intern_R8423)** |
+| **Oshkosh** | Autonomy Engineering Intern | Frederick, Maryland | — | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)** |
+| **Palo Alto Networks** | Cortex Cloud Product Marketing Manager Intern | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Cortex-Cloud-Product-Marketing-Manager-Intern_JR-012726)** |
+| **Palo Alto Networks** | Intern - Security Researcher (PhD) | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Security-Researcher--PhD-_JR-022416)** |
+| **Palo Alto Networks** | Intern - Software Engineer (Bachelors) EG | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-014348-1)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Bachelors EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-022385)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Master's EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Master-s--EG_JR-022384)** |
+| **Palo Alto Networks** | Intern - Systems Engineer | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Intern---Systems-Engineer_JR-024642)** |
+| **Palo Alto Networks** | Sales Engineer - Intern | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Sales-Engineer---Intern_JR-011313)** |
+| **Panduit** | Fiber Optic Engineering Intern | USA IL Tinley Park Rdg | — | **[Apply](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-Rdg/Fiber-Optic-Engineering-Intern_R-30373)** |
+| **Parallel** | Software Engineering Intern - Embedded - Backend - Fullstack<br><sub>🎓 Current students (stated)</sub> | Los Angeles, CA | — | **[Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007)** |
+| **Parsons** | Software Engineer Co-Op - TS/SCI | Centreville, VA | — | **[Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147)** |
 
 Page 7 of 8 · [← Newer](page-6.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) · [Older →](page-8.md)

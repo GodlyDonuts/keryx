@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **827 open roles** · newest first
+[← All listings](../../../README.md) · **831 open roles** · newest first
 
-[All](../../unscheduled.md) 2,878 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 532 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 435 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,889 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
+| **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
 | **SpaceX** | Software Engineer New Grad - Software - Application Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002)** |
 | **CACI** | Entry Level Software Engineer | Annapolis Junction, MD | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601)** |
 | **Diesel Laptops** | Software Engineer | Dallas, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833)** |
@@ -38,7 +40,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
 | **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
 | **zaimler** | Software Engineer - Query Engine | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply)** |
-| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Accenture** | Software Engineering Associate | Arlington County, Arlington, VA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961)** |
 | **CACI** | IT Data Specialist | Washington, DC | Aug&nbsp;2026 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/IT-Data-Specialist---Entry-Level_330605)** |
 | **Dunn Solutions Group** | Java Developer | Minneapolis, MN | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/DunnSolutionsGroup/88657218)** |
@@ -79,6 +80,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Flexcompute** | Software Engineer - Infrastructure | Watertown, MA | Aug&nbsp;2026 | **[Apply](https://apply.workable.com/flexcompute/j/143ECD1848/apply)** |
 | **ByteDance** | LLM Backend Engineer Graduate - Applied Machine Learning | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7667730992538585349/detail)** |
 | **ByteDance** | Software Development Engineer Graduate - Intent-Based Networking | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7671145911004842245/detail)** |
+| **Freeform** | Software Engineer New Grad | LA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **InterImage** | Full Stack Developer - Entry/Associate Level | Columbia, MD | Aug&nbsp;2026 | **[Apply](https://apply.workable.com/interimage/j/8DBD237A8E/apply)** |
 | **K2 Space** | Ground Software Engineer | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008)** |
 | **TikTok** | Backend Software Engineer Graduate - Data Lifecycle Management | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7670391173613160757)** |
@@ -95,9 +97,10 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Veeva Systems** | Associate Software Engineer - Engineering Development Program | Boston, MA | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd/apply)** |
 | **Edgewater IT** | Application Developer 1 | Loveland, CO; Lakewood, CO +3 more | Aug&nbsp;2026 | **[Apply](https://careers-edgewaterit.icims.com/jobs/4760/job?mobile=true&needsRedirect=false)** |
 | **Medpace** | Shiny App Developer | Irving, TX | Aug&nbsp;2026 | **[Apply](https://careers.medpace.com/jobs/12908?icims=1&lang=en-us)** |
-| **Muon Space** | Software Engineer, Entry-Level | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
+| **Muon Space** | Software Engineer - Entry-Level | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)** |
 | **Qualcomm** | AI Software Core Software Engineer - AI Software Platform - Machine Learning Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718120116)** |
 | **Qualcomm** | Entry Level & Senior Software Engineer - Core AI Software - Machine Learning Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446718018413)** |
+| **Roblox** | Software Engineer - Early Career | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8072244?gh_jid=8072244)** |
 | **AeroVironment** | Junior Software Engineer | Jessup, MD | Aug&nbsp;2026 | **[Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322)** |
 | **ByteDance** | 3D Graphics Innovation Engineer - PICO Foundation-Developer Technology | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7667926830305528117/detail)** |
 | **TikTok** | Backend Software Engineer Graduate - Digital Content Center | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668843238309824773)** |
@@ -329,6 +332,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Beta Soft Systems** | Entry level QA/ Software tester | Fremont, CA | Jul&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/84234135)** |
 | **Beta Soft Systems** | Entry level Quality Assurance/ Software tester | California City, CA | Jul&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83880173)** |
 | **Beta Soft Systems** | Entry level Quality Assurance (Software Tester cum Programmer) | Fremont, CA | Jun&nbsp;2015 | **[Apply](https://jobs.smartrecruiters.com/BetaSoftSystems3/83288864)** |
+| **Accenture** | Entry Level Java Developer Associate | San Antonio, TX | Aug&nbsp;2014 | **[Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121)** |
 | **Boeing** | Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems) | USA - El Segundo, CA | — | **[Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Entry-Level-Command-and-Data-Handling-Network-Engineer--Autonomous-Navigation-Systems-_JR2026530181)** |
 | **CACI** | Early Career NASA Space Reactor – 1 Freedom Flight Software Development Engineer | Houston, TX | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Space-Reactor---1-Freedom-Flight-Software-Development-Engineer_330677)** |
 | **Cox** | Entry Level Software Engineer (Burlington, VT) | Burlington VT | — | **[Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Burlington-VT/Entry-Level-Software-Engineer--Burlington--VT-_R202679034)** |

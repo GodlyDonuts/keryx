@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **435 open roles** · newest first
+[← All listings](../../README.md) · **437 open roles** · newest first
 
-[All](../unscheduled.md) 2,878 &nbsp;·&nbsp; [💻 Software & IT](software.md) 827 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 532 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+[All](../unscheduled.md) 2,889 &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -187,7 +187,7 @@
 | **Motorola Solutions** | FPGA Design Engineer | LA | Nov&nbsp;2026 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/FPGA-Design-Engineer_R70443-1)** |
 | **SAIC** | Electronics Test Engineer | Middletown, RI | Nov&nbsp;2026 | **[Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619012)** |
 | **Apple** | Design Verification Engineer | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200657224)** |
-| **Space Kinetic** | Electrical Design Engineer | Albuquerque, NM | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008)** |
+| **Space Kinetic** | Electrical Design Engineer (Entry Level) | El Segundo, California | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008)** |
 | **Shield AI** | Electrical Engineer I - New Grad | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/shield/b2660259-a5db-4530-95e6-20e48a41068d)** |
 | **Sopra Steria** | FPGA Verification Engineer | Platteville, WI | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160224361)** |
 | **Sopra Steria** | FPGA Verification Engineer – Entry Level | East Hartford, CT | Nov&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160220699)** |
@@ -260,6 +260,7 @@
 | **RTX** | Electrical Engineer 1 - RCP Hardware | Cedar Rapids, IA | Oct&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Electrical-Engineer-1----RCP-Hardware--Onsite-_01881717-1)** |
 | **Star Catcher** | Electrical Engineer | Jacksonville, FL | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/star-catcher/jobs/4448765009)** |
 | **NVIDIA** | ASIC Clocks Verification Engineer New Grad | Santa Clara, CA | Oct&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Clocks-Verification-Engineer---New-College-Grad-2026_JR2027579)** |
+| **Freeform** | FPGA Engineer New Grad | LA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003)** |
 | **General Dynamics Mission Systems** | Embedded Software Engineer Entry Level | Bloomington, MN | Oct&nbsp;2026 | **[Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false)** |
 | **Qualcomm** | Memory and Cache Controller Design Engineer - ASIC Engineering | San Diego, CA | Oct&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721410827)** |
 | **Qualcomm** | Next-Gen System Cache ASIC Digital Design Engineer - ASICS Engineering | San Diego, CA | Oct&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721413542)** |
@@ -371,6 +372,7 @@
 | **Micron Technology** | Electrical Engineer New Grad - DRAM Design Engineering | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---DRAM-Design-Engineer_JR107861)** |
 | **Qualcomm** | Design Verification Engineer - ASICS Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446720352855)** |
 | **Apple** | SoC Physical Design Engineer - PnR | Austin, TX | Aug&nbsp;2026 | **[Apply](https://jobs.apple.com/en-us/details/200676744)** |
+| **Freeform** | Electrical Engineer New Grad | LA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003)** |
 | **Faraday Future** | Robotics Data Operator | El Segundo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/7828491003)** |
 | **Garmin** | Electrical Design Engineer 1 | Olathe, KS | Aug&nbsp;2026 | **[Apply](https://careers.garmin.com/jobs/19537?icims=1)** |
 | **Qualcomm** | System Performance Modeling Engineer - ASICS Engineering | San Diego, CA | Aug&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446715371689)** |

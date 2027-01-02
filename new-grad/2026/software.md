@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **220 open roles** · newest first
 
-[All](../2026.md) 839 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 34 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 29 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
+[All](../2026.md) 839 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -30,6 +30,7 @@
 | **Procter & Gamble** | Business Technology Analyst, Researcher- Product and Process Innovator | Center, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37b8e6d5e448a481ebb16d?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **SpaceX** | Full Stack Engineer (Application Software) | Redmond, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b17551a846376c5e53cadcb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **SpaceX** | Full Stack Engineer (Application Software) | Hawthorne, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6a72950702d93145bf895467?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Standard Solar** | Platform Developer | Rockville, MD | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa3b7184238ea18d430da74?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Trideum Corporation** | Software Engineer | Fort Belvoir, VA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae15cd1de23f466ec8be7e5?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **UST** | Junior Full Stack Developer (Data CoE) | Bellevue, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Venmo** | Software Engineer - Android | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -45,7 +46,7 @@
 | **Boeing** | Software Engineer (Associate or Experienced) | Colorado Springs, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3808afdc2f7ffbf87dc4bf?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Boeing** | Software Engineer - Entry Level | Annapolis Junction, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afd0fcf56aa9772e7d5656a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Boeing** | Software Engineer / Vehicle Management Systems (Associate or Experienced) | Seal Beach, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af61121323c531f31e2f853?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Boeing** | Software Quality Engineer (Associate, Mid-Level or Senior) | Berkeley, Missouri | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b5804e958dcd0348895db?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Boeing** | Software Quality Engineer (Associate, Mid-Level or Senior) | Berkeley, Missouri | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a41d1acbb325ef7208887?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Boeing** | Software Quality Engineer (Associate, Mid-Level or Senior) | Berkeley, MO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b744523fec64f943f9942?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Booz Allen Hamilton** | University - Cloud Engineer | Huntsville, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afe06600324c008a17e397a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **ByteDance** | Frontend Software Engineer (Multiple Positions) | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b364da86887318a209cfac7?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -149,7 +150,7 @@
 | **Lockheed Martin** | Associate Software Engineer | Huntsville, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa1e2e5dbc0e60e37e14275?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Full Stack Engineer | Orlando, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Software Engineer | Orlando, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b21d4227f1a1669054d39f8?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Lockheed Martin** | Software Engineer | Littleton, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b0f76645f38f8f66eaa1079?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **Lockheed Martin** | Software Engineer | Littleton, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b0f764aa4a88ed18814c8c2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Software Engineer | Moorestown, NJ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af2243062fb9f5fcd89507a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Software Engineer / Configuration Management | Liverpool, New York | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad77b0567bec1d0d9c7587f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Lockheed Martin** | Software Engineer Associate | Littleton, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a06ff3323ac5e829eae66?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -222,7 +223,6 @@
 | **Convective** | Software Engineer, Operations | San Francisco, CA | Aug&nbsp;2026 | **[Apply](https://jobs.convectivecapital.com/companies/voltair-2/jobs/90196552-software-engineer-operations#content)** |
 | **WellHive** | Jr. Software Engineer, Customer Solutions Engineering | Melbourne, FL | Aug&nbsp;2026 | **[Apply](https://wellhive.applytojob.com/apply/KjqKdo7JNm/Jr-Software-Engineer-Customer-Solutions-Engineering)** |
 | **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq)** |
-| **Freeform** | Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003)** |
 | **Ascensus** | Associate Software Engineer | Philadelphia, PA; Upper Dublin Township, PA | Jul&nbsp;2026 | **[Apply](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Dresher-PA/Associate-Software-Engineer_R0021231)** |
 | **BAE Systems** | Entry Level Software Engineer<br><sub>🇺🇸 US citizens only</sub> | Totowa, NJ | May&nbsp;2026 | **[Apply](https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer)** |
 | **Sigma Computing** | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | Apr&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003)** |

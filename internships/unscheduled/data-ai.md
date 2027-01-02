@@ -1,8 +1,8 @@
 # Internships with no season listed: 🤖 Data & AI
 
-[← All listings](../../README.md) · **400 open roles** · newest first
+[← All listings](../../README.md) · **395 open roles** · newest first
 
-[All](../unscheduled.md) 3,936 &nbsp;·&nbsp; [💻 Software & IT](software.md) 838 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 798
+[All](../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,15 +10,12 @@
 |---|---|---|---:|---|
 | **ASTM International** | Intern, Additive Manufacturing Data Analyst | West Conshohocken, PA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3755f6dc2f7ffbf87da622?utm_campaign=1066&utm_source=git) |
 | **Federal Home Loan Bank of Indianapolis (FHLBI)** | MPP Data Analytics Intern | Indianapolis, IN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae22b816679108488c48725?utm_campaign=1066&utm_source=git) |
-| **Forward** | AI Engineering Intern | Santa Clara, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b444833da2cbc90ec6e8f?utm_campaign=1048&utm_source=git) |
-| **Meta** | Data Center Technician, Intern | Los Lunas, NM | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac6a60e8ff3fb9b3bc8e597?utm_campaign=1048&utm_source=git) |
-| **Meta** | Research Scientist Intern, AI Research - Speech & Audio (PhD) | Menlo Park, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aeb73fff40efa43f4a17778?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | PhD Research Intern, Efficient Deep Learning - 2027 | California | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b0735e520135524ca72ad07?utm_campaign=1048&utm_source=git) |
+| **NVIDIA** | PhD Research Intern, Efficient Deep Learning - 2027 | Santa Clara, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1c37bc5ce7b69084d9cd8c?utm_campaign=1048&utm_source=git) |
 | **RTX** | Data Recording Intern (Onsite) | US-CT-MIDDLETOWN-220A | Jan&nbsp;1 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Data-Recording-Intern--Onsite-_01872055)** |
 | **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6afe2adef3e7976cc610cbb7?utm_campaign=1079&utm_source=git) |
 | **Textron** | 2027 Internship - Data Analyst - Sales | Wichita, KS | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3758f2d5e448a481eba249?utm_campaign=1066&utm_source=git) |
 | **The Toro Company** | Spatial Data R&D Intern - The Toro Company | Bloomington, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa4362cc1928370a285d0b6?utm_campaign=1066&utm_source=git) |
-| **TikTok USDS Joint Venture** | Machine Learning Engineer Intern (Recommendations and Search) - 2027 Start (PhD) | Seattle, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac4876f064da25272e13133?utm_campaign=1048&utm_source=git) |
-| **Trackman** | Trackman Baseball Data Operations Employee | Stamford, Connecticut | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1bf450ca2a1f46a59429c1?utm_campaign=1048&utm_source=git) |
 | **Valmont Industries, Inc.** | AI & Data Engineering Intern | Omaha, NE | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae266381f9d9308370b1b84?utm_campaign=1048&utm_source=git) |
 | **Dollar Tree Stores** | Merchandising Intern & Co-op – Advanced Analytics | Chesapeake, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3741394d43cd23618d067d?utm_campaign=1066&utm_source=git) |
 | **Dollar Tree Stores** | Real Estate Intern – Property Management Data Analytics | Chesapeake, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b374132dc2f7ffbf87da3af?utm_campaign=1066&utm_source=git) |
@@ -46,7 +43,6 @@
 | **Valmont** | Operations Data Analyst Intern | Valley NE | Dec&nbsp;2026 | **[Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Operations-Data-Analyst-Intern_R29224)** |
 | **Washington Yu Ying Public Charter School** | Data Analyst Internship | Washington, DC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3564a44aff1da020ca4e51?utm_campaign=1066&utm_source=git) |
 | **ACDS** | Part-Time AI Operations Intern | Lowell, AR | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59)** |
-| **ICONIQ** | 2027 Data Science Intern | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b20f990b85f755e2217040b?utm_campaign=1066&utm_source=git) |
 | **Lumentum** | Internship - Data Science & Analytics | USA - CA - San Jose (Ridder) | Dec&nbsp;2026 | **[Apply](https://lumentum.wd5.myworkdayjobs.com/lite/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771)** |
 | **Philadelphia Gas Works** | Data and Analytics Intern | Philadelphia, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b340c99266ae79a6dd82240?utm_campaign=1066&utm_source=git) |
 | **The Church of Jesus Christ of Latter-day Saints** | Internship (part-time) - Data Privacy Office<br><sub>🎓 Current students (stated)</sub> | Salt Lake City, UT | Dec&nbsp;2026 | **[Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379880)** |
@@ -325,7 +321,6 @@
 | **Granite Construction** | People Analytics Intern (Data Engineering) | Watsonville, California | — | **[Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545)** |
 | **Great American Insurance Company** | Third-Party Risk & Analytics Intern (Year-Round) | Cincinnati, OH (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Third-Party-Service-Provider-Intern--Year-Round-_R9637)** |
 | **Great American Insurance Group** | Data Scientist Intern 2027 | Lakeland, FL (USA) | — | **[Apply](https://gaig.wd1.myworkdayjobs.com/summit_external/job/Lakeland-FL-USA/Data-Scientist-Intern-2027_R9852)** |
-| **Greenheck Group** | Data Analyst Co-op | Schofield, WI | — | **[Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1)** |
 | **Health Care Service** | Early Careers - Operations Performance Analytics Intern | IL - Chicago | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Early-Careers---Operations-Performance-Analytics-Intern_R0059516)** |
 | **Health Care Service** | Early Careers - Security Data Classification Intern | TX - Richardson | — | **[Apply](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/TX---Richardson/Early-Careers---Security-Data-Classification-Intern_R0059513)** |
 | **Hilb Group** | Benefits Analytics Intern | Hunt Valley MD | — | **[Apply](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed: 🔬 Research & business
 
-[← All listings](../../../README.md) · **798 open roles** · newest first
+[← All listings](../../../README.md) · **791 open roles** · newest first
 
-[All](../../unscheduled.md) 3,936 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 838 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 400 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 345 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,448 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 2 of 2 · [← Newer](../other.md) · [1](../other.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViLiving/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatGrayhawk/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TidePointe/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/allcommunityjobs/job/39985)** |
-| **LCS** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ViatPaloAlto/job/39985)** |
-| **New York ISO** | Co-Op - ICAP Market Operations<br><sub>🎓 Current students (stated)</sub> | Rensselaer, New York | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nyisocoops/jobs/5236014007)** |
-| **StoneRidge Senior Living Community** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stoneridge/job/39985)** |
 | **The Clare** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TheClare/job/39985)** |
 | **The Delaney at The Green** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheGreen/job/39985)** |
 | **The Delaney at The Vale** | Infrastructure Intern | Des Moines, IA | Sep&nbsp;2026 | **[Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DelaneyattheVale/job/39985)** |

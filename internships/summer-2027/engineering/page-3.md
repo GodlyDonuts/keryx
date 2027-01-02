@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,075 open roles** · newest first
+[← All listings](../../../README.md) · **1,082 open roles** · newest first
 
-[All](../../summer-2027.md) 5,049 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 722
+[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,13 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../engineering.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Sargent & Lundy** | Structural Engineering Intern - Oil & Gas (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738)** |
+| **Sargent & Lundy** | Substation Engineer Intern - Grid (Summer 2027) | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Substation-Engineer-Intern---Grid--Summer-2027-_JR-2026-25770)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26820-1)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Cary, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Cary-NC/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26817)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Fort Worth, TX | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Fort-Worth-TX/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26260-1)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26504)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Farmington Hills, MI | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Farmington-Hills-MI/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26821-1)** |
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Santa Ana, CA | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Santa-Ana-CA/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26825)** |
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Charlotte, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26818)** |
 | **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Columbus, OH | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Columbus-OH/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26819)** |

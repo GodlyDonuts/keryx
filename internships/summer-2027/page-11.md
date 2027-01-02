@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,049 open roles** · newest first
+[← All listings](../../README.md) · **5,038 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,17 +10,6 @@ Page 11 of 11 · [← Newer](page-10.md) · [1](../summer-2027.md) [2](page-2.md
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Vermeer** | Manufacturing Engineer Intern - Summer 2027 | Pella, Iowa, USA - The Center | — | **[Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Manufacturing-Engineer-Intern---Summer-2027_REQ-22141)** |
-| **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1)** |
-| **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417)** |
-| **Vestal Corporation** | Intern - Civil Engineer - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/128/)** |
-| **Vestal Corporation** | Intern - Electrical Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/130/)** |
-| **Vestal Corporation** | Intern - Mechanical Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/127/)** |
-| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | San Antonio, Texas | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/132/)** |
-| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/129/)** |
-| **Victaulic** | 2027 Summer Internship – Information Technology | Easton, Pennsylvania | — | **[Apply](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)** |
-| **Vizient** | 2027 Summer Internship - Data & Digital Finance Business Partner | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Finance-Business-Partner_36051R-1)** |
-| **Vizient** | 2027 Summer Internship - Strategy Analytics Project | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Strategy-Analytics-Project_36009R)** |
 | **Vizient** | 2027 Summer Internship – Data & Digital Sales Operations | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Sales-Operations_36211R)** |
 | **Vizient** | Summer 2027 Internship - Life Sciences Solutions Market Research | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Summer-2027-Internship---Life-Sciences-Solutions-Market-Research_36152R)** |
 | **Voya Financial** | Summer 2027 Technology Intern | United States-Remote | — | **[Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Technology-Intern_JR0033187)** |

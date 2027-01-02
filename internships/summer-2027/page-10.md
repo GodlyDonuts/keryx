@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,049 open roles** · newest first
+[← All listings](../../README.md) · **5,038 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,521 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 986 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,075 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 91 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 722
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,16 +10,6 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, New York | New York | — | **[Apply](https://brevanhoward.wd3.myworkdayjobs.com/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Trading--New-York_JR101583)** |
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, New York | New York | — | **[Apply](https://wd3.myworkdaysite.com/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Trading--New-York_JR101583)** |
-| **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738)** |
-| **Bristol Myers Squibb** | Technology Rotational Development Program Intern-Summer 2027 | Princeton - NJ - US | — | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752)** |
-| **Buckle** | Software Engineering Internship - Summer 2027 | Kearney, NE | — | **[Apply](https://recruiting2.ultipro.com/buc1007bucc/JobBoard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/OpportunityDetail?opportunityId=19c620b3-f274-464d-a1bd-3ce7bb93a4a1)** |
-| **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283)** |
-| **CACI** | Electrical Engineering Intern - Summer 2027 | Sarasota, FL | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Electrical-Engineering-Intern---Summer-2027_332614)** |
-| **CACI** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512)** |
-| **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/RF-Systems-Engineering-Intern---Summer-2027_335455)** |
-| **Charter Manufacturing** | Casting Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Casting-Engineer-Intern--Summer-2027-_R08168)** |
 | **Charter Manufacturing** | Controls Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Controls-Engineer-Intern--Summer-2027-_R08167)** |
 | **Charter Manufacturing** | Electrical Maintenance Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Electrical-Maintenance-Engineer-Intern--Summer-2027-_R08189)** |
 | **Charter Manufacturing** | Materials Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Materials-Engineer-Intern--Summer-2027-_R08192)** |
@@ -144,8 +134,8 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **HNTB** | WED - Intern Electrical Power System (Summer 2027) (For Current & Recent HNTB Interns Only) | Los Angeles, CA (Figueroa Street) | — | **[Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Los-Angeles-CA-Figueroa-Street/WED---Intern-Electrical-Power-System--Summer-2027---For-Current---Recent-HNTB-Interns-Only-_R-31767-1)** |
 | **Humana** | Humana Technology Internship – Summer 2027 | Louisville, KY | — | **[Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Humana-Technology-Internship---Summer-2027_R-424692-1)** |
 | **Hy-Vee, Inc** | Applications Systems Internship Summer 2027 | Midwest Heritage; Ep True Parkway +2 more | — | **[Apply](https://hyvee.wd1.myworkdayjobs.com/MidwestHeritageCareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Applications-Systems-Internship-Summer-2027_R266057)** |
+| **Idaho National Laboratory** | Embedded Software Engineering Intern - Summer 2027<br><sub>🎓 Current students (required)</sub> | Idaho Falls, ID | — | **[Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517)** |
 | **IDEMIA** | Software Engineer Internship - Summer 2027 | Reston, VA | — | **[Apply](https://uscareers-idemia.icims.com/jobs/8650/software-engineer-internship---summer-2027/job)** |
-| **InfiniteQuant** | Quantitative Developer - Internship - Summer 2027 | New York City, NY | — | **[Apply](https://jobs.smartrecruiters.com/InfiniteQuant/744000147163879-quantitative-developer-internship-summer-2027?oga=true)** |
 | **ITW** | DevOps Summer Intern 2027 | Remote - Florida | — | **[Apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780)** |
 | **ITW** | Software Consultant- Summer 2027 Intern | Remote - Texas | — | **[Apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778)** |
 | **Jain Global** | Data Management & Vendor Operations Intern, Summer 2027 | New York, New York | — | **[Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Management---Vendor-Operations-Intern--Summer-2027_JR100571-1)** |
@@ -155,7 +145,6 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Kudu Dynamics** | Software Engineer Intern (3) 🇺🇸 | Chantilly, VA | — | **[Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Software-Engineer-Intern_R-00183714)** |
 | **Land O'Lakes** | WinField United Research & Development Lab Intern, Summer 2027 | River Falls, WI (USA) | — | **[Apply](https://landolakes.wd1.myworkdayjobs.com/landolakes/job/River-Falls-WI-USA/WinField-United-Research---Development-Lab-Intern--Summer-2027_R-40232)** |
 | **Lawrence Livermore National Laboratory** | Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027 | Livermore, CA | — | **[Apply](https://jobs.smartrecruiters.com/LLNL/3743990016985486-computing-undergraduate-student-intern-devops-internship-program-summer-2027?oga=true)** |
-| **Lockheed Martin** | Software Engineer Intern - Summer 2027 | Huntsville, AL | — | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263)** |
 | **Loop** | 2027 Summer Intern / AI Software Engineer (NY) | New York, NY | — | **[Apply](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe)** |
 | **Loop** | 2027 Summer Intern / AI Software Engineer (SF) | San Francisco, CA | — | **[Apply](https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706)** |
 | **Los Alamos National Laboratory** | Computing & AI Division Undergraduate Student (CS / Math / Stats) 🇺🇸 ⏳ | Los Alamos, NM | — | **[Apply](https://lanl.jobs/search/jobdetails/computing-and-artificial-intelligence-cai-division-ugs/ce152ba6-2ab8-4ef8-827d-f9ca75a54e6e)** |
@@ -164,7 +153,7 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **LufCo** | Summer Intern (CS / Software / Engineering) 🇺🇸 | Aberdeen, MD | — | **[Apply](https://lufco.breezy.hr/p/3d3ec6639256-summer-intern-2027)** |
 | **Lunar Outpost** | Business Development Engineering Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/397/)** |
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/419/)** |
-| **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/420/)** |
+| **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, CO | — | **[Apply](https://lunaroutpost.bamboohr.com/careers/420)** |
 | **Lyft** | PhD Machine Learning Software Engineer Intern - Summer 2027<br><sub>🎓 Graduating Dec 2027–Summer 2028 (required) · 🎓 Current students (stated)</sub> | San Francisco, CA | — | **[Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002)** |
 | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | — | **[Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-High-School-Technology-Internship-Program_R92856)** |
 | **Marathon Petroleum** | Intern/Co-op - Midstream Logistics and Storage Engineering (L&SE) Project Controls (Summer 2027) | Findlay, Ohio | — | **[Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Intern-Co-op---Logistics-and-Storage-Engineering--L-SE--Project-Controls--Summer-2027-_00024212)** |
@@ -510,5 +499,16 @@ Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md)
 | **Underwriters Laboratories** | Summer 2027 Research Intern - Fire Safety Research Institute | Sharon Hill, PA | — | **[Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Sharon-Hill-PA/Summer-2027-Research-Intern---Fire-Safety-Research-Institute_JR1634-1)** |
 | **Underwriters Laboratories** | Summer 2027 Research Intern - Fire Safety Research Institute | Columbia, MD | — | **[Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Columbia-MD/Summer-2027-Research-Intern---Fire-Safety-Research-Institute_JR1633-1)** |
 | **Vermeer** | Electrical Engineer Internship Summer 2027 | Pella, Iowa, USA - Corporate Office | — | **[Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Electrical-Engineer-Internship-Summer-2027_REQ-22166)** |
+| **Vermeer** | Manufacturing Engineer Intern - Summer 2027 | Pella, Iowa, USA - The Center | — | **[Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Manufacturing-Engineer-Intern---Summer-2027_REQ-22141)** |
+| **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1)** |
+| **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | — | **[Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417)** |
+| **Vestal Corporation** | Intern - Civil Engineer - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/128/)** |
+| **Vestal Corporation** | Intern - Electrical Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/130/)** |
+| **Vestal Corporation** | Intern - Mechanical Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/127/)** |
+| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | San Antonio, Texas | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/132/)** |
+| **Vestal Corporation** | Intern - Structural Engineering - Summer 2027 | St. Louis, Missouri | — | **[Apply](https://vestalcorporation.bamboohr.com/careers/129/)** |
+| **Victaulic** | 2027 Summer Internship – Information Technology | Easton, Pennsylvania | — | **[Apply](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)** |
+| **Vizient** | 2027 Summer Internship - Data & Digital Finance Business Partner | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Finance-Business-Partner_36051R-1)** |
+| **Vizient** | 2027 Summer Internship - Strategy Analytics Project | Chicago, IL 60607 | — | **[Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Strategy-Analytics-Project_36009R)** |
 
 Page 10 of 11 · [← Newer](page-9.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) **10** [11](page-11.md) · [Older →](page-11.md)

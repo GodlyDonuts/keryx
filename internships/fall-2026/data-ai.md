@@ -30,7 +30,6 @@
 | **Johnson & Johnson** | Data Operations & Analytics Co-op | Somerset County, NJ; Hopewell Township, NJ | Aug&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Somerset-New-Jersey-United-States-of-America/Data-Operations---Analytics-Spring-Co-op_R-091978)** |
 | **Micron Technology** | Yield Enhancement Intern - Data Analysis | Boise, ID | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Yield-Enhancement--Data-Analysis_JR109076)** |
 | **Marmon Holdings** | Data & Process Automation Intern - Duty Drawback | Newark, NJ | Aug&nbsp;2026 | **[Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Newark-NJ/Data---Process-Automation-Intern---Duty-Drawback_JR0000045184)** |
-| **Clinical Ink** | Data Management Intern | Horsham, PA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/ClinicalInk/89163444)** |
 | **TikTok** | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7674029136531015941)** |
 | **Crowe** | Data Consultant Intern | Chicago, IL | Aug&nbsp;2026 | **[Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Consultant-Intern_R-71042)** |
 | **onsemi** | Fall 2026 - Tax AI and Automation Intern<br><sub>🎓 Current students (stated)</sub> | Scottsdale, AZ | Aug&nbsp;2026 | **[Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506307)** |
@@ -53,7 +52,7 @@
 | **Argmax** | On-device AI Frameworks Engineer Intern | Palo Alto, CA; Union City, NJ | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/argmax/jobs/4067268009)** |
 | **Amcor** | AI Innovation Engineer Intern | Atlanta, GA | Jul&nbsp;2026 | **[Apply](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/ASC-Atlanta-HQ-GA/AI-Innovation-Engineer_REQ_93190)** |
 | **1X** | AI Residency Intern | San Carlos, CA | Jul&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application)** |
-| **Bot Auto** | Intern, Deep Learning Engineer | Houston, TX | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
+| **Bot Auto** | Deep Learning Engineer Intern | Houston, TX | Jul&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008)** |
 | **NVIDIA** | Applied Research Intern, NLP - Fall 2026 | US, CA, Santa Clara | Jul&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488)** |
 | **Tesla** | Machine Learning Intern - AI Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/275331)** |
 | **Tesla** | RL Engineer Intern - RL Engineer - Tesla AI | Palo Alto, CA | Jul&nbsp;2026 | **[Apply](https://www.tesla.com/careers/search/job/275494)** |
@@ -65,3 +64,4 @@
 | **Medpace, Inc** | AI Engineer Intern | Cincinnati, OH | May&nbsp;2026 | **[Apply](https://careers.medpace.com/jobs/12729?lang=en-us&icims=1)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;2026 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22741)** |
 | **Fortinet** | AI Intern<br><sub>🎓 Current students (stated)</sub> | Sunnyvale, CA | Apr&nbsp;2026 | **[Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22741)** |
+| **Clinical Ink** | Data Management Intern | Horsham, PA | Feb&nbsp;2016 | **[Apply](https://jobs.smartrecruiters.com/ClinicalInk/89163444)** |
