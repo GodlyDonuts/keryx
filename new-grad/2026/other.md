@@ -2,13 +2,14 @@
 
 [← All listings](../../README.md) · **373 open roles** · newest first
 
-[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../2026.md) 838 &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
 | **Corebridge Financial** | Business Analyst/Assistant - Supporting Asia Market | Jersey City, NJ | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b209f6de336e7f922a2dd3d?utm_campaign=Business%20Analyst&utm_source=1103) |
+| **EliseAI** | Product Operations Associate, Finance Transformation - Future Platforms / Housing | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3846834d43cd23618d30a9?utm_campaign=Product%20Management&utm_source=1103) |
 | **Empower** | Business Analyst | United States | Jan&nbsp;1 | **[Apply](https://empower.na.teamtailor.com/jobs/685662-business-analyst)** |
 | **Gadge USA** | Product & Sourcing Coordinator | Lake Success, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ad0d816e2d41540d4a6befa?utm_campaign=Product%20Management&utm_source=1103) |
 | **Hach** | Technical Product Advisor I | Loveland, CO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6a99ea9190a313642c653936?utm_campaign=Product%20Management&utm_source=1103) |
@@ -16,7 +17,7 @@
 | **LOFT** | Product Development & Production Coordinator | New York City, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37e0702b2a00ec06fd03bf?utm_campaign=Product%20Management&utm_source=1103) |
 | **PitchBook** | Primary Research Associate | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b22bf81665b591caac3bd80?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Victoria’s Secret & Co.** | Analyst, Victoria's Secret | Reynoldsburg, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6afe1fc20324c008a17e47ac?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Whatnot** | Research Associate | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae35829c3139b475b5ac31c?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Whatnot** | Research Associate | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae2755a6679108488c4ba08?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Arrow Electronics** | Business Operations Analyst | Alpharetta, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a096a35e133e07b9c03eb?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Booz Allen Hamilton** | Open-Source Research Analyst, Junior | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3625442b2a00ec06fcbc9d?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Boston Children's Hospital** | Clinical Research Assistant | Brookline, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3437c0cf95b79b8de65cb7?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -31,9 +32,8 @@
 | **Mutual Capital Solutions, Inc.** | Business Analyst | Wyalusing, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36a66d58d1f68124153518?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **NBCUniversal** | Product Specialist | Universal City, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2c5c52a09435ffa577252d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Raytheon** | Intelligence Analyst | Buckley SFB, Colorado | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a65c99687cef057612cefa0?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Torentify** | Business Analyst | United States | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b375483d5e448a481eba1f1?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Normal, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a4bc37c971cd25b06f982ff?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Tulsa, OK | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a65d3af8d53603449608bae?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Tulsa, OK | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a676f203b5e6b116a54eb06?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Corona, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a63f21987cef057612cb71f?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Avondale, AZ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ec4e6f3674a0545d2ae81?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Sioux City, IA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a4e74339469c0662034b468?utm_campaign=Product%20Management&utm_source=1103) |
@@ -55,7 +55,7 @@
 | **Acosta** | Product Demonstrator Part Time | Omaha, NE | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5b27a363a8f619507ca738?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Oxford, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a63d3ad979290281c7046ce?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Bluffton, SC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a63f22087cef057612cb720?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Raleigh, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a10e4099fdbf21f36cb150d?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Raleigh, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a54fbbdf2c46727285eeff5?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Port Saint Lucie, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5f162ef29acc1a1174a595?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Glen Carbon, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a642ebf979290281c7059c3?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Jackson, TN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a68241450dec41e3527e4e2?utm_campaign=Product%20Management&utm_source=1103) |
@@ -68,7 +68,7 @@
 | **Acosta** | Product Demonstrator Part Time | Logan, UT | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5be0f2856af468ab00dce7?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Butler, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ae798c8e3a473cb8adee1?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Lynchburg, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a64043c5c7e2d715ebaeeda?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | North Charleston, SC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a67e2e6d0fb4c3df393f64e?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | North Charleston, SC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a44cdb9dc1f8335cfdeb2b0?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Independence, MO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d65af4da96a42cfd9e5fd?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Corpus Christi, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5cdf383ac7627fe900b4ce?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Southaven, MS | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a64a9628d53603449606bc1?utm_campaign=Product%20Management&utm_source=1103) |
@@ -82,15 +82,15 @@
 | **Acosta** | Product Demonstrator Part Time | Mansfield, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a50f8448d7d3e6cf1cbdb91?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Dothan, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a660de88d536034496091ca?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Las Vegas, NV | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a67e2d1872eb74f9eadba6f?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Pittsburgh, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6498e15c7e2d715ebb0611?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Joliet, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a53d5b8e726ec56126a82bb?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Pittsburgh, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ec4e2270e3033b045fbc9?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Joliet, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a66576b979290281c709694?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Saint Clairsville, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a65410487cef057612ce39e?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Valdosta, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6834c2d31a503dccb3ae04?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Gilbert, AZ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d38594da96a42cfd9e031?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Jacksonville, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ae7c563a8f619507c9289?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Keller, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5c7782686b4755d1e1bdd7?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Idaho Falls, ID | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a51055a78e364789ca58187?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Houston, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d65a9686b4755d1e1d9cd?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Houston, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ae7b8686b4755d1e176f8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Cocoa, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5bb29b3ac7627fe9008ee7?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Roseville, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ae7d6856af468ab00acac?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Nashville, TN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a42a83b6faf7560609677cd?utm_campaign=Product%20Management&utm_source=1103) |
@@ -157,7 +157,7 @@
 | **Acosta** | Product Demonstrator Part Time | Sharpsburg, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6488db0c8e2b4f36dd20f2?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Murrieta, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a556b52ae07d60a8d01153d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | San Marcos, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a63d3a55c7e2d715ebae414?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Augusta, ME | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a146615554b0e12c057f00c?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Augusta, ME | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d1b724da96a42cfd9db3f?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Ankeny, IA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5b17bc3ac7627fe90074f2?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Wake Forest, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ae7de856af468ab00acb8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Terre Haute, IN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a1e8338804915678116385b?utm_campaign=Product%20Management&utm_source=1103) |
@@ -189,13 +189,13 @@
 | **Acosta** | Product Demonstrator Part Time | Medford, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a50f5cf8d7d3e6cf1cbda77?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Dover, DE | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a640a92e8d8d22e3292bcd3?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Asheville, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6823f850dec41e3527e4dd?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Apple Valley, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a4ec2d39469c0662034c9d6?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Apple Valley, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a661c6ee8d8d22e3292f909?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Youngstown, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a551e03268af95237be9635?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Chandler, AZ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5f850d6e0c3c7c7d3d7562?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | El Paso, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5ec4d7f3674a0545d2ae7a?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Quincy, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6540e087cef057612ce39d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Concord, NH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a66911f87cef057612d031b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Fort Worth, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5c1d2e686b4755d1e1b050?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Fort Worth, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5519b8ae07d60a8d00ee1f?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Onalaska, WI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d8548856af468ab0111e7?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Waldorf, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5f066d470d4126fdeacac8?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Hanover, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d659cc8e3a473cb8b41c3?utm_campaign=Product%20Management&utm_source=1103) |
@@ -228,10 +228,10 @@
 | **Acosta** | Product Demonstrator Part Time | Lady Lake, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a603f05129b652e9cd28263?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Peoria, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a54cbf58b24713fc151afb3?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Hiram, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a553de5f2c46727285f0c8e?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Norman, OK | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a0e4260c152ac782448516b?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Norman, OK | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a603ef0193c4d692385d894?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | El Monte, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6540f25c7e2d715ebb1a6d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Plattsburgh, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5f85156e0c3c7c7d3d756b?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Holland, MI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5557862084cd792b477e6d?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Holland, MI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a68240fb9adcd752800de83?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Appleton, WI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a14660fbc9bff375af0117b?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Port Charlotte, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a541e268ef95364ead948b1?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Fort Collins, CO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5482ac8576ec69c015360e?utm_campaign=Product%20Management&utm_source=1103) |
@@ -255,7 +255,7 @@
 | **Acosta** | Product Demonstrator Part Time | Raymore, MO | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a602f706e0c3c7c7d3db021?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Auburn Hills, MI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a50f98f57513b72e0c62b32?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Pensacola, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a44f7529b6dfb6da322bd4d?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Chesapeake, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a676f042bda4d2842853d8d?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Chesapeake, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6813362bda4d28428570c0?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Mansfield, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5e4379050c423c792ee121?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Allentown, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5c1d0b3ac7627fe9009bdf?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Newport News, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5c2c1e63a8f619507ccb8c?utm_campaign=Product%20Management&utm_source=1103) |
@@ -266,8 +266,8 @@
 | **Acosta** | Product Demonstrator Part Time | Harrisburg, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5d56a3686b4755d1e1d900?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Gastonia, NC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5fa4166e0c3c7c7d3d8044?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Eau Claire, WI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a67f2992bda4d2842856736?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | Rome, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a6498c9979290281c7067b6?utm_campaign=Product%20Management&utm_source=1103) |
-| **Acosta** | Product Demonstrator Part Time | South Point, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a641fa50c8e2b4f36dd1222?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | Rome, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a55485dae07d60a8d0102da?utm_campaign=Product%20Management&utm_source=1103) |
+| **Acosta** | Product Demonstrator Part Time | South Point, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a55387af2c46727285f0aa6?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Vero Beach, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a54935ee726ec56126aab11?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Katy, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5e943f67b2850e77df2148?utm_campaign=Product%20Management&utm_source=1103) |
 | **Acosta** | Product Demonstrator Part Time | Douglasville, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a5b369ec8e3a473cb8af686?utm_campaign=Product%20Management&utm_source=1103) |
@@ -307,7 +307,7 @@
 | **Kiss Beauty Group** | Associate, Product Development | Port Washington, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6adf98219a8c91d5c3587037?utm_campaign=Product%20Management&utm_source=1103) |
 | **Kiss Beauty Group** | Product Associate Product Development/Management | Port Washington, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6adf982b9a8c91d5c358703d?utm_campaign=Product%20Management&utm_source=1103) |
 | **Mass General Brigham** | Clinical Research Coordinator I | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b35af5e4c09c305ccd9400c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Mass General Brigham** | Clinical Research Fellow - CIR | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3566b1d57a28677af87e2e?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Mass General Brigham** | Clinical Research Fellow - CIR | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afb33587f9ead6668e9f738?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Milliman** | Product Analyst - Milwaukee Mortgage Solutions (Hybrid) | Brookfield, WI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3427facf95b79b8de65731?utm_campaign=Product%20Management&utm_source=1103) |
 | **National Vision Administrators (NVA)** | Business Informatics Analyst (Benecard PBF) | Mechanicsburg, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b33f5a27705faf5cbe8c1ea?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Navy Federal Credit Union** | DoW SkillBridge Fellowship - Systems Analyst (Finance) | Pensacola, FL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b16bd42e00bdd2555937d5c?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -331,11 +331,11 @@
 | **California Governor's Office of Emergency Services** | ANALYST I | Sacramento County, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b33ee6acf95b79b8de642df?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Deloitte** | Project Analyst, All-Source Intelligence Investigations | El Segundo, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2c7f35b9c5ea21ace0db76?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **HCA Healthcare** | Technical Analyst Resident | Webster, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b32469b253dbcd7bb025c2b?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2c064da25272dfed3c?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Northwestern University** | Empirical Research Fellows | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Qosina** | Analyst, Business Systems | Ronkonkoma, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b320ea7241a73c892d47345?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **SHI International Corp.** | PubSec Contract Reporting Analyst | Somerset, NJ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b46e2cff1146cbfb4b179?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **StepStone Group** | Junior Analyst - Client Services | Cleveland, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af77f77d0eefb7d11b8d380?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Guidehouse** | Open-Source Research Analyst – China (Mandarin Required) | Washington, DC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad976b1b0725dc268ddc9dc?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Live Nation Entertainment** | Fan & Partner Research, College Associate | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b13696eb9c61e97cf3cff73?utm_campaign=Data%20Analysis&utm_source=1103) |

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../README.md) · **1,512 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,6 +15,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **BAE Systems** | Software Developer Intern III, Summer 2027 (Onsite) | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa81b3f654b2a9424cfa96c?utm_campaign=1079&utm_source=git) |
 | **General Dynamics Information Technology** | Summer 2027 Cloud Services Internship | USA VA Chantilly | Jan&nbsp;1 | **[Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)** |
 | **Google** | Software Engineering Intern, PhD, Summer 2027 | Mountain View, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6a984f5c11f73b6462c8dcac?utm_campaign=1079&utm_source=git) |
+| **Honeywell Technologies** | Software Engineer & Computer Science - Summer 2027 Intern (US Person Required) | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6a8e185fd34f700f87fd7e0c?utm_campaign=1079&utm_source=git) |
 | **Intuit** | Summer 2027: Software Engineering Intern - Full Stack | Mountain View, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa8275a82e82a31997c42f0?utm_campaign=1079&utm_source=git) |
 | **PACCAR** | Summer Internship 2027 - Vehicle Software and Diagnostics Engineer | Mount Vernon, WA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b160462673928271bc073?utm_campaign=1079&utm_source=git) |
 | **Samsung Research America (SRA)** | 2027 Summer Intern, Software Engineer, Knox Security | Mountain View, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b2247c4310730532549d1?utm_campaign=1079&utm_source=git) |
@@ -201,7 +202,7 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **FightCamp** | Developer Productivity Intern - Summer 2027 | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006)** |
 | **Intuitive Surgical** | Manufacturing Software Engineer Intern | Sunnyvale, CA | Dec&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199)** |
 | **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027<br><sub>🎓 Current students (stated)</sub> | Newark, CA | Dec&nbsp;2026 | **[Apply](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007)** |
-| **Nightwing Intelligence Solutions** | Software Developer Intern/Coop | AL600: 600 Boulevard South, Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348)** |
+| **Nightwing Intelligence Solutions** | Software Developer Intern/Co-op | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348)** |
 | **NVIDIA** | PhD Research Intern - Agentic Cybersecurity | Canada, Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797)** |
 | **Schneider Electric** | Software Engineer Intern | Irvine, CA | Dec&nbsp;2026 | **[Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us)** |
 | **TerraPower** | AI Developer Intern<br><sub>🎓 Graduating 2027–2028 (stated) · 🎓 Current students (stated)</sub> | Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009)** |
@@ -509,6 +510,5 @@ Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](softwar
 | **Infleqtion** | Summer 2027 Internship - Quantum Software (QSW) | Chicago, Illinois | Oct&nbsp;2026 | **[Apply](https://apply.workable.com/coldquanta/j/EB77DE8198/)** |
 | **Nintendo** | Software Engineer Intern - Audio | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4470048009)** |
 | **Nintendo** | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4471972009)** |
-| **Nintendo** | Software Engineer Intern - CPU Profiler | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4469762009)** |
 
 Page 1 of 4 · **1** [2](software/page-2.md) [3](software/page-3.md) [4](software/page-4.md) · [Older →](software/page-2.md)

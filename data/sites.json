@@ -9960,7 +9960,7 @@
       ],
       "company": "Relling",
       "key": "277b94bd798229f29017106a",
-      "last_scanned": "2026-12-24",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://rellingsystems.com/"
     },
@@ -13574,7 +13574,7 @@
       "boards": [],
       "company": "Southern Poverty Law Center",
       "key": "34383d92d3b56bab8f4264c4",
-      "last_scanned": "2026-12-18",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.splcenter.org/"
     },
@@ -20331,7 +20331,7 @@
       "boards": [],
       "company": "Ardurra",
       "key": "4e1d1551b598c04cc868d5e9",
-      "last_scanned": "2026-11-26",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://ardurra.com/"
     },
@@ -25606,7 +25606,7 @@
       "boards": [],
       "company": "Westfield Specialty Insurance",
       "key": "617410a100336bbfce4e3e8c",
-      "last_scanned": "2026-12-03",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.westfieldspecialty.com/"
     },
@@ -26371,6 +26371,14 @@
       "last_scanned": "2026-11-20",
       "resolved_roles": 0,
       "url": "https://watershed.com/"
+    },
+    {
+      "boards": [],
+      "company": "LiveSurface",
+      "key": "646d641c47f3a9a1fa0d04c0",
+      "last_scanned": "2027-01-02",
+      "resolved_roles": 0,
+      "url": "https://livesurface.com/"
     },
     {
       "boards": [],
@@ -33066,7 +33074,7 @@
       "boards": [],
       "company": "Revolution Medicines",
       "key": "7d7cc4c45a97f2b9fd9a977d",
-      "last_scanned": "2026-12-19",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.revmed.com/"
     },
@@ -35344,7 +35352,7 @@
       "boards": [],
       "company": "RailPros",
       "key": "871fbbbe20666df0f3bfe425",
-      "last_scanned": "2026-12-04",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://railpros.com/"
     },
@@ -40320,7 +40328,7 @@
       ],
       "company": "Nexus Engineering Group",
       "key": "9a4ea5c5b2e0e958dc5885f3",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://nexusegroup.com/"
     },
@@ -42202,7 +42210,7 @@
       "boards": [],
       "company": "HUB International",
       "key": "a0e6f09c4d58e783ef94cba9",
-      "last_scanned": "2026-12-23",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.hubinternational.com/"
     },
@@ -53614,9 +53622,8 @@
     {
       "boards": [],
       "company": "HCA Healthcare",
-      "error": "public request failed for https://www.hcahealthcare.com/: HTTP Error 429: Too Many Requests",
       "key": "cbe81f6a0ec6762305b88dc6",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://hcahealthcare.com/"
     },
@@ -54178,7 +54185,7 @@
       "company": "WSP in the U.S.",
       "error": "public request failed for https://www.wsp.com/en-us: HTTP Error 403: Forbidden",
       "key": "ce26e2f6b0157eb94cc09fde",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.wsp.com/en-us"
     },
     {
@@ -55750,7 +55757,7 @@
       "company": "Carollo Engineers",
       "error": "public request failed for https://www.carollo.com/: HTTP Error 403: Forbidden",
       "key": "d316d567af507d8f1dc4fdd5",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.carollo.com/"
     },
     {
@@ -56814,7 +56821,7 @@
       "company": "ABB",
       "error": "public request failed for https://www.abb.com/global/en: The read operation timed out",
       "key": "d6f42a2109607bc74736215f",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://global.abb/group/en"
     },
     {
@@ -57658,7 +57665,7 @@
       "company": "Ahold Delhaize USA",
       "error": "public request failed for https://www.adusa.com/: HTTP Error 403: Forbidden",
       "key": "da23f789b7f957919fb3d324",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.adusa.com/"
     },
@@ -57843,7 +57850,7 @@
       "company": "Intuitive Machines",
       "error": "too many public redirects: https://www.intuitivemachines.com/",
       "key": "daf60823d787b44d6afc05c7",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.intuitivemachines.com/"
     },
     {
@@ -58078,7 +58085,7 @@
       "company": "Oscar Health",
       "error": "public request failed for https://www.hioscar.com/: HTTP Error 403: Forbidden",
       "key": "dbdf9e2d5f9b2ec41feb53fd",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.hioscar.com/"
     },
@@ -59373,7 +59380,7 @@
       "company": "Parker Hannifin",
       "error": "public request failed for https://www.parker.com/: HTTP Error 403: Forbidden",
       "key": "e119a7f6379a58ca0c779bf4",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.parker.com/"
     },
     {
@@ -60141,7 +60148,7 @@
       "company": "Belay Technologies",
       "error": "Invalid IPv6 URL",
       "key": "e45215782c932b95d5e1a6c3",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.belaytech.com/"
     },
     {
@@ -60781,7 +60788,7 @@
       ],
       "company": "BGE, Inc.",
       "key": "e6abad0469f1a742163cb574",
-      "last_scanned": "2026-12-21",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://browngay.com/"
     },
@@ -60942,7 +60949,7 @@
       "company": "Bass Pro Shops",
       "error": "public request failed for https://www.basspro.com/: HTTP Error 403: Forbidden",
       "key": "e72b5a3bdeb17556daf241aa",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.basspro.com/"
     },
     {
@@ -61368,7 +61375,7 @@
       "boards": [],
       "company": "BioSpace",
       "key": "e8e1b7b03af783689151443e",
-      "last_scanned": "2026-12-12",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.biospace.com/"
     },
@@ -61462,7 +61469,7 @@
       "company": "Knowesis Inc.",
       "error": "Invalid IPv6 URL",
       "key": "e93b7d34f5e5c97c54372bad",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.knowesis-inc.com/"
     },
     {
@@ -61487,7 +61494,7 @@
       "company": "CLVG Consulting Inc. - SBA 8(a), WOSB",
       "error": "Invalid IPv6 URL",
       "key": "e94e38ebab92b4cd21f6314e",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://clvgconsulting.com/"
     },
     {
@@ -62402,7 +62409,7 @@
       "company": "Delta Air Lines",
       "error": "public request failed for https://www.delta.com/: HTTP Error 444: Unknown",
       "key": "ec7c99f34f2e512e16326371",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.delta.com/"
     },
     {
@@ -62412,7 +62419,7 @@
       "company": "Tenstorrent",
       "error": "public request failed for https://tenstorrent.com/: HTTP Error 429: Too Many Requests",
       "key": "ec8ff9f7ddba93641bc3977f",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://tenstorrent.com/"
     },
@@ -62877,7 +62884,7 @@
       "company": "Mutual Capital Solutions, Inc.",
       "error": "public requests require HTTPS and a hostname",
       "key": "ee22121b7071a73e4a3a6f40",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.mutualcapitalservices.com/"
     },
     {
@@ -62959,7 +62966,7 @@
       "company": "The Atlantic",
       "error": "public request failed for https://www.theatlantic.com/: HTTP Error 403: Forbidden",
       "key": "ee6333d6339c71c24888f1f0",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.theatlantic.com/"
     },
     {
@@ -64943,7 +64950,7 @@
       "company": "Rubrik",
       "error": "public request failed for https://www.rubrik.com/: HTTP Error 403: Forbidden",
       "key": "f61cf0c24b28035366bfaa16",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://rubrik.com/"
     },
     {
@@ -65610,7 +65617,7 @@
       "company": "Danaher",
       "error": "public request failed for https://www.danaher.com/: HTTP Error 403: Forbidden",
       "key": "f8702c9d5aa6591ddc26b5a9",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "resolved_roles": 0,
       "url": "https://www.danaher.com/"
     },
@@ -65641,7 +65648,7 @@
       "company": "WSP",
       "error": "public request failed for https://www.wsp.com/: HTTP Error 403: Forbidden",
       "key": "f87ce539e493ffa8dd66c10d",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.wsp.com/"
     },
     {
@@ -66331,7 +66338,7 @@
       "company": "Hewlett Packard Enterprise",
       "error": "public request failed for https://www.hpe.com/: The read operation timed out",
       "key": "fb9d829f215a3234760b16c3",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.hpe.com/"
     },
     {
@@ -67576,7 +67583,7 @@
       "company": "Gourmet Home Products",
       "error": "Invalid IPv6 URL",
       "key": "ffb66ee5597275d28d2030f8",
-      "last_scanned": "2027-01-01",
+      "last_scanned": "2027-01-02",
       "url": "https://www.gourmethomeproducts.com/"
     },
     {

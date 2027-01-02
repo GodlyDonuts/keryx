@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../../README.md) · **983 open roles** · newest first
+[← All listings](../../../README.md) · **981 open roles** · newest first
 
-[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
+[All](../../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,512 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Zebra Technologies** | 2027 Summer Internship (US) - AI<br><sub>🛂 No visa sponsorship</sub> | Lincolnshire, Illinois | Nov&nbsp;2026 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639)** |
-| **Zebra Technologies** | 2027 Summer Internship (US) - Data Scientist<br><sub>🛂 No visa sponsorship</sub> | Lincolnshire, Illinois | Nov&nbsp;2026 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610)** |
 | **General Motors** | 2027 Summer Intern – Research and Development – Vehicle Aerodynamics and Machine Learning | Warren, Michigan | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Aerodynamics-and-Machine-Learning_JR-202622746)** |
 | **Molina Healthcare** | Data Analytics Intern<br><sub>🎓 Current students (required)</sub> | United States | Oct&nbsp;2026 | **[Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160)** |
 | **Northrop Grumman** | Data Scientist Intern - Product Support<br><sub>🇺🇸 US citizens only</sub> | San Diego, CA | Oct&nbsp;2026 | **[Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Product-Support---Data-Scientist_R10258679)** |
@@ -200,10 +198,10 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **Pacific Life** | Data Engineering Intern | Newport Beach, CA | Sep&nbsp;2026 | **[Apply](https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828)** |
 | **Red Ventures** | Data Science Intern - Launch Program | Charlotte, NC | Sep&nbsp;2026 | **[Apply](https://www.redventures.com/careers/positions/open?gh_jid=8233284)** |
 | **Merck** | 2027 Future Talent Program - Data Science - Intern<br><sub>🛂 No visa sponsorship</sub> | USA - Pennsylvania - West Point | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Data-Science---Intern_R413312)** |
-| **Radiance Technologies** | Modeling Engineer Intern - Analytics - Simulation Sciences | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102439)** |
-| **Radiance Technologies** | Modeling Engineer Intern - Analytics and Simulation Sciences | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102438)** |
-| **Radiance Technologies** | Modeling Engineer Intern - Analytics, Simulation Sciences, Mass | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102440-1)** |
-| **Radiance Technologies** | Modeling Engineer Intern - Analytics, Simulation Sciences, Mass | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102441)** |
+| **Radiance Technologies** | 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102440-1)** |
+| **Radiance Technologies** | 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102441)** |
+| **Radiance Technologies** | 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102439)** |
+| **Radiance Technologies** | 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Beavercreek, OH | Sep&nbsp;2026 | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102438)** |
 | **Skyworks** | AI/ML Intern | United States | Sep&nbsp;2026 | **[Apply](https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors)** |
 | **AQR Capital Management** | Machine Learning Research Associate Intern | Greenwich, CT | Sep&nbsp;2026 | **[Apply](https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708)** |
 | **DoorDash** | Machine Learning Engineer Intern - Masters<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated)</sub> | Seattle, WA; Sunnyvale, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111)** |
@@ -326,7 +324,7 @@ Page 2 of 2 · [← Newer](../data-ai.md) · [1](../data-ai.md) **2**
 | **HD Supply** | Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science | Atlanta, GA | Sep&nbsp;2026 | **[Apply](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952)** |
 | **McKesson** | Data Analyst Intern - Summer 2027 | USA, OH, Columbus | Sep&nbsp;2026 | **[Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Data-Analyst-Intern---Summer-2027_JR0150844)** |
 | **Olsson** | Civil Engineering Internship - Data Centers Site Design<br><sub>🎓 Current students (stated)</sub> | Omaha, NE | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5408688008)** |
-| **ALTREN AI** | AI Data Science Intern | Santa Monica, CA | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/apply)** |
+| **ALTREN AI** | AI Data Science Intern (MAQR) - Summer 2027 | Santa Monica, California | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/)** |
 | **ALTREN AI** | AI Data Science Intern - Simulation Optimization and Reinforcement Learning | Santa Monica, CA | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/263B34D737/apply)** |
 | **DraftKings** | Data Science Intern | Boston, MA | Sep&nbsp;2026 | **[Apply](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960)** |
 | **DraftKings** | Data Science Intern (Summer 2027) | Boston, MA | Sep&nbsp;2026 | **[Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Intern--Summer-2027-_JR14958)** |

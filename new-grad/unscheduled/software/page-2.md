@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed: 💻 Software & IT
 
-[← All listings](../../../README.md) · **831 open roles** · newest first
+[← All listings](../../../README.md) · **832 open roles** · newest first
 
-[All](../../unscheduled.md) 2,889 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
+[All](../../unscheduled.md) 2,890 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **TikTok** | Research Scientist/Software Engineer - Neural Graphics and World Models | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7668854153882011957)** |
 | **ByteDance** | Multi-Cloud CDN Data Platform Engineer Graduate - CDN Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7673632479987992837/detail)** |
 | **SpaceX** | Software Engineer New Grad - Software<br><sub>🎓 Expected 2027 graduation (required)</sub> | Brownsville, TX | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8729121002)** |
 | **SpaceX** | Software Engineer New Grad - Software - Application Software<br><sub>🎓 Graduating 2026–2027 (required)</sub> | Hawthorne, CA | Aug&nbsp;2026 | **[Apply](https://boards.greenhouse.io/spacex/jobs/8730567002)** |

@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,916 open roles** · newest first
+[← All listings](../../README.md) · **3,934 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 341 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,464 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,26 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Micron Technology** | Intern - AI Systems and Infrastructure Engineering | Austin, TX | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Austin-TX/Intern---AI-Systems-and-Infrastructure-Engineering_JR109990)** |
+| **RTX Fintech & Research** | Intern Software Engineer - Trading Systems | New York, NY | Aug&nbsp;2026 | **[Apply](https://app.trinethire.com/companies/656577-rtx-fintech-research-llc/jobs/123659-intern-software-engineer-trading-systems)** |
+| **Metaphor** | Software Engineer, Intern<br><sub>🎓 Current students (stated)</sub> | San Francisco, California | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16)** |
+| **Wabtec** | Full-Time Spring Engineering Co-op | Erie, PA | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/Wabtec/3743990014915476)** |
+| **American Cancer Society Cancer Action Network (ACS CAN)** | Tobacco Control Research Intern | GA Atlanta | Aug&nbsp;2026 | **[Apply](https://acs.wd5.myworkdayjobs.com/ACSCAN/job/GA-Atlanta/Tobacco-Control-Research-Intern_JR3525-1)** |
+| **Astera Labs** | Applied AI Engineer Intern (Silicon Engineering)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005)** |
+| **Astera Labs** | Hardware Design Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005)** |
+| **Astera Labs** | Hardware Test/Mechanical Engineer Intern | San Jose, California | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724114005)** |
+| **Astera Labs** | NPI Engineer Intern<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728552005)** |
+| **Astera Labs** | Platform Software Diagnostics Intern | San Jose, California | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005)** |
+| **CTP** | Analytics Intern | Boston, MA | Aug&nbsp;2026 | **[Apply](https://ctpboston.com/careers/analytics-intern-2/)** |
+| **Fizz** | Social Media Manager Intern | United States | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a)** |
+| **JAARS, Inc.** | Software Developer Fellow - January 2027 Start | Waxhaw, NC | Aug&nbsp;2026 | **[Apply](https://jaarspeople.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN1130)** |
+| **Micron Technology** | Intern - Technical Customer Management, AI | Longmont-MAX- Office, CO | Aug&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---Technical-Customer-Management--AI_JR109454)** |
+| **Reply** | Social Network Intern<br><sub>🎓 Current students (stated)</sub> | Chicago, Illinois | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/reply/7bb0afb0-cea1-4e7a-b51e-1c529f37d843)** |
+| **Axon** | 2027 US Mechanical Engineering Internship | Arizona | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7978840003)** |
+| **Bosch** | Phone as a Key Software Engineering - Intern | Plymouth, MI | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145785190)** |
+| **CALSTART** | Sustainability Intern | Remote | Aug&nbsp;2026 | **[Apply](https://jobs.lever.co/calstart/3350ac64-55c8-41c9-b3a0-96eb993d2920)** |
+| **H.B. Fuller** | Engineering Intern | Blue Ash, OH | Aug&nbsp;2026 | **[Apply](https://jobs.hbfuller.com/job/blue-ash/engineering-intern/541/99734144512)** |
+| **NTT RESEARCH** | Software Engineer Intern | Washington County, DC | Aug&nbsp;2026 | **[Apply](https://careers.ntt-research.com/job_posts/351e6a48-e853-4958-86c3-329a24b69ca9)** |
 | **Sundt** | Heavy Industrial Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | SC | Aug&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11049)** |
 | **Sundt Construction** | Heavy Industrial Intern - Engineer<br><sub>🎓 Current students (stated)</sub> | SC | Aug&nbsp;2026 | **[Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/11049)** |
 | **Base Power** | Hardware Technical Program Management Intern | Austin, TX | Aug&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2)** |
@@ -222,7 +242,6 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Allegion** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-1)** |
 | **Allegion** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | — | **[Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2)** |
 | **Amazon** | Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027 | Austin, TX | — | **[Apply](https://www.amazon.jobs/jobs/10628679/apply)** |
-| **Amazon** | Front-End Engineer Internship - 2027 - US | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10609992/apply)** |
 | **Amazon** | Software Development Engineer Intern - AWS Database - 2027 - US | Seattle, WA | — | **[Apply](https://www.amazon.jobs/jobs/10565667/apply)** |
 | **Amazon** | Software Development Engineer Intern/Co-Op - ROBOTICS - 2027 | North Reading, MA | — | **[Apply](https://www.amazon.jobs/jobs/10529525/apply)** |
 | **Amazon** | Software Engineering Intern | San Francisco, CA | — | **[Apply](https://www.amazon.jobs/jobs/10622149/apply)** |
@@ -491,24 +510,5 @@ Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **Booz Allen** | Hardware Test Engineer Intern | Rome, NY | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)** |
 | **Booz Allen** | Software Engineer Intern | McLean, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712)** |
 | **Booz Allen** | Systems Administrator - Summer Intern | Annapolis Junction, MD | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)** |
-| **Booz Allen** | University, Digital Transformation Analyst - Summer Intern | Arlington, VA | — | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403)** |
-| **BorgWarner** | Electric Machine Design Engineering Intern | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040)** |
-| **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)** |
-| **BorgWarner** | IT Technician Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600)** |
-| **BorgWarner** | Manufacturing Process Engineering Intern (Year-Round) | Kokomo Technical Center - Indiana - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913)** |
-| **BorgWarner** | Quality Engineering Intern | Arden - North Carolina - USA | — | **[Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555)** |
-| **Bosch** | AI for Embedded System Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true)** |
-| **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, PA | — | **[Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true)** |
-| **Bose** | Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027 | US, MA - Framingham | — | **[Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391)** |
-| **Bracco** | Electrical Engineering Intern (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Electrical-Engineering-Intern--R-D-Sustaining-_JR100315)** |
-| **Bracco** | Manufacturing Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Manufacturing-Engineering-Co-op_JR100310)** |
-| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100317)** |
-| **Bracco** | Mechanical Engineering Co-op (R&D Sustaining) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Mechanical-Engineering-Co-op--R-D-Sustaining-_JR100316)** |
-| **Bracco** | Product Security Engineering Intern | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318)** |
-| **Bracco** | Product Support Engineering Co-op | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Support-Engineering-Co-op_JR100325)** |
-| **Bracco** | R&D Engineering Co-op (Spring - Summer) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op--Spring---Summer-_JR100322-1)** |
-| **Bracco** | R&D Engineering Co-op (Summer - Fall) | USA; Eden Prairie +2 more | — | **[Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/R-D-Engineering-Co-op--Summer---Fall-_JR100321)** |
-| **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Cedar Rapids) | Cedar Rapids, IA | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Cedar-Rapids-IA/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Cedar-Rapids-_R4910)** |
-| **Braun Intertec** | 2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Dallas) | Dallas, TX | — | **[Apply](https://braunintertec.wd5.myworkdayjobs.com/brauninterteccareers/job/Dallas-TX/XMLNAME-2027-Civil-Engineering---Construction-Materials-Testing-6-month-Co-op--Dallas-_R4911)** |
 
 Page 5 of 8 · [← Newer](page-4.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) · [Older →](page-6.md)

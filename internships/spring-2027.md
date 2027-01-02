@@ -8,7 +8,7 @@
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **WingSwept** | Full Stack Web Developer Intern | Garner, North Carolina | Jan&nbsp;2 | **[Apply](https://wingswept.bamboohr.com/careers/10/)** |
+| **WingSwept** | Full Stack Web Developer Intern | Garner, NC | Jan&nbsp;2 | **[Apply](https://wingswept.bamboohr.com/careers/10/)** |
 | **U.S. Tsubaki Automotive** | Intern, Engineering Co-Op Spring 2027 - (SDKY) | Sandusky, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b2aeaa690afa188b0bcf66d?utm_campaign=1048&utm_source=git) |
 | **WSP in the U.S.** | Electrical Engineering (Substation) Intern - Winter/Spring 2027 | Mount Laurel, NJ | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa?utm_campaign=1048&utm_source=git) |
 | **Crown Equipment Corporation** | Data Services Analyst Co-Op - Spring 2027 - Indefinite Work Authorization Required | New Bremen, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af8633042ae65e2c8f3cdf1?utm_campaign=1066&utm_source=git) |

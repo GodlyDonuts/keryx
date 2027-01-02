@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Tevora** | Cybersecurity Internship Summer 2027 - Solutions<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d)** |
-| **Tevora** | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c)** |
-| **Tevora** | Cybersecurity Internship Summer 2027 - Threat<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758)** |
-| **Tevora** | Cybersecurity Internship Summer2027 - Federal<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d)** |
-| **Amazon** | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, Washington | Oct&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
-| **Amazon** | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA; Seattle, WA +6 more | Oct&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
-| **ByteDance** | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail)** |
 | **Dow Jones** | Research Analyst Intern | Houston, TX | Oct&nbsp;2026 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55874)** |
 | **Dow Jones** | Research Analyst Intern | Houston, TX | Oct&nbsp;2026 | **[Apply](https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Houston-TX---OPIS/Summer-2027-Internship-Program---Research-Analyst-Intern_Job_Req_55875)** |
 | **Garda Capital Partners** | Infrastructure Engineer Intern<br><sub>🎓 Current students (preferred)</sub> | Wayzata, Minnesota | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004)** |
@@ -510,5 +503,12 @@ Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career | San Francisco, California | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003)** |
 | **Alcon** | Clinical Data Science Intern<br><sub>🛂 No visa sponsorship</sub> | Fort Worth, Texas | Oct&nbsp;2026 | **[Apply](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Clinical-Data-Science-Intern_R-2026-50204)** |
 | **Amazon** | Business Analyst Intern | Bellevue, WA | Oct&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027)** |
+| **Applied Materials** | Electrical Engineer Intern - Controls/PCB | Gloucester, MA | Oct&nbsp;2026 | **[Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658)** |
+| **Coinbase** | Forward Deployed Engineer Intern (HR Technology)<br><sub>🎓 Current students (stated)</sub> | Hybrid - New York, NY | Oct&nbsp;2026 | **[Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510)** |
+| **General Motors** | AI Research Intern - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146)** |
+| **General Motors** | Data Scaling Intern - Data Scaling - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132)** |
+| **General Motors** | Seam Intern - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143)** |
+| **General Motors** | Summer Intern - Onboard Autonomy - Embodied AI | Sunnyvale, CA | Oct&nbsp;2026 | **[Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135)** |
+| **Johnson & Johnson** | Strategic Insight and Analytics Co-op | Horsham, PA | Oct&nbsp;2026 | **[Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Strategic-Insight-and-Analytics-Co-Op-Off-Cycle--March---August-_R-103640)** |
 
 Page 5 of 11 · [← Newer](page-4.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) **5** [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-6.md)

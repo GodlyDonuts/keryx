@@ -1,5 +1,5 @@
 <!-- HERO:START -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Keryx: 9,608 open internships and 4,939 new-grad roles"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Keryx: 9,620 open internships and 4,939 new-grad roles"></picture>
 <!-- HERO:END -->
 
 A *kēryx* was the herald of ancient Greece, the one who brought the news. This one brings US tech and engineering openings from company career pages and trusted lists, several times a day. It's free, with no sign-up.
@@ -8,14 +8,14 @@ A *kēryx* was the herald of ancient Greece, the one who brought the news. This 
 
 <!-- FIELDS:START -->
 <p align="center">
-<a href="internships/summer-2027/software.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-software-dark.svg"><img src="assets/field-software-light.svg" width="200" alt="Software &amp; IT: 1,511 roles"></picture></a>
-<a href="internships/summer-2027/data-ai.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-data-ai-dark.svg"><img src="assets/field-data-ai-light.svg" width="200" alt="Data &amp; AI: 983 roles"></picture></a>
-<a href="internships/summer-2027/hardware.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-hardware-dark.svg"><img src="assets/field-hardware-light.svg" width="200" alt="Hardware &amp; embedded: 477 roles"></picture></a>
-<a href="internships/summer-2027/engineering.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-engineering-dark.svg"><img src="assets/field-engineering-light.svg" width="200" alt="Other engineering: 1,082 roles"></picture></a>
+<a href="internships/summer-2027/software.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-software-dark.svg"><img src="assets/field-software-light.svg" width="200" alt="Software &amp; IT: 1,512 roles"></picture></a>
+<a href="internships/summer-2027/data-ai.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-data-ai-dark.svg"><img src="assets/field-data-ai-light.svg" width="200" alt="Data &amp; AI: 981 roles"></picture></a>
+<a href="internships/summer-2027/hardware.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-hardware-dark.svg"><img src="assets/field-hardware-light.svg" width="200" alt="Hardware &amp; embedded: 473 roles"></picture></a>
+<a href="internships/summer-2027/engineering.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-engineering-dark.svg"><img src="assets/field-engineering-light.svg" width="200" alt="Other engineering: 1,079 roles"></picture></a>
 <a href="internships/summer-2027/quant.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-quant-dark.svg"><img src="assets/field-quant-light.svg" width="200" alt="Quant &amp; trading: 90 roles"></picture></a>
-<a href="internships/summer-2027/product.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-product-dark.svg"><img src="assets/field-product-light.svg" width="200" alt="Product &amp; program: 176 roles"></picture></a>
+<a href="internships/summer-2027/product.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-product-dark.svg"><img src="assets/field-product-light.svg" width="200" alt="Product &amp; program: 177 roles"></picture></a>
 <a href="internships/summer-2027/other.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-other-dark.svg"><img src="assets/field-other-light.svg" width="200" alt="Research &amp; business: 719 roles"></picture></a>
-<a href="internships/summer-2027.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-all-dark.svg"><img src="assets/field-all-light.svg" width="200" alt="Everything: 5,038 roles"></picture></a>
+<a href="internships/summer-2027.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-all-dark.svg"><img src="assets/field-all-light.svg" width="200" alt="Everything: 5,031 roles"></picture></a>
 </p>
 <!-- FIELDS:END -->
 
@@ -28,29 +28,29 @@ Each number opens a list, newest first. Check *Not listed* too, since many emplo
 
 | Field | Summer&nbsp;2027 | Spring&nbsp;2027 | Winter&nbsp;2027 | Fall&nbsp;2026 | Not&nbsp;listed |
 |---|---:|---:|---:|---:|---:|
-| 💻 Software & IT | [1,511](internships/summer-2027/software.md) | [64](internships/spring-2027/software.md) | [19](internships/winter-2027/software.md) | [66](internships/fall-2026/software.md) | [836](internships/unscheduled/software.md) |
-| 🤖 Data & AI | [983](internships/summer-2027/data-ai.md) | [60](internships/spring-2027/data-ai.md) | [34](internships/winter-2027/data-ai.md) | [57](internships/fall-2026/data-ai.md) | [395](internships/unscheduled/data-ai.md) |
-| 🔌 Hardware & embedded | [477](internships/summer-2027/hardware.md) | [41](internships/spring-2027/hardware.md) | [16](internships/winter-2027/hardware.md) | [36](internships/fall-2026/hardware.md) | [343](internships/unscheduled/hardware.md) |
-| ⚙️ Other engineering | [1,082](internships/summer-2027/engineering.md) | [106](internships/spring-2027/engineering.md) | [15](internships/winter-2027/engineering.md) | [35](internships/fall-2026/engineering.md) | [1,444](internships/unscheduled/engineering.md) |
+| 💻 Software & IT | [1,512](internships/summer-2027/software.md) | [64](internships/spring-2027/software.md) | [19](internships/winter-2027/software.md) | [66](internships/fall-2026/software.md) | [837](internships/unscheduled/software.md) |
+| 🤖 Data & AI | [981](internships/summer-2027/data-ai.md) | [60](internships/spring-2027/data-ai.md) | [34](internships/winter-2027/data-ai.md) | [57](internships/fall-2026/data-ai.md) | [394](internships/unscheduled/data-ai.md) |
+| 🔌 Hardware & embedded | [473](internships/summer-2027/hardware.md) | [41](internships/spring-2027/hardware.md) | [16](internships/winter-2027/hardware.md) | [36](internships/fall-2026/hardware.md) | [341](internships/unscheduled/hardware.md) |
+| ⚙️ Other engineering | [1,079](internships/summer-2027/engineering.md) | [106](internships/spring-2027/engineering.md) | [16](internships/winter-2027/engineering.md) | [35](internships/fall-2026/engineering.md) | [1,464](internships/unscheduled/engineering.md) |
 | 📈 Quant & trading | [90](internships/summer-2027/quant.md) | [1](internships/spring-2027/quant.md) | [1](internships/winter-2027/quant.md) | [2](internships/fall-2026/quant.md) | [29](internships/unscheduled/quant.md) |
-| 🧭 Product & program | [176](internships/summer-2027/product.md) | [14](internships/spring-2027/product.md) | [3](internships/winter-2027/product.md) | [2](internships/fall-2026/product.md) | [78](internships/unscheduled/product.md) |
+| 🧭 Product & program | [177](internships/summer-2027/product.md) | [14](internships/spring-2027/product.md) | [3](internships/winter-2027/product.md) | [2](internships/fall-2026/product.md) | [78](internships/unscheduled/product.md) |
 | 🔬 Research & business | [719](internships/summer-2027/other.md) | [54](internships/spring-2027/other.md) | [4](internships/winter-2027/other.md) | [24](internships/fall-2026/other.md) | [791](internships/unscheduled/other.md) |
-| **Everything** | **[5,038](internships/summer-2027.md)** | **[340](internships/spring-2027.md)** | **[92](internships/winter-2027.md)** | **[222](internships/fall-2026.md)** | **[3,916](internships/unscheduled.md)** |
+| **Everything** | **[5,031](internships/summer-2027.md)** | **[340](internships/spring-2027.md)** | **[93](internships/winter-2027.md)** | **[222](internships/fall-2026.md)** | **[3,934](internships/unscheduled.md)** |
 
 ### New-grad and entry-level
 
 | Field | 2027 | 2026 | Not&nbsp;listed |
 |---|---:|---:|---:|
-| 💻 Software & IT | [919](new-grad/2027/software.md) | [220](new-grad/2026/software.md) | [831](new-grad/unscheduled/software.md) |
+| 💻 Software & IT | [919](new-grad/2027/software.md) | [219](new-grad/2026/software.md) | [832](new-grad/unscheduled/software.md) |
 | 🤖 Data & AI | [12](new-grad/2027/data-ai.md) | [127](new-grad/2026/data-ai.md) | [537](new-grad/unscheduled/data-ai.md) |
 | 🔌 Hardware & embedded | [86](new-grad/2027/hardware.md) | [33](new-grad/2026/hardware.md) | [437](new-grad/unscheduled/hardware.md) |
 | ⚙️ Other engineering | [112](new-grad/2027/engineering.md) | [52](new-grad/2026/engineering.md) | [677](new-grad/unscheduled/engineering.md) |
 | 📈 Quant & trading | [18](new-grad/2027/quant.md) | [4](new-grad/2026/quant.md) | [33](new-grad/unscheduled/quant.md) |
 | 🧭 Product & program | [21](new-grad/2027/product.md) | [30](new-grad/2026/product.md) | [76](new-grad/unscheduled/product.md) |
 | 🔬 Research & business | [43](new-grad/2027/other.md) | [373](new-grad/2026/other.md) | [298](new-grad/unscheduled/other.md) |
-| **Everything** | **[1,211](new-grad/2027.md)** | **[839](new-grad/2026.md)** | **[2,889](new-grad/unscheduled.md)** |
+| **Everything** | **[1,211](new-grad/2027.md)** | **[838](new-grad/2026.md)** | **[2,890](new-grad/unscheduled.md)** |
 
-<sub>Updated Jan 02, 2027, 02:16 UTC</sub>
+<sub>Updated Jan 02, 2027, 09:16 UTC</sub>
 
 <!-- COUNTS:END -->
 
@@ -63,7 +63,7 @@ Each number opens a list, newest first. Check *Not listed* too, since many emplo
 <!-- LATEST-INTERNSHIPS:START -->
 | Company | Role | Location | Posted | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---:|---|
-| **WingSwept** | Full Stack Web Developer Intern<br><sub>Spring 2027</sub> | Garner, North Carolina | Jan&nbsp;2 | <a href="https://wingswept.bamboohr.com/careers/10/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: WingSwept"></picture></a> |
+| **WingSwept** | Full Stack Web Developer Intern<br><sub>Spring 2027</sub> | Garner, NC | Jan&nbsp;2 | <a href="https://wingswept.bamboohr.com/careers/10/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: WingSwept"></picture></a> |
 | **Adidas** | AI & Automation Engineering Intern - Software Engineering<br><sub>Summer 2027</sub> | Portland, OR | Jan&nbsp;1 | <a href="https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&amp;-Automation-Engineering-OR/1469945933/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Adidas"></picture></a> |
 | **Amgen** | Grad Intern - Quantitative Pharmacology (Summer 2027)<br><sub>Summer 2027</sub> | US - California - South San Francisco | Jan&nbsp;1 | <a href="https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Amgen"></picture></a> |
 | **ASML** | Co-Op - Optical Engineer (Internship) | Wilton, CT | Jan&nbsp;1 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Co-Op---Optical-Engineer--Internship-_J-00355324"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: ASML"></picture></a> |
@@ -80,6 +80,7 @@ Each number opens a list, newest first. Check *Not listed* too, since many emplo
 <!-- LATEST-NEW-GRAD:START -->
 | Company | Role | Location | Posted | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---:|---|
+| **Flexi Software** | Junior Full-Stack Software Engineer | Atlanta, GA | Jan&nbsp;2 | <a href="https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Flexi Software"></picture></a> |
 | **Apogee Research** | Embedded Software Engineer<br><sub>2026</sub> | Arlington County, Arlington, VA | Jan&nbsp;1 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&amp;jobId=9201233103824_1&amp;requisitionId=9201233103824_1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Apogee Research"></picture></a> |
 | **Empower** | Business Analyst<br><sub>2026</sub> | United States | Jan&nbsp;1 | <a href="https://empower.na.teamtailor.com/jobs/685662-business-analyst"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Empower"></picture></a> |
 | **Intel** | EDA Tools Software Engineer<br><sub>2027</sub> | Hillsboro, OR | Jan&nbsp;1 | <a href="https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0287371"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Intel"></picture></a> |
@@ -89,7 +90,6 @@ Each number opens a list, newest first. Check *Not listed* too, since many emplo
 | **Philips** | Software Test Engineer<br><sub>2027</sub> | Cambridge, MA | Jan&nbsp;1 | <a href="https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Philips"></picture></a> |
 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis<br><sub>2027</sub> | Arlington, VA | Dec&nbsp;2026 | <a href="https://www.amazon.jobs/jobs/10621291/apply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Amazon"></picture></a> |
 | **Amazon** | Cloud Hardware Development Engineer – Early Career | Seattle, WA; Austin, TX +2 more | Dec&nbsp;2026 | <a href="https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: Amazon"></picture></a> |
-| **AMETEK** | Junior Applications Development Engineer | Wayne, NJ | Dec&nbsp;2026 | <a href="https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apply-dark.svg"><img src="assets/apply-light.svg" width="76" alt="Apply: AMETEK"></picture></a> |
 <!-- LATEST-NEW-GRAD:END -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>

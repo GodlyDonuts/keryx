@@ -1,8 +1,8 @@
 # Summer 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../../README.md) · **1,082 open roles** · newest first
+[← All listings](../../../README.md) · **1,079 open roles** · newest first
 
-[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
+[All](../../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](../software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 473 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,9 +10,6 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Mooresville, NC | Sep&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96588)** |
-| **WSP** | Structural Engineering Intern - Summer 2027<br><sub>🎓 Graduating Aug 2027 or later (required) · 🎓 Current students (stated)</sub> | North Providence, RI | Sep&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96611)** |
-| **WSP** | Traffic Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | New York, NY | Sep&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96595)** |
 | **Aalo Atomics** | Summer 2027 Mechanical Engineering Internship - Idaho Falls, ID | Idaho Falls, ID | Sep&nbsp;2026 | **[Apply](https://ats.rippling.com/aalo-atomics/jobs/638c7936-836b-499c-a3eb-30a0dd871ec6)** |
 | **Freeform** | Manufacturing Engineering Intern, CNC Machining (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Doylestown, PA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375307009)** |
@@ -510,5 +507,8 @@ Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3
 | **Sargent & Lundy** | Structural Engineering Intern - Nuclear (Summer 2027) | Charlotte, NC | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Charlotte-NC/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26454)** |
 | **Sargent & Lundy** | Structural Engineering Intern - Nuclear (Summer 2027) | Chattanooga, TN | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chattanooga-TN/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26573)** |
 | **Sargent & Lundy** | Structural Engineering Intern - Nuclear (Summer 2027) | Wilmington, DE | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/Structural-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26572)** |
+| **Sargent & Lundy** | Structural Engineering Intern - Oil & Gas (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Structural-Engineering-Intern---Oil---Gas--Summer-2027-_JR-2026-26738)** |
+| **Sargent & Lundy** | Substation Engineer Intern - Grid (Summer 2027) | Chicago, IL | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Substation-Engineer-Intern---Grid--Summer-2027-_JR-2026-25770)** |
+| **Sargent & Lundy** | Substation Engineering Intern - Grid (Summer 2027) | Englewood, CO | — | **[Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Englewood-CO/Substation-Engineering-Intern---Grid--Summer-2027-_JR-2026-26820-1)** |
 
 Page 2 of 3 · [← Newer](../engineering.md) · [1](../engineering.md) **2** [3](page-3.md) · [Older →](page-3.md)

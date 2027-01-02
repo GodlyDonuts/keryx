@@ -10,8 +10,6 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Fort Worth, TX | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/474)** |
-| **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Erie, PA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/473)** |
 | **Phoenix Technical Solutions** | Software Quality & Process Architect - Emerging PM | Pittsburgh, PA | — | **[Apply](https://phoenixtechsol.bamboohr.com/careers/475)** |
 | **PlanetiQ** | Entry-Level Embedded Software Engineer | Golden, CO | — | **[Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer)** |
 | **PlanetiQ** | Entry-Level Full-Stack Software Engineer | Golden, CO | — | **[Apply](https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer)** |
@@ -46,6 +44,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **Relling** | Robotics Software Engineer - New Grad | San Francisco, CA | — | **[Apply](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e)** |
 | **Resideo** | Firmware Engineer I | Golden Valley, MN | — | **[Apply](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19646)** |
 | **Reyes Beverage Group** | Developer - IBM iSeries - RPG | Rosemont, IL | — | **[Apply](https://careers-reyesbeveragegroup.icims.com/jobs/42741/job)** |
+| **Rhoback** | Associate Frontend Developer - UI/UX | Charlottesville, VA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695956a3-a537-4908-9857-a0919d7f283f&jobId=587416)** |
 | **RingCentral** | Software Engineer - Full Time; Multiple Openings | Belmont, CA | — | **[Apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903)** |
 | **Robinhood** | Android Engineer - Crypto Core Trading | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
@@ -60,6 +59,7 @@ Page 3 of 3 · [← Newer](page-2.md) · [1](../2027.md) [2](page-2.md) **3**
 | **Roblox** | Software Engineer - Engine Systems | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8159854?gh_jid=8159854)** |
 | **Roblox** | Software Engineer - Identity and Access Management | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973)** |
 | **Roblox** | Software Engineer - ROS Knowledge Discovery | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8262223?gh_jid=8262223)** |
+| **ROKT** | Junior Software Engineer - Rokt Residency | New York City, NY | — | **[Apply](https://apply.workable.com/rokt/j/616F2D0286/)** |
 | **Root Source** | Software Engineer - entry level | Annapolis Junction, MD | — | **[Apply](https://jobs.gusto.com/postings/join-our-team-at-root-source-software-engineer-entry-level-1f98ff9c-93d9-484c-8424-4133126b58e9)** |
 | **RTC** | Applications Developer | Rolling Meadows, IL | — | **[Apply](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10)** |
 | **Rushdown** | Associate Backend Engineer | Saratoga Springs, NY | — | **[Apply](https://job-boards.greenhouse.io/rushdownstudios/jobs/4537483009)** |

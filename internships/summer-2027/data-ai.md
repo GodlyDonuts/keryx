@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🤖 Data & AI
 
-[← All listings](../../README.md) · **983 open roles** · newest first
+[← All listings](../../README.md) · **981 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -17,12 +17,12 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Capital One** | Current PhD - Data Science Internship - Summer 2027 | McLean, VA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b0d88cf621caf01dbd9c145?utm_campaign=1066&utm_source=git) |
 | **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Jan&nbsp;1 | **[Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)** |
 | **Dollar Tree** | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | Jan&nbsp;1 | **[Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)** |
-| **Green Bay Packaging** | Data Analytics Intern: Summer 2027 Opportunity | Howard, WI | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37b8d06887318a209d38f0?utm_campaign=1066&utm_source=git) |
 | **Meta** | Data Scientist Intern, Product Analytics (Summer 2027) | Menlo Park, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ada63974c3adc437cecc557?utm_campaign=1066&utm_source=git) |
 | **Meta** | Data Scientist Intern, Product Analytics (Summer 2027) | New York, NY | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6adbba3046a8cabdc1ff4697?utm_campaign=1066&utm_source=git) |
 | **Nissan Motor Corporation** | Digital Products & AI Strategy Intern - Summer 2027 - Franklin, TN | Franklin, TN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac6d7960e027c0f3b3b4a6f?utm_campaign=1047&utm_source=git) |
 | **Q2** | 2027 Summer Internship - Data Science | Austin, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa9a82010b1cd4f41606eb6?utm_campaign=1066&utm_source=git) |
 | **Q2** | 2027 Summer Internship - Data Science | Cary, NC | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6abbe6197119e56191ce9c38?utm_campaign=1066&utm_source=git) |
+| **Westfield Specialty Insurance** | Data Science Intern (Summer 2027) | Westfield Center, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b10de7554b2ba99e32cd782?utm_campaign=1066&utm_source=git) |
 | **Allianz Life** | Summer 2027 Graduate Data Science Internship / Hybrid | Minneapolis, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afe4a0a8cffea7c97c91e2c?utm_campaign=1066&utm_source=git) |
 | **Google** | Business Data Scientist Intern, PhD, Summer 2027 | Mountain View, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa8013682e82a31997c32e7?utm_campaign=1066&utm_source=git) |
 | **Google** | Data Scientist, Research Intern, PhD, Summer 2027 | Mountain View, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b2d80f201d02c0be7f12e5d?utm_campaign=1066&utm_source=git) |
@@ -201,7 +201,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **RTX** | Networking and Machine Learning Research Intern | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566)** |
 | **Skyworks** | AI Engineering Co-op | United States | Dec&nbsp;2026 | **[Apply](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors)** |
 | **State Street** | Product Intern - Data Intelligence | Boston, MA | Dec&nbsp;2026 | **[Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496)** |
-| **University of Phoenix** | Data Engineer Intern | Remote in USA | Dec&nbsp;2026 | **[Apply](https://uop.avature.net/careers/JobDetail/26122)** |
 | **WPS Health Solutions** | Data & AI Governance Analyst Intern | Madison, WI | Dec&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc)** |
 | **Amazon** | NLP Engineer Intern - Artificial General Intelligence | Boston, MA | Dec&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence)** |
 | **Amazon** | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Boston, Massachusetts | Dec&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence)** |
@@ -427,7 +426,6 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Fanatics** | Summer 2027 Internship - Manufacturing Planning & Analytics Intern<br><sub>🎓 Current students (required)</sub> | Sunnyvale, TX | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009)** |
 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - East | Herndon, Virginia | Nov&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east)** |
 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast | Umatilla, Oregon | Nov&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast)** |
-| **Camping World** | Data Engineering Intern | Chicago, IL; Lincolnshire, IL | Nov&nbsp;2026 | **[Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297)** |
 | **ICONIQ Capital** | 2027 AI Engineering Intern<br><sub>🎓 Expected Spring 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 No visa sponsorship</sub> | New York, New York | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455)** |
 | **NetApp** | Data Analyst Intern | Morrisville, NC | Nov&nbsp;2026 | **[Apply](https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors)** |
 | **Nexus Cognitive Technologies** | Data Engineer Intern | Atlanta, GA | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true)** |
@@ -510,5 +508,7 @@ Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)
 | **Sierra Nevada Corporation** | Data Science Intern (Summer 2027) | Sparks, NV | Nov&nbsp;2026 | **[Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Data-Science-Intern--Summer-2027-_R0031257)** |
 | **Signet Jewelers** | Data Analytics Intern | Akron, OH | Nov&nbsp;2026 | **[Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1)** |
 | **Signet Jewelers** | Data Analytics Intern | Akron, OH | Nov&nbsp;2026 | **[Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84317)** |
+| **Zebra Technologies** | 2027 Summer Internship (US) - AI<br><sub>🛂 No visa sponsorship</sub> | Lincolnshire, Illinois | Nov&nbsp;2026 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639)** |
+| **Zebra Technologies** | 2027 Summer Internship (US) - Data Scientist<br><sub>🛂 No visa sponsorship</sub> | Lincolnshire, Illinois | Nov&nbsp;2026 | **[Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610)** |
 
 Page 1 of 2 · **1** [2](data-ai/page-2.md) · [Older →](data-ai/page-2.md)

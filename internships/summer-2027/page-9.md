@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Vertiv** | Product Management Intern (Summer 2027) | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046)** |
-| **Vertiv** | Product Management Intern - Product Marketing (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047)** |
-| **AbbVie** | Business Technology Solutions Intern - Data & Software Engineering - Undergraduate | North Chicago, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990014697918)** |
-| **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | Aug&nbsp;2026 | **[Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815)** |
-| **Fifth Third Bank** | Information Security Co-op - Cyber Threat Interdiction - Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Information-Security-Co-op---Cyber-Threat-Interdiction---Summer-2027_R71582)** |
-| **Fifth Third Bank** | Information Security Co-op – Identity & Access Management – Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Information-Security-Co-op---Identity---Access-Management---Summer-2027_R71591)** |
-| **Fifth Third Bank** | Software Engineer Co-Op - Enterprise Finance Applications - Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Software-Engineer-Co-Op---Enterprise-Finance-Applications---Summer-2027_R71588)** |
 | **General Matter** | Summer 2027 Internship - Chemical Engineering | Los Angeles, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376051008)** |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008)** |
 | **General Matter** | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008)** |
@@ -371,12 +364,12 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Circleback** | Software Engineering Intern (Summer 2027) 🛂 | San Francisco, CA | Jun&nbsp;2026 | **[Apply](https://www.ycombinator.com/companies/circleback/jobs/QMpriul-software-engineering-intern-summer-2027)** |
 | **StepStone Group** | Private Equity Infrastructure & Real Assets Summer Analyst 🛂 | New York, NY | Jun&nbsp;2026 | **[Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=7872890)** |
 | **TikTok** | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA | Jun&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7629188397976586501)** |
+| **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
 | **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
 | **Solar Turbines (Caterpillar)** | Gas Compressor Data Analyst Intern 🛂 | San Diego, CA | Jun&nbsp;2026 | **[Apply](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Internship--Gas-Compressor-Data-Analyst_R0000375786)** |
 | **Anduril** | 2027 Manufacturing Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Atlanta, Georgia; Boston, Massachusetts +6 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007)** |
 | **Anduril** | 2027 Mechanical Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Atlanta, Georgia; Boston, Massachusetts +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007)** |
 | **Anduril** | Electrical Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Boston, MA; Seattle, WA +7 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007)** |
-| **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
 | **Anduril** | Software Engineer Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required) · 🇺🇸 US citizens only</sub> | Boston, MA; Seattle, WA +4 more | Jun&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007)** |
 | **ByteDance** | Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure | Seattle, WA | Jun&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7623552847531493685/detail)** |
 | **Susquehanna International Group (SIG)** | Electricity + Natural Gas Analyst Intern | Ardmore, PA | Jun&nbsp;2026 | **[Apply](https://careers-sig.icims.com/jobs/10945/job?mobile=true&needsRedirect=false)** |
@@ -510,5 +503,12 @@ Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **CACI** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512)** |
 | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL | — | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/RF-Systems-Engineering-Intern---Summer-2027_335455)** |
 | **Charter Manufacturing** | Casting Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Casting-Engineer-Intern--Summer-2027-_R08168)** |
+| **Charter Manufacturing** | Controls Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Controls-Engineer-Intern--Summer-2027-_R08167)** |
+| **Charter Manufacturing** | Electrical Maintenance Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Electrical-Maintenance-Engineer-Intern--Summer-2027-_R08189)** |
+| **Charter Manufacturing** | Materials Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Materials-Engineer-Intern--Summer-2027-_R08192)** |
+| **Charter Manufacturing** | Mechanical Engineer Intern (Summer 2027) | Charter Wire - Menomonee Valley - Milwaukee, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Wire---Menomonee-Valley---Milwaukee-WI/Mechanical-Engineer-Intern--Summer-2027-_R08115)** |
+| **Charter Manufacturing** | Quality Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Quality-Engineer-Intern--Summer-2027-_R08205)** |
+| **Charter Manufacturing** | Quality Engineer Intern (Summer 2027) | Charter Steel - Cleveland, OH | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Cleveland-OH/Quality-Engineer-Intern--Summer-2027-_R08068)** |
+| **Charter Manufacturing** | Smart Manufacturing Engineer Intern (Summer 2027) | Charter Steel - Saukville, WI | — | **[Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Saukville-WI/Smart-Manufacturing-Engineer-Intern--Summer-2027-_R08133)** |
 
 Page 9 of 11 · [← Newer](page-8.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) **9** [10](page-10.md) [11](page-11.md) · [Older →](page-10.md)

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,889 open roles** · newest first
+[← All listings](../../README.md) · **2,890 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Nov&nbsp;2026 | **[Apply](https://www.psiquantum.com/apply?gh_jid=8205589003)** |
 | **Roblox** | Data Scientist – PhD Early Career - Safety<br><sub>🎓 Current students (stated)</sub> | San Mateo, CA | Nov&nbsp;2026 | **[Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186)** |
 | **Foley Entertainment Group** | Associate – Business Strategy and Analytics | Las Vegas, NV | Nov&nbsp;2026 | **[Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666784)** |
 | **Integrated Biosciences** | Software Engineer - Robotics | Redwood City, CA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009)** |
@@ -509,6 +510,5 @@ Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) *
 | **Qualcomm** | Next-Gen System Cache ASIC Digital Design Engineer - ASICS Engineering | San Diego, CA | Oct&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446721413542)** |
 | **RTX** | Systems Engineer 1 - Integration & Test | Tewksbury, MA | Oct&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I---Integration---Test--Onsite_01880788)** |
 | **AECOM** | Entry-Level Civil Engineer - Networking Event with AECOM – Boston, MA | Boston, MA | Oct&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AECOM2/744000153655029)** |
-| **Analog Devices** | Engineer – Reliability Engineering | Wilmington, MA | Oct&nbsp;2026 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Engineer--Reliability-Engineering_R266737)** |
 
 Page 3 of 6 · [← Newer](page-2.md) · [1](../unscheduled.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-4.md)

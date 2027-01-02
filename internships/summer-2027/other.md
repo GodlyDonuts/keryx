@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **719 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -15,6 +15,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Bass Pro Shops** | Product Development Intern Summer 2027 | Springfield, MO | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aaab1d2c85610f4a4840eef?utm_campaign=1047&utm_source=git) |
 | **Google** | Research Intern, PhD, Summer 2027 | Mountain View, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6a8c01474afae74a08351dfa?utm_campaign=1066&utm_source=git) |
 | **Nissan Motor Corporation** | Product Planning Intern - Summer 2027 - Franklin, TN | Franklin, TN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ac6d7934ac55253f5d7c65e?utm_campaign=1047&utm_source=git) |
+| **Southern Poverty Law Center** | Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027) | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b258c608adab3bec560a386?utm_campaign=1066&utm_source=git) |
 | **Hypertherm Associates** | Product Marketing Co-op Intern - Laser Business | Lebanon, NH; Hanover, NH | Dec&nbsp;2026 | **[Apply](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221)** |
 | **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, WA | Dec&nbsp;2026 | **[Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603)** |
 | **Samsung Research America** | 2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence<br><sub>🎓 Current students (stated)</sub> | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002)** |
@@ -150,7 +151,6 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Planet** | Intern, Finance & Accounting | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238)** |
 | **Planet** | Intern, Space Operations - Collection Planning<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225)** |
 | **Robinhood** | Financial Reporting Intern (Summer 2027)<br><sub>🎓 Graduating Winter 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Menlo Park, CA | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675)** |
-| **Arconic** | Business Systems Analyst Intern<br><sub>🎓 Expected Fall 2027 graduation (required)</sub> | Massena, NY | Dec&nbsp;2026 | **[Apply](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114456)** |
 | **Nokia** | Quantum Information Research Intern<br><sub>🎓 Current students (stated)</sub> | New Providence, NJ | Dec&nbsp;2026 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688)** |
 | **Planet** | Intern, Content Marketing (Customer Storytelling)<br><sub>🎓 Current students (stated)</sub> | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460727)** |
 | **Planet** | Intern, Finance & Accounting | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458747)** |
@@ -188,7 +188,7 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 | **Samsung Research America** | 2027 Summer Intern, Computational Designer, 3D Specialist<br><sub>🎓 Current students (stated)</sub> | 201 Spear Street, San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002)** |
 | **Tactile Medical** | Product Marketing Intern | Minneapolis, Minnesota | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009)** |
 | **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\]<br><sub>🎓 Graduating Fall 2027–Summer 2028 (stated) · 🎓 Current students (stated)</sub> | Foster City, CA | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d)** |
-| **CoStar Group** | Product Intern | Richmond, VA | Dec&nbsp;2026 | **[Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1)** |
+| **CoStar Group** | Product Intern - Richmond, VA (Summer 2027) | US-VA Richmond - CoStar Tower | Dec&nbsp;2026 | **[Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1)** |
 | **Crusoe** | Legal Intern<br><sub>🎓 Current students (stated)</sub> | Denver, CO - US | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6)** |
 | **Draper** | Systems Integration & Test Intern | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156)** |
 | **iCapital Network** | Platform Infrastructure - Summer 2027 Intern<br><sub>🛂 No visa sponsorship</sub> | New York, New York | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002)** |

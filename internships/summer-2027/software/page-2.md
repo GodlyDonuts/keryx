@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../../README.md) · **1,512 open roles** · newest first
 
-[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
+[All](../../summer-2027.md) 5,031 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Nintendo** | Software Engineer Intern - CPU Profiler | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4469762009)** |
 | **Nintendo** | Software Engineer Intern - Platform Security | Redmond, WA | Oct&nbsp;2026 | **[Apply](https://careers.nintendo.com/?gh_jid=4469778009)** |
 | **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | Oct&nbsp;2026 | **[Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1)** |
 | **Revantage Corporate Services** | Insurance Technology & AI Analytics Intern | Dallas, TX; Chicago, IL | Oct&nbsp;2026 | **[Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539)** |
@@ -509,6 +510,5 @@ Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page
 | **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Huntsville, AL<br><sub>🇺🇸 US citizens only</sub> | Huntsville, AL | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394)** |
 | **CACI** | Software Engineer Intern - Summer 2027<br><sub>🇺🇸 US citizens only</sub> | Ypsilanti, MI | Sep&nbsp;2026 | **[Apply](https://caci.wd1.myworkdayjobs.com/external/job/Ypsilanti-MI-US/Software-Engineer-Intern---Summer-2027_331648)** |
 | **CIBC** | 2027 Summer Intern - Software Engineering<br><sub>🛂 No visa sponsorship</sub> | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1)** |
-| **ENFOS** | Software Engineer Intern (Summer 2027) | Durham, North Carolina; Chicago, Illinois | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/enfos-inc/j/CA15908E0A/)** |
 
 Page 2 of 4 · [← Newer](../software.md) · [1](../software.md) **2** [3](page-3.md) [4](page-4.md) · [Older →](page-3.md)

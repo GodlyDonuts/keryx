@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,889 open roles** · newest first
+[← All listings](../../README.md) · **2,890 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709)** |
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714)** |
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1)** |
 | **Amentum** | Entry Level Software Engineer | Dahlgren, VA | Dec&nbsp;2026 | **[Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712)** |
@@ -68,6 +69,7 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Micron Technology** | Mixed Signal Design Engineer New Grad - HBM | Richardson, TX | Dec&nbsp;2026 | **[Apply](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683)** |
 | **NetJets** | Software Engineer New Grad | Columbus, OH | Dec&nbsp;2026 | **[Apply](https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors)** |
 | **Pekin Insurance** | Data Engineer 1 | Pekin, IL | Dec&nbsp;2026 | **[Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a)** |
+| **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **Qualcomm** | ASIC Engineer - ASIC Engineering | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446722649605)** |
 | **Qualcomm** | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA | Dec&nbsp;2026 | **[Apply](https://qualcomm.eightfold.ai/careers/job/446722650952)** |
 | **Rocket Companies** | Software Engineer 1 | Detroit, MI | Dec&nbsp;2026 | **[Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858)** |
@@ -205,7 +207,6 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Eyebot** | Junior Vision Engineer | Boston, MA | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true)** |
 | **Flagship Pioneering** | AI Research Scientist | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002)** |
 | **Global Lending Services** | Data Developer | Greenville, SC | Dec&nbsp;2026 | **[Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply)** |
-| **Invesco** | Early Career Analyst - Real Estate - Data Science | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1)** |
 | **Invesco** | Early Career Analyst - Real Estate - Data Science | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2)** |
 | **Johns Hopkins Applied Physics Laboratory** | AI Engineer | Laurel, MD | Dec&nbsp;2026 | **[Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us)** |
 | **LaBella Associates** | Entry Level Distribution Engineer | Rochester | Dec&nbsp;2026 | **[Apply](https://apply.workable.com/labella-associates/j/CAC3CB7A42/)** |
@@ -509,6 +510,5 @@ Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3
 | **Koch Industries** | Manufacturing Data Technician | Camarillo, CA; Thousand Oaks, CA | Nov&nbsp;2026 | **[Apply](https://koch.avature.net/en_US/careers/JobDetail/197883)** |
 | **Mercor** | Early Career & University Recruiter | New York City | Nov&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/mercor/a9e61c01-b8d3-454f-b0fc-1f5fa0f6ddce)** |
 | **Olsson** | Entry-Level Geotechnical Driller | La Vista, NE; Lincoln, NE | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/olsson/jobs/5483154008)** |
-| **PsiQuantum** | Photonics Test and Characterization Engineer | Milpitas, CA | Nov&nbsp;2026 | **[Apply](https://www.psiquantum.com/apply?gh_jid=8205589003)** |
 
 Page 2 of 6 · [← Newer](../unscheduled.md) · [1](../unscheduled.md) **2** [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) · [Older →](page-3.md)

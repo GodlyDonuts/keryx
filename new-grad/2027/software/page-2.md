@@ -10,8 +10,6 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **CRB** | Control Systems Developer I | Kansas City, MO | — | **[Apply](https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i?oga=true)** |
-| **Credence** | Junior SAP ABAP Developer | McLean, VA | — | **[Apply](https://apply.workable.com/credence/j/207F2F6631/)** |
 | **CrowdStrike** | Network Development Engineer - IT Cloud & Infrastructure | Remote - California | — | **[Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810)** |
 | **CyberMedia Technologies** | Junior Software Developer/Cobol Developer | Cleveland, OH | — | **[Apply](https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008)** |
 | **Daifuku** | Software Support Specialist I | Ellabell, GA | — | **[Apply](https://careers-daifuku-america.icims.com/jobs/22041/ilus---software-support-specialist-i/job)** |
@@ -277,6 +275,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Redhorse Corporation** | Cloud Software Engineer - Full-Stack and AI - Junior Level | Gainesville, VA | — | **[Apply](https://jobs.lever.co/redhorsecorp/be90f883-2ec0-460f-8d20-241e4c54951f)** |
 | **REI Systems** | Associate Java Developer | Sterling, VA | — | **[Apply](https://careers-reisystems.icims.com/jobs/3796/associate-java-developer/job)** |
 | **Reyes Beverage Group** | Developer - IBM iSeries - RPG | Rosemont, IL | — | **[Apply](https://careers-reyesbeveragegroup.icims.com/jobs/42741/job)** |
+| **Rhoback** | Associate Frontend Developer - UI/UX | Charlottesville, VA | — | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695956a3-a537-4908-9857-a0919d7f283f&jobId=587416)** |
 | **RingCentral** | Software Engineer - Full Time; Multiple Openings | Belmont, CA | — | **[Apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139)** |
 | **Robinhood** | Software Engineer | Menlo Park, CA | — | **[Apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132)** |
@@ -290,6 +289,7 @@ Page 2 of 2 · [← Newer](../software.md) · [1](../software.md) **2**
 | **Roblox** | Software Engineer - Engine Systems | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8159854?gh_jid=8159854)** |
 | **Roblox** | Software Engineer - Identity and Access Management | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973)** |
 | **Roblox** | Software Engineer - ROS Knowledge Discovery | San Mateo, CA | — | **[Apply](https://careers.roblox.com/jobs/8262223?gh_jid=8262223)** |
+| **ROKT** | Junior Software Engineer - Rokt Residency | New York City, NY | — | **[Apply](https://apply.workable.com/rokt/j/616F2D0286/)** |
 | **Root Source** | Software Engineer - entry level | Annapolis Junction, MD | — | **[Apply](https://jobs.gusto.com/postings/join-our-team-at-root-source-software-engineer-entry-level-1f98ff9c-93d9-484c-8424-4133126b58e9)** |
 | **RTC** | Applications Developer | Rolling Meadows, IL | — | **[Apply](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10)** |
 | **Rushdown** | Associate Backend Engineer | Saratoga Springs, NY | — | **[Apply](https://job-boards.greenhouse.io/rushdownstudios/jobs/4537483009)** |

@@ -1,8 +1,8 @@
 # New-grad roles with no start year listed
 
-[← All listings](../../README.md) · **2,889 open roles** · newest first
+[← All listings](../../README.md) · **2,890 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 831 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 832 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 537 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 437 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 677 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 33 &nbsp;·&nbsp; [🧭 Product & program](product.md) 76 &nbsp;·&nbsp; [🔬 Research & business](other.md) 298
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Analog Devices** | Engineer – Reliability Engineering | Wilmington, MA | Oct&nbsp;2026 | **[Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Engineer--Reliability-Engineering_R266737)** |
 | **Astera Labs** | Applied AI New Grad - Non Silicon | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005)** |
 | **Astera Labs** | Data Analyst New Grad | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731994005)** |
 | **Astera Labs** | Platform Solutions Engineer - Computer Engineering | Cary, NC | Oct&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731637005)** |
@@ -509,6 +510,5 @@ Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **TikTok** | Software Engineer Graduate - Foundation Platform | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674252889246005)** |
 | **TikTok** | Software Engineer Graduate - Media Engine | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673667938889009461)** |
 | **TikTok** | Software Engineer Graduate - Video-on-Demand Algorithm | San Jose, CA | Aug&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7673674249270839557)** |
-| **VTG** | Associate Software Engineer | Manassas, VA | Aug&nbsp;2026 | **[Apply](https://careers.vtgdefense.com/jobs/9316?icims=1)** |
 
 Page 4 of 6 · [← Newer](page-3.md) · [1](../unscheduled.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) · [Older →](page-5.md)

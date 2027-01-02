@@ -1,8 +1,8 @@
 # 2026 new-grad roles
 
-[← All listings](../../README.md) · **839 open roles** · newest first
+[← All listings](../../README.md) · **838 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 127 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,8 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Advanced Facility Solutions** | Web Developer | San Jose, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b351a5d4aff1da020ca343f?utm_campaign=Software%20Engineering&utm_source=1103) |
+| **AlphaSights** | Analyst, Surveys | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b20814322255db1d5b2befa?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Armstrong World Industries** | Junior Data Analyst Job | Lancaster, PA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b172c85bacfefb9f725d1d4?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **BAE Systems** | Cloud Engineer | Sterling, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b21c6627f1a1669054d3387?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **BAE Systems** | Engineer I – iOS Test | Washington, Ohio | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b218b213e9ec7da8310bb42?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -34,7 +36,7 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Klamath Basin Behavioral Health (KBBH)** | Data Analyst I | Klamath Falls, OR | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3454707705faf5cbe8e003?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Lyft** | Software Engineer | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b345c148c97ce6de2979487?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Mass General Brigham** | Clinical Research Coordinator I | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b35af5e4c09c305ccd9400c?utm_campaign=Data%20Analysis&utm_source=1103) |
-| **Mass General Brigham** | Clinical Research Fellow - CIR | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3566b1d57a28677af87e2e?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Mass General Brigham** | Clinical Research Fellow - CIR | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6afb33587f9ead6668e9f738?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Microsoft** | Software Engineer - CTJ - POLY | Annapolis Junction, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1a9d4fc431073053250d3b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Milliman** | Product Analyst - Milwaukee Mortgage Solutions (Hybrid) | Brookfield, WI | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3427facf95b79b8de65731?utm_campaign=Product%20Management&utm_source=1103) |
 | **Mortenson** | Data Scientist - Data Acquisition and Automation | Minneapolis, MN | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b171610846376c5e53c8164?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -138,13 +140,13 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Lockheed Martin** | Test Engineer Associate | Huntsville, AL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa1e2e72f936e4a53dae9ca?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Metropolitan Transportation Authority** | Application Developer Level 1-5 - PeopleSoft (TCU) | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ab7454539fd8792cb73df4f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Modern Technology Solutions, Inc. (MTSI)** | Software Engineer (Full Scope Polygraph) | Annapolis Junction, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad6341ce4b94611ab83bdfe?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2c064da25272dfed3c?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **Northwestern University** | Empirical Research Fellow | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Northwestern University** | Empirical Research Fellows | Evanston, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Qosina** | Analyst, Business Systems | Ronkonkoma, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b320ea7241a73c892d47345?utm_campaign=Business%20Analyst&utm_source=1103) |
 | **Sentry** | IT Product Analyst (Hybrid Work Model) | Freeport, IL 61032 | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b32edcf241a73c892d4de92?utm_campaign=Product%20Management&utm_source=1103) |
 | **SHI International Corp.** | PubSec Contract Reporting Analyst | Somerset, NJ | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SpaceX** | Full Stack Software Engineer (Starlink) | Palo Alto, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af920d65c0a9086f3614611?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **State Street** | Enterprise Transformation (Value Assurance), Analyst - Officer | Boston, MA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1b46e2cff1146cbfb4b179?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **StepStone Group** | Junior Analyst - Client Services | Cleveland, OH | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af77f77d0eefb7d11b8d380?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Symbotic** | New Grad- Software Engineer, Platform | Wilmington, Massachusetts | Dec&nbsp;2026 | **[Apply](https://www.symbotic.com/careers/jobs/R8826/)** |
 | **Tekmerion Capital Management, LP** | Data Analyst | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -157,7 +159,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Capital One** | Sr Associate, Product Management - PULSE | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ab9dcf881e327c4bf2063ae?utm_campaign=Product%20Management&utm_source=1103) |
 | **City and County of San Francisco** | Technology Engineer - Associate (1041) - Applications Specialty - Citywide (C00086) | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a54cd028b24713fc151b014?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Flexential** | Critical Infrastructure Engineer - Flexential Talent Community | Douglasville, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **General Dynamics Information Technology** | Applications Developer - TS/SCI with Polygraph | McLean, VA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b13002464a918e3999f73f2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Guidehouse** | Data Development Analyst | Scott Air Force Base, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af64b0880054650a5e7e008?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Guidehouse** | Open-Source Research Analyst – China (Mandarin Required) | Washington, DC | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ad976b1b0725dc268ddc9dc?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Kiss Beauty Group** | Assistant Product Manager | Port Washington, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6af60f3580054650a5e7ba6b?utm_campaign=Product%20Management&utm_source=1103) |
@@ -171,7 +172,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **The Henry M. Jackson Foundation for the Advancement of Military Medicine** | Programmer Analyst - ASC | Bethesda, MD | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1314c727e95e21ac716b0c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Two Sigma** | Software Engineering Full-Time Campus Hire (NYC) | New York, NY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6aa06a51a2266b538d2302df?utm_campaign=Software%20Engineering&utm_source=1103) |
 | **Venmo** | Software Engineer, Backend Python | Austin, TX | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b13675d77e3753873e1e584?utm_campaign=Software%20Engineering&utm_source=1103) |
-| **Yaskawa America, Inc. - Drives & Motion Division** | Product Manager | Waukegan, IL | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b3006c84eb7c84abddaa772?utm_campaign=Product%20Management&utm_source=1103) |
 | **Leidos** | Software Engineer | Orlando, FL | Dec&nbsp;2026 | **[Apply](https://ukcareers.leidos.com/job/leominster/software-engineer/51452/104399911200)** |
 | **Lockheed Martin** | Software Engineer Early Career | King of Prussia, PA | Dec&nbsp;2026 | **[Apply](https://lockheedmartin.eightfold.ai/careers/job/996478132136)** |
 | **Trusted Concepts, Inc.** | Junior Software Developer | Aurora, CO | Dec&nbsp;2026 | **[Apply](https://twosixtech.com/job/?gh_jid=5838068004)** |
@@ -191,7 +191,6 @@ Page 2 of 2 · [← Newer](../2026.md) · [1](../2026.md) **2**
 | **Rundoo** | Software Engineer | San Mateo, CA | Dec&nbsp;2026 | **[Apply](https://rundoo.ai/careers/software-engineer/)** |
 | **SMX** | Junior Software Engineer (5510) | Huntsville, AL | Dec&nbsp;2026 | **[Apply](https://www.smxtech.com/jobs/smxtech/junior-software-engineer-5510/)** |
 | **Moody's Analytics** | Data Operations Specialist II | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://careers.moodys.com/en/job/heredia/data-operations-specialist-ii/49841/104686835744)** |
-| **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **Xnurta** | Full-Stack Software Engineer (Level I / Level II) | Campbell, CA | Dec&nbsp;2026 | **[Apply](https://xnurta.rippling-ats.com/job/1078837/full-stack-software-engineer-level-i-level-ii)** |
 | **Oracle** | Software Engineer - Core Infrastructure | Nashville, TN | Dec&nbsp;2026 | **[Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948)** |
 | **Freedom Technology Solutions Group, LLC** | Junior Software Engineer 744 | Annapolis Junction, MD | Dec&nbsp;2026 | **[Apply](https://goftsg.com/open-positions/position/?job_id=5199607007)** |

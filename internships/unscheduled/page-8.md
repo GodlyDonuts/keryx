@@ -1,8 +1,8 @@
 # Internships with no season listed
 
-[← All listings](../../README.md) · **3,916 open roles** · newest first
+[← All listings](../../README.md) · **3,934 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 341 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,464 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; [🔬 Research & business](other.md) 791
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,25 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426-1)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439-1)** |
+| **ONEOK** | Instrumentation and Electrical Technician Intern | Medford, OK | — | **[Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426)** |
+| **Operio** | Software Engineering Intern | Palo Alto, CA | — | **[Apply](https://app.dover.io/apply/job/c0d270a6-eb23-4837-960f-eacb542a7434/)** |
+| **Origin Bank** | Enterprise Technology Intern | Ruston, LA | — | **[Apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Enterprise-Technology-Intern_R-2569-2)** |
+| **Orion Steel** | Inventory and Procurement Data Analytics Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Inventory-and-Procurement-Data-Analytics-Intern_R8164)** |
+| **Orion Steel** | Mechanical Engineering Intern | Pueblo, CO | — | **[Apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Mechanical-Engineering-Intern_R8423)** |
+| **Oshkosh** | Autonomy Engineering Intern | Frederick, Maryland | — | **[Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)** |
+| **Palo Alto Networks** | Cortex Cloud Product Marketing Manager Intern | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Cortex-Cloud-Product-Marketing-Manager-Intern_JR-012726)** |
+| **Palo Alto Networks** | Intern - Security Researcher (PhD) | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Security-Researcher--PhD-_JR-022416)** |
+| **Palo Alto Networks** | Intern - Software Engineer (Bachelors) EG | Office - USA - CA - Headquarters | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-014348-1)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Bachelors EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-022385)** |
+| **Palo Alto Networks** | Intern - Software Engineer - Master's EG | USA | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Master-s--EG_JR-022384)** |
+| **Palo Alto Networks** | Intern - Systems Engineer | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Intern---Systems-Engineer_JR-024642)** |
+| **Palo Alto Networks** | Sales Engineer - Intern | Office - USA - TX | — | **[Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---TX/Sales-Engineer---Intern_JR-011313)** |
+| **Panduit** | Fiber Optic Engineering Intern | USA IL Tinley Park Rdg | — | **[Apply](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-Rdg/Fiber-Optic-Engineering-Intern_R-30373)** |
+| **Parallel** | Software Engineering Intern - Embedded - Backend - Fullstack<br><sub>🎓 Current students (stated)</sub> | Los Angeles, CA | — | **[Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007)** |
+| **Parsons** | Software Engineer Co-Op - TS/SCI | Centreville, VA | — | **[Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147)** |
 | **Peloton** | 2027 Platform Data Management Internship Program | Katy, Texas | — | **[Apply](https://pelotonwellfocused.bamboohr.com/careers/181/)** |
 | **Penlink** | Software Support Intern | Lincoln, NE | — | **[Apply](https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675)** |
 | **Pepsi Bottling Ventures** | IT Intern | Raleigh, NC | — | **[Apply](https://pbv.wd503.myworkdayjobs.com/external/job/Raleigh-NC/IT-Intern_R-2026-4641)** |
@@ -47,7 +66,6 @@ Page 8 of 8 · [← Newer](page-7.md) · [1](../unscheduled.md) [2](page-2.md) [
 | **QinetiQ** | Software Engineer Intern | Fort Belvoir, VA | — | **[Apply](https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job)** |
 | **RaceTrac** | Civil Engineering Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3… | — | **[Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Civil-Engineering-Intern_R10021033)** |
 | **RaceTrac** | IT Operations Intern | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3… | — | **[Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/IT-Operations-Intern_R10021037)** |
-| **Radiance Technologies** | Mechanical Engineer Intern | Huntsville, AL | — | **[Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631)** |
 | **RAVE Aerospace** | Intern - Manufacturing Software Engineering | Brea, CA | — | **[Apply](https://apply.workable.com/raveaerospace/j/D583C1C288/)** |
 | **RAVE Aerospace** | Intern - Software Engineering | Brea, CA | — | **[Apply](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/)** |
 | **RAVE Aerospace** | Intern - Software Engineering - Test Automation | Laramie, WY | — | **[Apply](https://apply.workable.com/raveaerospace/j/CB75F1E391/)** |

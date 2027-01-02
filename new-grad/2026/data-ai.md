@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **127 open roles** · newest first
 
-[All](../2026.md) 839 &nbsp;·&nbsp; [💻 Software & IT](software.md) 220 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
+[All](../2026.md) 838 &nbsp;·&nbsp; [💻 Software & IT](software.md) 219 &nbsp;·&nbsp; **🤖 Data & AI** &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 33 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 52 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 4 &nbsp;·&nbsp; [🧭 Product & program](product.md) 30 &nbsp;·&nbsp; [🔬 Research & business](other.md) 373
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -13,6 +13,7 @@
 | **Carta Healthcare** | Clinical Data Abstractor - GWTG - Part Time | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6890ae31f5ee707a15db8d64?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Guidehouse** | Data Scientist | Bethesda, MD | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aaaeb6f76707040fb08313e?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **L.E.K. Consulting** | Data Science Associate | Boston, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae28245de23f466ec8c730f?utm_campaign=Data%20Analysis&utm_source=1103) |
+| **LiveSurface** | Data Collection Assistant - Full-Time Remote | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b385d3b2b2a00ec06fd18bb?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **Meridian Review Group** | Data Analyst | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3814a14d43cd23618d2a48?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SAS Retail Services** | Retail Data Collector | Cambridge, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37b8f058d1f68124155f7f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | **SAS Retail Services** | Retail Data Collector | Brockton, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37b8df58d1f68124155f51?utm_campaign=Data%20Analysis&utm_source=1103) |
@@ -108,7 +109,6 @@
 | **Blue Cross and Blue Shield of Minnesota** | Member Data Integrity Specialist | Eagan, MN | Dec&nbsp;2026 | **[Apply](https://careers.bluecrossmn.com/job/eagan/member-data-integrity-specialist/42354/104771972960)** |
 | **Safe Fleet** | Video Data Manager / NY | New York City, NY | Dec&nbsp;2026 | **[Apply](https://www.safefleet.net/jobs/co/new-york-city/C3.479/video-data-manager-ny/all)** |
 | **Moody's Analytics** | Data Operations Specialist II | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://careers.moodys.com/en/job/heredia/data-operations-specialist-ii/49841/104686835744)** |
-| **Procter & Gamble** | PhD Data & Modeling Scientist - North America Fabric Care | Cincinnati, OH | Dec&nbsp;2026 | **[Apply](https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500)** |
 | **Virginia Department of Health** | Statistical Analyst | Henrico County, Virginia | Dec&nbsp;2026 | **[Apply](https://www.jobs.virginia.gov/jobs/statistical-analyst-henrico-virginia-united-states)** |
 | **Centurum** | Data Scientist I (SATCOM) | San Diego, CA | Nov&nbsp;2026 | **[Apply](https://centurum.applytojob.com/apply/NGHTfEGLMN/Data%20Scientist%20I%20%28SATCOM%29?source=Centurum)** |
 | **A Full Renovation – Residential Remodeling** | Data Analyst | United States | Nov&nbsp;2026 | **[Apply](https://www.afullrenovation.com/opportunities.html?title=Data%20Analyst)** |

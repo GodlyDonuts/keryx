@@ -1,13 +1,14 @@
 # Winter 2027 internships
 
-[← All listings](../README.md) · **92 open roles** · newest first
+[← All listings](../README.md) · **93 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 34 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 15 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
+**All** &nbsp;·&nbsp; [💻 Software & IT](winter-2027/software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](winter-2027/data-ai.md) 34 &nbsp;·&nbsp; [🔌 Hardware & embedded](winter-2027/hardware.md) 16 &nbsp;·&nbsp; [⚙️ Other engineering](winter-2027/engineering.md) 16 &nbsp;·&nbsp; [📈 Quant & trading](winter-2027/quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](winter-2027/product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](winter-2027/other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Consolidated Precision Products Corp** | Engineering Intern opportunities available (Winter 2027) (Bloomington, MN) | Minneapolis, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b389f67d5e448a481ebcfc5?utm_campaign=1048&utm_source=git) |
 | **Keurig Dr Pepper** | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Dec&nbsp;2026 | **[Apply](https://kdrp.eightfold.ai/careers/job/1305714520995)** |
 | **The Opportunity Network** | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3)** |
 | **ENGIE** | Data Transformation Intern | Houston, TX | Dec&nbsp;2026 | **[Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)** |

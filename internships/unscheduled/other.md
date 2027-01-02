@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **791 open roles** · newest first
 
-[All](../unscheduled.md) 3,916 &nbsp;·&nbsp; [💻 Software & IT](software.md) 836 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 395 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 343 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,444 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
+[All](../unscheduled.md) 3,934 &nbsp;·&nbsp; [💻 Software & IT](software.md) 837 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 394 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 341 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,464 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 29 &nbsp;·&nbsp; [🧭 Product & program](product.md) 78 &nbsp;·&nbsp; **🔬 Research & business**
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,13 @@ Page 1 of 2 · **1** [2](other/page-2.md) · [Older →](other/page-2.md)
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Ascend Learning** | Internship - Research & Applied Psychometrics | United States | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b37ebbb2b2a00ec06fd0caf?utm_campaign=1066&utm_source=git) |
 | **BAE Systems** | Forensic Analyst Intern | San Diego, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b381de1dc2f7ffbf87dc919?utm_campaign=1048&utm_source=git) |
 | **Code Metal** | Research Intern (Formal Methods) | Boston, MA | Jan&nbsp;1 | **[Apply](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad)** |
 | **Federal Reserve Bank of San Francisco** | Undergraduate Intern – Research Focus | Minneapolis, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ae78ecd03f4a1104b250c7e?utm_campaign=1066&utm_source=git) |
 | **Hays Electrical Services** | Intern - Business Systems | Houston, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6af722bb41166cab75648408?utm_campaign=1067&utm_source=git) |
-| **Hays Electrical Services** | Intern - Controls & Low-Voltage Systems | Houston, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6ab402b355e9168cf5ea3c7b?utm_campaign=1048&utm_source=git) |
+| **HUB International** | Security Vulnerability Intern | Chicago, IL | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b108be46429fb42eecf9986?utm_campaign=1048&utm_source=git) |
 | **Ocean Spray Cranberries** | FSQA Compliance & Systems Intern | Lakeville, MA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6aa95ece10b1cd4f41605aad?utm_campaign=1048&utm_source=git) |
+| **Revolution Medicines** | Intern, R&D Information Operations, Research Informatics | Redwood City, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b25cf03095adb91852880b1?utm_campaign=1066&utm_source=git) |
 | **Swivel** | Integration Analyst Intern | San Antonio, TX | Jan&nbsp;1 | **[Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Integration-Analyst-Intern_R0015709-1)** |
 | **Textron** | 2027 Internship - Business Analyst-Cust Svc | Wichita, KS | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b3758ec4d43cd23618d0910?utm_campaign=1067&utm_source=git) |
 | **AffirmedRx, a Public Benefit Corporation** | Intern, Reporting Analyst | Louisville, KY | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b36f5694d43cd23618cfce7?utm_campaign=1066&utm_source=git) |

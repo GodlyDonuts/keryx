@@ -1,19 +1,15 @@
 # Summer 2027 internships: 🔌 Hardware & embedded
 
-[← All listings](../../README.md) · **477 open roles** · newest first
+[← All listings](../../README.md) · **473 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; **🔌 Hardware & embedded** &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Austin, TX | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b1b798cfbb32daf57ac4c3b?utm_campaign=1048&utm_source=git) |
-| **DMC Engineering** | Electrical Engineering Co-op (UC Summer 2027) | Cincinnati, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b240aaa4f423626a864b9c5?utm_campaign=1048&utm_source=git) |
-| **DMC Engineering** | Electrical Engineering Co-op (UD Summer 2027) | Cincinnati, OH | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b240b21d32cd76f641e53ba?utm_campaign=1048&utm_source=git) |
 | **NVIDIA** | VLSI CAD Timing Intern, Applied AI - Summer 2027 | Santa Clara, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b07633420135524ca72c30e?utm_campaign=1048&utm_source=git) |
 | **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA; Cupertino, CA +1 more | Dec&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)** |
-| **Amazon** | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Sunnyvale, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git) |
 | **CNH Industrial** | Firmware Software Intern | Oak Brook, IL | Dec&nbsp;2026 | **[Apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors)** |
 | **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA; Yorktown Heights, NY | Dec&nbsp;2026 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)** |
 | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78?utm_campaign=1079&utm_source=git) |
@@ -413,7 +409,7 @@
 | **Honeywell** | Embedded Engineer - Summer 2027 Intern (US Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required)</sub> | United States | Aug&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155561)** |
 | **Honeywell** | Embedded Engineer - Summer 2027 Intern (US Person Required)<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (required) · 🇺🇸 US citizens only</sub> | United States | Aug&nbsp;2026 | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155561)** |
 | **Moog** | Hardware Engineer Intern | Mineral Wells, TX | Aug&nbsp;2026 | **[Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Hardware-Engineering_R-26-19417)** |
-| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
+| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
 | **General Matter** | Summer 2027 Internship - Electrical Engineering (Buildings)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008)** |
 | **Freeform** | Electrical Engineering Intern (Summer 2027)<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA (On-site) | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003)** |
 | **NVIDIA** | Autonomous Vehicles and Robotics Intern | Santa Clara, CA | Aug&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496)** |

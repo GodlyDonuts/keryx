@@ -1,13 +1,14 @@
 # Winter 2027 internships: ⚙️ Other engineering
 
-[← All listings](../../README.md) · **15 open roles** · newest first
+[← All listings](../../README.md) · **16 open roles** · newest first
 
-[All](../winter-2027.md) 92 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 34 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
+[All](../winter-2027.md) 93 &nbsp;·&nbsp; [💻 Software & IT](software.md) 19 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 34 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 16 &nbsp;·&nbsp; **⚙️ Other engineering** &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 1 &nbsp;·&nbsp; [🧭 Product & program](product.md) 3 &nbsp;·&nbsp; [🔬 Research & business](other.md) 4
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **Consolidated Precision Products Corp** | Engineering Intern opportunities available (Winter 2027) (Bloomington, MN) | Minneapolis, MN | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b389f67d5e448a481ebcfc5?utm_campaign=1048&utm_source=git) |
 | **Landis+Gyr** | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Dec&nbsp;2026 | **[Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)** |
 | **Nokia** | TRX Engineer Co-op | Dallas, TX | Dec&nbsp;2026 | **[Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616)** |
 | **Figure** | Systems Integration Engineer Intern<br><sub>🎓 Current students (required)</sub> | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006)** |

@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Noblis** | Computer Hardware Integration Intern | Virginia Beach, VA; San Diego, CA | Dec&nbsp;2026 | **[Apply](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us)** |
-| **NVIDIA** | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334)** |
-| **OCLC** | Software Engineer Intern | Dublin, OH | Dec&nbsp;2026 | **[Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996)** |
-| **OCLC** | Software Engineer Intern | Dublin, OH | Dec&nbsp;2026 | **[Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994)** |
-| **Paccar** | Product & Market Intelligence Intern | Renton, WA | Dec&nbsp;2026 | **[Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors)** |
-| **Planet** | Intern, Engineering Program Management | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771)** |
 | **Planet** | Intern, Inventory and Procurement Operations<br><sub>🎓 Current students (stated) · 🎓 Returning to school (stated)</sub> | San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233)** |
 | **Samsung Research America** | 2027 Summer Intern, Computational Designer<br><sub>🎓 Current students (stated)</sub> | 201 Spear Street, San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002)** |
 | **Samsung Research America** | 2027 Summer Intern, Computational Designer, 3D Specialist<br><sub>🎓 Current students (stated)</sub> | 201 Spear Street, San Francisco, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002)** |
@@ -37,7 +31,7 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Boston Dynamics** | Platform Electrical Engineer Co-op | Waltham, MA | Dec&nbsp;2026 | **[Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465)** |
 | **Bristol Myers Squibb** | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA; Princeton, NJ | Dec&nbsp;2026 | **[Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303)** |
 | **Cooper Standard** | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Dec&nbsp;2026 | **[Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594)** |
-| **CoStar Group** | Product Intern | Richmond, VA | Dec&nbsp;2026 | **[Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1)** |
+| **CoStar Group** | Product Intern - Richmond, VA (Summer 2027) | US-VA Richmond - CoStar Tower | Dec&nbsp;2026 | **[Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1)** |
 | **Crusoe** | Legal Intern<br><sub>🎓 Current students (stated)</sub> | Denver, CO - US | Dec&nbsp;2026 | **[Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6)** |
 | **Draper** | Systems Integration & Test Intern | Cambridge, MA | Dec&nbsp;2026 | **[Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156)** |
 | **Firefly Aerospace** | Electrical Engineer Intern | Cedar Park, TX | Dec&nbsp;2026 | **[Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493)** |
@@ -510,5 +504,11 @@ Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Schnucks** | Data Science Generative AI Intern | St. Louis; MO +3 more | Nov&nbsp;2026 | **[Apply](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971)** |
 | **Scout Space** | GNC and Astrodynamics Engineering Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Reston, VA - Remote | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489233008)** |
 | **SharkNinja** | Summer 2027: Employer Brand Intern (June to August)<br><sub>🎓 Current students (required)</sub> | Needham, MA | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726787006)** |
+| **Stantec** | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC | Nov&nbsp;2026 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995)** |
+| **TransUnion** | Data Science and Analytics Intern | Chicago, IL | Nov&nbsp;2026 | **[Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450)** |
+| **Trove Brands** | Legal Intern- Summer 2027<br><sub>🎓 Current students (required)</sub> | Lehi, UT | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4515508009)** |
+| **UL Solutions** | Summer 2027 Intern: R&D Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL | Nov&nbsp;2026 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11503)** |
+| **V2X** | Electrical Engineer Production Support Intern | Indianapolis, IN | Nov&nbsp;2026 | **[Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us)** |
+| **Vertiv** | AI Intern | Westerville, OH; Fort Lauderdale, FL +1 more | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620)** |
 
 Page 3 of 11 · [← Newer](page-2.md) · [1](../summer-2027.md) [2](page-2.md) **3** [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-4.md)

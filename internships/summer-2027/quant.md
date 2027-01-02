@@ -2,7 +2,7 @@
 
 [← All listings](../../README.md) · **90 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; **📈 Quant & trading** &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -78,8 +78,8 @@
 | **Two Sigma** | Quantitative Researcher Intern | New York, NY | Jun&nbsp;2026 | **[Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945)** |
 | **Virtu Financial** | Quantitative Researcher Intern (2027, Undergrad) | New York, NY | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/virtu/jobs/8142539002)** |
 | **JPMorganChase** | Markets Summer Analyst (2027, Sales / Trading / Structuring / Digital Markets) 🛂 | New York, NY (multiple US) | Jun&nbsp;2026 | **[Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690325)** |
-| **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
 | **Voloridge** | Quantitative Research Intern | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009)** |
+| **Voloridge Investment Management** | Quantitative Developer Intern (2027)<br><sub>🎓 Current students (stated)</sub> | Jupiter, FL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224862009)** |
 | **TransMarket Group** | Quantitative Trader Intern<br><sub>🎓 Graduating Dec 2027–Spring 2028 (stated) · 🎓 Current students (stated)</sub> | Chicago, IL | Jun&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007)** |
 | **D. E. Shaw** | Quantitative Analyst Intern | New York, NY | Apr&nbsp;2026 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-intern-new-york-summer-2027-5890)** |
 | **D. E. Shaw** | Quantitative Analyst Intern (PhD) | New York, NY | Apr&nbsp;2026 | **[Apply](https://www.deshaw.com/careers/quantitative-analyst-ph-d-intern-new-york-summer-2027-5891)** |

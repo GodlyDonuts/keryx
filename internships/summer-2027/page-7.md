@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Booz Allen** | University - 2027 Summer Games Cyber Security Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Cyber-Security-Intern---McLean--VA_R0249878)** |
-| **Booz Allen** | University - 2027 Summer Games Cyber Security Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Cyber-Security-Intern---McLean--VA_R0249832)** |
-| **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - Annapolis Junction, MD<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Data-Scientist-Intern---Annapolis-Junction--MD_R0249874)** |
-| **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Data-Scientist-Intern---McLean--VA_R0249837)** |
-| **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Data-Scientist-Intern---McLean--VA_R0249842)** |
-| **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Data-Scientist-Intern---McLean--VA_R0249838)** |
-| **Booz Allen** | University - 2027 Summer Games Data Scientist Intern - McLean, VA<br><sub>🇺🇸 US citizens only</sub> | McLean, VA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Data-Scientist-Intern---McLean--VA_R0249866)** |
 | **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD<br><sub>🇺🇸 US citizens only</sub> | Annapolis Junction, MD | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Software-Developer-Intern---Annapolis-Junction--MD_R0249873)** |
 | **Booz Allen** | University - 2027 Summer Games Software Developer Intern - Huntsville, AL<br><sub>🇺🇸 US citizens only</sub> | Huntsville, AL | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0249872)** |
 | **Booz Allen** | University - 2027 Summer Games Software Developer Intern - San Diego, CA<br><sub>🇺🇸 US citizens only</sub> | San Diego, CA | Sep&nbsp;2026 | **[Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Software-Developer-Intern---San-Diego--CA_R0249799)** |
@@ -510,5 +503,12 @@ Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Formlabs** | Hardware Reliability Intern | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619)** |
 | **Formlabsinternships** | Global Sourcing Intern (Summer 2027) | Somerville, MA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8186605)** |
 | **FUTO** | Software Engineer - Internship 2027 | Austin, TX | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/futo-org/7dd9877a-9009-408d-aa50-623cd5153f70)** |
+| **Hermeus** | Test and Operations Engineering Intern - Spring/Summer 2027<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630)** |
+| **ID.me** | Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
+| **ID.me** | Summer Intern 2027 - General Program<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003)** |
+| **Meijer** | Data Science Intern | Grand Rapids, MI | Sep&nbsp;2026 | **[Apply](https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579)** |
+| **Merck** | Computational Toxicology Intern - AI/ML Computational Toxicology | West Point, PA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---AI-ML-Computational-Toxicology---Intern_R412871)** |
+| **Merck** | Global Data Management and Standards Intern | Rahway, NJ | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Data-Management-and-Standards--GDMS----Intern_R412060)** |
+| **Merck** | Medical Data Scientist Intern | North Wales, PA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Medical-Data-Scientist---Intern_R412403)** |
 
 Page 7 of 11 · [← Newer](page-6.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) **7** [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-8.md)

@@ -1,8 +1,8 @@
 # Summer 2027 internships: 🧭 Product & program
 
-[← All listings](../../README.md) · **176 open roles** · newest first
+[← All listings](../../README.md) · **177 open roles** · newest first
 
-[All](../summer-2027.md) 5,038 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+[All](../summer-2027.md) 5,031 &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; **🧭 Product & program** &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,14 @@
 |---|---|---|---:|---|
 | **ASTM International** | Product Management Intern | Remote in USA | Jan&nbsp;1 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1)** |
 | **NVIDIA** | Product Management MBA Intern, GenAI Data Strategy - Summer 2027 | Santa Clara, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b076ff4b624dcc57de7a49a?utm_campaign=1047&utm_source=git) |
+| **Rubrik** | Product Management Intern (Identity Resilience), Summer 2027 | Palo Alto, CA | Jan&nbsp;1 | [View on Jobright](https://jobright.ai/jobs/info/6b25a38bb389ac6326ac27d7?utm_campaign=1047&utm_source=git) |
 | **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Seattle, WA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6a87975925fc4e7ae3daddd7?utm_campaign=1047&utm_source=git) |
 | **The Church of Jesus Christ of Latter-day Saints** | 2027 Product Management Technical Intern (May & August hires)<br><sub>🎓 Current students (stated)</sub> | Riverton, UT | Dec&nbsp;2026 | **[Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)** |
 | **DC Water** | Summer Intern Project Management Information Systems Analyst<br><sub>🎓 Current students (required)</sub> | Washington, DC | Dec&nbsp;2026 | **[Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)** |
 | **Delta Air Lines** | Co-op, Operations Customer Center (OCC) Product Management (Summer 2027) | Atlanta, GA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b188d349ba6f7c1231d674b?utm_campaign=1047&utm_source=git) |
 | **Muon Space** | Product Management Intern-Information Systems (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | San Jose, CA | Dec&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007)** |
 | **TE Connectivity** | Product Manager Intern | Middletown, PA | Dec&nbsp;2026 | **[Apply](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors)** |
+| **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1844ce125a56f8b6ca14cc?utm_campaign=1047&utm_source=git) |
 | **NVIDIA** | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1747b5b9f85466568f51fb?utm_campaign=1047&utm_source=git) |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2)** |
 | **Salesforce** | Product Management Intern - Enterprise Security | Seattle, WA; Bellevue, WA | Dec&nbsp;2026 | **[Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085)** |
@@ -25,7 +27,6 @@
 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Dec&nbsp;2026 | **[Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420)** |
 | **Salesforce** | Summer 2027 Intern - Product Management, Enterprise Security | San Francisco, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b342585266ae79a6dd82a51?utm_campaign=1047&utm_source=git) |
 | **American Society of Anesthesiologists** | Quality Summer Intern - Product Management | Schaumburg, IL | Dec&nbsp;2026 | **[Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)** |
-| **NVIDIA** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Dec&nbsp;2026 | [View on Jobright](https://jobright.ai/jobs/info/6b1844ce125a56f8b6ca14cc?utm_campaign=1047&utm_source=git) |
 | **iA** | Product Management Intern | Binghamton, NY | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1)** |
 | **IBM** | Product Manager Intern | Austin, TX; San Jose, CA +2 more | Dec&nbsp;2026 | **[Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509)** |
 | **Randa Apparel & Accessories** | IT Product/Project Management Intern | Rosemont, IL | Dec&nbsp;2026 | **[Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1)** |

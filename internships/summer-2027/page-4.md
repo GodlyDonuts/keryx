@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,12 +10,6 @@ Page 4 of 11 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Stantec** | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC | Nov&nbsp;2026 | **[Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995)** |
-| **TransUnion** | Data Science and Analytics Intern | Chicago, IL | Nov&nbsp;2026 | **[Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450)** |
-| **Trove Brands** | Legal Intern- Summer 2027<br><sub>🎓 Current students (required)</sub> | Lehi, UT | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4515508009)** |
-| **UL Solutions** | Summer 2027 Intern: R&D Engineering Intern<br><sub>🎓 Current students (stated)</sub> | Northbrook, IL | Nov&nbsp;2026 | **[Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11503)** |
-| **V2X** | Electrical Engineer Production Support Intern | Indianapolis, IN | Nov&nbsp;2026 | **[Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us)** |
-| **Vertiv** | AI Intern | Westerville, OH; Fort Lauderdale, FL +1 more | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620)** |
 | **Vertiv** | AI Intern (Summer 2027) | Huntsville, AL | Nov&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Cincinnati, OH | Nov&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99798)** |
 | **WSP** | Civil Engineering Intern- Summer 2027<br><sub>🎓 Graduating Dec 2027 or later (required) · 🎓 Current students (stated)</sub> | Onalaska, WI | Nov&nbsp;2026 | **[Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99676)** |
@@ -131,7 +125,6 @@ Page 4 of 11 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Addepar** | Product Analyst (Navigator) Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910306002)** |
 | **Amazon** | Robotics Applied Scientist 2 Intern - Robotics | Seattle, WA; North Reading, MA +3 more | Nov&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states)** |
 | **Anduril** | 2027 Brand Marketing Intern<br><sub>🎓 Current students (required) · 🎓 Returning to school (required)</sub> | Costa Mesa, California | Nov&nbsp;2026 | **[Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007)** |
-| **Camping World** | Data Engineering Intern | Chicago, IL; Lincolnshire, IL | Nov&nbsp;2026 | **[Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297)** |
 | **Duetti** | 2027 Summer Internship (MBA) - Investment<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/duetti/371d28f1-2252-4c36-92af-7cad6ebc0620)** |
 | **Duetti** | 2027 Summer Internship - Finance<br><sub>🎓 Expected 2028 graduation (stated)</sub> | New York, NY | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/duetti/aee1e9fa-c54c-4d49-8da2-1c522ca7e7ba)** |
 | **Duetti** | 2027 Summer Internship - Investment<br><sub>🎓 Graduating 2028–2029 (stated) · 🎓 Current students (stated)</sub> | New York, NY | Nov&nbsp;2026 | **[Apply](https://jobs.lever.co/duetti/0c9f6e04-5570-4f6c-ba0f-cf8091bce61d)** |
@@ -510,5 +503,12 @@ Page 4 of 11 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Tevora** | Cybersecurity Internship Summer 2027 - Healthcare<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0)** |
 | **Tevora** | Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO)<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c)** |
 | **Tevora** | Cybersecurity Internship Summer 2027 - Payments<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721)** |
+| **Tevora** | Cybersecurity Internship Summer 2027 - Solutions<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d)** |
+| **Tevora** | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c)** |
+| **Tevora** | Cybersecurity Internship Summer 2027 - Threat<br><sub>🎓 Current students (stated)</sub> | Irvine, CA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758)** |
+| **Tevora** | Cybersecurity Internship Summer2027 - Federal<br><sub>🎓 Current students (stated)</sub> | Fairfax, VA | Oct&nbsp;2026 | **[Apply](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d)** |
+| **Amazon** | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, Washington | Oct&nbsp;2026 | **[Apply](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
+| **Amazon** | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA; Seattle, WA +6 more | Oct&nbsp;2026 | **[Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)** |
+| **ByteDance** | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA | Oct&nbsp;2026 | **[Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail)** |
 
 Page 4 of 11 · [← Newer](page-3.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) **4** [5](page-5.md) [6](page-6.md) [7](page-7.md) [8](page-8.md) [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-5.md)

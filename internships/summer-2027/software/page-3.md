@@ -1,8 +1,8 @@
 # Summer 2027 internships: 💻 Software & IT
 
-[← All listings](../../../README.md) · **1,511 open roles** · newest first
+[← All listings](../../../README.md) · **1,512 open roles** · newest first
 
-[All](../../summer-2027.md) 5,038 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
+[All](../../summer-2027.md) 5,031 &nbsp;·&nbsp; **💻 Software & IT** &nbsp;·&nbsp; [🤖 Data & AI](../data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](../hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](../engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](../quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](../product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](../other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,6 +10,7 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
+| **ENFOS** | Software Engineer Intern (Summer 2027) | Durham, North Carolina; Chicago, Illinois | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/enfos-inc/j/CA15908E0A/)** |
 | **Ernst & Young** | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX, NYC | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **Ernst & Young** | Data and Technology Intern - Multiple Teams | Miami, FL; Dallas, TX +1 more | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
 | **Ernst & Young** | Tax Technology and Transformation Products Intern - Tax | Dallas, TX, NYC | Sep&nbsp;2026 | **[Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q)** |
@@ -167,10 +168,10 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **RTX** | Software Engineer Intern - Summer 2027 | Anaheim, CA | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-ANAHEIM-406--160-N-Riverview-Dr--BLDG-406-Ste-150/Software-Engineering-Intern--Summer-2027-_01867697)** |
 | **RTX** | Software Engineering Co-op (Summer/Fall 2027) (Onsite)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-131 | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer-Fall-2027---Onsite-_01869518)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-AZ-TUCSON-M10 | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Software-Engineering-Intern--Summer-2027-_01869473)** |
-| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
-| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
-| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
-| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
+| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
+| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
+| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
+| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
 | **BNY** | 2027 BNY Summer Internship Program - Engineering (Developer) - New York, NY<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | New York, NY | Aug&nbsp;2026 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81253)** |
 | **BNY** | Engineering Developer Intern - Engineering<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Lake Mary, FL | Aug&nbsp;2026 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81252)** |
 | **BNY** | Engineering Intern - Engineering - Developer<br><sub>🎓 Graduating Dec 2027–May 2028 (stated)</sub> | Pittsburgh, PA | Aug&nbsp;2026 | **[Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81254)** |
@@ -509,6 +510,5 @@ Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3*
 | **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029)** |
 | **Western Alliance** | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14030)** |
 | **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13787)** |
-| **Western Alliance** | Summer 2027 Internship - Phoenix, AZ - IT Service | Phoenix, AZ | — | **[Apply](https://wd5.myworkdaysite.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---IT-Service_R13791)** |
 
 Page 3 of 4 · [← Newer](page-2.md) · [1](../software.md) [2](page-2.md) **3** [4](page-4.md) · [Older →](page-4.md)

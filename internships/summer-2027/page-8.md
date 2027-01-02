@@ -1,8 +1,8 @@
 # Summer 2027 internships
 
-[← All listings](../../README.md) · **5,038 open roles** · newest first
+[← All listings](../../README.md) · **5,031 open roles** · newest first
 
-**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,511 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 983 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 477 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,082 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 176 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
+**All** &nbsp;·&nbsp; [💻 Software & IT](software.md) 1,512 &nbsp;·&nbsp; [🤖 Data & AI](data-ai.md) 981 &nbsp;·&nbsp; [🔌 Hardware & embedded](hardware.md) 473 &nbsp;·&nbsp; [⚙️ Other engineering](engineering.md) 1,079 &nbsp;·&nbsp; [📈 Quant & trading](quant.md) 90 &nbsp;·&nbsp; [🧭 Product & program](product.md) 177 &nbsp;·&nbsp; [🔬 Research & business](other.md) 719
 
 <sub>🎓 student or graduation condition · 🇺🇸 US citizens only · 🛂 visa sponsorship note · No note means Keryx found nothing, so always check the posting.</sub>
 
@@ -10,13 +10,6 @@ Page 8 of 11 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **Hermeus** | Test and Operations Engineering Intern - Spring/Summer 2027<br><sub>🎓 Current students (required)</sub> | Los Angeles, CA | Sep&nbsp;2026 | **[Apply](https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630)** |
-| **ID.me** | Product Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003)** |
-| **ID.me** | Summer Intern 2027 - General Program<br><sub>🎓 Expected 2028 graduation (required) · 🎓 Current students (required)</sub> | Mountain View, CA | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003)** |
-| **Meijer** | Data Science Intern | Grand Rapids, MI | Sep&nbsp;2026 | **[Apply](https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579)** |
-| **Merck** | Computational Toxicology Intern - AI/ML Computational Toxicology | West Point, PA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---AI-ML-Computational-Toxicology---Intern_R412871)** |
-| **Merck** | Global Data Management and Standards Intern | Rahway, NJ | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Data-Management-and-Standards--GDMS----Intern_R412060)** |
-| **Merck** | Medical Data Scientist Intern | North Wales, PA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Medical-Data-Scientist---Intern_R412403)** |
 | **Merck** | Optical Imaging Data Science Intern | Boston, MA | Sep&nbsp;2026 | **[Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Optical-Imaging-Data-Science-Intern---Intern_R412885)** |
 | **Motorola** | Software Engineering Intern - Summer 2027 | Chicago, IL | Sep&nbsp;2026 | **[Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-Engineering-Intern---Summer-2027_R68388)** |
 | **National Life** | Distribution Sales Intern – Summer 2027<br><sub>🎓 Current students (stated)</sub> | Montpelier, VT | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009)** |
@@ -172,7 +165,7 @@ Page 8 of 11 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Lubbock<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Lubbock, TX | Sep&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5414392008)** |
 | **TikTok** | Ecosystem Analyst Intern - TikTok LIVE | LA | Sep&nbsp;2026 | **[Apply](https://lifeattiktok.com/search/7678985103851407669)** |
 | **Universal Health Services** | Software Engineer Intern - Data Analytics | King of Prussia, PA | Sep&nbsp;2026 | **[Apply](https://jobs.uhsinc.com/jobs/367247?icims=1)** |
-| **ALTREN AI** | AI Data Science Intern | Santa Monica, CA | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/apply)** |
+| **ALTREN AI** | AI Data Science Intern (MAQR) - Summer 2027 | Santa Monica, California | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/)** |
 | **ALTREN AI** | AI Data Science Intern - Simulation Optimization and Reinforcement Learning | Santa Monica, CA | Sep&nbsp;2026 | **[Apply](https://apply.workable.com/altrenai/j/263B34D737/apply)** |
 | **Blue Origin** | Avionics Software Intern | Washington, LA; Denver, CO | Sep&nbsp;2026 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Graduate_R71423)** |
 | **Blue Origin** | Avionics Software Intern - Undergraduate | Seattle, WA; Longmont, CO +1 more | Sep&nbsp;2026 | **[Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424)** |
@@ -459,11 +452,11 @@ Page 8 of 11 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **RTX** | Software Engineering Co-op (Summer/Fall 2027) (Onsite)<br><sub>🇺🇸 US citizens only</sub> | US-IA-CEDAR RAPIDS-131 | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Co-op--Summer-Fall-2027---Onsite-_01869518)** |
 | **RTX** | Software Engineering Intern (Summer 2027) | US-AZ-TUCSON-M10 | Aug&nbsp;2026 | **[Apply](https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Software-Engineering-Intern--Summer-2027-_01869473)** |
 | **Texas AirSystems** | HVAC Sales/Project Engineer Internship - Summer 2027 - Dallas<br><sub>🎓 Graduating Dec 2027–Jun 2028 (stated)</sub> | Irving, Texas | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/texasairsystems/jobs/5405219008)** |
-| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
-| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
-| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
-| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
-| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated) · 🛂 Offers visa sponsorship</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
+| **Verkada** | Backend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007)** |
+| **Verkada** | Embedded Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007)** |
+| **Verkada** | Frontend Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5210942007)** |
+| **Verkada** | Mobile Software Engineer Intern<br><sub>🎓 Expected 2028 graduation (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5219131007)** |
+| **Verkada** | Security Software Engineer Intern<br><sub>🎓 Graduating By Jun 2028 (stated) · 🎓 Current students (stated)</sub> | San Mateo, CA | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007)** |
 | **Vertiv** | DC Power Product Management Intern - Summer 2027<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Ft. Lauderdale, FL | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380264009)** |
 | **ARCO a Family of Construction Companies** | Construction Project Manager Intern or Co-Op (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Memphis, TN | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/arco/jobs/4380953009)** |
@@ -510,5 +503,12 @@ Page 8 of 11 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) 
 | **HP Inc** | Software Intern | Austin, TX; Spring, TX +1 more | Aug&nbsp;2026 | **[Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)** |
 | **HP Inc** | Software Intern | Austin, TX; Spring, TX +1 more | Aug&nbsp;2026 | **[Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906)** |
 | **Langan Engineering & Environmental Services** | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Austin, TX | Aug&nbsp;2026 | **[Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4378361009)** |
+| **Vertiv** | Product Management Intern (Summer 2027) | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046)** |
+| **Vertiv** | Product Management Intern - Product Marketing (Summer 2027)<br><sub>🎓 Current students (stated)</sub> | Delaware, OH | Aug&nbsp;2026 | **[Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047)** |
+| **AbbVie** | Business Technology Solutions Intern - Data & Software Engineering - Undergraduate | North Chicago, IL | Aug&nbsp;2026 | **[Apply](https://jobs.smartrecruiters.com/AbbVie/3743990014697918)** |
+| **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | Aug&nbsp;2026 | **[Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815)** |
+| **Fifth Third Bank** | Information Security Co-op - Cyber Threat Interdiction - Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Information-Security-Co-op---Cyber-Threat-Interdiction---Summer-2027_R71582)** |
+| **Fifth Third Bank** | Information Security Co-op – Identity & Access Management – Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Information-Security-Co-op---Identity---Access-Management---Summer-2027_R71591)** |
+| **Fifth Third Bank** | Software Engineer Co-Op - Enterprise Finance Applications - Summer 2027 | Cincinnati, OH | Aug&nbsp;2026 | **[Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Software-Engineer-Co-Op---Enterprise-Finance-Applications---Summer-2027_R71588)** |
 
 Page 8 of 11 · [← Newer](page-7.md) · [1](../summer-2027.md) [2](page-2.md) [3](page-3.md) [4](page-4.md) [5](page-5.md) [6](page-6.md) [7](page-7.md) **8** [9](page-9.md) [10](page-10.md) [11](page-11.md) · [Older →](page-9.md)

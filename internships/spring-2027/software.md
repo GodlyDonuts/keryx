@@ -8,7 +8,7 @@
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---:|---|
-| **WingSwept** | Full Stack Web Developer Intern | Garner, North Carolina | Jan&nbsp;2 | **[Apply](https://wingswept.bamboohr.com/careers/10/)** |
+| **WingSwept** | Full Stack Web Developer Intern | Garner, NC | Jan&nbsp;2 | **[Apply](https://wingswept.bamboohr.com/careers/10/)** |
 | **Teradyne** | Software Engineering Co-op | North Reading, MA | Dec&nbsp;2026 | **[Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-%28Teradyne,-North-Reading,-MA%29-MA/1461696400/?ats=successfactors)** |
 | **TSC** | Computer Engineer Intern | Plymouth, MA | Dec&nbsp;2026 | **[Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2)** |
 | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Dec&nbsp;2026 | **[Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)** |
